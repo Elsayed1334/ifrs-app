@@ -1,5 +1,37 @@
 [
  {
+  "slug": "ifrs-12-disclosure-interests-explained",
+  "std": "IFRS 12",
+  "ta": "الإفصاح عن الحصص في الكيانات الأخرى في IFRS 12: خريطة المجموعة",
+  "te": "Interests in other entities under IFRS 12: the group map",
+  "da": "أحكام السيطرة، حصص الأقلية الجوهرية، الزميلات والمشاريع المشتركة، والكيانات المهيكلة غير المجمعّة ومخاطرها.",
+  "de": "Control judgements, material NCI, associates and joint ventures, and unconsolidated structured entities with their risks."
+ },
+ {
+  "slug": "ifrs-11-joint-arrangements-explained",
+  "std": "IFRS 11",
+  "ta": "الترتيبات المشتركة في IFRS 11: عملية مشتركة ولا مشروع مشترك؟",
+  "te": "Joint arrangements under IFRS 11: joint operation or joint venture?",
+  "da": "السيطرة المشتركة، الفرق في المعالجة بين النوعين، وإزاي التصنيف بيتبني على الحقوق والالتزامات مش الاسم، بمثال.",
+  "de": "Joint control, the different accounting for each type, and how classification follows rights and obligations not names, with an example."
+ },
+ {
+  "slug": "ias-32-presentation-explained",
+  "std": "IAS 32",
+  "ta": "عرض الأدوات المالية في IAS 32: التزام ولا حقوق ملكية؟",
+  "te": "Financial instrument presentation under IAS 32: liability or equity?",
+  "da": "الالتزام التعاقدي بالدفع، اختبار الأسهم الممتازة، الأدوات المركبة، والمقاصة، بمثال على التصنيف الصحيح.",
+  "de": "The contractual obligation to pay, the preference share test, compound instruments, and offsetting, with a classification example."
+ },
+ {
+  "slug": "ias-27-separate-statements-explained",
+  "std": "IAS 27",
+  "ta": "القوائم المنفصلة في IAS 27: الشركة الأم لوحدها",
+  "te": "Separate financial statements under IAS 27: the parent on its own",
+  "da": "قياس الاستثمارات بالتكلفة أو IFRS 9 أو equity method، التوزيعات، وتغيرات الحصص مع الاحتفاظ بالسيطرة، بمثال.",
+  "de": "Measuring investments at cost, IFRS 9 or equity method, dividends, and changes in stakes while keeping control, with an example."
+ },
+ {
   "slug": "ifrs-7-financial-instruments-disclosures",
   "std": "IFRS 7",
   "ta": "إفصاحات الأدوات المالية في IFRS 7: وضوح المخاطر",

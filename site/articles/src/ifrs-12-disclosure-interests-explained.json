@@ -1,0 +1,34 @@
+{
+ "ar": [
+  ["p","IFRS 12 هو معيار الإفصاح عن الحصص في الكيانات التانية: تابعة، زميلة، مشروع مشترك، أو كيان مُهيكل غير مجمّع. هدفه إن قارئ القوائم يفهم طبيعة الحصص والمخاطر المرتبطة بيها وأثرها على المركز المالي."],
+  ["h","الأحكام القضائية المهمة"],
+  ["p","المعيار بيطلب إفصاح عن الأحكام والافتراضات الجوهرية: ليه شركة بتملك أكتر من نص التصويت ومش بتسيطر؟ وليه شركة بتملك أقل من النص وبتسيطر (سيطرة فعلية de facto)؟ وليه 30% اعتبرتهم سيطرة مشتركة مش نفوذ مؤثر؟ القرارات دي بتوضح للقارئ إزاي الملكية اترجمت لتصنيف."],
+  ["h","حصص الأقلية الجوهرية"],
+  ["p","لما يكون فيه تابعة بحصة أقلية (NCI) جوهرية، بتفصح عن اسمها ومكانها ونسبة الأقلية، ومعلومات مالية مختصرة عنها (أصول والتزامات وإيراد وربح وتدفقات)، وتوزيعات الأقلية، وأي قيود جوهرية على وصول المجموعة لأصول التابعة (زي قيود تنظيمية أو تعاقدية على تحويل الفلوس)."],
+  ["h","الزميلات والمشاريع المشتركة"],
+  ["p","لكل زميلة أو مشروع مشترك جوهري: الاسم وطبيعة العلاقة ونسبة الحصة، ومعلومات مالية مختصرة، وتسويتها بالقيمة الدفترية للاستثمار. ولو زميلة مقيدة، قيمتها السوقية. وكمان الالتزامات المحتملة المرتبطة بيها."],
+  ["h","الكيانات المُهيكلة غير المجمعّة"],
+  ["p","ده الجزء اللي اتولد من أزمة 2008. الكيان المُهيكل كيان اتصمم بحيث التصويت مش هو اللي بيحدد مسيطر عليه (زي كيانات التوريق). لو عندك حصة في كيان مُهيكل مش بتجمّعه، بتفصح عن طبيعته وأنشطته وحجمه وأقصى تعرضك للخسارة منه. الفكرة: توضح المخاطر المخبأة برة الميزانية."],
+  ["x","مثال","مجموعة بتتحكم في ذراع توريق بعتت ليه مدينين، ومقررة إنه مش تحت سيطرتها ومش مجمّع. IFRS 7 وIFRS 12 بيطلبوا توضح: طبيعة الكيان، إجمالي أصوله، قيمة ما نقلته ليه، وأقصى خسارة ممكنة ليك من الضمانات أو الدعم اللي قدمته. الرقم اللي برة الميزانية مش لازم يفضل مخفي."],
+  ["h","نقاط امتحانية"],
+  ["l",["IFRS 12 إفصاح فقط: مفيش قياس ولا اعتراف هنا.","السيطرة من غير أغلبية تصويت (de facto) لازم تتفصح وتتبرر.","قيد على تحويل أرباح تابعة (زي رقابة عملة أجنبية) إفصاح مستقل."]],
+  ["p","الخلاصة: IFRS 12 بيخلي خريطة المجموعة واضحة: مين بتسيطر عليهم وليه، نصيب الأقلية، الزميلات، والكيانات اللي برة الميزانية بمخاطرها."],
+  ["p","أسئلة التجميع وIFRS 12 في تطبيق إتقان IFRS بتربط الإفصاح بقرارات التصنيف."]
+ ],
+ "en": [
+  ["p","IFRS 12 is the disclosure standard for interests in other entities: subsidiaries, associates, joint ventures, or unconsolidated structured entities. Its goal is that the reader understands the nature of those interests, the risks attached to them, and their effect on financial position."],
+  ["h","Significant judgements"],
+  ["p","The standard requires disclosure of the key judgements and assumptions: why does a company holding over half the votes not control? Why does one holding under half actually control (de facto control)? Why was 30% treated as joint control rather than significant influence? These disclosures show the reader how ownership translated into classification."],
+  ["h","Material non-controlling interests"],
+  ["p","Where a subsidiary has a material NCI, disclose its name, location, the NCI percentage, summarised financial information (assets, liabilities, revenue, profit, cash flows), dividends to the NCI, and any significant restrictions on the group's access to the subsidiary's assets, like regulatory or contractual limits on moving cash."],
+  ["h","Associates and joint ventures"],
+  ["p","For each material associate or joint venture: name, nature of the relationship, ownership percentage, summarised financial information, and a reconciliation to the carrying amount of the investment. For a listed associate, its market value. Plus any contingent liabilities connected with them."],
+  ["h","Unconsolidated structured entities"],
+  ["p","This part was born from the 2008 crisis. A structured entity is designed so that voting rights do not decide who controls it, like securitisation vehicles. If you hold an interest in a structured entity you do not consolidate, you disclose its nature, activities, size, and your maximum exposure to loss from it. The idea: risks hidden off balance sheet get made visible."],
+  ["x","Example","A group runs a securitisation vehicle it sold receivables to, judged not under its control and left unconsolidated. IFRS 7 and IFRS 12 require it to disclose the entity's nature, total assets, what it transferred, and its maximum possible loss from guarantees or support provided. An off-balance-sheet number must not stay hidden."],
+  ["h","Exam points"],
+  ["l",["IFRS 12 is disclosure only: no measurement or recognition here.","Control without a majority of votes (de facto) must be disclosed and justified.","A restriction on moving subsidiary profits out (like exchange controls) is a separate disclosure."]],
+  ["p","Bottom line: IFRS 12 makes the group map transparent: who you control and why, the minority's share, the associates, and the off-balance-sheet entities with their risks."],
+  ["p","The consolidation and IFRS 12 questions in the Itqan IFRS app tie the disclosures back to the classification decisions."]
+ ]
+}

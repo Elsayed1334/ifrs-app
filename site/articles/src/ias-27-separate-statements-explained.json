@@ -1,0 +1,30 @@
+{
+ "ar": [
+  ["p","IAS 27 بيعالج القوائم المنفصلة: قوائم الشركة الأم لوحدها ككيان قانوني، مش المجموعة. الفرق الجوهري عن القوائم المجمعة إن الاستثمارات في التابعة والزميلة والمشروع المشترك هنا مش بتتجمع ولا equity method بالضرورة؛ بتتقاس باختيار من ثلاثة."],
+  ["h","امتى القوائم المنفصلة مطلوبة؟"],
+  ["p","القوائم المجمعة هي الموجهة للمستثمرين عادة، لكن القوائم المنفصلة مطلوبة قانونيًا في دول كتير للتوزيعات والأغراض الضريبية. IAS 27 مش بيفرض إعدادها؛ هو بيحدد قواعدها لما تتعمل، سواء إلزاميًا أو اختياريًا."],
+  ["h","قياس الاستثمارات في المنفصلة: 3 اختيارات"],
+  ["l",["بالتكلفة: الاستثمار يفضل بتكلفته، والتوزيعات إيراد لما يتقرر الحق فيها.","طبقًا لـ IFRS 9: بالقيمة العادلة، يا في الدخل يا في OCI حسب التصنيف.","بطريقة حقوق الملكية كما في IAS 28.","لازم نفس الطريقة لكل فئة استثمارات، وتتطبق باتساق."]],
+  ["x","مثال","الأم عندها 80% في تابعة بتكلفة 2,000,000. في القوائم المجمعة: أصول والتزامات التابعة تتجمع بند ببند مع حصة أقلية. في المنفصلة بالتكلفة: يظهر سطر واحد 'استثمار في تابعة 2,000,000'، وتوزيعات التابعة تتعترف إيراد وقت الإعلان. نفس الشركة، قوائمان مختلفتان تمامًا."],
+  ["h","نقاط امتحانية"],
+  ["l",["التوزيعات من التابعة في المنفصلة إيراد بمجرد استحقاق الحق فيها، حتى لو من أرباح قبل الاقتناء، مع انتباه لمؤشرات الاضمحلال.","في المجمعة التوزيعات الداخلية بتتستبعد تمامًا.","القوائم المنفصلة مش بديل عن المجمعة: من يعد مجمعة لازم يفصح عن قواعد القياس المستخدمة في المنفصلة."]],
+  ["h","التغيرات في الحصص"],
+  ["p","لما الأم تشتري حصة إضافية في تابعة بتسيطر عليها أصلًا، أو تبيع جزء مع الاحتفاظ بالسيطرة: المعاملة في المجمعة معاملة حقوق ملكية مع الأقلية، الفرق بين المقابل والتعديل يروح حقوق الملكية مباشرة، من غير ربح أو خسارة ومن غير تعديل شهرة. القاعدة دي من أكتر قواعد IAS 27/IFRS 10 تكرارًا."],
+  ["p","الخلاصة: المنفصلة = الشركة ككيان قانوني، والاستثمارات فيها بالتكلفة أو IFRS 9 أو equity method باتساق. والمجمعة ليها قواعدها الخاصة. اعرف أنت في أنهي قائمة قبل ما تحاسب."],
+  ["p","أسئلة التجميع وIAS 27 في تطبيق إتقان IFRS بتوضح الفرق عمليًا بأمثلة محلولة."]
+ ],
+ "en": [
+  ["p","IAS 27 deals with separate financial statements: the parent company's own statements as a legal entity, not the group's. The key difference from consolidated statements is that investments in subsidiaries, associates and joint ventures here are measured by one of three choices, not consolidated line by line."],
+  ["h","When are separate statements required?"],
+  ["p","Consolidated statements usually serve investors, but separate statements are legally required in many countries for dividend and tax purposes. IAS 27 does not force you to prepare them; it sets the rules for when you do, whether mandatory or voluntary."],
+  ["h","Measuring investments in separate statements: three choices"],
+  ["l",["At cost: the investment stays at cost, and dividends are income once the right to them is established.","Under IFRS 9: at fair value, through profit or loss or OCI depending on classification.","Using the equity method as in IAS 28.","The same method must be used for each category of investments, applied consistently."]],
+  ["x","Example","A parent owns 80% of a subsidiary costing 2,000,000. In consolidated statements: the subsidiary's assets and liabilities merge line by line with a non-controlling interest. In separate statements at cost: one line 'investment in subsidiary 2,000,000', and the subsidiary's dividends become income when declared. Same company, two completely different statements."],
+  ["h","Exam points"],
+  ["l",["Dividends from a subsidiary are income in the separate statements once the right is established, even from pre-acquisition profits, with attention to impairment indicators.","In consolidated statements, intra-group dividends are eliminated entirely.","Separate statements are no substitute for consolidated ones: an entity preparing consolidated statements must disclose the measurement bases used in its separate ones."]],
+  ["h","Changes in ownership"],
+  ["p","When a parent buys an extra stake in a subsidiary it already controls, or sells part while keeping control, the consolidated treatment is an equity transaction with the minority: the difference goes straight to equity, with no gain or loss and no goodwill adjustment. One of the most repeated rules across IAS 27 and IFRS 10."],
+  ["p","Bottom line: separate statements show the company as a legal entity, with investments at cost, IFRS 9, or equity method applied consistently. Consolidated statements have their own rules. Know which statement you are in before you account."],
+  ["p","The consolidation and IAS 27 questions in the Itqan IFRS app make the difference practical with worked examples."]
+ ]
+}

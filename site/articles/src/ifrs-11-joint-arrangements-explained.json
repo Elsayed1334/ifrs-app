@@ -1,0 +1,30 @@
+{
+ "ar": [
+  ["p","IFRS 11 بيعالج الترتيبات المشتركة: لما شركتين أو أكتر يشتغلوا مع بعض بسيطرة مشتركة، يعني القرارات الجوهرية محتاجة موافقتهم بالإجماع. السؤال الأول دايمًا: ده مشروع مشترك ولا عملية مشتركة؟ لأن المعالجة مختلفة تمامًا."],
+  ["h","السيطرة المشتركة أولًا"],
+  ["p","مش أي شراكة سيطرة مشتركة. لازم يكون فيه اتفاق تعاقدي، والقرارات المتعلقة بالأنشطة الجوهرية بتتطلب موافقة إجماعية من الأطراف المسيطرة مشتركًا. طرف عنده 50% وطرفين 25% والقرارات بأغلبية 75%؟ مفيش سيطرة مشتركة بالشكل ده، لأن التحالفات ممكن تتغير."],
+  ["h","النوعان"],
+  ["l",["عملية مشتركة (joint operation): الأطراف ليهم حقوق في الأصول والتزامات في الالتزامات مباشرة. كل طرف بيسجل نصيبه من الأصول والالتزامات والإيرادات والمصروفات في قوائمه (line-by-line بنسبته).","مشروع مشترك (joint venture): الأطراف ليهم حقوق في صافي أصول الترتيب، عادة من خلال كيان منفصل. بيتعامل بطريقة حقوق الملكية تحت IAS 28: سطر واحد للاستثمار وسطر واحد من الربح."]],
+  ["h","إزاي تفرق بينهم"],
+  ["p","ابص على هيكل الترتيب: كيان منفصل مش كفاية لوحده عشان يبقى مشروع مشترك. لو الشكل القانوني بيدي الأطراف حقوق مباشرة في الأصول والتزامات، أو الشروط التعاقدية كده، أو الوقائع والظروف بتخلي الأطراف مسؤولين عن الالتزامات ومستحقين للأصول (زي إن الكيان بيبيع إنتاجه كله لأطرافه ومعتمد عليهم في التمويل)، يبقى عملية مشتركة حتى لو كيان منفصل."],
+  ["x","مثال","شركتا مقاولات بيعملوا كيان مشترك لبناء كوبري، والعقد بيدي كل شركة حق مباشر في المعدات وحصتها من إيراد المشروع ومسؤولية عن تكاليفها. ده عملية مشتركة: كل شركة تسجل نصيبها من الأصول والتكاليف والإيراد. لو الكيان بيشتغل كشركة مستقلة بتبيع للسوق والطرفين بس شايركين في صافي ربحه: مشروع مشترك بطريقة حقوق الملكية."],
+  ["h","نقاط امتحانية"],
+  ["l",["التصنيف بيتبني على الحقوق والالتزامات، مش اسم الترتيب ولا شكله القانوني لوحده.","طريقة حقوق الملكية إجبارية للمشروع المشترك، والتجميع النسبي (proportionate consolidation) ملغي من زمان.","بيع أصول لعملية مشتركة أنت طرف فيها: تعترف بالربح بحصص الأطراف الآخرين بس."]],
+  ["p","الخلاصة: حقوق في أصول والتزامات = عملية مشتركة بنسبتك بند ببند. حقوق في صافي الأصول = مشروع مشترك بطريقة حقوق الملكية. السيطرة المشتركة شرط سابق لكل ده."],
+  ["p","أسئلة IFRS 11 في تطبيق إتقان IFRS بتدربك على التصنيف من أوصاف الترتيبات."]
+ ],
+ "en": [
+  ["p","IFRS 11 deals with joint arrangements: when two or more parties work together under joint control, meaning the key decisions need their unanimous consent. The first question is always: joint operation or joint venture? Because the accounting is entirely different."],
+  ["h","Joint control first"],
+  ["p","Not every partnership is joint control. There must be a contractual arrangement, and decisions about the relevant activities must require the unanimous consent of the parties sharing control. One party at 50% and two at 25% with a 75% majority threshold? No joint control in that shape, because alliances can shift."],
+  ["h","The two types"],
+  ["l",["Joint operation: the parties have direct rights to assets and obligations for liabilities. Each party records its share of assets, liabilities, revenue and expenses in its own statements, line by line at its percentage.","Joint venture: the parties have rights to the arrangement's net assets, usually through a separate vehicle. Accounted for under the equity method in IAS 28: one line for the investment, one line for profit."]],
+  ["h","How to tell them apart"],
+  ["p","Look at the arrangement's structure: a separate vehicle alone does not make a joint venture. If the legal form gives the parties direct rights to assets and obligations for liabilities, or the contractual terms do, or the facts and circumstances leave the parties liable for obligations and entitled to assets (like a vehicle that sells all its output to its parties and depends on them for funding), it is a joint operation even as a separate entity."],
+  ["x","Example","Two contractors form a joint vehicle to build a bridge, and the contract gives each direct rights to equipment, its share of project revenue, and responsibility for its costs. That is a joint operation: each records its share of assets, costs and revenue. If the vehicle operates as a standalone company selling to the market with the parties only sharing its net profit: a joint venture under the equity method."],
+  ["h","Exam points"],
+  ["l",["Classification is built on rights and obligations, not the arrangement's name or legal form alone.","The equity method is mandatory for joint ventures; proportionate consolidation was abolished long ago.","Selling assets to a joint operation you are part of: recognise the gain only to the extent of the other parties' interests."]],
+  ["p","Bottom line: rights to assets and obligations for liabilities means joint operation, your share line by line. Rights to net assets means joint venture, equity method. Joint control is a precondition for all of it."],
+  ["p","The IFRS 11 questions in the Itqan IFRS app train you to classify arrangements from their descriptions."]
+ ]
+}

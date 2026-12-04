@@ -1,0 +1,34 @@
+{
+ "ar": [
+  ["p","IAS 32 بيحدد عرض الأدوات المالية: هل الأداة اللي أصدرتها شركتك التزام ولا حقوق ملكية؟ السؤال ده بيغير الميزانية وقائمة الدخل جذريًا، لأن فايدة الالتزام مصروف، لكن توزيعات حقوق الملكية توزيع أرباح."],
+  ["h","القاعدة الحاسمة: الالتزام التعاقدي"],
+  ["p","الأداة التزام لو فيها التزام تعاقدي بتسليم كاش أو أصل مالي تاني للغير، أو تبادل أدوات مالية بشروط محتمل تكون غير مواتية. السند والقرض التزام واضح. السهم العادي حقوق ملكية لأن مفيش التزام برد حاجة. المضمون هو اللي بيحكم، مش الاسم القانوني: أداة اسمها 'سهم' لكن بتلزم الشركة باسترداده كاش، التزام فعليًا."],
+  ["h","الأسهم الممتازة: الاختبار الشهير"],
+  ["p","سهم ممتاز بتوزيعات تراكمية إلزامية واسترداد إجباري بمبلغ ثابت: التزام. سهم ممتاز غير قابل للاسترداد بتوزيعات بقرار الشركة: حقوق ملكية. والسهم القابل للاسترداد بخيار حامله (puttable) عادة التزام لأن الشركة مش بتقدر تتجنب الدفع."],
+  ["x","مثال","أصدرت 'أسهم ممتازة' بـ 1,000,000 بتوزيع 8% إجباري سنوي واسترداد إلزامي بعد 5 سنين بالقيمة الاسمية. رغم الاسم: التزام بفائدة 80,000 سنويًا مصروف في الدخل. لو الشركة صنفته حقوق ملكية، هيكون قللت مصروفها وديونها مع بعض."],
+  ["h","الأدوات المركبة"],
+  ["p","السند القابل للتحويل لأسهم فيه مكونين: التزام (التدفقات المخصومة بمعدل سند مماثل غير قابل للتحويل) وحقوق ملكية (قيمة خيار التحويل = الباقي). بيتقسموا عند الإصدار، ومكون حقوق الملكية مبيتغيرش بعدين مهما تغير سعر السهم."],
+  ["h","الفوائد والتوزيعات والتكاليف"],
+  ["l",["فوائد وتوزيعات أدوات مصنفة التزام: مصروف في الدخل.","توزيعات أدوات مصنفة حقوق ملكية: خصم مباشر من الأرباح المبقاة، مش مصروف.","تكاليف إصدار حقوق ملكية بتخصم من علاوة الإصدار، مش مصروف دخل.","مكاسب وخسائر إعادة شراء أدوات حقوق الملكية ما بتروحش قائمة الدخل أبدًا."]],
+  ["h","المقاصة"],
+  ["p","أصل مالي والتزام مالي ما يتطرحوش من بعض في الميزانية إلا بشرطين مع بعض: حق قانوني نافذ في المقاصة في كل الظروف (حتى إفلاس الطرف التاني)، ونية التسوية على أساس الصافي أو التحصيل والسداد في نفس الوقت."],
+  ["p","الخلاصة: دور على الالتزام التعاقدي بالدفع. لقيته = التزام بمصروف فايدة، مش لقيته = حقوق ملكية بتوزيعات. والمضمون يغلب الاسم."],
+  ["p","أسئلة IAS 32 في تطبيق إتقان IFRS بتدربك على تصنيف الأدوات الصعبة خطوة بخطوة."]
+ ],
+ "en": [
+  ["p","IAS 32 sets out the presentation of financial instruments: is the instrument your company issued a liability or equity? The question reshapes the balance sheet and income statement, because interest on a liability is an expense while dividends on equity are a distribution of profit."],
+  ["h","The decisive rule: the contractual obligation"],
+  ["p","An instrument is a liability if it carries a contractual obligation to deliver cash or another financial asset, or to exchange financial instruments on potentially unfavourable terms. A bond or loan is clearly a liability. An ordinary share is equity because there is no obligation to hand anything back. Substance governs, not the legal name: an instrument called a 'share' that forces the company to redeem it for cash is effectively a liability."],
+  ["h","Preference shares: the famous test"],
+  ["p","A preference share with mandatory cumulative dividends and compulsory redemption at a fixed amount is a liability. An irredeemable preference share whose dividends are at the company's discretion is equity. And a share redeemable at the holder's option (puttable) is usually a liability, because the company cannot avoid paying."],
+  ["x","Example","You issue 'preference shares' of 1,000,000 with a mandatory 8% annual distribution and compulsory redemption at par after 5 years. Despite the name: a liability with 80,000 of annual finance cost in profit or loss. Classifying it as equity would understate both expenses and debt at once."],
+  ["h","Compound instruments"],
+  ["p","A convertible bond has two components: a liability (the cash flows discounted at the rate of a similar non-convertible bond) and equity (the value of the conversion option, the residual). They are split at issue, and the equity component never changes afterwards, however the share price moves."],
+  ["h","Interest, dividends and issue costs"],
+  ["l",["Interest and dividends on instruments classified as liabilities: expense in profit or loss.","Dividends on instruments classified as equity: a direct deduction from retained earnings, not an expense.","Equity issue costs are deducted from share premium, not expensed.","Gains and losses on repurchasing equity instruments never go through profit or loss."]],
+  ["h","Offsetting"],
+  ["p","A financial asset and liability are netted in the balance sheet only when both conditions hold: a legally enforceable right of set-off in all circumstances (including the counterparty's bankruptcy), and an intention to settle net or simultaneously."],
+  ["p","Bottom line: look for the contractual obligation to pay. Found means liability with interest expense; not found means equity with distributions. Substance beats the name."],
+  ["p","The IAS 32 questions in the Itqan IFRS app train you to classify the tricky instruments step by step."]
+ ]
+}

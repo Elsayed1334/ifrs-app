@@ -2,7 +2,38 @@
 const KEY='itqan-ifrs-v1',STDS=window.STD||[];(window.DEEP||[]).forEach(d=>{const s=STDS.find(x=>x.id===d.id);if(!s)return;s.les=(s.les||[]).concat(d.les||[]);if(d.rep)s.rep=d.rep;s.ex=s.ex.concat(d.ex||[]);s.q=s.q.concat(d.q||[])});
 let S;try{S=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){S=null}
 S=Object.assign({lang:'ar',pts:0,streak:0,best:0,days:0,dlast:'',ddone:'',st:{},q:{},sound:true},S||{});
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}try{push()}catch(e){}};
+
+// ---- account + sync (Firebase REST) ----
+const FB={k:'AIzaSyCWFxI-jWaO6XjdHCC8AAb780wjeWThg8U',p:'itqan-ifrs'},AK='itqan-auth';
+let A=null;try{A=JSON.parse(localStorage.getItem(AK)||'null')}catch(e){}
+const asave=()=>{try{if(A)localStorage.setItem(AK,JSON.stringify(A));else localStorage.removeItem(AK)}catch(e){}};
+const MSG={EMAIL_EXISTS:['الإيميل مسجل قبل كده، سجّل دخول','Email already registered, sign in'],INVALID_LOGIN_CREDENTIALS:['الإيميل أو كلمة السر غلط','Wrong email or password'],WEAK_PASSWORD:['كلمة السر ضعيفة (6 حروف على الأقل)','Weak password (min 6 characters)'],INVALID_EMAIL:['الإيميل غير صحيح','Invalid email'],TOO_MANY_ATTEMPTS_TRY_LATER:['محاولات كتير، جرب بعد شوية','Too many attempts, try later'],MISSING_PASSWORD:['اكتب كلمة السر','Enter a password']};
+const emsg=m=>{const k=String(m||'').split(' ')[0],v=MSG[k];return v?pick(v[0],v[1]):(pick('حصل خطأ، جرب تاني','Something went wrong, try again')+' ('+k+')')};
+async function idt(path,body){const r=await fetch('https://identitytoolkit.googleapis.com/v1/'+path+'?key='+FB.k,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});const j=await r.json();if(!r.ok)throw new Error((j.error&&j.error.message)||'ERR');return j}
+function setAuth(j){A=Object.assign(A||{},{email:j.email||(A&&A.email),uid:j.localId||(A&&A.uid),idToken:j.idToken,refreshToken:j.refreshToken,exp:Date.now()+(+j.expiresIn||3600)*1000-60000,ver:A&&A.ver});asave()}
+async function tok(){if(!A)return null;if(Date.now()<A.exp)return A.idToken;const r=await fetch('https://securetoken.googleapis.com/v1/token?key='+FB.k,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:'grant_type=refresh_token&refresh_token='+encodeURIComponent(A.refreshToken)});const j=await r.json();if(!r.ok)throw new Error('REFRESH');A.idToken=j.id_token;A.refreshToken=j.refresh_token;A.exp=Date.now()+(+j.expires_in||3600)*1000-60000;asave();return A.idToken}
+async function checkVer(){const t=await tok();const j=await idt('accounts:lookup',{idToken:t});const u=j.users&&j.users[0];A.ver=!!(u&&u.emailVerified);asave();return A.ver}
+const DOC=()=>'https://firestore.googleapis.com/v1/projects/'+FB.p+'/databases/(default)/documents/users/'+A.uid;
+function mergeS(r){if(!r)return;S.pts=Math.max(S.pts||0,r.pts||0);S.best=Math.max(S.best||0,r.best||0);S.days=Math.max(S.days||0,r.days||0);S.streak=Math.max(S.streak||0,r.streak||0);['q','st'].forEach(k=>{const a=S[k]=S[k]||{},b=r[k]||{};Object.keys(b).forEach(id=>{const x=a[id];if(!x)a[id]=b[id];else if(typeof x==='object'&&typeof b[id]==='object'){Object.keys(b[id]).forEach(f=>{if(typeof b[id][f]==='number')x[f]=Math.max(x[f]||0,b[id][f]);else if(x[f]===undefined)x[f]=b[id][f]})}})})}
+let ST='';async function pull(){if(!A||!A.ver)return;try{const t=await tok(),r=await fetch(DOC(),{headers:{Authorization:'Bearer '+t}});if(r.status===404)return;const j=await r.json();if(j.fields&&j.fields.data)mergeS(JSON.parse(j.fields.data.stringValue))}catch(e){}}
+let pt=null;function push(){if(!A||!A.ver)return;clearTimeout(pt);pt=setTimeout(async()=>{try{const t=await tok();const r=await fetch(DOC(),{method:'PATCH',headers:{Authorization:'Bearer '+t,'Content-Type':'application/json'},body:JSON.stringify({fields:{data:{stringValue:JSON.stringify({pts:S.pts,best:S.best,days:S.days,streak:S.streak,q:S.q,st:S.st})},updated:{integerValue:String(Date.now())}}})});ST=r.ok?'ok':'err'}catch(e){ST='err'}},1500)}
+async function sync(){await pull();save();push();}
+function accView(msg,mode){VIEW=()=>accView();dir();const ar=S.lang==='ar';
+ let b;
+ if(A&&A.ver)b=`<div class="card"><p>${pick('مسجّل بـ','Signed in as')}: <b dir="ltr">${esc(A.email)}</b></p><p>${pick('تقدمك بيتزامن على أي جهاز بنفس الحساب.','Your progress syncs across devices with this account.')}</p><button class="btn gold" id="asy">🔄 ${pick('زامن دلوقتي','Sync now')}</button><button class="btn ghost" id="aout">${pick('تسجيل الخروج','Sign out')}</button><p id="am" style="opacity:.8">${msg||''}</p></div>`;
+ else if(A)b=`<div class="card"><p>${pick('بعتنا لينك تفعيل على','We sent a verification link to')} <b dir="ltr">${esc(A.email)}</b>.<br>${pick('افتح الإيميل واضغط اللينك (شوف الـ Spam كمان) وارجع اضغط الزر.','Open the email, tap the link (check Spam too), then come back and tap the button.')}</p><button class="btn gold" id="ach">✅ ${pick('أنا فعّلت','I verified')}</button><button class="btn" id="are">✉️ ${pick('ابعت اللينك تاني','Resend link')}</button><button class="btn ghost" id="aout">${pick('إلغاء','Cancel')}</button><p id="am" style="opacity:.8">${msg||''}</p></div>`;
+ else b=`<div class="card"><p>${pick('سجّل بإيميلك علشان تحفظ تقدمك وتفتحه من أي جهاز.','Register with your email to keep your progress on any device.')}</p><input id="ae" type="email" dir="ltr" placeholder="Email" autocomplete="email" style="width:100%;padding:12px;margin:6px 0;border-radius:10px;border:1px solid #ccc;font-size:16px"><input id="ap" type="password" dir="ltr" placeholder="${pick('كلمة السر (6+ حروف)','Password (6+ chars)')}" autocomplete="current-password" style="width:100%;padding:12px;margin:6px 0;border-radius:10px;border:1px solid #ccc;font-size:16px"><button class="btn gold" id="ars">📝 ${pick('إنشاء حساب','Register')}</button><button class="btn" id="ali">🔑 ${pick('تسجيل دخول','Sign in')}</button><button class="btn ghost sm" id="afp">${pick('نسيت كلمة السر؟','Forgot password?')}</button><p id="am" style="opacity:.8">${msg||''}</p></div>`;
+ view(head(pick('الحساب','Account'),1)+`<main>${b}</main>`,home);
+ const m=t=>{const e=$('#am');if(e)e.textContent=t},wrap=(id,fn)=>{const e=$(id);if(e)e.onclick=async()=>{e.disabled=true;try{await fn()}catch(x){m(emsg(x.message))}e.disabled=false}};
+ const cred=()=>({email:$('#ae').value.trim(),password:$('#ap').value});
+ wrap('#ars',async()=>{const c=cred();const j=await idt('accounts:signUp',Object.assign({returnSecureToken:true},c));A=null;setAuth(j);A.ver=false;asave();await idt('accounts:sendOobCode',{requestType:'VERIFY_EMAIL',idToken:j.idToken});accView()});
+ wrap('#ali',async()=>{const c=cred();const j=await idt('accounts:signInWithPassword',Object.assign({returnSecureToken:true},c));A=null;setAuth(j);if(await checkVer()){await sync();accView(pick('تم تسجيل الدخول ✅','Signed in ✅'))}else{await idt('accounts:sendOobCode',{requestType:'VERIFY_EMAIL',idToken:A.idToken});accView()}});
+ wrap('#afp',async()=>{const e=$('#ae').value.trim();await idt('accounts:sendOobCode',{requestType:'PASSWORD_RESET',email:e});m(pick('بعتنا لينك تغيير كلمة السر','Password reset link sent'))});
+ wrap('#ach',async()=>{if(await checkVer()){await sync();accView(pick('تم التفعيل ✅','Verified ✅'))}else m(pick('لسه ما اتفعلش، اضغط اللينك في الإيميل','Not verified yet, tap the link in the email'))});
+ wrap('#are',async()=>{await idt('accounts:sendOobCode',{requestType:'VERIFY_EMAIL',idToken:await tok()});m(pick('اتبعت تاني','Sent again'))});
+ wrap('#asy',async()=>{await sync();m(pick('اتزامن ✅','Synced ✅'))});
+ const o=$('#aout');if(o)o.onclick=()=>{A=null;asave();accView()}}
 const $=s=>document.querySelector(s),app=$('#app');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const T={
@@ -36,14 +67,15 @@ let VIEW=home;
 function totals(){const c=Object.values(S.q).filter(r=>r.r>0).length;return c}
 function home(){VIEW=home;dir();const tot=allQ().length,dd=S.ddone===today();
  view(head(`<div class="stats"><div class="stat"><b>${S.pts}</b><span>${t('pts')}</span></div><div class="stat"><b>${totals()}</b><span>${t('done')}</span></div><div class="stat"><b>${S.days}🔥</b><span>${t('days')}</span></div></div>`)+
- `<main><button class="btn gold" id="bd">📅 ${t('daily')} ${dd?'✅':''}<br><small>${t('dailyN')}</small></button>
+ `<main><button class="btn ghost sm" id="bacc">👤 ${A&&A.ver?esc(A.email):pick('تسجيل / إنشاء حساب','Sign in / Register')}</button>
+ <button class="btn gold" id="bd">📅 ${t('daily')} ${dd?'✅':''}<br><small>${t('dailyN')}</small></button>
  <div class="grid2"><button class="btn teal" id="bm">📝 ${t('mixed')}<br><small>${t('mixedN')}</small></button><button class="btn" id="bt">⏱ ${t('timed')}<br><small>${t('timedN')}</small></button></div>
  <button class="btn ghost" id="bw">🎯 ${t('weak')} <small>(${t('weakN')})</small></button>
  <h2>${pick('امتحان كل ٣ معايير','Exam per 3 standards')}</h2><div class="grid2">${Array.from({length:Math.ceil(STDS.length/3)},(_,k)=>`<button class="btn ghost sm gx" data-k="${k}">${STDS.slice(k*3,k*3+3).map(x=>esc(x.id)).join(' + ')}</button>`).join('')}</div>
  <h2>${t('std')} <span class="chip">${STDS.length}</span> <span class="chip">${tot} ${t('qs')}</span></h2>
  ${STDS.map(s=>{const m=mastery(s);return `<button class="std" data-id="${esc(s.id)}"><span class="code">${esc(s.id)}</span><span class="t">${esc(pick(s.ta,s.te))}<small>${esc(pick(s.te,s.ta))}</small></span><span class="ring ${ringCls(m)}">${m}%</span></button>`}).join('')}
  <button class="btn ghost sm" id="br">${t('reset')}</button></main>`);
- $('#bd').onclick=daily;$('#bm').onclick=()=>exam('mixed');$('#bt').onclick=()=>exam('timed');$('#bw').onclick=weak;
+ $('#bacc').onclick=()=>accView();$('#bd').onclick=daily;$('#bm').onclick=()=>exam('mixed');$('#bt').onclick=()=>exam('timed');$('#bw').onclick=weak;
  document.querySelectorAll('.gx').forEach(b=>b.onclick=()=>grp(+b.dataset.k));
  document.querySelectorAll('.std').forEach(b=>b.onclick=()=>stdPage(STDS.find(s=>s.id===b.dataset.id),'sum'));
  let c=0;$('#br').onclick=function(){if(!c){c=1;this.textContent=t('confirm');return}try{localStorage.removeItem(KEY)}catch(e){}location.reload()}}
@@ -93,6 +125,7 @@ function finish(timeup){clearInterval(timer);const n=G.items.length,answered=G.r
  <h2>${t('breakdown')}</h2>${Object.values(by).map(b=>{const m=Math.round(b.c/b.n*100);return `<div class="std" style="cursor:default"><span class="code">${esc(b.s.id)}</span><span class="t">${esc(pick(b.s.ta,b.s.te))}${m<60?'<small>⚠ '+t('weakstd')+'</small>':''}</span><span class="ring ${ringCls(m)}">${b.c}/${b.n}</span></div>`}).join('')}
  <button class="btn gold" id="ba">${t('again')}</button><button class="btn ghost" id="bh">${t('home')}</button></main>`,home);
  $('#ba').onclick=()=>{if(G.mode==='std')stdPage(G.s,'quiz');else if(G.mode==='daily')home();else if(G.mode==='weak')weak();else if(G.mode==='group')grp(G.gk);else exam(G.mode)};$('#bh').onclick=home}
+if(A&&A.ver)sync().then(()=>{if(VIEW===home)home()});
 window.__itqan={S,STDS,home,stdPage,run,ask,answer,finish,daily,exam,weak,allQ,get G(){return G},setLang:l=>{S.lang=l;dir();home()}};
 home();
 if('serviceWorker'in navigator&&location.protocol.indexOf('http')===0)navigator.serviceWorker.register('sw.js').catch(()=>{});

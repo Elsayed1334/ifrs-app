@@ -1,5 +1,37 @@
 [
  {
+  "slug": "ias-23-borrowing-costs-explained",
+  "std": "IAS 23",
+  "ta": "تكاليف الاقتراض في IAS 23: امتى ترسمل الفوائد وامتى تحملها",
+  "te": "Borrowing costs under IAS 23: when to capitalise interest and when to expense it",
+  "da": "الأصل المؤهل، المعدل المرجح للقروض العامة، سقف الفوائد الفعلية، وتوقيت البداية والإيقاف، بمثال رقمي.",
+  "de": "The qualifying asset, the weighted rate for general borrowings, the actual-interest cap, and start and stop timing, with numbers."
+ },
+ {
+  "slug": "ifrs-13-fair-value-explained",
+  "std": "IFRS 13",
+  "ta": "القيمة العادلة في IFRS 13: سعر الخروج وتدرج المستويات الثلاثة",
+  "te": "Fair value under IFRS 13: exit price and the three-level hierarchy",
+  "da": "تعريف سعر الخروج، منظور السوق، الفرق بين المستوى 1 و2 و3، والإفصاحات المطلوبة لكل مستوى.",
+  "de": "The exit price definition, market perspective, the difference between Levels 1, 2 and 3, and the disclosures each level requires."
+ },
+ {
+  "slug": "ias-21-foreign-currency-explained",
+  "std": "IAS 21",
+  "ta": "العملة الأجنبية في IAS 21: المعاملات وتحويل الفروع",
+  "te": "Foreign currency under IAS 21: transactions and translating subsidiaries",
+  "da": "العملة الوظيفية، إقفال البنود النقدية بفروقها في الدخل، وتحويل الفرع الأجنبي بفروقها في OCI، بمثال.",
+  "de": "Functional currency, retranslating monetary items to profit or loss, and translating a foreign subsidiary to OCI, with an example."
+ },
+ {
+  "slug": "ias-8-policies-estimates-errors",
+  "std": "IAS 8",
+  "ta": "IAS 8: الفرق بين السياسة والتقدير والخطأ والمعالجة الصحيحة لكل واحد",
+  "te": "IAS 8: policy versus estimate versus error, and the right treatment for each",
+  "da": "سياسة = أثر رجعي، تقدير = مستقبلي، خطأ = إعادة عرض إلزامية. التفرقة اللي بتتكرر في كل امتحان، بأمثلة.",
+  "de": "Policy means retrospective, estimate means prospective, error means mandatory restatement. The distinction every exam repeats, with examples."
+ },
+ {
   "slug": "ias-33-eps-explained",
   "std": "IAS 33",
   "ta": "ربحية السهم في IAS 33: الأساسية والمخففة بأمثلة محلولة",

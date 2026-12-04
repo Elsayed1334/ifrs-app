@@ -1,0 +1,30 @@
+{
+ "ar": [
+  ["p","IAS 8 بيفرق بين 3 حاجات بيتلخبطوا كتير: تغيير السياسة المحاسبية، تغيير التقدير، وتصحيح الخطأ. التفرقة بينهم مش نظرية؛ دي اللي بتحدد تعالج التغيير بأثر رجعي ولا مستقبلي."],
+  ["h","السياسة المحاسبية"],
+  ["p","السياسة هي المبدأ والأساس والقاعدة اللي بتطبقها في إعداد القوائم: مثل اختيار نموذج التكلفة أو إعادة التقييم في IAS 16. تغيير السياسة مسموح في حالتين بس: لو معيار جديد فرضه، أو لو التغيير هيدي معلومات أكثر موثوقية وارتباطًا. والمعالجة بأثر رجعي: بتعدل الفترات المقارنة والرصيد الافتتاحي للأرباح المبقاة كأن السياسة الجديدة كانت مطبقة من الأول."],
+  ["h","التقدير المحاسبي"],
+  ["p","التقدير هو حكم على مبلغ غير مؤكد: العمر الإنتاجي للأصل، نسبة إتمام المشروع، مخصص الديون المشكوك فيها. تغيير التقدير بيعالج مستقبليًا (prospectively) في فترة التغيير والفترات اللي جاية، من غير ما تلمس المقارنات. والقاعدة الذهبية: معلومة جديدة أو ظرف جديد = تقدير جديد، مش خطأ."],
+  ["x","مثال للتفرقة","شركة قللت العمر الإنتاجي لماكينة من 10 لـ 7 سنين بعد 3 سنين استخدام. ده تقدير: الإهلاك الباقي بيتوزع على 4 سنين جاية، واللي فات ما يتغيرش. لكن لو اكتشفت إنها أصلًا ما أهلكتش الماكينة خالص السنة اللي فاتت، ده خطأ: تصحح بأثر رجعي وتعيد عرض المقارنات."],
+  ["h","الأخطاء"],
+  ["p","الخطأ هو حذف أو سوء بيان في القوائم الصادرة، سواء حسابي أو سوء تطبيق سياسة أو تغاضي عن معلومة كانت متاحة وقتها. الخطأ الجوهري بيتصحح بأثر رجعي بإعادة عرض المقارنات (restatement)، ولو حصل قبل أقدم فترة معروضة بتعدل الأرصدة الافتتاحية لأقدم فترة. ولو استحال عمليًا تحديد أثر فترة معينة، بتصحح من أقرب فترة ممكنة."],
+  ["h","امتحانيًا وعمليًا"],
+  ["l",["سؤال الامتحان المفضل: يديك موقف ويسألك سياسة ولا تقدير ولا خطأ، والمعالجة الصحيحة.","تغيير طريقة الإهلاك من قسط ثابت لمتناقص = تقدير (تغيير في نمط استهلاك المنافع)، مش سياسة.","تطبيق معيار جديد بأحكام انتقالية محددة = اتبع أحكام المعيار نفسه، مش القاعدة العامة.","الإفصاح الإجباري بيشمل طبيعة التغيير وأثره على الفترة الحالية واللاحقة."]],
+  ["p","الخلاصة: سياسة = رجعي (بإعادة عرض)، تقدير = مستقبلي، خطأ = رجعي إلزامًا. احفظ التفرقة دي كويس لأنها بتتكرر في كل امتحان."],
+  ["p","عايز تمارس على التفرقة دي بأسئلة؟ افتح تطبيق إتقان IFRS وهتلاقي بنك أسئلة IAS 8 كامل بالعربي والإنجليزي."]
+ ],
+ "en": [
+  ["p","IAS 8 separates three things that are often confused: a change in accounting policy, a change in estimate, and the correction of an error. The distinction is not academic; it decides whether you restate retrospectively or adjust prospectively."],
+  ["h","Accounting policy"],
+  ["p","A policy is the principle, basis and rule applied in preparing the statements, such as choosing the cost or revaluation model under IAS 16. A policy change is permitted only in two cases: a new standard requires it, or the change gives more reliable and relevant information. The treatment is retrospective: restate comparatives and the opening balance of retained earnings as if the new policy had always applied."],
+  ["h","Accounting estimate"],
+  ["p","An estimate is a judgement about an uncertain amount: useful life, percentage of completion, doubtful debt allowance. A change in estimate is applied prospectively, in the period of change and future periods, without touching comparatives. The golden rule: new information or new circumstances means a new estimate, not an error."],
+  ["x","Drawing the line","A company shortens a machine's useful life from 10 to 7 years after 3 years of use. That is an estimate change: the remaining depreciation spreads over the next 4 years and the past is untouched. But if it discovers it never depreciated the machine at all last year, that is an error: correct retrospectively and restate comparatives."],
+  ["h","Errors"],
+  ["p","An error is an omission or misstatement in issued statements, whether arithmetical, a misapplied policy, or overlooking information that was available at the time. A material error is corrected retrospectively by restating comparatives; if it predates the earliest period presented, adjust the opening balances of that earliest period. If period-specific determination is impracticable, correct from the earliest feasible period."],
+  ["h","In exams and in practice"],
+  ["l",["The favourite exam question gives a scenario and asks: policy, estimate or error, plus the correct treatment.","Changing the depreciation method from straight line to reducing balance is an estimate change (a change in the consumption pattern of benefits), not a policy change.","Applying a new standard with specific transition rules means following those rules, not the general framework.","Required disclosures include the nature of the change and its effect on current and future periods."]],
+  ["p","Bottom line: policy means retrospective restatement, estimate means prospective adjustment, error means mandatory restatement. Keep that line sharp because it comes up in every exam."],
+  ["p","Want to drill this distinction with questions? Open the Itqan IFRS app for the full IAS 8 question bank in Arabic and English."]
+ ]
+}

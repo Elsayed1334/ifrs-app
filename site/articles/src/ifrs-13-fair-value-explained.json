@@ -1,0 +1,30 @@
+{
+ "ar": [
+  ["p","IFRS 13 مش بيقولك إمتى تقيس بالقيمة العادلة؛ ده شغل المعايير التانية. هو بيقولك لما معيار يطلب قيمة عادلة، تحسبها إزاي وتفصح عنها إزاي. تعريفه: سعر البيع اللي هتاخده لو بعت الأصل، أو اللي هتدفعه لو حولت الالتزام، في معاملة منظمة بين أطراف السوق في تاريخ القياس. سعر خروج، مش سعر دخول."],
+  ["h","الفكرة الأساسية"],
+  ["l",["منظور السوق مش منظورك: الافتراضات بتاعتك لازم تكون افتراضات أطراف السوق، حتى لو أنت شايف غير كده.","السعر الأكثر فايدة للأصل غير المالي: بتقيسه على أساس الاستخدام الأعلى والأفضل، اللي ممكن يكون مختلف عن استخدامك الحالي.","معاملة منظمة يعني بيع عادي تحت ظروف طبيعية، مش تصفية ولا بيع اضطراري.","السوق الرئيسي أولًا، ولو مفيش فالأكثر إفادة."]],
+  ["h","تدرج المدخلات: المستويات الثلاثة"],
+  ["p","قلب IFRS 13 هو تدرج المدخلات (hierarchy). المستوى 1: أسعار معلنة في سوق نشط لأصول متماثلة، زي سهم مقيد، وهو أقوى دليل. المستوى 2: مدخلات قابلة للملاحظة بشكل مباشر أو غير مباشر غير أسعار المستوى 1، زي سعر عقار مشابه في منطقة قريبة أو منحنى عائد. المستوى 3: مدخلات غير قابلة للملاحظة، زي توقعات التدفقات النقدية الخاصة بيك في نموذج DCF، وهو أضعف دليل وبيتطلب أوسع إفصاح."],
+  ["x","مثال","عندك أرض استثمارية. لو فيه أسعار بيع حديثة لأراضي مماثلة في نفس الحي مع تعديلات موثقة على المساحة والموقع، ده عادة مستوى 2. لو قيمتها بمضاعف إيجار مستمد من توقعاتك أنت لسوق لسه ناشئ، غالبًا مستوى 3: لازم تفصح عن المدخلات وتحركات الرصيد وتحليل الحساسية."],
+  ["h","تطبيقات شائعة"],
+  ["l",["الممتلكات المعاد تقييمها (IAS 16) والعقارات الاستثمارية بالقيمة العادلة (IAS 40) بتتبع IFRS 13 في القياس والإفصاح.","الأدوات المالية بالقيمة العادلة (IFRS 9): أوراق مدرجة مستوى 1، ومشتقات بنماذج بمدخلات ملحوظة مستوى 2، وأدوات معقدة أو أسهم غير مقيدة مستوى 3.","في دمج الأعمال (IFRS 3) كل الأصول والالتزامات المكتسبة بتتقاس بالقيمة العادلة كما يعرفها IFRS 13."]],
+  ["h","الإفصاح"],
+  ["p","بتفصح عن المستوى اللي وقع فيه كل قياس، وتقنيات التقييم والمدخلات المستخدمة، وأي تحويلات بين المستويات، وللمستوى 3 تسوية كاملة من الافتتاحي للختامي مع تحليل حساسية. الهدف إن القارئ يعرف قد إيه القيمة العادلة دي حقيقية وقد إيه رأي."],
+  ["p","الخلاصة: IFRS 13 = سعر خروج بعين السوق، والتدرج بيقولك ثقتك في الرقم: مستوى 1 سعر سوق حي، مستوى 2 ملاحظ، مستوى 3 افتراضات داخلية بإفصاحات أثقل."],
+  ["p","افتح تطبيق إتقان IFRS وجرّب أسئلة IFRS 13 على التدرج والقياس، كلها بأمثلة محلولة."]
+ ],
+ "en": [
+  ["p","IFRS 13 does not tell you when to measure at fair value; the other standards do that. It tells you how to measure and disclose fair value whenever a standard requires it. Its definition: the price you would receive to sell an asset, or pay to transfer a liability, in an orderly transaction between market participants at the measurement date. An exit price, not an entry price."],
+  ["h","The core ideas"],
+  ["l",["The market's perspective, not yours: your assumptions must be those of market participants, even if you see it differently.","For a non-financial asset, measure based on its highest and best use, which may differ from your current use.","An orderly transaction means a normal sale under normal conditions, not a liquidation or forced sale.","Use the principal market first; if none, the most advantageous market."]],
+  ["h","The input hierarchy: three levels"],
+  ["p","The heart of IFRS 13 is the input hierarchy. Level 1: quoted prices in active markets for identical assets, like a listed share; the strongest evidence. Level 2: inputs observable directly or indirectly other than Level 1 prices, like a recent sale price for a similar property nearby or a yield curve. Level 3: unobservable inputs, like your own cash flow forecasts in a DCF model; the weakest evidence and the heaviest disclosure burden."],
+  ["x","Example","You hold an investment plot of land. If there are recent sale prices for similar plots in the same district with documented adjustments for size and location, that is usually Level 2. If you value it with a rental multiplier built from your own forecasts in an emerging market, it is likely Level 3: you must disclose the inputs, the roll-forward of the balance, and a sensitivity analysis."],
+  ["h","Common applications"],
+  ["l",["Revalued property (IAS 16) and fair value investment property (IAS 40) follow IFRS 13 for measurement and disclosure.","Financial instruments at fair value (IFRS 9): listed securities are Level 1, derivatives on observable inputs Level 2, complex instruments or unlisted equity Level 3.","In a business combination (IFRS 3), every acquired asset and liability is measured at fair value as IFRS 13 defines it."]],
+  ["h","Disclosure"],
+  ["p","Disclose the level each measurement falls into, the valuation techniques and inputs used, any transfers between levels, and for Level 3 a full reconciliation from opening to closing plus sensitivity analysis. The point is that the reader can see how much of a fair value is fact and how much is judgement."],
+  ["p","Bottom line: IFRS 13 is an exit price through the market's eyes, and the hierarchy tells you how much to trust the number: Level 1 a live market price, Level 2 observable, Level 3 internal assumptions with heavier disclosures."],
+  ["p","Open the Itqan IFRS app and try the IFRS 13 questions on the hierarchy and measurement, all with worked examples."]
+ ]
+}

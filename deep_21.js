@@ -16,6 +16,6 @@ Q('اشترى 80% بـ 800,000 وتكاليف 20,000. الاستثمار بال�
 Q('من شروط الإعفاء من التوحيد:','A condition for exemption from consolidation is:',P(['أن تكون الأم مدرجة','The parent is listed'],['أن تكون الأم نفسها تابعة وأعلى منها تصدر موحدة عامة','The parent is itself a subsidiary and a higher parent publishes public consolidated statements'],['وجود أرباح','There are profits'],['صغر الحجم','Small size']),1,'ضمن أربعة شروط.','Among four conditions.'),
 Q('أي مما يلي يظهر في المنفصلة؟','Which appears in separate statements?',P(['شهرة','Goodwill'],['حقوق غير مسيطرة','NCI'],['الاستثمار كبند واحد','The investment as a single line'],['حذف داخلي','Intragroup elimination']),2,'لا توحيد.','No consolidation.'),
 Q('توزيعات 100,000 وحصة الأم 80%. الإيراد:','Dividend 100,000 and parent share 80%. Income:',P('100,000','80,000','20,000','0'),1,'100,000 × 80%.','100,000 × 80%.'),
-Q('مؤشر انخفاض القيمة في المنفصلة:','An impairment indicator in separate statements is:',P(['توزيعات تزيد عن الدخل الشامل للتابعة','Dividends exceeding the subsidiary total comprehensive income'],['ارتفاع السعر','A price rise'],['زيادة المبيعات','Higher sales'],['لا شيء','None']),0,'IAS 27.12.','IAS 27.12.')]
+Q('مؤشر انخفاض القيمة في المنفصلة:','An impairment indicator in separate statements is:',P(['توزيعات تزيد عن الدخل الشامل للتابعة','Dividends exceeding the subsidiary total comprehensive income'],['ارتفاع السعر','A price rise'],['زيادة المبيعات','Higher sales'],['لا شيء','None']),0,'التوزيعات الزائدة تستدعي اختبار IAS 36.','Excess dividends trigger an IAS 36 test.')]
 });
 })();

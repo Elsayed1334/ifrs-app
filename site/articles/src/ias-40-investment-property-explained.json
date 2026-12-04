@@ -1,0 +1,30 @@
+{
+ "ar": [
+  ["p","IAS 40 للعقارات الاستثمارية: أرض أو مبنى محتفظ بيه عشان الإيجار أو زيادة القيمة أو الاتنين، مش للبيع العادي ولا للاستخدام في الإنتاج أو الإدارة. الفرق بينه وبين IAS 16 هو سبب الاحتفاظ، مش نوع العقار."],
+  ["h","التصنيف أولًا"],
+  ["l",["عقار بتسكنه أو تستخدمه شركتك = ممتلكات ومعدات تحت IAS 16.","عقار بتأجره للغير أو محتفظ بيه للارتفاع الرأسمالي = عقار استثماري تحت IAS 40.","عقار بتطوره أو محتفظ بيه للبيع في سياق النشاط العادي = مخزون تحت IAS 2.","مبنى جزء منه مؤجر وجزء مستخدم: لو ممكن يتباعوا منفصلين، كل جزء لوحده. لو لأ، العقار كله استثماري بس لو الجزء المستخدم غير جوهري."]],
+  ["h","القياس بعد الاعتراف: نموذجان"],
+  ["p","الاعتراف الأول بالتكلفة. بعد كده ليك سياسة واحدة تطبقها على كل محفظتك: نموذج القيمة العادلة (العقار بيتقيم كل سنة وأرباح وخسائر التقييم بتروح قائمة الدخل، ومفيش إهلاك خالص)، أو نموذج التكلفة (إهلاك عادي زي IAS 16 مع إفصاح إجباري عن القيمة العادلة في الإيضاحات). ممنوع خلط النموذجين على عقارات مختلفة."],
+  ["x","مثال","اشتريت عمارة بـ 10,000,000 للتأجير واخترت نموذج القيمة العادلة. آخر السنة قيمتها العادلة 10,800,000: تعترف بربح 800,000 في قائمة الدخل. من غير إهلاك. السنة الجاية نزلت لـ 10,500,000: خسارة 300,000 في الدخل. تحت نموذج التكلفة كنت هتهلك وتفصح عن القيمة العادلة بس."],
+  ["h","التحويلات"],
+  ["p","التحويل من وللعقار الاستثماري بيحصل بس لما الاستخدام يتغير فعلًا: بداية إشغال المالك، أو بداية تطوير بنية البيع، أو نهاية إشغال المالك. تحت نموذج القيمة العادلة، لما عقار مستخدم يتحول لاستثماري، فرق إعادة التقييم لحد يوم التحويل بيتعامل زي IAS 16 (احتياطي إعادة تقييم)، وبعدها مكاسب وخسائر القيمة العادلة في الدخل."],
+  ["h","نقاط امتحانية"],
+  ["l",["مفيش إهلاك تحت نموذج القيمة العادلة: أسهل نقطة تنساها.","مكاسب وخسائر القيمة العادلة في قائمة الدخل، مش OCI.","الإجارة التشغيلية اللي الشركة مستأجرة بيها العقار ومؤجراه: ممكن تختار معاملتها كعقار استثماري بشروط.","البيع عادي، والمكسب أو الخسارة فرق صافي المتحصلات عن القيمة الدفترية في الدخل."]],
+  ["p","الخلاصة: سبب الاحتفاظ بيحدد المعيار. عقار استثماري = قيمة عادلة في الدخل بدون إهلاك، أو تكلفة بإفصاح عادل. والتحويل بس بتغير الاستخدام الفعلي."],
+  ["p","أسئلة IAS 40 في تطبيق إتقان IFRS بتغطي التصنيف والقياس والتحويلات بأمثلة محلولة."]
+ ],
+ "en": [
+  ["p","IAS 40 covers investment property: land or buildings held to earn rentals, for capital appreciation, or both, not for ordinary sale and not for use in production or administration. What separates it from IAS 16 is why you hold it, not what it is."],
+  ["h","Classification first"],
+  ["l",["Property your company occupies or uses is property, plant and equipment under IAS 16.","Property rented out to others or held for capital growth is investment property under IAS 40.","Property developed or held for sale in the ordinary course of business is inventory under IAS 2.","A building partly rented out and partly owner-occupied: if the parts can be sold separately, account for each part separately; if not, the whole property is investment property only when the owner-occupied part is insignificant."]],
+  ["h","Subsequent measurement: two models"],
+  ["p","Initial recognition is at cost. After that, you apply one policy to your whole portfolio: the fair value model (the property is revalued each year, gains and losses go to profit or loss, and there is no depreciation at all), or the cost model (ordinary depreciation as under IAS 16, with mandatory disclosure of fair value in the notes). Mixing models across properties is prohibited."],
+  ["x","Example","You buy a building for 10,000,000 to rent out and choose the fair value model. At year end its fair value is 10,800,000: you recognise an 800,000 gain in profit or loss, with no depreciation. Next year it falls to 10,500,000: a 300,000 loss in profit or loss. Under the cost model you would depreciate and only disclose the fair value."],
+  ["h","Transfers"],
+  ["p","A transfer into or out of investment property happens only on an actual change in use: start of owner-occupation, start of development with a view to sale, or end of owner-occupation. Under the fair value model, when owner-occupied property transfers to investment property, the revaluation difference up to the transfer date is treated as under IAS 16 (revaluation reserve); afterwards, fair value gains and losses go to profit or loss."],
+  ["h","Exam points"],
+  ["l",["No depreciation under the fair value model: the easiest point to forget.","Fair value gains and losses go to profit or loss, not OCI.","A property held under an operating lease and sublet can in some cases be treated as investment property, under conditions.","On disposal, gain or loss is the difference between net proceeds and carrying amount, in profit or loss."]],
+  ["p","Bottom line: the reason for holding the property picks the standard. Investment property means fair value through profit or loss without depreciation, or cost with fair value disclosure. Transfers require an actual change in use."],
+  ["p","The IAS 40 questions in the Itqan IFRS app cover classification, measurement and transfers with worked examples."]
+ ]
+}

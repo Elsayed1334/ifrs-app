@@ -1,0 +1,30 @@
+{
+ "ar": [
+  ["p","IAS 24 مش بيمنع التعامل مع الأطراف ذوي العلاقة؛ هو بيخليك تفصح عنه عشان قارئ القوائم يعرف إن الأرقام ممكن تكون مش بأسعار سوق حر. القاعدة: العلاقة نفسها بتتفصح، حتى لو مفيش أي معاملات."],
+  ["h","مين طرف ذو علاقة؟"],
+  ["l",["شخص يسيطر أو يسيطر بشكل مشترك على الشركة، أو ليه نفوذ مؤثر عليها، أو من الإدارة الرئيسية هو أو أقاربه المقربين.","الأم والشركات الشقيقة والزميلة والمشروعات المشتركة في نفس المجموعة.","الإدارة الرئيسية: مجلس الإدارة والمديرين التنفيذيين، وشركاتهم اللي بيسيطروا عليها أو يأثروا فيها تأثيرًا مؤثرًا.","خطط منافع ما بعد الخدمة الخاصة بموظفي الشركة أو أي طرف ذو علاقة معها."]],
+  ["h","مين مش طرف ذو علاقة؟"],
+  ["p","مجرد وجود مدير مشترك مش كفاية لوحده. الممولين والنقابات والمرافق العامة والجهات الحكومية والموردين والعملاء اللي بيتعاملوا مع الشركة في سياق عادي، مش أطراف ذوي علاقة بمجرد التعامل. وشركتان ليهم نفس المستثمر الكبير بدون سيطرة أو نفوذ مشترك فعلي مش بالضرورة أطراف ذوي علاقة."],
+  ["h","إيه اللي بيتفصح عنه؟"],
+  ["l",["طبيعة العلاقة بين الأم والتابعات حتى لو مفيش معاملات خالص.","المعاملات: قيمتها وأرصدتها القائمة وشروطها وضماناتها، ومخصص الديون المشكوك فيها الخاص بيها، مقسمة على فئات (أم، زميلة، إدارة رئيسية...).","مكافآت الإدارة الرئيسية إجمالًا مقسمة: قصيرة الأجل، ما بعد الخدمة، طويلة الأجل، إنهاء خدمة، ومبنية على أسهم."]],
+  ["x","مثال","شركة باعت بضاعة لشركة شقيقة بـ 2,000,000 وسعر السوق 2,600,000، ورصيد مستحق عليها 800,000 من غير ضمانات. الإفصاح: طبيعة العلاقة (شقيقة)، نوع المعاملة وقيمتها، الرصيد القائم وشروطه، وأي مخصص عليه. المعاملة نفسها مش غلط، المخفي هو الغلط."],
+  ["h","نقاط عملية"],
+  ["p","أشهر مشكلة في التطبيق: شركات العائلة. صاحب العمل ومراته وأولاده عندهم شركات بتتعامل مع الشركة، ودي كلها أطراف ذوي علاقة. ولازم سجل محدث بالأطراف ذوي العلاقة يتراجع كل سنة، لأن العلاقات بتتغير. الإعفاء الوحيد المهم: الإفصاحات الخاصة بالجهات الحكومية ليها تخفيف للشركات الحكومية."],
+  ["p","الخلاصة: اعرف مين الأطراف ذوي العلاقة بالتعريف، افصح عن العلاقة والمعاملات والأرصدة والشروط ومكافآت الإدارة، ومتنساش إن الإفصاح مطلوب حتى بدون معاملات."],
+  ["p","في تطبيق إتقان IFRS أسئلة IAS 24 بتحطك في مواقف تحدد فيها الطرف ذو العلاقة من اللي لأ."]
+ ],
+ "en": [
+  ["p","IAS 24 does not ban dealing with related parties; it makes you disclose it so the reader knows the numbers might not reflect arm's length prices. The rule: the relationship itself is disclosed, even with zero transactions."],
+  ["h","Who is a related party?"],
+  ["l",["A person who controls or jointly controls the entity, has significant influence over it, or is key management personnel, plus their close family members.","Parents, fellow subsidiaries, associates, and joint ventures within the same group.","Key management personnel: the board and executive directors, and the companies they control or significantly influence.","Post-employment benefit plans for the entity's employees or those of any related party."]],
+  ["h","Who is not a related party?"],
+  ["p","A common director alone is not enough. Financiers, trade unions, public utilities, government bodies, suppliers and customers dealing in the ordinary course are not related parties merely by dealing. And two companies sharing one large investor, without actual common control or influence, are not automatically related parties."],
+  ["h","What is disclosed?"],
+  ["l",["The nature of the parent-subsidiary relationship even if there were no transactions at all.","Transactions: amounts, outstanding balances, terms and guarantees, plus any doubtful-debt allowance on those balances, split by category (parent, associate, key management...).","Key management compensation in total, split into short-term, post-employment, other long-term, termination, and share-based benefits."]],
+  ["x","Example","A company sells goods to a fellow subsidiary for 2,000,000 when the market price is 2,600,000, with an unsecured 800,000 receivable outstanding. The disclosure: the relationship (fellow subsidiary), the type and amount of the transaction, the outstanding balance and its terms, and any allowance against it. The deal itself is not wrong; hiding it is."],
+  ["h","Practical points"],
+  ["p","The most common real-world issue is family companies: the owner, spouse and children each have companies trading with yours, and they are all related parties. Keep an updated related-party register reviewed annually, because relationships change. The main exemption: government-related entities get disclosure relief."],
+  ["p","Bottom line: identify related parties by the definition, disclose relationships, transactions, balances, terms and key management pay, and remember disclosure is required even without transactions."],
+  ["p","The IAS 24 questions in the Itqan IFRS app put you in scenarios where you decide who counts as a related party and who does not."]
+ ]
+}

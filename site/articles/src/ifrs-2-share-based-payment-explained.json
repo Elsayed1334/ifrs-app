@@ -1,0 +1,30 @@
+{
+ "ar": [
+  ["p","IFRS 2 بيعالج المدفوعات المبنية على أسهم: لما الشركة تدفع للموظفين أو الموردين بأسهم أو خيارات أسهم بدل كاش. الفكرة الجوهرية: الخدمة اللي خدتها مصروف، حتى لو اتدفعت بأسهم، والمصروف بيتقاس بالقيمة العادلة."],
+  ["h","الأنواع الثلاثة"],
+  ["l",["مسددة بأدوات حقوق ملكية: بتدي خيارات أو أسهم. المصروف بيتقاس بالقيمة العادلة للخيار يوم المنح، ويثبت، والمقابل زيادة في حقوق الملكية.","مسددة نقدًا: زي حقوق ارتفاع قيمة السهم (SARs) اللي بتتصرف كاش. بتتقاس بالقيمة العادلة في كل تاريخ قوائم لحد السداد، والمقابل التزام.","بخيار تسوية (نقد أو أسهم): بيتقسم مكون التزام ومكون حقوق ملكية حسب الشروط ومين صاحب الاختيار."]],
+  ["h","القياس يوم المنح"],
+  ["p","للخيارات المسددة بالأسهم: القيمة العادلة يوم المنح (بنموذج تسعير خيارات زي Black-Scholes) بتتوزع على فترة الاستحقاق. شروط الاستحقاق السوقية (زي وصول السهم لسعر معين) بتدخل في تقدير القيمة يوم المنح ومش بتتعدل بعدين. الشروط غير السوقية (زي الاستمرار في العمل 3 سنين أو تحقيق ربح مستهدف) بتدخل في تعديل عدد الخيارات المتوقع استحقاقها كل سنة."],
+  ["x","مثال","منحت مدير 10,000 خيار، القيمة العادلة للخيار يوم المنح 12، والاستحقاق بعد 3 سنين خدمة. إجمالي المصروف = 10,000 × 12 = 120,000 يتوزع 40,000 في السنة، بشرط تعديل عدد الخيارات المتوقعة لو توقعت مغادرة المدير. لو المدير فضل وكمّل، بتثبت على الـ 120,000 مهما تغير سعر السهم بعد كده."],
+  ["h","المسددة نقدًا ليه مختلفة"],
+  ["p","لأن الشركة هتدفع كاش في الآخر، الالتزام لازم يتقاس من جديد في كل تاريخ قوائم بالقيمة العادلة الحالية، والتغير يروح قائمة الدخل. يعني لو سعر السهم طلع، المصروف بيزيد حتى بعد الاستحقاق لحد يوم التنفيذ."],
+  ["h","غلطات شائعة"],
+  ["l",["نسيان إن مصروف الخيارات المسددة بالأسهم مش بيتعاد قياسه: اتثبت يوم المنح وخلاص.","الخلط بين شروط السوق (في القيمة) والشروط غير السوقية (في العدد المتوقع).","معاملة SARs زي الخيارات: لا، دي التزام بيتعاد قياسه كل سنة."]],
+  ["p","الخلاصة: أسهم = قيمة عادلة يوم المنح تثبت وتتوزع على الاستحقاق. كاش = التزام بيتعاد قياسه كل قوائم. وفرّق بين شروط السوق وغير السوقية."],
+  ["p","أسئلة IFRS 2 في تطبيق إتقان IFRS بتدربك على حساب المصروف السنوي بالحالتين."]
+ ],
+ "en": [
+  ["p","IFRS 2 deals with share-based payments: when a company pays employees or suppliers with shares or share options instead of cash. The core idea: the service you received is an expense even when paid in shares, measured at fair value."],
+  ["h","The three types"],
+  ["l",["Equity-settled: you grant options or shares. The expense is measured at the grant-date fair value of the option, fixed then, with equity as the other side.","Cash-settled: like share appreciation rights paid out in cash. These are remeasured at fair value at every reporting date until settlement, with a liability as the other side.","With a settlement choice (cash or shares): split into liability and equity components based on the terms and who holds the choice."]],
+  ["h","Grant-date measurement"],
+  ["p","For equity-settled options: grant-date fair value (using an option-pricing model like Black-Scholes) is spread over the vesting period. Market vesting conditions (like the share reaching a target price) are built into the grant-date value and never revisited. Non-market conditions (like three years of continued service or a profit target) are handled by adjusting the expected number of vesting options each year."],
+  ["x","Example","You grant a manager 10,000 options with a grant-date fair value of 12 each, vesting after 3 years of service. Total expense = 10,000 x 12 = 120,000 spread as 40,000 per year, adjusting the expected number if you expect the manager to leave. If the manager stays, the expense stays 120,000 no matter how the share price moves afterwards."],
+  ["h","Why cash-settled differs"],
+  ["p","Because the company will ultimately pay cash, the liability must be remeasured to current fair value at every reporting date, with changes in profit or loss. If the share price rises, the expense rises even after vesting, right up to the exercise date."],
+  ["h","Common mistakes"],
+  ["l",["Forgetting that the equity-settled expense is never remeasured: fixed at grant date, done.","Confusing market conditions (in the value) with non-market conditions (in the expected number).","Treating SARs like options: they are a liability remeasured every year."]],
+  ["p","Bottom line: equity means grant-date fair value, fixed and spread over vesting. Cash means a liability remeasured each reporting date. And separate market from non-market conditions."],
+  ["p","The IFRS 2 questions in the Itqan IFRS app train you to compute the annual expense under both types."]
+ ]
+}

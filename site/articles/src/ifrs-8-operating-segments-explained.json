@@ -1,0 +1,30 @@
+{
+ "ar": [
+  ["p","IFRS 8 بيطلب من الشركات المقيدة تعرض قطاعات التشغيل زي ما الإدارة نفسها شايفاها. الفلسفة اسمها منهج الإدارة (management approach): مش أنت كمحاسب اللي بتقسم الشركة، ده التقسيم اللي كبير صناع القرار (CODM) بيستخدمه في تقييم الأداء وتوزيع الموارد."],
+  ["h","تحديد القطاعات"],
+  ["p","قطاع التشغيل هو مكون: بيعمل أنشطة بتجيب إيراد ومصروفات، ونتائجه بتراجع دوريًا من كبير صناع القرار التشغيلي، وله بيانات مالية منفصلة متاحة. التلاتة لازم يجتمعوا. قسم ما بيحققش إيراد (زي المقر الرئيسي) مش قطاع تشغيل."],
+  ["h","عتبات التقرير: قاعدة الـ 10%"],
+  ["p","القطاع بيبقى تقريري لو حقق واحدة من التلاتة: إيراده 10% أو أكتر من إجمالي إيراد القطاعات (خارجي وداخلي)، أو ربحه أو خسارته 10% أو أكتر من الأكبر من إجمالي أرباح القطاعات الرابحة أو إجمالي خسائر الخاسرة، أو أصوله 10% أو أكتر من إجمالي أصول القطاعات. ولو القطاعات التقريرية مجمعة أقل من 75% من الإيراد الخارجي الكلي، بتضيف قطاعات تانية لحد ما توصل 75%."],
+  ["x","مثال","شركة ليها 6 قطاعات بإيراد خارجي إجمالي 100 مليون. القطاعات اللي عدّت عتبات الـ 10% بتوصل 70 مليون بس = 70% من الإيراد الخارجي. يبقى لازم تضيف أكبر قطاع من الباقي كقطاع تقريري منفصل لحد ما تعدي الـ 75%، والباقي يتجمع في 'قطاعات أخرى'."],
+  ["h","التجميع"],
+  ["p","ممكن تجمع قطاعين متشابهين في قطاع واحد لو عندهم نفس الخصائص الاقتصادية ومتشابهين في طبيعة المنتجات والعمليات والعملاء وطرق التوزيع والبيئة التنظيمية. بس ده اختيار، مش إجبار."],
+  ["h","الإفصاحات"],
+  ["l",["مقاييس الإيراد والربح أو الخسارة لكل قطاع تقريري بالأساس اللي بيستخدمه CODM حتى لو مش IFRS، مع تسوية للإجماليات في القوائم.","أصول والتزامات القطاع لو CODM بيراجعها.","إفصاحات على مستوى المنشأة ككل: الإيراد بالمنتجات والخدمات، وبالمناطق الجغرافية، وأي عميل بيمثل 10% أو أكتر من الإيراد الخارجي مع ذكر القطاع."]],
+  ["p","الخلاصة: قطاعاتك زي ما الإدارة شايفاها، عتبات الـ 10% بتحدد التقريري، وقاعدة الـ 75% بتكفل التغطية، وتسوية واحدة بتوصلك من أرقام القطاعات للقوائم."],
+  ["p","أسئلة IFRS 8 في تطبيق إتقان IFRS بتدربك على تطبيق العتبات على بيانات رقمية حقيقية."]
+ ],
+ "en": [
+  ["p","IFRS 8 requires listed companies to present operating segments the way management itself sees them. The philosophy is the management approach: it is not you as the accountant who slices the company, it is the breakdown the chief operating decision maker (CODM) uses to assess performance and allocate resources."],
+  ["h","Identifying segments"],
+  ["p","An operating segment is a component that earns revenue and incurs expenses, whose results are reviewed regularly by the CODM, and for which discrete financial information is available. All three must hold. A unit earning no revenue, like head office, is not an operating segment."],
+  ["h","Reportable thresholds: the 10% rules"],
+  ["p","A segment is reportable if it meets any one of three tests: revenue 10% or more of total segment revenue (external plus internal), profit or loss 10% or more of the greater of total profitable-segment profits or total loss-making-segment losses, or assets 10% or more of total segment assets. And if the reportable segments cover less than 75% of total external revenue, you add more segments until 75% is reached."],
+  ["x","Example","A company has 6 segments with 100 million of total external revenue. The segments passing the 10% tests account for only 70 million, 70% of external revenue. You must add the largest remaining segment as separately reportable until you pass 75%, grouping the rest under 'other segments'."],
+  ["h","Aggregation"],
+  ["p","You may combine two similar segments into one if they share similar economic characteristics and are alike in products, processes, customers, distribution methods and regulatory environment. It is a choice, not a requirement."],
+  ["h","Disclosures"],
+  ["l",["Revenue and profit or loss measures per reportable segment on the basis the CODM uses, even if not IFRS, with a reconciliation to the financial statement totals.","Segment assets and liabilities if the CODM reviews them.","Entity-wide disclosures: revenue by products and services, by geography, and any customer representing 10% or more of external revenue, naming the segment."]],
+  ["p","Bottom line: your segments are what management sees, the 10% thresholds decide the reportable ones, the 75% rule ensures coverage, and one reconciliation ties segment numbers back to the statements."],
+  ["p","The IFRS 8 questions in the Itqan IFRS app train you to apply the thresholds to real numeric data."]
+ ]
+}

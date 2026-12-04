@@ -1,5 +1,37 @@
 [
  {
+  "slug": "ias-40-investment-property-explained",
+  "std": "IAS 40",
+  "ta": "العقارات الاستثمارية في IAS 40: التصنيف والقياس والتحويلات",
+  "te": "Investment property under IAS 40: classification, measurement and transfers",
+  "da": "سبب الاحتفاظ بيحدد المعيار، نموذجا القيمة العادلة والتكلفة، مفيش إهلاك مع القيمة العادلة، وقواعد التحويل، بمثال.",
+  "de": "Why you hold it picks the standard, the fair value and cost models, no depreciation under fair value, and the transfer rules, with an example."
+ },
+ {
+  "slug": "ifrs-8-operating-segments-explained",
+  "std": "IFRS 8",
+  "ta": "قطاعات التشغيل في IFRS 8: منهج الإدارة وعتبات الـ 10%",
+  "te": "Operating segments under IFRS 8: the management approach and the 10% thresholds",
+  "da": "تحديد القطاع زي ما الإدارة شايفاه، اختبارات الـ 10% وقاعدة الـ 75%، والإفصاحات، بمثال رقمي.",
+  "de": "Identifying segments as management sees them, the 10% tests and the 75% rule, and the disclosures, with a numeric example."
+ },
+ {
+  "slug": "ias-24-related-parties-explained",
+  "std": "IAS 24",
+  "ta": "الأطراف ذوي العلاقة في IAS 24: مين هو وإيه اللي يتفصح عنه",
+  "te": "Related parties under IAS 24: who counts and what gets disclosed",
+  "da": "تعريف الطرف ذو العلاقة، مين مستبعد، الإفصاح عن المعاملات والأرصدة ومكافآت الإدارة، والإفصاح واجب حتى بدون معاملات.",
+  "de": "The related-party definition, who is excluded, disclosing transactions, balances and key management pay, and why disclosure is required even without transactions."
+ },
+ {
+  "slug": "ifrs-2-share-based-payment-explained",
+  "std": "IFRS 2",
+  "ta": "المدفوعات المبنية على أسهم في IFRS 2: خيارات الموظفين من المنح للاستحقاق",
+  "te": "Share-based payments under IFRS 2: employee options from grant to vesting",
+  "da": "مسددة بأسهم مقابل نقد، القيمة العادلة يوم المنح، شروط السوق وغير السوقية، وحساب المصروف السنوي بمثال.",
+  "de": "Equity-settled versus cash-settled, grant-date fair value, market and non-market conditions, and computing the annual expense with an example."
+ },
+ {
   "slug": "ias-23-borrowing-costs-explained",
   "std": "IAS 23",
   "ta": "تكاليف الاقتراض في IAS 23: امتى ترسمل الفوائد وامتى تحملها",

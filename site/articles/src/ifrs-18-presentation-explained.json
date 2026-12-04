@@ -1,0 +1,34 @@
+{
+ "ar": [
+  ["p","IFRS 18 هو أكبر تغيير في عرض القوائم المالية من سنين: بديل IAS 1 لعرض قائمة الدخل، بيطبق من 2027 بأثر رجعي. هدفه: مقارنة أصدق بين الشركات عن طريق هيكل ثابت لقائمة الدخل وضوابط لمقاييس الأداء البديلة."],
+  ["h","الفئات الخمس في قائمة الدخل"],
+  ["l",["تشغيلية: نتيجة النشاط الرئيسي، وهي الفئة الافتراضية.","استثمارية: عوائد الأصول اللي بتشتغل لوحدها (فوائد مقبوضة على استثمارات، نتيجة زميلات بالطريقة الحقوقية، تأجير عقارات استثمارية).","تمويلية: فوائد القروض والإيجارات وتكاليف الالتزامات.","ضرائب الدخل، والعمليات المتوقفة: كل واحدة فئة لوحدها."]],
+  ["p","المجاميع الجزئية الإلزامية: ربح التشغيل قبل الاستثمارية والتمويلية، وربح التشغيل، والربح قبل التمويل وضريبة الدخل. مفيش شركة هتقدر تخبي مصاريف تحت 'أخرى' زي زمان: البنود 'الأخرى' محدودة ومقيدة."],
+  ["h","مقاييس أداء الإدارة (MPMs)"],
+  ["p","أي مقياس غير IFRS بتستخدمه الإدارة في اتصالاتها العامة (زي 'الربح التشغيلي المعدل') لازم يتعرض في إيضاح واحد مخصص: تعريفه، وتسويته بأقرب مجموع جزئي IFRS، وأثر الضريبة وحصة الأقلية، وتفسير أي تغيير فيه. أول مرة مقاييس الـ non-GAAP تدخل القوائم المراجعة نفسها."],
+  ["h","التجميع والتفصيل"],
+  ["p","قاعدة جديدة صريحة: بنود ليها خصائص مختلفة لازم تتفصل، والتفصيل ممنوع يتحول لتشتيت مربك. بنود 'أخرى' كبيرة لازم تتفصح تفصيلًا، والبند اللي ملوش تسمية وصفية مش مقبول يفضل 'أخرى' لو جوهري."],
+  ["h","التأثير العملي"],
+  ["x","مثال","شركة مقاولات بتحسب 'EBITDA معدل' في عروضها وبتستبعد منه مصاريف إعادة هيكلة متكررة. تحت IFRS 18: المقياس ده لازم يظهر في القوائم نفسها مع تسوية رسمية، والمراجع هيراجعه، والمستثمر هيقدر يقارنه بين الشركات بنفس الطريقة. الاستبعادات المريحة هتبقى مكشوفة."],
+  ["h","التحضير"],
+  ["p","ابدأ دلوقتي: راجع تصنيف كل بند دخل عندك على الفئات الخمس، وجهز أنظمتك للتقاط البيانات بالشكل الجديد، وراجع كل مقاييسك البديلة وجهز تسوياتها. الأثر الرجعي يعني المقارنات هتتعاد كمان."],
+  ["p","الخلاصة: قائمة دخل بخمس فئات ومجاميع إلزامية، ومقاييس الإدارة بتتفحص جوه القوائم، وتفصيل أوضح وأقل اختباء في 'أخرى'. IFRS 18 بيغير شكل رقمك للعالم."],
+  ["p","تطبيق إتقان IFRS بيغطي IFRS 18 ببنك أسئلة كامل ثنائي اللغة مع أمثلة محلولة."]
+ ],
+ "en": [
+  ["p","IFRS 18 is the biggest change to financial statement presentation in years: the successor to IAS 1 for the income statement, effective 2027 with retrospective application. Its aim: truer comparability between companies through a fixed income statement structure and controls over alternative performance measures."],
+  ["h","The five income statement categories"],
+  ["l",["Operating: the result of the main business activity, and the default category.","Investing: returns from assets that work on their own (interest received on investments, the equity-method result of associates, rental income from investment property).","Financing: interest on loans and leases and other liability costs.","Income taxes, and discontinued operations: each a category of its own."]],
+  ["p","The mandatory subtotals: operating profit before investing and financing, operating profit, and profit before financing and income tax. No more hiding expenses under 'other': such residual lines are limited and constrained."],
+  ["h","Management performance measures (MPMs)"],
+  ["p","Any non-IFRS measure management uses in public communications, like 'adjusted operating profit', must appear in a single dedicated note: its definition, a reconciliation to the nearest IFRS subtotal, the tax and non-controlling interest effect, and an explanation of any change. For the first time, non-GAAP measures enter the audited statements themselves."],
+  ["h","Aggregation and disaggregation"],
+  ["p","A new explicit rule: items with different characteristics must be separated, and disaggregation must not turn into confusing clutter. Large 'other' lines must be broken down, and a material item cannot stay labelled 'other' without a descriptive name."],
+  ["h","The practical effect"],
+  ["x","Example","A contractor computes an 'adjusted EBITDA' in its presentations and excludes recurring restructuring costs from it. Under IFRS 18: that measure must appear in the statements with a formal reconciliation, the auditor will review it, and the investor can compare it across companies on the same basis. Comfortable exclusions become visible."],
+  ["h","Preparation"],
+  ["p","Start now: re-map every income line to the five categories, prepare your systems to capture data in the new shape, review all your alternative measures and prepare their reconciliations. Retrospective application means comparatives get restated too."],
+  ["p","Bottom line: an income statement with five categories and mandatory subtotals, management measures examined inside the statements, and clearer disaggregation with less hiding in 'other'. IFRS 18 changes how your numbers look to the world."],
+  ["p","The Itqan IFRS app covers IFRS 18 with a full bilingual question bank and worked examples."]
+ ]
+}

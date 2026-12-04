@@ -1,0 +1,30 @@
+{
+ "ar": [
+  ["p","IAS 1 هو معيار عرض القوائم المالية: الهيكل العام، المبادئ الحاكمة، ومحتوى كل قائمة. هو أول معيار تتعلمه لأنه بيرسم شكل كل حاجة تانية. وهيفضل مرجع للعرض العام حتى بعد ما IFRS 18 ياخد جزء قائمة الدخل من 2027."],
+  ["h","مكونات القوائم الكاملة"],
+  ["l",["قائمة المركز المالي (الميزانية) في نهاية الفترة.","قائمة الربح أو الخسارة والدخل الشامل الآخر: إما قائمة واحدة أو قائمتين متصلتين.","قائمة التغيرات في حقوق الملكية.","قائمة التدفقات النقدية (تفاصيلها في IAS 7).","الإيضاحات المتممة، وفيها السياسات المحاسبية المهمة.","وقائمة مركز مالي افتتاحية تالتة لو طبقت تغيير بأثر رجعي."]],
+  ["h","المبادئ الحاكمة"],
+  ["p","العرض العادل والالتزام بالمعايير، فرض الاستمرارية (going concern)، أساس الاستحقاق لكل حاجة ما عدا التدفقات النقدية، الجوهرية والتجميع، عدم المقاصة بين الأصول والالتزامات أو الإيرادات والمصروفات إلا بمعيار يسمح، والمقارنة السنوية، والاتساق في العرض."],
+  ["h","قائمة المركز المالي"],
+  ["p","التقسيم متداول/غير متداول هو الافتراضي، أو حسب السيولة لو أصدق (زي البنوك). الأصل متداول لو متوقع تحققه خلال دورة التشغيل العادية أو 12 شهر، أو نقد. الالتزام متداول لو مستحق خلال 12 شهر أو مفيش حق في تأجيل سداده لأكتر من 12 شهر. قاعدة الالتزامات دي اتعدلت مؤخرًا: المهم وجود حق تأجيل السداد يوم الميزانية، مش نية الشركة ولا أحداث بعد الميزانية."],
+  ["h","قائمة الدخل الشامل"],
+  ["p","المصروفات بتتحلل بالطبيعة أو بالوظيفة، والوظيفة بتطلب إفصاح إضافي بالطبيعة. بند OCI بينقسم لقسمين مهمين جدًا: بنود هتتعاد تدويرها للدخل مستقبلًا (فروق تحويل العملة، بعض أدوات التحوط)، وبنود مش هتتعاد أبدًا (فروق إعادة التقييم الاكتوارية في IAS 19، فروق إعادة تقييم الأصول الثابتة). التفرقة دي امتحانية من الطراز الأول."],
+  ["x","مثال OCI","ربح إعادة تقييم مصنع 500,000 يروح OCI واحتياطي إعادة تقييم، ومش بيرجع لقائمة الدخل أبدًا حتى لو بعت المصنع. فروق تحويل فرع أجنبي 300,000 تروح OCI واحتياطي تحويل، ولو بعت الفرع بتتسحب للدخل. نفس القائمة، مصيران مختلفان."],
+  ["p","الخلاصة: IAS 1 هو الهيكل: 5 قوائم، مبادئ الاستمرارية والاستحقاق وعدم المقاصة، متداول/غير متداول، وOCI بنوعيه اللي بيرجع واللي لأ."],
+  ["p","أسئلة IAS 1 في تطبيق إتقان IFRS بتغطي العرض والتصنيف وOCI بالتفصيل."]
+ ],
+ "en": [
+  ["p","IAS 1 is the standard for the presentation of financial statements: the overall structure, the governing principles, and the content of each statement. It is the first standard to learn because it frames everything else. It remains the presentation reference even after IFRS 18 takes over the income statement part from 2027."],
+  ["h","Components of a complete set"],
+  ["l",["A statement of financial position at period end.","A statement of profit or loss and other comprehensive income: either one statement or two connected ones.","A statement of changes in equity.","A statement of cash flows (detailed in IAS 7).","The notes, including material accounting policy information.","Plus a third, opening statement of financial position when a change is applied retrospectively."]],
+  ["h","The governing principles"],
+  ["p","Fair presentation and compliance with standards, the going concern assumption, the accrual basis for everything except cash flows, materiality and aggregation, no offsetting of assets and liabilities or income and expenses unless a standard permits, annual comparatives, and consistency of presentation."],
+  ["h","The statement of financial position"],
+  ["p","The current/non-current split is the default, or a liquidity order when more faithful (like banks). An asset is current when expected to be realised within the normal operating cycle or 12 months, or is cash. A liability is current when due within 12 months or when there is no right to defer settlement beyond 12 months. The liability rule was amended recently: what matters is having the right to defer at the reporting date, not the entity's intentions or post-year-end events."],
+  ["h","The comprehensive income statement"],
+  ["p","Expenses are analysed by nature or by function, and function requires additional disclosure by nature. OCI splits into two crucially different groups: items that will be recycled to profit or loss later (foreign currency translation, some hedging instruments), and items that never will (actuarial differences under IAS 19, property revaluation surpluses). This distinction is prime exam material."],
+  ["x","An OCI example","A 500,000 revaluation surplus on a plant goes to OCI and a revaluation reserve, and never returns to profit or loss even when the plant is sold. A 300,000 foreign subsidiary translation difference goes to OCI and a translation reserve, and is recycled to profit or loss when the subsidiary is sold. Same statement, two different fates."],
+  ["p","Bottom line: IAS 1 is the skeleton: five statements, going concern and accrual principles and no offsetting, current/non-current, and the two kinds of OCI, the one that recycles and the one that does not."],
+  ["p","The IAS 1 questions in the Itqan IFRS app cover presentation, classification and OCI in detail."]
+ ]
+}

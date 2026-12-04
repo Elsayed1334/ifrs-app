@@ -1,5 +1,37 @@
 [
  {
+  "slug": "ias-26-retirement-plans-explained",
+  "std": "IAS 26",
+  "ta": "قوائم خطط منافع التقاعد في IAS 26: تقرير الخطة نفسها",
+  "te": "Retirement benefit plan statements under IAS 26: the plan's own report",
+  "da": "المساهمة المحددة تعرض صافي الأصول، والمنفعة المحددة تعرض الأصول مقابل الالتزام الاكتواري والفائض أو العجز، بمثال.",
+  "de": "Defined contribution shows net assets, defined benefit shows assets against the actuarial obligation and surplus or deficit, with an example."
+ },
+ {
+  "slug": "ias-1-presentation-explained",
+  "std": "IAS 1",
+  "ta": "عرض القوائم المالية في IAS 1: الهيكل والمبادئ وOCI",
+  "te": "Presentation of financial statements under IAS 1: structure, principles and OCI",
+  "da": "مكونات القوائم الخمس، الاستمرارية والاستحقاق وعدم المقاصة، متداول وغير متداول، وOCI بنوعيه، بمثال.",
+  "de": "The five components, going concern and accrual and no offsetting, current and non-current, and both kinds of OCI, with an example."
+ },
+ {
+  "slug": "ifrs-18-presentation-explained",
+  "std": "IFRS 18",
+  "ta": "IFRS 18 الجديد: قائمة الدخل بخمس فئات ومقاييس الإدارة تحت المراجعة",
+  "te": "The new IFRS 18: a five-category income statement and audited management measures",
+  "da": "الفئات الخمس والمجاميع الإلزامية، مقاييس أداء الإدارة وإيضاح التسوية، وقواعد التجميع والتفصيل، ونصائح التحضير.",
+  "de": "The five categories and mandatory subtotals, management performance measures with reconciliations, aggregation rules, and preparation tips."
+ },
+ {
+  "slug": "ifrs-17-insurance-contracts-explained",
+  "std": "IFRS 17",
+  "ta": "عقود التأمين في IFRS 17: النموذج العام والهامش التعاقدي",
+  "te": "Insurance contracts under IFRS 17: the general model and the service margin",
+  "da": "التدفقات المتوقعة مخصومة + تعديل المخاطر + CSM يتأجل، العقود المرهقة خسارة فورية، ونماذج PAA وVFA، بمثال.",
+  "de": "Discounted expected flows plus risk adjustment plus a deferred CSM, onerous contracts as immediate losses, and the PAA and VFA, with an example."
+ },
+ {
   "slug": "ifrs-1-saudi-transition-guide",
   "std": "IFRS 1",
   "ta": "التحول للمعايير الدولية في السعودية: الرحلة والفجوات العملية",

@@ -1,0 +1,30 @@
+{
+ "ar": [
+  ["p","IFRS 17 هو معيار عقود التأمين الجديد، خلف IFRS 4، وبيطبق من 2023. كان لازم ييجي لأن IFRS 4 سمح بممارسات محلية متضاربة جدًا. القاعدة الجديدة: التزام التأمين بيتقاس بالقيمة الحالية للتدفقات المستقبلية المتوقعة، محدثة في كل قوائم."],
+  ["h","نموذج القياس العام (GMM)"],
+  ["l",["التدفقات النقدية المتوقعة بالاحتمالات، مخصومة بمعدل يعكس القيمة الزمنية للنقد وخصائص التدفقات.","تعديل مخاطر (risk adjustment) للتدفقات غير المالية غير المؤكدة.","الهامش التعاقدي للخدمة (CSM): الربح غير المحقق يوم القياس الأول، بيتأجل ويتحرر في الدخل على مدى فترة التغطية مع تقديم الخدمة. مفيش ربح يوم واحد في التأمين بعد دلوقتي."]],
+  ["x","مثال مبسط","محفظة تأمين متوقع تدفع 900 مطالبات مخصومة، وتعديل مخاطر 50، وأقساط مستلمة 1,100. يوم القياس: الالتزام = 950 + CSM 150 = 1,100، ولا ربح فوري. الـ CSM بيتحرر تدريجيًا مع مرور سنوات التغطية، ولو التوقعات اتعدلت لصالح الشركة، التعديل يمشي على الـ CSM الأول مش الدخل."],
+  ["h","لو العقد خاسر"],
+  ["p","لو التدفقات المتوقعة أكبر من الأقساط من أول يوم (عقد مرهق onerous)، الخسارة بتتعترف فورًا في الدخل، ومفيش CSM سالب. ده الفرق الجوهري: الربح يتأجل، الخسارة تتعجل."],
+  ["h","النماذج المبسطة والمتغيرة"],
+  ["p","للعقود قصيرة الأجل (سنة أو أقل) فيه نهج تخصيص الأقساط (PAA): شبه الإيراد المؤجل، أبسط بكتير، وده اللي بتستخدمه أغلب شركات التأمين العام. وللعقود ذات المشاركة المباشرة (تأمين حياة بمشاركة استثمارية) فيه نموذج الرسوم المتغيرة (VFA) اللي بيعكس إن الشركة بتدير استثمارات العميل."],
+  ["h","العرض والإفصاح"],
+  ["p","قائمة الدخل بتتقسم: نتيجة خدمة التأمين (إيراد تأمين على أساس تحرر الخدمة، مش الأقساط المحصلة) ونتيجة التمويل والاستثمار منفصلة. مفهوم 'الأقساط المكتسبة' القديم اختفى. والإفصاحات بتشمل تسويات الأرصدة وتحليل الحساسية للافتراضات الاكتوارية."],
+  ["p","الخلاصة: IFRS 17 = تدفقات حالية متوقعة + تعديل مخاطر + هامش خدمة يتأجل. ربح مع الخدمة، خسارة فورية، وقائمة دخل بتفصل الخدمة عن التمويل."],
+  ["p","أسئلة IFRS 17 في تطبيق إتقان IFRS بتبسط النموذج العام بالأمثلة الرقمية."]
+ ],
+ "en": [
+  ["p","IFRS 17 is the new insurance contracts standard, succeeding IFRS 4, effective from 2023. It had to come because IFRS 4 tolerated wildly inconsistent local practices. The new rule: the insurance liability is measured at the current value of expected future cash flows, updated at every reporting date."],
+  ["h","The general measurement model (GMM)"],
+  ["l",["Probability-weighted expected cash flows, discounted at a rate reflecting the time value of money and the characteristics of the cash flows.","A risk adjustment for uncertainty in non-financial cash flows.","The contractual service margin (CSM): the unearned profit at initial measurement, deferred and released to profit over the coverage period as service is provided. No day-one profit in insurance anymore."]],
+  ["x","A simplified example","An insurance portfolio expects discounted claims of 900, a risk adjustment of 50, and premiums received of 1,100. At initial measurement: the liability = 950 + CSM 150 = 1,100, with zero immediate profit. The CSM releases gradually over the coverage years, and favourable changes in estimates adjust the CSM first, not profit."],
+  ["h","When the contract is loss-making"],
+  ["p","If expected outflows exceed premiums from day one (an onerous contract), the loss is recognised in profit immediately, and there is no negative CSM. The key asymmetry: profit is deferred, loss is accelerated."],
+  ["h","The simplified and variable approaches"],
+  ["p","For short-duration contracts (a year or less), the premium allocation approach (PAA) works like deferred revenue and is far simpler; most general insurers use it. For direct participating contracts (investment-linked life insurance), the variable fee approach (VFA) reflects that the insurer manages the policyholder's investments."],
+  ["h","Presentation and disclosure"],
+  ["p","The income statement splits into an insurance service result (revenue based on service release, not premiums collected) and a separate insurance finance and investment result. The old 'earned premiums' concept is gone. Disclosures include balance reconciliations and sensitivity analysis to actuarial assumptions."],
+  ["p","Bottom line: IFRS 17 is current expected cash flows plus a risk adjustment plus a deferred service margin. Profit with service, loss immediately, and an income statement that separates service from financing."],
+  ["p","The IFRS 17 questions in the Itqan IFRS app simplify the general model with numeric examples."]
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "ar": [
+  [
+   "p",
+   "قبل IFRS 16 كان المستأجر بيفرّق بين إيجار تمويلي وتشغيلي، والتشغيلي ما كانش بيظهر في قائمة المركز المالي. IFRS 16 غيّر ده: المستأجر بيعمل نموذج واحد لمعظم العقود."
+  ],
+  [
+   "h",
+   "إيه اللي بيتسجل في بداية العقد؟"
+  ],
+  [
+   "l",
+   [
+    "التزام الإيجار: القيمة الحالية للدفعات الإيجارية غير المسددة، مخصومة بسعر الفائدة الضمني في العقد، أو بمعدل الاقتراض الإضافي للمستأجر لو مش معروف.",
+    "أصل حق الاستخدام: التزام الإيجار + أي دفعات مقدمة + التكاليف المباشرة الأولية + تقدير تكاليف التفكيك لو فيه."
+   ]
+  ],
+  [
+   "h",
+   "بعد كده"
+  ],
+  [
+   "l",
+   [
+    "الأصل بيتهلك (عادة بالقسط الثابت على مدة العقد أو العمر الإنتاجي أيهما أقصر لو الملكية مش هتنتقل).",
+    "الالتزام بتتضاف عليه الفائدة وبتنقص بالدفعات. مصروف الفائدة بيتحسب بسعر الخصم على الرصيد."
+   ]
+  ],
+  [
+   "x",
+   "مثال مبسّط",
+   "عقد 3 سنين، دفعة سنوية 10,000 في آخر السنة، ومعدل الخصم 10%. القيمة الحالية = 10,000 × 2.4869 = 24,869. القيد: مدين أصل حق استخدام 24,869 / دائن التزام إيجار 24,869. الفائدة في السنة الأولى = 2,487."
+  ],
+  [
+   "h",
+   "استثناءان اختياريان"
+  ],
+  [
+   "p",
+   "العقود قصيرة الأجل (12 شهراً أو أقل) والأصول منخفضة القيمة: ممكن تُصرف دفعاتها بالقسط الثابت من غير ما تسجّل أصل والتزام."
+  ],
+  [
+   "h",
+   "المؤجر"
+  ],
+  [
+   "p",
+   "المؤجر لسه بيصنّف العقد: تمويلي (بينقل معظم المخاطر والمنافع) أو تشغيلي (بيحتفظ بالأصل وبيسجل إيراد إيجار بالقسط الثابت)."
+  ]
+ ],
+ "en": [
+  [
+   "p",
+   "Before IFRS 16, lessees split leases into finance and operating, and operating leases stayed off the balance sheet. IFRS 16 changed that: lessees use one model for most leases."
+  ],
+  [
+   "h",
+   "What is recognised at the start?"
+  ],
+  [
+   "l",
+   [
+    "Lease liability: the present value of the lease payments not yet paid, discounted at the rate implicit in the lease, or the lessee's incremental borrowing rate if that cannot be determined.",
+    "Right-of-use asset: the lease liability + any payments made at or before the start + initial direct costs + an estimate of restoration costs, if any."
+   ]
+  ],
+  [
+   "h",
+   "Afterwards"
+  ],
+  [
+   "l",
+   [
+    "The asset is depreciated (usually straight-line over the lease term, or the shorter of term and useful life if ownership does not transfer).",
+    "The liability grows with interest and falls with payments. Interest is the discount rate times the opening balance."
+   ]
+  ],
+  [
+   "x",
+   "Simple example",
+   "3-year lease, 10,000 paid at the end of each year, discount rate 10%. Present value = 10,000 x 2.4869 = 24,869. Entry: Dr right-of-use asset 24,869 / Cr lease liability 24,869. Year 1 interest = 2,487."
+  ],
+  [
+   "h",
+   "Two optional exemptions"
+  ],
+  [
+   "p",
+   "Short-term leases (12 months or less) and leases of low-value assets: the payments can be expensed straight-line without recognising an asset and a liability."
+  ],
+  [
+   "h",
+   "Lessors"
+  ],
+  [
+   "p",
+   "Lessors still classify leases as finance (most risks and rewards transferred) or operating (asset kept, rental income recognised straight-line)."
+  ]
+ ]
+}

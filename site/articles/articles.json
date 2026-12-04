@@ -1,0 +1,18 @@
+[
+ {
+  "slug": "ifrs-16-leases-basics",
+  "std": "IFRS 16",
+  "ta": "عقود الإيجار في IFRS 16: الفكرة في دقيقتين",
+  "te": "IFRS 16 leases: the idea in two minutes",
+  "da": "المستأجر يعترف بأصل حق استخدام والتزام إيجار. إزاي تحسبهم وإيه الاستثناءات.",
+  "de": "The lessee recognises a right-of-use asset and a lease liability. How they are measured and the exemptions."
+ },
+ {
+  "slug": "ias-2-inventories-basics",
+  "std": "IAS 2",
+  "ta": "المخزون في IAS 2: التكلفة وصافي القيمة القابلة للتحقق",
+  "te": "IAS 2 inventories: cost and net realisable value",
+  "da": "المخزون يُقاس بالأقل من التكلفة وصافي القيمة القابلة للتحقق. وإيه طرق حساب التكلفة المسموحة.",
+  "de": "Inventory is measured at the lower of cost and net realisable value, and which cost formulas are allowed."
+ }
+]

@@ -1,0 +1,104 @@
+#!/usr/bin/env python3
+# Generates the landing page, articles and legal pages. Run: python3 site/build.py
+import os,json,html
+D=os.path.dirname(os.path.abspath(__file__))
+APK='https://github.com/Elsayed1334/ifrs-app/releases/latest/download/itqan-ifrs.apk'
+REL='https://github.com/Elsayed1334/ifrs-app/releases/latest'
+APP='https://elsayed1334.github.io/ifrs-app/'
+SITE=APP+'site/'
+CSS='''
+:root{--navy:#0b3b5b;--teal:#14b8a6;--gold:#f6b73c;--bg:#f4f8fb;--ink:#1b2b3a}
+*{box-sizing:border-box}body{margin:0;font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
+a{color:var(--navy)}header.top{position:sticky;top:0;background:#fff;box-shadow:0 1px 8px #0b3b5b22;z-index:5}
+.nav{max-width:1000px;margin:auto;display:flex;align-items:center;gap:14px;padding:10px 16px;flex-wrap:wrap}
+.nav .brand{display:flex;align-items:center;gap:8px;font-weight:800;color:var(--navy);text-decoration:none;font-size:18px}.nav .brand img{width:34px;height:34px;border-radius:8px}
+.nav .sp{flex:1}.nav a.l{text-decoration:none;font-weight:600}.lang{border:0;background:var(--navy);color:#fff;padding:7px 14px;border-radius:99px;font:inherit;font-weight:700;cursor:pointer}
+.hero{background:linear-gradient(135deg,#0b3b5b,#0f5a80);color:#fff;padding:48px 16px}.hero .in{max-width:1000px;margin:auto;display:flex;gap:30px;align-items:center;flex-wrap:wrap}
+.hero h1{margin:0 0 8px;font-size:40px;line-height:1.2}.hero p{font-size:18px;opacity:.95;margin:6px 0 18px}.hero .t{flex:1;min-width:280px}
+.btn{display:inline-block;padding:14px 26px;border-radius:14px;font-weight:800;text-decoration:none;font-size:17px;margin:6px 6px 6px 0}.btn.g{background:var(--gold);color:#3a2a00}.btn.w{background:#ffffff22;color:#fff;border:1px solid #fff6}
+[dir=rtl] .btn{margin:6px 0 6px 6px}
+.shots{display:flex;gap:12px;overflow-x:auto;padding:8px 2px}.shots img{height:420px;border-radius:22px;border:6px solid #12202d;box-shadow:0 8px 24px #0006;background:#fff}
+main{max-width:1000px;margin:auto;padding:28px 16px}h2{color:var(--navy);margin:30px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}.card{background:#fff;border-radius:16px;padding:16px;box-shadow:0 2px 8px #0b3b5b14}
+.card h3{margin:0 0 6px;color:var(--navy)}.num{display:flex;gap:12px;flex-wrap:wrap}.num div{flex:1;min-width:120px;background:#fff;border-radius:14px;padding:14px;text-align:center;box-shadow:0 2px 8px #0b3b5b14}.num b{display:block;font-size:30px;color:var(--teal)}
+.steps li{margin:8px 0}footer{background:#0b2a42;color:#cfe0ee;padding:24px 16px;margin-top:40px;font-size:14px}footer .in{max-width:1000px;margin:auto}footer a{color:#fff}
+.note{background:#fff3cd;border-radius:12px;padding:10px 14px;font-size:14px}
+article.p{background:#fff;border-radius:16px;padding:20px;box-shadow:0 2px 8px #0b3b5b14}article.p h1{color:var(--navy);margin-top:0}
+.ar,.en{display:none}html[lang=ar] .ar{display:block}html[lang=en] .en{display:block}html[lang=ar] span.ar,html[lang=en] span.en{display:inline}
+html[lang=ar] a.ar,html[lang=en] a.en{display:inline-block}
+.ad{min-height:0}
+@media(max-width:600px){.hero h1{font-size:30px}.shots img{height:360px}}
+'''
+JS='''
+(function(){var L=localStorage.getItem('itqan-site-lang')||((navigator.language||'ar').slice(0,2)==='en'?'en':'ar');
+function set(l){L=l;document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';localStorage.setItem('itqan-site-lang',l);var b=document.getElementById('lg');if(b)b.textContent=l==='ar'?'English':'عربي';var t=document.querySelector('title[data-ar]');if(t)document.title=t.getAttribute('data-'+l)}
+set(L);document.addEventListener('DOMContentLoaded',function(){set(L);var b=document.getElementById('lg');if(b)b.onclick=function(){set(L==='ar'?'en':'ar')}})})();
+'''
+def page(path,title_ar,title_en,body,root,desc_ar='',desc_en=''):
+    r=root
+    h=f'''<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-ar="{html.escape(title_ar)}" data-en="{html.escape(title_en)}">{html.escape(title_ar)}</title>
+<meta name="description" content="{html.escape(desc_ar or title_ar)} | {html.escape(desc_en or title_en)}">
+<link rel="icon" href="{r}img/icon.png"><link rel="stylesheet" href="{r}site.css"><script src="{r}site.js"></script></head><body>
+<header class="top"><div class="nav"><a class="brand" href="{r}index.html"><img src="{r}img/icon.png" alt=""><span class="ar">إتقان IFRS</span><span class="en">Itqan IFRS</span></a><span class="sp"></span>
+<a class="l" href="{r}articles/index.html"><span class="ar">مقالات</span><span class="en">Articles</span></a><a class="l" href="{APP}"><span class="ar">افتح التطبيق</span><span class="en">Open the app</span></a><button class="lang" id="lg">English</button></div></header>
+{body}
+<footer><div class="in"><p><span class="ar">إتقان IFRS تطبيق مذاكرة مستقل. المحتوى من تأليفنا وليس نصاً رسمياً للمعايير ولا تابعاً لـ ACCA أو IFRS Foundation. راجع النص الرسمي والمنهج المعتمد.</span><span class="en">Itqan IFRS is an independent study app. Content is original and is not the official standard text, nor affiliated with ACCA or the IFRS Foundation. Check the official text and your syllabus.</span></p>
+<p><a href="{r}privacy.html"><span class="ar">سياسة الخصوصية</span><span class="en">Privacy policy</span></a> · <a href="{r}about.html"><span class="ar">عن التطبيق</span><span class="en">About</span></a> · <a href="{REL}"><span class="ar">كل الإصدارات</span><span class="en">All releases</span></a> · <a href="https://github.com/Elsayed1334/ifrs-app/issues"><span class="ar">تواصل</span><span class="en">Contact</span></a></p></div></footer></body></html>'''
+    p=os.path.join(D,path);os.makedirs(os.path.dirname(p),exist_ok=True);open(p,'w',encoding='utf-8').write(h)
+
+def shot(n,ar,en):return f'<figure style="margin:0"><img src="img/{n}.png" alt="{en}" loading="lazy"></figure>'
+feat=[('📚','١٤ معيار IFRS/IAS وغيرها: ٤٣ معيار','43 standards: IFRS, IAS and sustainability','شرح عربي وإنجليزي لكل معيار، ملخص مختصر، شجرة قرار، وأمثلة محلولة بالأرقام وقيود اليومية.','Arabic and English explanation of every standard, a short summary, decision trees and worked examples with numbers and journal entries.'),
+('❓','٧٠٠+ سؤال اختيار من متعدد','700+ multiple-choice questions','كل سؤال معاه تفسير. نتيجة فورية وإتقان لكل معيار ونقاط ضعفك.','Each question has an explanation. Instant scoring, mastery per standard and a weak-spot trainer.'),
+('📝','أسئلة امتحان طويلة (٢٥ درجة)','25-mark exam-style long questions','٣٤ سؤال طويل بإجابات نموذجية وتوزيع درجات، و١٠ امتحانات تجريبية كاملة بمؤقت ٣ ساعات و١٥ دقيقة.','34 long questions with model answers and mark allocation, plus 10 full mock exams on a 3h15m timer.'),
+('🏆','منافسة وتحديات','Compete with friends','لوحة متصدرين، تحدي يومي مرتّب، وتحدّي صاحبك بكود. من غير إيميل ولا تسجيل.','Leaderboard, ranked daily challenge and head-to-head duels by code. No email or sign-up needed.'),
+('📴','شغال أوفلاين','Works offline','كل المذاكرة والأسئلة شغالة من غير إنترنت. الإنترنت للمنافسة والمزامنة بس.','All study content and quizzes work with no internet. Internet is only for competing and syncing.'),
+('🌍','عربي وإنجليزي بضغطة','Arabic and English in one tap','الواجهة والمحتوى كله بلغتين، وكل الاختيارات في النسخة الإنجليزية إنجليزي 100%.','The interface and all content in two languages, and the English version is fully English.')]
+feat[0]=('📚','٤٣ معيار: IFRS وIAS والاستدامة','43 standards: IFRS, IAS and sustainability',feat[0][3],feat[0][4])
+cards=''.join(f'<div class="card"><h3><span class="ar">{a} {b}</span><span class="en">{a} {c}</span></h3><p class="ar">{d}</p><p class="en">{e}</p></div>' for a,b,c,d,e in feat)
+body=f'''<section class="hero"><div class="in"><div class="t"><h1><span class="ar">إتقان IFRS</span><span class="en">Itqan IFRS</span></h1>
+<p class="ar">ذاكر معايير IFRS وIAS بالعربي والإنجليزي: شرح، أمثلة محلولة، أكتر من ٧٠٠ سؤال، أسئلة امتحان طويلة وامتحانات تجريبية كاملة. وتنافس مع أصحابك.</p>
+<p class="en">Study IFRS and IAS in Arabic and English: explanations, worked examples, 700+ questions, long exam-style questions and full mock exams. Compete with your friends.</p>
+<a class="btn g" href="{APK}"><span class="ar">⬇ حمّل تطبيق أندرويد (APK)</span><span class="en">⬇ Download the Android app (APK)</span></a><a class="btn w" href="{APP}"><span class="ar">جرّبه على المتصفح</span><span class="en">Try it in your browser</span></a>
+<p style="font-size:14px" class="ar">مجاني. بعد التحميل افتح الملف واسمح بالتثبيت من المتصفح. التحديثات بتتثبت فوق النسخة القديمة.</p><p style="font-size:14px" class="en">Free. After downloading, open the file and allow installs from your browser. Updates install over the old version.</p></div>
+<div class="shots">{shot('home','','Home screen')}{shot('std','','Standard summary')}{shot('quiz','','Quiz')}{shot('compete','','Compete')}</div></div></section>
+<main><div class="num"><div><b>43</b><span class="ar">معيار</span><span class="en">standards</span></div><div><b>729</b><span class="ar">سؤال MCQ</span><span class="en">MCQs</span></div><div><b>34</b><span class="ar">سؤال طويل</span><span class="en">long questions</span></div><div><b>10</b><span class="ar">امتحان تجريبي</span><span class="en">mock exams</span></div></div>
+<h2><span class="ar">المميزات</span><span class="en">Features</span></h2><div class="grid">{cards}</div>
+<h2><span class="ar">إزاي تبدأ</span><span class="en">Get started</span></h2>
+<ol class="steps ar"><li>اضغط زر التحميل فوق.</li><li>افتح ملف itqan-ifrs.apk من التحميلات واسمح بالتثبيت من المصدر ده لو الجهاز طلب.</li><li>افتح التطبيق وابدأ بأي معيار، أو جرّب التحدي اليومي.</li></ol>
+<ol class="steps en"><li>Tap the download button above.</li><li>Open itqan-ifrs.apk from your downloads and allow installs from this source if asked.</li><li>Open the app and start with any standard, or try the daily challenge.</li></ol>
+<h2><span class="ar">أحدث المقالات</span><span class="en">Latest articles</span></h2><div id="arts" class="grid"></div>
+@@ARTJS@@
+<p class="note"><span class="ar">ملحوظة: التطبيق للمذاكرة ومش بديل عن النص الرسمي للمعايير. مفيش اختبارات رسمية أو أسئلة ماضية منسوخة.</span><span class="en">Note: this is a study aid, not a replacement for the official standards. No official papers or past questions are copied.</span></p></main>'''
+ARTJS='''<script>fetch('articles/articles.json').then(function(r){return r.json()}).then(function(a){var L=document.documentElement.lang;document.getElementById('arts').innerHTML=a.slice(0,3).map(function(x){return '<a class="card" style="text-decoration:none" href="articles/'+x.slug+'.html"><h3>'+(L==='ar'?x.ta:x.te)+'</h3><p>'+(L==='ar'?x.da:x.de)+'</p></a>'}).join('')}).catch(function(){})</script>'''
+body=body.replace('@@ARTJS@@',ARTJS)
+page('index.html','إتقان IFRS | مذاكرة معايير IFRS بالعربي والإنجليزي','Itqan IFRS | Study IFRS and IAS in Arabic and English',body,'','تطبيق مجاني لمذاكرة IFRS وIAS','Free app to study IFRS and IAS')
+
+# ---------- articles ----------
+A=json.load(open(os.path.join(D,'articles','articles.json'),encoding='utf-8'))
+for x in A:
+    src=open(os.path.join(D,'articles','src',x['slug']+'.json'),encoding='utf-8').read();c=json.loads(src)
+    def blocks(l):
+        o=''
+        for b in c[l]:
+            if b[0]=='h':o+=f'<h2>{html.escape(b[1])}</h2>'
+            elif b[0]=='p':o+=f'<p>{html.escape(b[1])}</p>'
+            elif b[0]=='l':o+='<ul>'+''.join(f'<li>{html.escape(i)}</li>' for i in b[1])+'</ul>'
+            elif b[0]=='x':o+=f'<div class="card" style="background:#eef7f6"><b>{html.escape(b[1])}</b><br>{html.escape(b[2])}</div>'
+        return o
+    bd=f'''<main><article class="p"><div class="ar"><h1>{html.escape(x['ta'])}</h1>{blocks('ar')}</div><div class="en"><h1>{html.escape(x['te'])}</h1>{blocks('en')}</div>
+<hr><p><span class="ar">عايز تتدرب؟ التطبيق فيه أسئلة وأمثلة لـ {html.escape(x['std'])}.</span><span class="en">Want to practice? The app has questions and worked examples for {html.escape(x['std'])}.</span> <a href="{APK}"><span class="ar">حمّل التطبيق</span><span class="en">Get the app</span></a></p>
+<p style="font-size:13px;color:#667"><span class="ar">مقال تعليمي مبسّط من تأليفنا. راجع نص المعيار الرسمي.</span><span class="en">A simplified original study article. Check the official standard.</span></p></article></main>'''
+    page('articles/'+x['slug']+'.html',x['ta'],x['te'],bd,'../',x['da'],x['de'])
+li=''.join(f'<a class="card" style="text-decoration:none;display:block;margin:10px 0" href="{x["slug"]}.html"><h3><span class="ar">{html.escape(x["ta"])}</span><span class="en">{html.escape(x["te"])}</span></h3><p class="ar">{html.escape(x["da"])}</p><p class="en">{html.escape(x["de"])}</p></a>' for x in A)
+page('articles/index.html','مقالات عن معايير IFRS','Articles on IFRS standards',f'<main><h1><span class="ar">مقالات</span><span class="en">Articles</span></h1>{li}</main>','../')
+
+# ---------- legal ----------
+priv_ar='''<h1>سياسة الخصوصية</h1><p>آخر تحديث: ديسمبر 2026.</p><h2>اللي بنحفظه على جهازك</h2><p>تقدمك ونقاطك وإجاباتك بتتحفظ على جهازك فقط (localStorage).</p><h2>المنافسة</h2><p>لو استخدمت المنافسة، بنعمل لك حساب مجهول في Firebase (Google) ونحفظ اسم العرض اللي كتبته ونقاطك ونتائج التحديات. مفيش إيميل ولا رقم تليفون. الاسم والنقاط بيظهروا للاعبين التانيين.</p><h2>الحساب بالإيميل (اختياري)</h2><p>لو سجلت بإيميل، بنحفظ الإيميل وتقدمك علشان نزامنه بين أجهزتك عن طريق Firebase.</p><h2>الإعلانات</h2><p>ممكن يظهر في التطبيق والموقع إعلانات من Google (AdMob أو AdSense). جوجل ممكن تستخدم معرّف الإعلانات أو كوكيز لعرض إعلانات مناسبة، وتقدر تتحكم فيها من إعدادات جهازك أو إعدادات إعلانات جوجل. المذاكرة نفسها بتشتغل من غير إنترنت ومن غير إعلانات.</p><h2>حذف بياناتك</h2><p>تواصل معنا من صفحة GitHub وهنحذف اسمك ونقاطك من المنافسة. مسح بيانات التطبيق بيمسح التقدم المحلي.</p>'''
+priv_en='''<h1>Privacy policy</h1><p>Last updated: December 2026.</p><h2>Stored on your device</h2><p>Your progress, points and answers are saved on your device only (localStorage).</p><h2>Competition</h2><p>If you use the Compete features, we create an anonymous Firebase (Google) account and store the display name you type, your points and challenge results. No email or phone number is needed. Your name and points are visible to other players.</p><h2>Email account (optional)</h2><p>If you register with an email, we store the email and your progress to sync it across your devices using Firebase.</p><h2>Ads</h2><p>The app and this site may show Google ads (AdMob or AdSense). Google may use an advertising ID or cookies to show relevant ads; you can control this in your device settings or Google ad settings. Studying itself works offline and without ads.</p><h2>Deleting your data</h2><p>Contact us through our GitHub page and we will remove your name and points from the competition. Clearing the app data removes local progress.</p>'''
+page('privacy.html','سياسة الخصوصية','Privacy policy',f'<main><article class="p"><div class="ar">{priv_ar}</div><div class="en">{priv_en}</div></article></main>','')
+ab_ar='<h1>عن التطبيق</h1><p>إتقان IFRS تطبيق مذاكرة مجاني لمعايير التقارير المالية الدولية بالعربي والإنجليزي، مبني لمحاسبين وطلبة بيذاكروا للامتحانات المهنية. كل الشرح والأمثلة والأسئلة من تأليفنا، ومش منسوخة من أي كتاب أو ناشر.</p><p>التطبيق للمذاكرة ومش بديل عن نص المعايير الرسمي. لو لقيت خطأ، قولنا من صفحة GitHub وهنصلحه.</p>'
+ab_en='<h1>About</h1><p>Itqan IFRS is a free study app for International Financial Reporting Standards in Arabic and English, built for accountants and students preparing for professional exams. All explanations, examples and questions are our own and are not copied from any book or publisher.</p><p>It is a study aid, not a replacement for the official standards. If you find a mistake, tell us on our GitHub page and we will fix it.</p>'
+page('about.html','عن التطبيق','About',f'<main><article class="p"><div class="ar">{ab_ar}</div><div class="en">{ab_en}</div></article></main>','')
+open(os.path.join(D,'site.css'),'w').write(CSS);open(os.path.join(D,'site.js'),'w').write(JS)
+print('built')

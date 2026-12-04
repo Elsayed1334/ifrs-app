@@ -1,0 +1,30 @@
+{
+ "ar": [
+  ["p","IAS 41 معيار النشاط الزراعي، وهو معيار غريب عن باقي المعايير: الأصول الحية (نباتات وحيوانات) بتتقاس بالقيمة العادلة ناقص تكاليف البيع، والتغيرات بتروح قائمة الدخل مباشرة. ليه؟ لأن التحول البيولوجي نفسه (النمو والتكاثر) هو جوهر الربح في الزراعة."],
+  ["h","نطاق المعيار"],
+  ["l",["الأصول البيولوجية: أغنام، أبقار، دواجن، أشجار مثمرة، محاصيل قايمة. بتتقاس بالقيمة العادلة ناقص تكاليف البيع في كل تاريخ قوائم.","المنتج الزراعي لحظة الحصاد: القمح المقطوف، اللبن، الثمار المحصودة. بتتقاس بالقيمة العادلة ناقص تكاليف البيع وقت الحصاد، ودي بتبقى تكلفة المخزون اللي بعدها تحت IAS 2.","خارج النطاق: الأرض نفسها (IAS 16 أو IAS 40)، والأصول الثابتة زي الجرارات، والمنتج بعد المعالجة (زي الجبنة من اللبن): دي IAS 2 عادي."]],
+  ["h","الاعتراف والقياس"],
+  ["p","الاعتراف لما الشركة تسيطر على الأصل، والقيمة العادلة قابلة للقياس بموثوقية، ومن المحتمل تدفق منافع مستقبلية. مكاسب وخسائر التغير في القيمة العادلة بتتعترف في قائمة الدخل في فترة حدوثها، سواء ناتجة عن تغير الأسعار أو عن النمو البيولوجي. مفيش إهلاك على الأصل البيولوجي نفسه."],
+  ["x","مثال","عندك قطيع 100 رأس غنم بقيمة عادلة ناقص تكاليف بيع 300 للرأس في أول السنة = 30,000. آخر السنة القطيع بقى 120 رأس والسعر 320: القيمة 38,400. الزيادة 8,400 (نمو + تغير سعر) بتتعترف كربح في قائمة الدخل، من غير ما تستنى بيع."],
+  ["h","لو القيمة العادلة مش قابلة للقياس"],
+  ["p","افتراض المعيار إن القيمة العادلة قابلة للقياس دايمًا تقريبًا. الاستثناء ضيق: لما تكون الأسعار السوقية غير متاحة والبدائل غير موثوقة بوضوح، بتقيس بالتكلفة ناقص الإهلاك والاضمحلال لحد ما القيمة العادلة تتاح."],
+  ["h","المنح الحكومية في الزراعة"],
+  ["p","منحة غير مشروطة مرتبطة بأصل بيولوجي مقاس بالقيمة العادلة بتتعترف في الدخل فور استحقاقها. ولو ليها شروط، بتتعترف لما الشروط تتحقق. ده أبسط من IAS 20 العادي لأن القياس هنا بالقيمة العادلة أصلًا."],
+  ["p","الخلاصة: الأصل الحي = قيمة عادلة ناقص تكاليف بيع، والفرق في الدخل فورًا، والحصاد لحظة تحويل لمخزون IAS 2. المعيار اللي الربح فيه بيتحقق والمحصول لسه واقف في الأرض."],
+  ["p","أسئلة IAS 41 في تطبيق إتقان IFRS بتغطي القياس والحصاد والمنح بأمثلة محلولة."]
+ ],
+ "en": [
+  ["p","IAS 41 is the agriculture standard, and it is unusual compared to the rest: living assets (plants and animals) are measured at fair value less costs to sell, with changes going straight to profit or loss. Why? Because biological transformation itself, growth and reproduction, is the essence of profit in farming."],
+  ["h","Scope"],
+  ["l",["Biological assets: sheep, cattle, poultry, fruit trees, standing crops. Measured at fair value less costs to sell at every reporting date.","Agricultural produce at the point of harvest: cut wheat, milk, picked fruit. Measured at fair value less costs to sell at harvest, and that becomes the cost of inventory under IAS 2 from then on.","Out of scope: the land itself (IAS 16 or IAS 40), fixed assets like tractors, and produce after processing (like cheese from milk): ordinary IAS 2 territory."]],
+  ["h","Recognition and measurement"],
+  ["p","Recognise when the entity controls the asset, fair value is reliably measurable, and future benefits are probable. Gains and losses from fair value changes are recognised in profit or loss in the period they arise, whether driven by price movements or biological growth. There is no depreciation on the biological asset itself."],
+  ["x","Example","You have a flock of 100 sheep at fair value less costs to sell of 300 per head at the start of the year: 30,000. At year end the flock is 120 head at 320 each: 38,400. The 8,400 increase (growth plus price change) is recognised as a gain in profit or loss, without waiting for any sale."],
+  ["h","When fair value cannot be measured"],
+  ["p","The standard presumes fair value is almost always measurable. The exception is narrow: when market prices are unavailable and alternatives are clearly unreliable, measure at cost less depreciation and impairment until fair value becomes available."],
+  ["h","Government grants in agriculture"],
+  ["p","An unconditional grant linked to a biological asset measured at fair value is recognised in profit as soon as it is receivable. If it carries conditions, it is recognised when the conditions are met. Simpler than ordinary IAS 20, because measurement here is already at fair value."],
+  ["p","Bottom line: a living asset means fair value less costs to sell, differences to profit or loss immediately, and harvest is the handover point to IAS 2 inventory. The standard where profit is earned while the crop is still standing in the field."],
+  ["p","The IAS 41 questions in the Itqan IFRS app cover measurement, harvest and grants with worked examples."]
+ ]
+}

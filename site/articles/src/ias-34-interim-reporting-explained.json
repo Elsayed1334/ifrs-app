@@ -1,0 +1,30 @@
+{
+ "ar": [
+  ["p","IAS 34 بيحدد الحد الأدنى للتقارير المالية المرحلية: القوائم اللي بتطلع نص السنة أو كل ربع سنة. مبدأه المحوري: كل فترة مرحلية فترة مستقلة بتتقاس على نفس أسس السنة كاملة (year-to-date)، مش جزء مقدر من السنة."],
+  ["h","مكونات التقرير المرحلي"],
+  ["l",["قائمة مركز مالي مختصرة في نهاية الفترة المرحلية.","قائمة دخل مختصرة للفترة المرحلية والمتراكم من أول السنة، مع المقارنات.","قائمة تغيرات في حقوق الملكية مختصرة، وقائمة تدفقات نقدية مختصرة متراكمة.","إيضاحات مختارة: أساس الإعداد، البنود غير العادية، التغيرات في التقديرات، إصدارات وسداد أدوات مالية، توزيعات، وقطاعات التشغيل."]],
+  ["h","مبدأ الاستقلالية"],
+  ["p","نفس السياسات المحاسبية المطبقة في القوائم السنوية بتتطبق في المرحلية. يعني: ممنوع تؤجل أو تستبق مصروف أو إيراد عشان تمّلع ربع معين. المصروف الموسمي بيتعترف لما يحصل، والإيراد الموسمي بيتعترف لما يتحقق، ومفيش توزيع مصطنع على الأرباع إلا لو كان ده هيتعمل في القوائم السنوية برضه."],
+  ["x","مثال","عقد صيانة سنوي بـ 120,000 بيتدفع مقدم في يناير. في الربع الأول بتعترف بـ 30,000 بس مصروف صيانة، والـ 90,000 مدفوع مقدمًا، لأن ده نفس اللي كنت هتعمله لو بتقفل قوائم يوم 31 مارس. نفس المنطق مع مكافآت نهاية السنة: تقدر المخصص كل ربع لو الالتزام فعلي."],
+  ["h","الضريبة المرحلية"],
+  ["p","مصروف ضريبة الدخل المرحلية بيتحسب بتطبيق معدل الضريبة الفعلي المتوقع للسنة كاملة على الربح المرحلي، مش بضريبة الربع وحدها. ده بيوزع أثر الإعفاءات والشرائح على السنة بشكل عادل."],
+  ["h","التقديرات والبنود الموسمية"],
+  ["p","القوائم المرحلية بتعتمد على تقديرات أكتر من السنوية، وده طبيعي ومعلن. الإيرادات الموسمية أو الدورية ما يصحش تستبقها أو تؤجلها بين الفترات المرحلية، لكنها بتتفصح عن طبيعتها. والمخزون ممكن يتقاس بتقديرات في المرحلي لو الجرد الفعلي الكامل مش عملي، مع نفس أساس السياسة."],
+  ["p","الخلاصة: المرحلي = سنة مصغرة بنفس السياسات، متراكم من أول السنة، بضريبة بمعدل سنوي متوقع، وإيضاحات مختارة. ممنوع تستخدمه في تجميل ربع على حساب ربع."],
+  ["p","أسئلة IAS 34 في تطبيق إتقان IFRS بتدربك على الاعتراف المرحلي وحساب الضريبة."]
+ ],
+ "en": [
+  ["p","IAS 34 sets the minimum content of interim financial reports: the statements issued mid-year or quarterly. Its pivotal principle: each interim period is a discrete period measured on a year-to-date basis with the same bases as a full year, not an estimated slice of the year."],
+  ["h","Components of an interim report"],
+  ["l",["A condensed statement of financial position at the interim date.","A condensed income statement for the interim period and the year-to-date, with comparatives.","A condensed statement of changes in equity, and a condensed year-to-date cash flow statement.","Selected notes: basis of preparation, unusual items, changes in estimates, issues and repayments of financial instruments, dividends, and operating segments."]],
+  ["h","The discrete-period principle"],
+  ["p","The same accounting policies used in the annual statements apply in the interim ones. You cannot defer or accrue income or expense just to smooth a quarter. A seasonal expense is recognised when incurred, seasonal revenue when earned, and nothing is artificially spread across quarters unless the annual statements would do the same."],
+  ["x","Example","An annual maintenance contract of 120,000 is prepaid in January. In quarter one you recognise only 30,000 of maintenance expense, with 90,000 as prepayment, exactly what you would do if you closed the books on 31 March. The same logic applies to year-end bonuses: accrue a provision each quarter if the obligation is real."],
+  ["h","Interim tax"],
+  ["p","Interim income tax expense is computed by applying the estimated effective tax rate for the full year to the interim profit, not by taxing the quarter alone. That spreads the effect of exemptions and brackets fairly across the year."],
+  ["h","Estimates and seasonal items"],
+  ["p","Interim statements rely on estimates more than annual ones, and that is normal and disclosed. Seasonal or cyclical revenue must not be anticipated or deferred between interim periods, though its nature is disclosed. Inventory may be measured with estimates at interim dates when a full physical count is impractical, using the same policy basis."],
+  ["p","Bottom line: an interim report is a miniature year with the same policies, cumulative year-to-date, tax at an estimated annual rate, and selected notes. Never use it to flatter one quarter at the expense of another."],
+  ["p","The IAS 34 questions in the Itqan IFRS app train you on interim recognition and the tax computation."]
+ ]
+}

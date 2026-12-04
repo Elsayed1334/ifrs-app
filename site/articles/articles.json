@@ -1,5 +1,37 @@
 [
  {
+  "slug": "ias-34-interim-reporting-explained",
+  "std": "IAS 34",
+  "ta": "التقارير المالية المرحلية في IAS 34: كل ربع سنة مصغرة",
+  "te": "Interim reporting under IAS 34: every quarter a miniature year",
+  "da": "مبدأ الفترة المستقلة، نفس السياسات السنوية، الضريبة بالمعدل السنوي المتوقع، والمكونات والإيضاحات المختارة، بمثال.",
+  "de": "The discrete-period principle, the same annual policies, tax at the estimated annual rate, and the components and selected notes, with an example."
+ },
+ {
+  "slug": "ias-41-agriculture-explained",
+  "std": "IAS 41",
+  "ta": "النشاط الزراعي في IAS 41: الأصول الحية بالقيمة العادلة",
+  "te": "Agriculture under IAS 41: living assets at fair value",
+  "da": "الأصول البيولوجية بالقيمة العادلة ناقص تكاليف البيع، الحصاد لحظة التحويل لمخزون، والمنح، بمثال قطيع.",
+  "de": "Biological assets at fair value less costs to sell, harvest as the handover to inventory, and grants, with a flock example."
+ },
+ {
+  "slug": "ias-20-government-grants-explained",
+  "std": "IAS 20",
+  "ta": "المنح الحكومية في IAS 20: المطابقة مع التكلفة أولًا",
+  "te": "Government grants under IAS 20: matching the cost first",
+  "da": "منح الأصول بطريقتي الإيراد المؤجل والخصم من القيمة، منح الإيراد، السداد، والتأكد المعقول، بمثال رقمي.",
+  "de": "Asset grants under deferred income and deduction methods, income grants, repayment, and reasonable assurance, with numbers."
+ },
+ {
+  "slug": "ifrs-5-held-for-sale-explained",
+  "std": "IFRS 5",
+  "ta": "الأصول المحتفظ بها للبيع والعمليات المتوقفة في IFRS 5",
+  "te": "Held for sale and discontinued operations under IFRS 5",
+  "da": "شروط التصنيف، القياس بالأقل من الدفترية وصافي سعر البيع، وقف الإهلاك، مجموعات التصرف، والعرض المنفصل، بمثال.",
+  "de": "Classification criteria, lower of carrying amount and net sale price, depreciation off, disposal groups, and separate presentation, with an example."
+ },
+ {
   "slug": "ias-40-investment-property-explained",
   "std": "IAS 40",
   "ta": "العقارات الاستثمارية في IAS 40: التصنيف والقياس والتحويلات",

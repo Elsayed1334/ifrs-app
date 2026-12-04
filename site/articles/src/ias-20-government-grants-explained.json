@@ -1,0 +1,34 @@
+{
+ "ar": [
+  ["p","IAS 20 بيعالج المنح الحكومية: فلوس أو أصول بتيجي من الحكومة بشروط. الفلسفة الأساسية: مطابقة المنحة مع التكاليف اللي جاية تعوضها، وعدم الاعتراف بأي منحة قبل التأكد المعقول إن الشروط هتتحقق وإن المنحة هتوصل فعلًا."],
+  ["h","النوعان"],
+  ["l",["منح متعلقة بأصول: منحة لشراء مصنع أو معدات. هدفها تمويل أصل طويل الأجل.","منح متعلقة بالإيراد: منحة لتغطية مصاريف أو دعم تشغيل، زي دعم أجور أو تكاليف تدريب."]],
+  ["h","منح الأصول: طريقتان للعرض"],
+  ["p","الطريقة الأولى: إيراد مؤجل، المنحة بتتسجل التزام وبتتحول لقائمة الدخل على عمر الأصل بنفس نمط الإهلاك. الطريقة التانية: خصم المنحة من قيمة الأصل، فالإهلاك نفسه بينزل بالمنحة جواه. الاتنين بيدوا نفس أثر الدخل في الآخر، والاختيار سياسة محاسبية بتتفصح."],
+  ["x","مثال","حصلت على منحة 400,000 لشراء معدات بـ 1,000,000 عمرها 5 سنين قسط ثابت. إيراد مؤجل: إهلاك سنوي 200,000 وإيراد منحة سنوي 80,000 في الدخل. خصم من الأصل: قيمة دفترية 600,000 وإهلاك سنوي 120,000. صافي الأثر على الربح واحد: 120,000 تكلفة كل سنة."],
+  ["h","منح الإيراد"],
+  ["p","بتتعترف في الدخل على نفس فترات التكاليف المرتبطة بيها، وتتعرض إما كإيراد منفصل أو كخصم من المصروف. منحة بتعوض تكاليف أو خسائر فايتة، أو دعم فوري من غير تكاليف مستقبلية، بتتعترف في الدخل فور ما تصبح مستحقة."],
+  ["h","السداد والأصول غير النقدية"],
+  ["p","لو اضطريت ترد منحة إيراد: تخصمها من أي رصيد مؤجل أولًا والباقي مصروف فوري. ورد منحة أصل: زيود القيمة الدفترية أو قللو رصيد المؤجل، والإهلاك الإضافي المتراكم اللي كان المفروض يتحمل بيتعترف بيه فورًا. أصل غير نقدي متبرع بيه (زي أرض) بيتقاس بالقيمة العادلة، أو قيمة اسمية كبديل."],
+  ["h","نقاط امتحانية"],
+  ["l",["مفيش اعتراف قبل 'التأكد المعقول' من تحقق الشروط واستلام المنحة.","مطابقة الإيراد مع التكلفة هي قلب المعيار.","الإعفاءات الحكومية من الفوائد على قرض بسعر أقل من السوق: الفرق بين القرض بالقيمة العادلة والمتحصلات بيتعامل كمنحة."]],
+  ["p","الخلاصة: تأكد معقول أولًا، بعدين طابق المنحة مع تكلفتها: أصل = مؤجل على العمر أو خصم من القيمة، إيراد = نفس فترات المصروف."],
+  ["p","أسئلة IAS 20 في تطبيق إتقان IFRS بتدربك على الطريقتين وحساب الأثر السنوي."]
+ ],
+ "en": [
+  ["p","IAS 20 deals with government grants: money or assets that come from the government with conditions attached. The core philosophy: match the grant to the costs it is meant to compensate, and recognise nothing until there is reasonable assurance the conditions will be met and the grant will actually arrive."],
+  ["h","The two types"],
+  ["l",["Grants related to assets: a grant to buy a plant or equipment, funding a long-term asset.","Grants related to income: a grant covering expenses or supporting operations, like wage subsidies or training costs."]],
+  ["h","Asset grants: two presentations"],
+  ["p","Method one: deferred income, where the grant is recorded as a liability and released to profit or loss over the asset's life in line with depreciation. Method two: deducting the grant from the asset's carrying amount, so depreciation itself comes down with the grant inside it. Both produce the same effect on profit in the end, and the choice is an accounting policy that is disclosed."],
+  ["x","Example","You receive a 400,000 grant towards equipment costing 1,000,000 with a 5-year straight-line life. Deferred income: annual depreciation 200,000 plus annual grant income 80,000 in profit or loss. Deduction: carrying amount 600,000 and annual depreciation 120,000. The net effect on profit is identical: a 120,000 cost each year."],
+  ["h","Income grants"],
+  ["p","These are recognised in profit over the same periods as the related costs, presented either as separate income or as a deduction from the expense. A grant compensating past costs or losses, or giving immediate support with no future costs, is recognised in profit as soon as it becomes receivable."],
+  ["h","Repayment and non-monetary assets"],
+  ["p","If you must repay an income grant: deduct it from any deferred balance first, and take the rest as an immediate expense. Repaying an asset grant: increase the carrying amount or reduce the deferred balance, recognising immediately the extra cumulative depreciation that should have been charged. A donated non-monetary asset, like land, is measured at fair value, or at a nominal amount as an alternative."],
+  ["h","Exam points"],
+  ["l",["No recognition before reasonable assurance on both the conditions and the receipt.","Matching income to cost is the heart of the standard.","An interest break on a below-market government loan: the gap between the loan's fair value and its proceeds is treated as a grant."]],
+  ["p","Bottom line: reasonable assurance first, then match the grant to its cost. An asset grant releases over the life or reduces the asset; an income grant follows its expense periods."],
+  ["p","The IAS 20 questions in the Itqan IFRS app train you on both methods and the annual effect computation."]
+ ]
+}

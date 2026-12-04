@@ -1,0 +1,30 @@
+{
+ "ar": [
+  ["p","IFRS 5 له شقين: الأصول غير المتداولة المحتفظ بها للبيع، والعمليات المتوقفة. الفكرة إن أصل هيتباع قريب مش لازم يتعامل زي أصل هيتستخدم: قيمته هترجع من البيع مش من الاستخدام."],
+  ["h","امتى الأصل يتصنف محتفظ به للبيع؟"],
+  ["l",["متاح للبيع الفوري بحالته الحالية وبشروط معتادة للبيع.","البيع محتمل جدًا: الإدارة ملتزمة بخطة بيع، وبرنامج بحث عن مشتري شغال، وسعر معقول مقارنة بالقيمة العادلة، والبيع متوقع خلال سنة من التصنيف.","استثناء السنة الواحدة: لو التأخير لظروف خارجة عن إرادة الشركة ولسه ملتزمة بالخطة، ممكن التصنيف يفضل."]],
+  ["h","القياس بعد التصنيف"],
+  ["p","بمجرد التصنيف: الأصل بيتقاس بالأقل من القيمة الدفترية والقيمة العادلة ناقص تكاليف البيع، والإهلاك بيقف فورًا. لو القيمة الدفترية أعلى من صافي سعر البيع، خسارة اضمحلال فورية في قائمة الدخل. ولو القيمة العادلة ارتفعت بعدين، استرداد الخسارة مسموح بحد أقصى الخسائر المعترف بها قبل كده. وأي ربح فوق القيمة الدفترية الأصلية ما يتعترفش بيه لحد البيع الفعلي."],
+  ["x","مثال","ماكينة قيمتها الدفترية 500,000 وقررت الإدارة بيعها وكل شروط التصنيف متحققة. القيمة العادلة ناقص تكاليف البيع = 460,000. القياس الجديد 460,000 وخسارة اضمحلال 40,000 في الدخل، والإهلاك وقف من يوم التصنيف. لو بعد 3 شهور صافي سعر البيع ارتفع لـ 520,000، تسترد 40,000 بس، مش 60,000."],
+  ["h","مجموعة التصرف"],
+  ["p","لو اللي بيتباع مجموعة أصول والتزامات مع بعض (زي فرع كامل)، بتتعامل كوحدة واحدة: مجموعة تصرف. الخسارة بتوزع على الأصول غير المتداولة بالترتيب: الشهرة أولًا ثم الباقي بنسبة قيمها الدفترية، وبحد أدنى قيمة كل أصل العادلة ناقص تكاليف بيعه (أو صفر)."],
+  ["h","العمليات المتوقفة"],
+  ["p","العملية المتوقفة هي مكون اتباع أو اتصنف للبيع ويمثل خط أعمال رئيسي أو منطقة جغرافية رئيسية. نتائجها وربح أو خسارة بيعها بتتعرض في بند واحد منفصل في قائمة الدخل تحت الربح من العمليات المستمرة، مع إعادة عرض المقارنات. ده اللي بيخلي قارئ القوائم يشوف النشاط اللي هيكمل لوحده."],
+  ["p","الخلاصة: بيع محتمل جدًا خلال سنة = محتفظ به للبيع = الأقل من الدفترية وصافي سعر البيع = وقف إهلاك. ولو خط أعمال رئيسي، يبقى عملية متوقفة تتعرض منفصلة."],
+  ["p","جرّب أسئلة IFRS 5 في تطبيق إتقان IFRS على شروط التصنيف وحساب خسائر القياس."]
+ ],
+ "en": [
+  ["p","IFRS 5 has two parts: non-current assets held for sale, and discontinued operations. The idea is that an asset about to be sold should not be treated like one that will be used: its value will come back through sale, not use."],
+  ["h","When is an asset classified as held for sale?"],
+  ["l",["Available for immediate sale in its present condition, on terms usual for such sales.","The sale is highly probable: management is committed to a sale plan, an active programme to find a buyer is running, the price is reasonable relative to fair value, and completion is expected within one year of classification.","The one-year rule has an exception: if the delay comes from circumstances beyond the entity's control and it remains committed, the classification can continue."]],
+  ["h","Measurement after classification"],
+  ["p","Once classified, the asset is measured at the lower of carrying amount and fair value less costs to sell, and depreciation stops immediately. If carrying amount exceeds net sale price, an impairment loss hits profit or loss at once. If fair value later recovers, reversing the loss is allowed up to the losses previously recognised. Any gain above the original carrying amount waits until the actual sale."],
+  ["x","Example","A machine with a 500,000 carrying amount is classified as held for sale with all criteria met. Fair value less costs to sell is 460,000. New measurement 460,000, a 40,000 impairment loss in profit or loss, and depreciation stops from classification. If three months later the net sale price rises to 520,000, you reverse only 40,000, not 60,000."],
+  ["h","Disposal groups"],
+  ["p","When what is being sold is a bundle of assets and liabilities, like a whole branch, it is treated as a single unit: a disposal group. The loss is allocated to non-current assets in order: goodwill first, then the rest pro rata to carrying amounts, with each asset floored at its own fair value less costs to sell (or zero)."],
+  ["h","Discontinued operations"],
+  ["p","A discontinued operation is a component that has been sold or classified as held for sale and represents a separate major line of business or geographical area. Its results and any gain or loss on sale appear as a single separate line in the income statement below profit from continuing operations, with comparatives restated. That is what lets the reader see the business that will continue on its own."],
+  ["p","Bottom line: a sale highly probable within a year means held for sale, lower of carrying amount and net sale price, depreciation off. And if it is a major line of business, it is a discontinued operation presented separately."],
+  ["p","Try the IFRS 5 questions in the Itqan IFRS app on classification criteria and measurement losses."]
+ ]
+}

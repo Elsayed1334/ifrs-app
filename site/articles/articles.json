@@ -1,5 +1,37 @@
 [
  {
+  "slug": "ifrs-1-saudi-transition-guide",
+  "std": "IFRS 1",
+  "ta": "التحول للمعايير الدولية في السعودية: الرحلة والفجوات العملية",
+  "te": "The IFRS transition in Saudi Arabia: the journey and the practical gaps",
+  "da": "قصة اعتماد SOCPA للمعايير، أهم الفروق عن النظام القديم، وأشهر فجوات IFRS 9 و16 و15، ونصائح التجهيز.",
+  "de": "SOCPA's adoption story, the biggest differences from the old framework, the common IFRS 9, 16 and 15 gaps, and preparation tips."
+ },
+ {
+  "slug": "ias-29-hyperinflation-explained",
+  "std": "IAS 29",
+  "ta": "التقارير المالية في اقتصادات مفرطة التضخم في IAS 29",
+  "te": "Financial reporting in hyperinflationary economies under IAS 29",
+  "da": "مؤشرات التضخم المفرط، إعادة عرض الميزانية وقائمة الدخل بمؤشر الأسعار، والربح أو الخسارة النقدية، بمثال.",
+  "de": "Hyperinflation indicators, restating the balance sheet and income statement by the price index, and the monetary gain or loss, with an example."
+ },
+ {
+  "slug": "ifrs-6-exploration-evaluation-explained",
+  "std": "IFRS 6",
+  "ta": "التنقيب عن الموارد المعدنية وتقييمها في IFRS 6",
+  "te": "Exploration for and evaluation of mineral resources under IFRS 6",
+  "da": "الاستثناء من IAS 8، التصنيف ملموس أو غير ملموس، مؤشرات الاضمحلال الأخف، والتحويل عند إثبات الجدوى، بمثال.",
+  "de": "The IAS 8 exemption, tangible or intangible classification, the lighter impairment indicators, and transfer on proven feasibility, with an example."
+ },
+ {
+  "slug": "ifrs-1-first-time-adoption-explained",
+  "std": "IFRS 1",
+  "ta": "التبني الأول للمعايير الدولية في IFRS 1: الميزانية الافتتاحية",
+  "te": "First-time adoption under IFRS 1: the opening balance sheet",
+  "da": "الأثر الرجعي كقاعدة، الإعفاءات الاختيارية، الاستثناءات الإلزامية، وتسويات التحول، بمثال عملي.",
+  "de": "Retrospective application as the rule, optional exemptions, mandatory exceptions, and transition reconciliations, with a practical example."
+ },
+ {
   "slug": "ifrs-12-disclosure-interests-explained",
   "std": "IFRS 12",
   "ta": "الإفصاح عن الحصص في الكيانات الأخرى في IFRS 12: خريطة المجموعة",

@@ -1,0 +1,30 @@
+{
+ "ar": [
+  ["p","IFRS 1 بيحكم أول مرة شركة تتبنى فيها المعايير الدولية كاملة. التحدي الحقيقي: تفتح ميزانية افتتاحية على أساس IFRS من غير ما تعيد كتابة التاريخ كله بشكل مستحيل. الحل اللي اختاره المعيار: أثر رجعي كامل كقاعدة، مع إعفاءات اختيارية واستثناءات إلزامية."],
+  ["h","الميزانية الافتتاحية"],
+  ["p","نقطة البداية: ميزانية افتتاحية في تاريخ التحول (أول فترة مقارنة معروضة). فيها تعترف بكل الأصول والالتزامات اللي IFRS بيطلبها، وتشطب اللي IFRS ما يعترفش بيه، وتعيد تصنيف البنود حسب IFRS، وتقيس كل حاجة بقواعد IFRS. الفروق الناتجة كلها بتروح الأرباح المبقاة الافتتاحية، مش قائمة الدخل."],
+  ["h","الإعفاءات الاختيارية"],
+  ["l",["دمج الأعمال السابق: مش لازم تعيد تطبيق IFRS 3 على استحواذات قديمة قبل تاريخ التحول.","القيمة العادلة كتكلفة مفترضة: ممكن تعتبر القيمة العادلة لأصل ثابت يوم التحول تكلفته، بدل إعادة حساب تكلفة تاريخية بإهلاكها لسنين.","فروق تحويل العملة المتراكمة: ممكن تصفّرها يوم التحول بدل إعادة بنائها من أول عملية.","الإيجارات: تقييم إن كان الترتيب إيجارًا بوقائع يوم التحول، مش يوم بداية العقد."]],
+  ["h","الاستثناءات الإلزامية"],
+  ["p","دي ممنوع كسرها: التقديرات يوم التحول لازم تكون متسقة مع التقديرات اللي كانت تحت النظام القديم بنفس المعلومات (ممنوع الحكمة بأثر رجعي)، وشطب الأصول والالتزامات المالية بيتطبق مستقبليًا، وأدوات التحوط برضه، ومعالجة حصص الأقلية والتصنيف المالي بقواعد مستقبلية. المعنى: IFRS مش فرصة تعيد كتابة قرارات كانت مبنية على معلومات وقتها."],
+  ["x","مثال","شركة مصرية أو سعودية هتحول لـ IFRS بتاريخ تحول 1 يناير 2024 وقوائمها الأولى سنة 2025. تفتح ميزانية 1 يناير 2024: تعترف بالتزامات إيجار مش موجودة تحت النظام المحلي، تشطب مصروفات مؤجلة ما بقتش أصل، تقيم مصنعها بالقيمة العادلة كتكلفة مفترضة، وتصفّر فروق التحويل المتراكمة. كل الفروق في الأرباح المبقاة الافتتاحية."],
+  ["h","الإفصاحات"],
+  ["p","أول قوائم IFRS لازم فيها تسويات واضحة: من حقوق الملكية تحت النظام القديم لحقوق الملكية تحت IFRS في تاريخ التحول وآخر فترة مقارنة، ومن الربح القديم للربح تحت IFRS. التسويات دي هي اللي بتشرح للقارئ أثر التحول كامل."],
+  ["p","الخلاصة: ميزانية افتتاحية بأثر رجعي، خد الإعفاءات اللي توفر وقت وتكلفة، احترم الاستثناءات الإلزامية، وقدم تسويات شفافة من القديم للجديد."],
+  ["p","في السعودية التحول حصل مع SOCPA من 2017 للمقيدة، وفي تطبيق إتقان IFRS هتلاقي أسئلة التحول بأمثلة محلولة."]
+ ],
+ "en": [
+  ["p","IFRS 1 governs the first full adoption of IFRS. The real challenge: opening a balance sheet under IFRS without impossibly rewriting all of history. The standard's answer: full retrospective application as the rule, with optional exemptions and mandatory exceptions."],
+  ["h","The opening balance sheet"],
+  ["p","The starting point is an opening statement of financial position at the date of transition (the start of the earliest comparative period). In it you recognise every asset and liability IFRS requires, derecognise what IFRS does not recognise, reclassify items per IFRS, and measure everything by IFRS rules. All resulting differences go to opening retained earnings, never to profit or loss."],
+  ["h","Optional exemptions"],
+  ["l",["Past business combinations: no need to reapply IFRS 3 to acquisitions before the transition date.","Fair value as deemed cost: you may treat an item of property, plant and equipment's fair value at transition as its cost, instead of rebuilding historical cost and depreciation over years.","Cumulative translation differences: they can be reset to zero at transition instead of being rebuilt from the first transaction.","Leases: assess whether an arrangement contains a lease using transition-date facts, not the contract's inception."]],
+  ["h","Mandatory exceptions"],
+  ["p","These cannot be broken: estimates at transition must be consistent with those made under the old framework using the same information (no hindsight); derecognition of financial assets and liabilities applies prospectively; so do hedge accounting, non-controlling interest treatment, and financial instrument classification. The message: IFRS is not a chance to rewrite decisions that were sound on the information available then."],
+  ["x","Example","A company transitioning to IFRS with a transition date of 1 January 2024 and first IFRS statements for 2025. It opens a 1 January 2024 balance sheet: recognises lease liabilities absent under local GAAP, derecognises deferred charges that are no longer assets, values a plant at fair value as deemed cost, and resets cumulative translation differences. Every difference lands in opening retained earnings."],
+  ["h","Disclosures"],
+  ["p","The first IFRS statements must include clear reconciliations: equity under the old framework to equity under IFRS at transition and at the latest comparative date, and old profit to IFRS profit. These reconciliations explain the full effect of the transition to the reader."],
+  ["p","Bottom line: a retrospective opening balance sheet, take the exemptions that save time and cost, respect the mandatory exceptions, and present transparent old-to-new reconciliations."],
+  ["p","In Saudi Arabia the transition happened with SOCPA from 2017 for listed companies, and the Itqan IFRS app has transition questions with worked examples."]
+ ]
+}

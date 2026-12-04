@@ -1,0 +1,30 @@
+{
+ "ar": [
+  ["p","IAS 29 للتقارير المالية في اقتصادات مفرطة التضخم: لما العملة نفسها تفقد معناها كوحدة قياس، مينفعش تعرض مبنى اشتريته من 20 سنة بقيمته التاريخية جنب نقد النهاردة. الحل: إعادة عرض القوائم كلها بوحدة قياس القوة الشرائية الحالية."],
+  ["h","امتى الاقتصاد يعتبر مفرط التضخم؟"],
+  ["p","مفيش معدل سحري واحد، لكن فيه مؤشرات تراكمية: السكان بيفضلوا يحتفظوا بثروتهم في عملة أجنبية مستقرة، والأسعار بتتسعر بعملة أجنبية، والمبيعات الآجلة بتتسعر بتعويض قوة شرائية حتى لو فترة الائتمان قصيرة، والفايدة والأجور والأسعار مربوطة بمؤشر أسعار، ومعدل التضخم التراكمي على 3 سنين بيقرب أو يعدي 100%. المؤشر الأخير هو الأشهر."],
+  ["h","إعادة العرض: الميزانية"],
+  ["l",["البنود النقدية (نقد، مدينون، دائنون) ما بتتعدلش: قيمتها الاسمية هي قيمتها بوحدة القوة الشرائية الحالية.","البنود غير النقدية بالتكلفة التاريخية (أصول ثابتة، مخزون بالتكلفة، حقوق ملكية) بتتضرب في مؤشر الأسعار من تاريخ الاقتناء لتاريخ القوائم.","البنود المعاد تقييمها بتتعدل من تاريخ آخر تقييم.","حقوق الملكية كلها بتعاد من بداية المكونات، والفرق هو رقم الموازنة."]],
+  ["h","إعادة العرض: قائمة الدخل"],
+  ["p","كل بنود الدخل والمصروف بتتعدل من تاريخ حدوثها لمستوى الأسعار في تاريخ القوائم. وفي نهايتها بند مستقل: الربح أو الخسارة النقدية (monetary gain/loss)، وهي أثر الاحتفاظ بأصول نقدية في تضخم (خسارة) أو التزامات نقدية في تضخم (ربح). اللي شايل فلوس بيخسر، واللي عليه ديون بيكسب."],
+  ["x","مثال","اشتريت أرض في أول السنة بـ 1,000,000 والمؤشر كان 100، وآخر السنة بقى 250. الأرض تتعرض بـ 2,500,000. لو شايل نقد 1,000,000 طول السنة، خسارتك النقدية بتتحسب من أثر تآكل القوة الشرائية وتظهر في قائمة الدخل كبند منفصل."],
+  ["h","نقاط امتحانية"],
+  ["l",["المقارنات برضه بتعاد لمستوى أسعار الفترة الحالية، عشان الأرقام تبقى قابلة للمقارنة.","IAS 29 بيتطبق على قوائم الكيان اللي عملته الوظيفية عملة الاقتصاد مفرط التضخم، مش على كل شركة جوه دولة اسمها في القوايم.","بعد إعادة العرض تحت IAS 29، تحويل قوائم الفرع لعملة العرض بيتم كله بسعر الإقفال (IAS 21).","الخروج من حالة التضخم المفرط: القيم المعاد عرضها آخر مرة بتبقى أساس التكلفة للفترات الجاية."]],
+  ["p","الخلاصة: اقتصاد مفرط التضخم = أعد عرض كل حاجة غير نقدية وكل بند دخل بمؤشر الأسعار، وأظهر الربح/الخسارة النقدية كبند مستقل. القاعدة: الفلوس نفسها وحدة قياس بايظة هناك."],
+  ["p","أسئلة IAS 29 في تطبيق إتقان IFRS بتدربك على حساب إعادة العرض والبند النقدي."]
+ ],
+ "en": [
+  ["p","IAS 29 covers financial reporting in hyperinflationary economies: when the currency itself fails as a measuring unit, you cannot show a building bought 20 years ago at historical cost next to today's cash. The solution: restate the entire statements into the current purchasing power unit."],
+  ["h","When is an economy hyperinflationary?"],
+  ["p","There is no single magic rate, but cumulative indicators: people prefer holding wealth in a stable foreign currency, prices get quoted in foreign currency, credit sales price in purchasing-power compensation even for short credit, interest, wages and prices link to a price index, and cumulative inflation over three years approaches or exceeds 100%. The last indicator is the most quoted."],
+  ["h","Restating the balance sheet"],
+  ["l",["Monetary items (cash, receivables, payables) are not restated: their nominal value already equals current purchasing power.","Non-monetary items at historical cost (fixed assets, inventory at cost, equity) are multiplied by the price index from acquisition date to reporting date.","Revalued items are restated from the date of their last valuation.","All of equity is restated from the start of its components, with the balancing figure emerging there."]],
+  ["h","Restating the income statement"],
+  ["p","Every income and expense item is restated from its transaction date to reporting-date price levels. At the bottom sits a standalone line: the net monetary gain or loss, the effect of holding monetary assets in inflation (a loss) or monetary liabilities in inflation (a gain). Whoever holds cash loses; whoever owes debt wins."],
+  ["x","Example","You buy land at the start of the year for 1,000,000 when the index is 100; by year end it is 250. The land is presented at 2,500,000. If you held 1,000,000 in cash all year, your monetary loss from eroded purchasing power is computed and shown as a separate line in profit or loss."],
+  ["h","Exam points"],
+  ["l",["Comparatives are also restated to current-period price levels, so the numbers stay comparable.","IAS 29 applies to the statements of an entity whose functional currency is the hyperinflationary one, not every company inside a country on some list.","After IAS 29 restatement, translating the subsidiary's statements into the presentation currency is done entirely at the closing rate (IAS 21).","On exiting hyperinflation: the last restated amounts become the cost basis for future periods."]],
+  ["p","Bottom line: a hyperinflationary economy means restating every non-monetary item and every income line by the price index, and showing the monetary gain or loss as its own line. The rule: money itself is a broken measuring unit there."],
+  ["p","The IAS 29 questions in the Itqan IFRS app train you to compute the restatement and the monetary line."]
+ ]
+}

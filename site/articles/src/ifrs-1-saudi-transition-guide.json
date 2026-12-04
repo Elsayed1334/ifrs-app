@@ -1,0 +1,30 @@
+{
+ "ar": [
+  ["p","المقال ده للمحاسب العامل في السعودية أو متابع للسوق السعودي: التحول للمعايير الدولية حصل فعلًا من سنين، لكن لسه فيه شركات كتير بتجهز أو بتراجع فهمها. نستعرض الرحلة والمتطلبات الحالية وأشهر الفجوات العملية."],
+  ["h","إيه اللي حصل في السعودية؟"],
+  ["p","من 2017، الشركات المقيدة في السوق السعودي (تداول) بتعد قوائمها وفق المعايير الدولية كما هي معتمدة من الهيئة السعودية للمحاسبين القانونيين (SOCPA). والشركات غير المقيدة اتبعتها في مراحل لاحقة حسب حجمها وطبيعتها. SOCPA بتعتمد المعايير الدولية كما هي مع إضافات وإفصاحات محلية محدودة في نقاط معينة، زي بعض متطلبات الزكاة والشريعة."],
+  ["h","الفرق بين المعايير الدولية ومعايير SOCPA القديمة"],
+  ["l",["القيمة العادلة: المعايير الدولية بتستخدمها أوسع بكتير (أدوات مالية، عقارات استثمارية، أصول بيولوجية).","الإفصاحات: أضخم وأعمق، خصوصًا في المخاطر (IFRS 7) والأطراف ذوي العلاقة والأحكام القضائية.","مفاهيم جديدة كليًا دخلت: خسائر الائتمان المتوقعة IFRS 9، الإيجارات على الميزانية IFRS 16، نموذج الإيراد الخماسي IFRS 15.","قائمة الدخل الشامل والعرض حسب الوظيفة أو الطبيعة."]],
+  ["h","أشهر الفجوات العملية اللي بتوجع الشركات"],
+  ["l",["IFRS 9: بناء نماذج خسائر ائتمان متوقعة للمدينين بدل مخصص الديون التقليدي بالأعمار بس.","IFRS 16: حصر كل عقود الإيجار التشغيلي وترسملها: أصل حق استخدام والتزام إيجار.","IFRS 15: مراجعة عقود الإيراد طويلة الأجل، خصوصًا المقاولات والاتصالات.","الزكاة والضريبة المؤجلة: معالجة الزكاة كمصروف في قائمة الدخل وتأثيرها على الضرائب المؤجلة."]],
+  ["x","مثال عملي","شركة مقاولات سعودية قبل التحول كانت بتسجل الإيراد بنسبة الفوترة. بعد IFRS 15: الإيراد بنسبة الإتمام الفعلية للالتزامات الأدائية، مع تقدير الحوافز والجزاءات. النتيجة: توقيت اعتراف مختلف تمامًا وفرق ضخم في الأرباح المعروضة في سنة التحول."],
+  ["h","لو شركتك لسه بتجهز"],
+  ["p","ابدأ بتحليل الفجوات (gap analysis): قارن سياساتك الحالية بمتطلبات كل معيار مؤثر، ورتب حسب الأثر المالي والجهد. ابدأ بالإيجارات والأدوات المالية والإيراد لأنهم الأوسع أثرًا. ووثق الأحكام: المراجع الخارجي هيسأل عن كل تقدير واختيار. وخلي فريقك يتدرب على المعايير بالتطبيق مش بالحفظ."],
+  ["p","الخلاصة: التحول مش حدث مرة واحدة، هو تغيير في طريقة التفكير المحاسبي: من قواعد شكلية لمبادئ بتعتمد على الحكم. وكل معيار من اللي اتكلمنا عنه موجود شرحه بالتفصيل في قسم المقالات."],
+  ["p","تطبيق إتقان IFRS مصمم بالظبط للمحاسب العربي: شرح المعايير بالعربي والإنجليزي وبنوك أسئلة تحاكي امتحانات الزمالة والدبلومات."]
+ ],
+ "en": [
+  ["p","This article is for the accountant working in Saudi Arabia or following the Saudi market: the transition to IFRS happened years ago, but many companies are still preparing or revisiting their understanding. We walk through the journey, current requirements, and the most common practical gaps."],
+  ["h","What happened in Saudi Arabia?"],
+  ["p","Since 2017, companies listed on the Saudi Exchange (Tadawul) prepare their statements under IFRS as endorsed by the Saudi Organization for Chartered and Professional Accountants (SOCPA). Unlisted companies followed in later phases by size and nature. SOCPA endorses IFRS largely as issued, with limited local additions and disclosures in specific areas, such as certain zakat and Sharia-related requirements."],
+  ["h","Key differences from the old SOCPA standards"],
+  ["l",["Fair value: IFRS uses it far more widely (financial instruments, investment property, biological assets).","Disclosures: larger and deeper, especially on risks (IFRS 7), related parties, and significant judgements.","Entirely new concepts arrived: expected credit losses under IFRS 9, leases on the balance sheet under IFRS 16, the five-step revenue model under IFRS 15.","The statement of comprehensive income and presentation by function or nature."]],
+  ["h","The most common practical pain points"],
+  ["l",["IFRS 9: building expected credit loss models for receivables instead of a traditional ageing-based allowance.","IFRS 16: capturing every operating lease and capitalising it as a right-of-use asset and lease liability.","IFRS 15: reviewing long-term revenue contracts, especially construction and telecom.","Zakat and deferred tax: treating zakat as an income statement expense and its effect on deferred taxes."]],
+  ["x","A practical example","A Saudi contractor used to recognise revenue by billing percentage before transition. Under IFRS 15: revenue follows the actual progress towards performance obligations, with estimates of incentives and penalties. The result: a completely different recognition timing and a large swing in reported profits in the transition year."],
+  ["h","If your company is still preparing"],
+  ["p","Start with a gap analysis: compare your current policies against each relevant standard's requirements, ranked by financial impact and effort. Begin with leases, financial instruments and revenue because they hit widest. Document every judgement: the external auditor will ask about each estimate and choice. And train the team by application, not memorisation."],
+  ["p","Bottom line: transition is not a one-time event; it is a change in accounting thinking, from form-based rules to judgement-based principles. Every standard we mentioned has a detailed article in the articles section."],
+  ["p","The Itqan IFRS app is built exactly for the Arab accountant: standards explained in Arabic and English, with question banks modelled on fellowship and diploma exams."]
+ ]
+}

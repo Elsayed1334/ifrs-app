@@ -1,7 +1,7 @@
 (function(){
 const KEY='itqan-ifrs-v1',STDS=window.STD||[];(window.DEEP||[]).forEach(d=>{const s=STDS.find(x=>x.id===d.id);if(!s)return;s.les=(s.les||[]).concat(d.les||[]);if(d.rep)s.rep=d.rep;s.ex=s.ex.concat(d.ex||[]);s.q=s.q.concat(d.q||[])});
 let S;try{S=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){S=null}
-S=Object.assign({lang:'ar',pts:0,streak:0,best:0,days:0,dlast:'',ddone:'',st:{},q:{},sound:true},S||{});
+S=Object.assign({lang:'ar',pts:0,streak:0,best:0,days:0,dlast:'',ddone:'',st:{},q:{},lq:{},sound:true},S||{});
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}try{push()}catch(e){}};
 
 // ---- account + sync (Firebase REST) ----
@@ -71,13 +71,15 @@ function home(){VIEW=home;dir();const tot=allQ().length,dd=S.ddone===today();
  <button class="btn gold" id="bd">📅 ${t('daily')} ${dd?'✅':''}<br><small>${t('dailyN')}</small></button>
  <div class="grid2"><button class="btn teal" id="bm">📝 ${t('mixed')}<br><small>${t('mixedN')}</small></button><button class="btn" id="bt">⏱ ${t('timed')}<br><small>${t('timedN')}</small></button></div>
  <button class="btn ghost" id="bw">🎯 ${t('weak')} <small>(${t('weakN')})</small></button>
+ ${(window.LONGQ&&window.LONGQ.length)?`<h2>${pick('أسئلة امتحان طويلة (25 درجة)','Exam-style long questions (25 marks)')} <span class="chip">${window.LONGQ.length}</span></h2>${window.LONGQ.map(x=>`<button class="std lq" data-id="${x.id}"><span class="code">${esc(x.std)}</span><span class="t">${esc(pick(x.ta,x.te))}<small>${S.lq[x.id]&&S.lq[x.id].sh?'✅ '+(S.lq[x.id].s?S.lq[x.id].s+'/'+x.req.reduce((a,b)=>a+b.m,0):''):''}</small></span></button>`).join('')}`:''}
  <h2>${pick('امتحان كل ٣ معايير','Exam per 3 standards')}</h2><div class="grid2">${Array.from({length:Math.ceil(STDS.length/3)},(_,k)=>`<button class="btn ghost sm gx" data-k="${k}">${STDS.slice(k*3,k*3+3).map(x=>esc(x.id)).join(' + ')}</button>`).join('')}</div>
  <h2>${t('std')} <span class="chip">${STDS.length}</span> <span class="chip">${tot} ${t('qs')}</span></h2>
  ${STDS.map(s=>{const m=mastery(s);return `<button class="std" data-id="${esc(s.id)}"><span class="code">${esc(s.id)}</span><span class="t">${esc(pick(s.ta,s.te))}<small>${esc(pick(s.te,s.ta))}</small></span><span class="ring ${ringCls(m)}">${m}%</span></button>`}).join('')}
  <button class="btn ghost sm" id="br">${t('reset')}</button></main>`);
  $('#bacc').onclick=()=>accView();$('#bd').onclick=daily;$('#bm').onclick=()=>exam('mixed');$('#bt').onclick=()=>exam('timed');$('#bw').onclick=weak;
+ document.querySelectorAll('.lq').forEach(b=>b.onclick=()=>lqPage(b.dataset.id));
  document.querySelectorAll('.gx').forEach(b=>b.onclick=()=>grp(+b.dataset.k));
- document.querySelectorAll('.std').forEach(b=>b.onclick=()=>stdPage(STDS.find(s=>s.id===b.dataset.id),'sum'));
+ document.querySelectorAll('.std:not(.lq)').forEach(b=>b.onclick=()=>stdPage(STDS.find(s=>s.id===b.dataset.id),'sum'));
  let c=0;$('#br').onclick=function(){if(!c){c=1;this.textContent=t('confirm');return}try{localStorage.removeItem(KEY)}catch(e){}location.reload()}}
 function lines(a){return a.map(x=>x)}
 function stdPage(s,tab){VIEW=()=>stdPage(s,tab);dir();const m=mastery(s);
@@ -94,6 +96,14 @@ let G,timer;
 function pickQ(n,pool,seed){const r=seed?rng(seed):Math.random;return shuffle(pool,r).slice(0,n)}
 function daily(){if(S.ddone===today()){view(head(t('daily'),1)+`<main><div class="card"><div class="big">✅</div><p style="text-align:center">${t('dailydone')}</p><p style="text-align:center"><b>${S.days}</b> ${t('days')}</p></div><button class="btn" id="bh">${t('home')}</button></main>`,home);$('#bh').onclick=home;return}
  run({mode:'daily',items:pickQ(10,allQ(),hash(today())),mult:2})}
+
+function lqPage(id){VIEW=()=>lqPage(id);dir();const x=window.LONGQ.find(z=>z.id===id),r=S.lq[id]=S.lq[id]||{t:'',s:0,sh:0};
+ const nl=v=>esc(v).replace(/\n/g,'<br>');
+ view(head(esc(x.std)+' · '+x.req.reduce((a,b)=>a+b.m,0)+' '+pick('درجة','marks'),1)+`<main><div class="card" style="margin-top:12px"><h3>${esc(pick(x.ta,x.te))}</h3><p style="line-height:1.9">${esc(pick(x.sa,x.se))}</p></div>
+ <div class="card"><h3>${pick('المطلوب','Requirements')}</h3>${x.req.map((q,i)=>`<p style="line-height:1.8"><b>(${String.fromCharCode(97+i)})</b> ${esc(pick(q.a,q.e))} <span class="chip">${q.m} ${pick('درجات','marks')}</span></p>`).join('')}</div>
+ <div class="card"><h3>${pick('إجابتك (اختياري)','Your answer (optional)')}</h3><textarea id="lqt" rows="9" style="width:100%;padding:10px;border-radius:10px;border:1px solid #ccc;font-size:16px" placeholder="${pick('اكتب إجابتك هنا قبل ما تشوف النموذج...','Write your answer here before viewing the model...')}">${esc(r.t)}</textarea></div>
+ ${r.sh?`<div class="card les"><h3>${pick('الإجابة النموذجية','Model answer')}</h3><pre>${esc(pick(x.ma,x.me))}</pre></div><div class="card"><b>${pick('درجتك من','Your mark out of')} ${x.req.reduce((a,b)=>a+b.m,0)}:</b> <input id="lqs" type="number" min="0" max="${x.req.reduce((a,b)=>a+b.m,0)}" value="${r.s||''}" style="width:80px;padding:8px;font-size:16px;border-radius:8px;border:1px solid #ccc"></div>`:`<button class="btn gold" id="lqm">👁 ${pick('اعرض الإجابة النموذجية','Show model answer')}</button>`}</main>`,home);
+ const t=$('#lqt');t.oninput=()=>{r.t=t.value;save()};const m=$('#lqm');if(m)m.onclick=()=>{r.sh=1;save();lqPage(id)};const sc=$('#lqs');if(sc)sc.oninput=()=>{r.s=+sc.value||0;save()}}
 function grp(k){const ss=STDS.slice(k*3,k*3+3),pool=[];ss.forEach(x=>x.q.forEach((q,i)=>pool.push({s:x,q,id:qid(x,i)})));run({mode:'group',gk:k,items:pickQ(Math.min(20,pool.length),pool)})}
 function exam(kind){run({mode:kind,items:pickQ(20,allQ()),timed:kind==='timed',instant:kind!=='timed'&&false})}
 function weak(){const a=allQ().filter(x=>{const r=S.q[x.id];return r&&r.w>r.r}),extra=allQ().filter(x=>{const r=S.q[x.id];return r&&r.w>0&&r.w<=r.r});

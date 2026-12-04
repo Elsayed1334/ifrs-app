@@ -1,5 +1,5 @@
 (function(){
-const KEY='itqan-ifrs-v1',STDS=window.STD||[];
+const KEY='itqan-ifrs-v1',STDS=window.STD||[];(window.DEEP||[]).forEach(d=>{const s=STDS.find(x=>x.id===d.id);if(!s)return;s.les=(s.les||[]).concat(d.les||[]);if(d.rep)s.rep=d.rep;s.ex=s.ex.concat(d.ex||[]);s.q=s.q.concat(d.q||[])});
 let S;try{S=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){S=null}
 S=Object.assign({lang:'ar',pts:0,streak:0,best:0,days:0,dlast:'',ddone:'',st:{},q:{},sound:true},S||{});
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
@@ -48,7 +48,7 @@ function home(){VIEW=home;dir();const tot=allQ().length,dd=S.ddone===today();
 function lines(a){return a.map(x=>x)}
 function stdPage(s,tab){VIEW=()=>stdPage(s,tab);dir();const m=mastery(s);
  let body='';
- if(tab==='sum')body=`<div class="card sum"><ul>${(pick(s.sa,s.se)).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div class="warn">${t('warn')}</div>`;
+ if(tab==='sum')body=(s.rep?`<div class="warn" style="background:#fdecea;border-color:#e57373"><b>${esc(pick(s.rep.a,s.rep.e))}</b></div>`:'')+`<div class="card sum"><h3 style="margin:0 0 6px">${pick('الملخص المختصر','Concise summary')}</h3><ul>${(pick(s.sa,s.se)).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>${(s.les&&s.les.length?'<h3 style="margin:14px 4px 0;color:var(--navy)">'+pick('الشرح الكامل','Full explanation')+'</h3>':'')}${(s.les||[]).map(l=>`<div class="card les"><h3>${esc(pick(l.ta,l.te))}</h3><pre>${esc(pick(l.a,l.e))}</pre></div>`).join('')}<div class="warn">${t('warn')}</div>`;
  else if(tab==='ex')body=s.ex.map(e=>`<div class="card ex"><h3>${esc(pick(e.ta,e.te))}</h3><pre>${esc(pick(e.a,e.e))}</pre></div>`).join('')||'';
  else body=`<div class="card"><div class="rowb"><b>${t('mastery')}</b><span class="ring ${ringCls(m)}">${m}%</span></div><div class="bar"><i style="width:${m}%"></i></div><div class="rowb"><span>${s.q.length} ${t('qs')}</span><span>${stStat(s).best?t('score')+': '+stStat(s).best+'%':''}</span></div></div><button class="btn gold" id="bs">▶ ${t('start')}</button>`;
  view(head(esc(s.id),1)+`<main><div class="card" style="margin-top:12px"><div style="font-size:18px;font-weight:800">${esc(pick(s.ta,s.te))}</div><div style="opacity:.7">${esc(pick(s.te,s.ta))}</div></div>

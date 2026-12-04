@@ -40,3 +40,5 @@ h2{font-size:19px;margin:16px 2px 8px;color:var(--navy)}
 .rowb{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:6px 0}
 .fxp{position:fixed;top:-30px;font-size:24px;pointer-events:none;animation:fall 2s ease-in forwards;z-index:9}@keyframes fall{to{transform:translateY(110vh) rotate(500deg)}}
 .warn{color:#92400e;background:#fffbeb;border-radius:12px;padding:10px;font-size:13px;line-height:1.6;margin:10px 0}
+
+.les h3{margin:0 0 8px;font-size:16px;color:var(--navy)}.les pre{white-space:pre-wrap;font:inherit;line-height:1.9;margin:0}.les{border-inline-start:4px solid var(--gold,#f5b942)}

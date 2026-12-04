@@ -7,6 +7,7 @@ window.MOCKS=[
 {id:'M4',a:'امتحان تجريبي 4',e:'Mock exam 4',q:['LQ13','LQ11','LQ2','LQ18']},
 {id:'M5',a:'امتحان تجريبي 5',e:'Mock exam 5',q:['LQ22','LQ20','LQ16','LQ24']},
 {id:'M6',a:'امتحان تجريبي 6',e:'Mock exam 6',q:['LQ29','LQ25','LQ8','LQ28']},
-{id:'M7',a:'امتحان تجريبي 7',e:'Mock exam 7',q:['LQ15','LQ30','LQ4','LQ19']}
+{id:'M7',a:'امتحان تجريبي 7',e:'Mock exam 7',q:['LQ15','LQ30','LQ4','LQ19']},
+{id:'M8',a:'امتحان تجريبي 8',e:'Mock exam 8',q:['LQ29','LQ31','LQ32','LQ7']}
 ];
 })();

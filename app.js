@@ -2,7 +2,7 @@
 const KEY='itqan-ifrs-v1',STDS=window.STD||[];(window.DEEP||[]).forEach(d=>{const s=STDS.find(x=>x.id===d.id);if(!s)return;s.les=(s.les||[]).concat(d.les||[]);if(d.rep)s.rep=d.rep;s.ex=s.ex.concat(d.ex||[]);s.q=s.q.concat(d.q||[])});
 let S;try{S=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){S=null}
 S=Object.assign({lang:'ar',pts:0,streak:0,best:0,days:0,dlast:'',ddone:'',st:{},q:{},lq:{},sound:true},S||{});
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}try{push()}catch(e){}};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}try{push()}catch(e){}try{mpPush()}catch(e){}};
 
 // ---- account + sync (Firebase REST) ----
 const FB={k:'AIzaSyCWFxI-jWaO6XjdHCC8AAb780wjeWThg8U',p:'itqan-ifrs'},AK='itqan-auth';
@@ -68,6 +68,7 @@ function totals(){const c=Object.values(S.q).filter(r=>r.r>0).length;return c}
 function home(){VIEW=home;dir();const tot=allQ().length,dd=S.ddone===today();
  view(head(`<div class="stats"><div class="stat"><b>${S.pts}</b><span>${t('pts')}</span></div><div class="stat"><b>${totals()}</b><span>${t('done')}</span></div><div class="stat"><b>${S.days}🔥</b><span>${t('days')}</span></div></div>`)+
  `<main><button class="btn ghost sm" id="bacc">👤 ${A&&A.ver?esc(A.email):pick('تسجيل / إنشاء حساب','Sign in / Register')}</button>
+ <button class="btn teal" id="bmp">🏆 ${pick('المنافسة والتحديات','Compete and challenges')}<br><small>${pick('لوحة المتصدرين، تحدي يومي مرتّب، تحدّي صاحبك','Leaderboard, ranked daily, challenge a friend')}</small></button>
  <button class="btn gold" id="bd">📅 ${t('daily')} ${dd?'✅':''}<br><small>${t('dailyN')}</small></button>
  <div class="grid2"><button class="btn teal" id="bm">📝 ${t('mixed')}<br><small>${t('mixedN')}</small></button><button class="btn" id="bt">⏱ ${t('timed')}<br><small>${t('timedN')}</small></button></div>
  <button class="btn ghost" id="bw">🎯 ${t('weak')} <small>(${t('weakN')})</small></button>
@@ -78,7 +79,7 @@ function home(){VIEW=home;dir();const tot=allQ().length,dd=S.ddone===today();
  <h2>${t('std')} <span class="chip">${STDS.length}</span> <span class="chip">${tot} ${t('qs')}</span></h2>
  ${STDS.map(s=>{const m=mastery(s);return `<button class="std" data-id="${esc(s.id)}"><span class="code">${esc(s.id)}</span><span class="t">${esc(pick(s.ta,s.te))}<small>${esc(pick(s.te,s.ta))}</small></span><span class="ring ${ringCls(m)}">${m}%</span></button>`}).join('')}
  <button class="btn ghost sm" id="br">${t('reset')}</button></main>`);
- $('#bacc').onclick=()=>accView();$('#bd').onclick=daily;$('#bm').onclick=()=>exam('mixed');$('#bt').onclick=()=>exam('timed');$('#bw').onclick=weak;
+ $('#bacc').onclick=()=>accView();$('#bd').onclick=daily;$('#bmp').onclick=()=>mpHome();$('#bm').onclick=()=>exam('mixed');$('#bt').onclick=()=>exam('timed');$('#bw').onclick=weak;
  document.querySelectorAll('.lq').forEach(b=>b.onclick=()=>lqPage(b.dataset.id));
  document.querySelectorAll('.sess').forEach(b=>b.onclick=()=>sessPage(b.dataset.id));document.querySelectorAll('.mk').forEach(b=>b.onclick=()=>mockPage(b.dataset.id));
  document.querySelectorAll('.gx').forEach(b=>b.onclick=()=>grp(+b.dataset.k));
@@ -127,9 +128,9 @@ function exam(kind){run({mode:kind,items:pickQ(20,allQ()),timed:kind==='timed',i
 function weak(){const a=allQ().filter(x=>{const r=S.q[x.id];return r&&r.w>r.r}),extra=allQ().filter(x=>{const r=S.q[x.id];return r&&r.w>0&&r.w<=r.r});
  const pool=a.concat(extra);if(!pool.length){view(head(t('weak'),1)+`<main><div class="card">${t('noweak')}</div></main>`,home);return}
  run({mode:'weak',items:shuffle(pool).slice(0,15)})}
-function run(g){G=Object.assign({i:0,ok:0,res:[],mult:1,left:g.timed?20*60:0},g);clearInterval(timer);if(G.timed){timer=setInterval(()=>{G.left--;const e=$('#tm');if(e)e.textContent=fmt(G.left);if(G.left<=0){clearInterval(timer);finish(true)}},1000)}ask()}
+function run(g){G=Object.assign({i:0,ok:0,res:[],mult:1,left:g.timed?20*60:0,t0:Date.now()},g);clearInterval(timer);if(G.timed){timer=setInterval(()=>{G.left--;const e=$('#tm');if(e)e.textContent=fmt(G.left);if(G.left<=0){clearInterval(timer);finish(true)}},1000)}ask()}
 const fmt=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
-function ask(){VIEW=ask;dir();const it=G.items[G.i],q=it.q,label=G.mode==='std'?it.s.id:G.mode==='daily'?t('daily'):G.mode==='timed'?t('timed'):G.mode==='weak'?t('weak'):t('mixed');
+function ask(){VIEW=ask;dir();const it=G.items[G.i],q=it.q,label=G.mode==='std'?it.s.id:G.mode==='daily'?t('daily'):G.mode==='rdaily'?pick('تحدي مرتّب','Ranked'):G.mode==='duel'?pick('تحدّي','Duel'):G.mode==='timed'?t('timed'):G.mode==='weak'?t('weak'):t('mixed');
  G.cur={done:false};
  view(head(`${label} · ${G.i+1}/${G.items.length}${G.timed?' · <span id="tm">'+fmt(G.left)+'</span>':''}`,1)+`<main><div class="bar"><i style="width:${G.i/G.items.length*100}%"></i></div><div class="card"><span class="chip">${esc(it.s.id)}</span><div class="q">${esc(pick(q.a,q.e))}</div>
  ${q.o.map((o,i)=>`<button class="opt" data-i="${i}">${esc(Array.isArray(o)?o[S.lang==='ar'?0:1]:o)}</button>`).join('')}<div id="fb"></div></div><div id="nx"></div></main>`,()=>{if(confirm(pick('تخرج من الاختبار؟','Leave the quiz?'))){clearInterval(timer);home()}});
@@ -152,9 +153,82 @@ function finish(timeup){clearInterval(timer);const n=G.items.length,answered=G.r
  view(head(t('score'),1)+`<main><div class="card"><div class="big">${pc}%</div><div style="text-align:center;font-weight:700">${G.ok} ${t('of')} ${n}${timeup?' · '+t('tdone'):''}</div><div class="bar"><i style="width:${pc}%"></i></div>${extra}</div>
  <h2>${t('breakdown')}</h2>${Object.values(by).map(b=>{const m=Math.round(b.c/b.n*100);return `<div class="std" style="cursor:default"><span class="code">${esc(b.s.id)}</span><span class="t">${esc(pick(b.s.ta,b.s.te))}${m<60?'<small>⚠ '+t('weakstd')+'</small>':''}</span><span class="ring ${ringCls(m)}">${b.c}/${b.n}</span></div>`}).join('')}
  <button class="btn gold" id="ba">${t('again')}</button><button class="btn ghost" id="bh">${t('home')}</button></main>`,home);
- $('#ba').onclick=()=>{if(G.mode==='std')stdPage(G.s,'quiz');else if(G.mode==='daily')home();else if(G.mode==='weak')weak();else if(G.mode==='group')grp(G.gk);else exam(G.mode)};$('#bh').onclick=home}
+ $('#ba').onclick=()=>{if(G.mode==='std')stdPage(G.s,'quiz');else if(G.mode==='daily'||G.mode==='rdaily'||G.mode==='duel')home();else if(G.mode==='weak')weak();else if(G.mode==='group')grp(G.gk);else exam(G.mode)};$('#bh').onclick=home;if(G.mode==='rdaily'||G.mode==='duel')mpAfter()}
+// ---- multiplayer: leaderboard, ranked daily, duels (needs internet; the rest of the app stays offline) ----
+const MPV='2',PK='itqan-pend',LBK='itqan-lb';
+MP.setExt(async()=>A?{uid:A.uid,tok:await tok()}:null);
+const nick=()=>(S.nick||'').trim();
+const mpErr=e=>{const m=String(e&&e.message||e);return/NET|Failed to fetch|abort|Load failed|NetworkError/i.test(m)||!navigator.onLine?pick('محتاج إنترنت للميزة دي. باقي التطبيق شغال أوفلاين.','This feature needs internet. The rest of the app works offline.'):pick('حصل خطأ في الاتصال، جرب تاني ('+m+')','Connection problem, try again ('+m+')')};
+const utcDay=()=>new Date().toISOString().slice(0,10);
+const pend=()=>{try{return JSON.parse(localStorage.getItem(PK)||'[]')}catch(e){return[]}};
+const setPend=a=>{try{localStorage.setItem(PK,JSON.stringify(a))}catch(e){}};
+async function mpFlush(){const a=pend(),keep=[];for(const p of a){try{if(p.k==='d')await MP.dailySubmit(p.day,p.name,p.s,p.n,p.t);else if(p.k==='u')await MP.duelScore(p.code,p.side,p.name,p.s,p.t)}catch(e){if(!/E403|E409|E404/.test(String(e.message)))keep.push(p)}}setPend(keep)}
+let mpt=null;function mpPush(){if(!nick())return;clearTimeout(mpt);mpt=setTimeout(()=>{MP.putProfile(nick(),S.pts).catch(()=>{})},8000)}
+const medal=i=>i===0?'🥇':i===1?'🥈':i===2?'🥉':String(i+1);
+const rowH=(i,name,val,me)=>`<div class="lbr" style="display:flex;align-items:center;gap:10px;background:${me?'#fff6dd':'#fff'};border:${me?'2px solid var(--gold)':'1px solid #e3eaf1'};border-radius:12px;padding:9px 12px;margin:6px 0"><span style="min-width:30px;text-align:center;font-size:${i<3?22:15}px;font-weight:800">${medal(i)}</span><span style="flex:1;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(name)}${me?' <small>('+pick('أنت','you')+')</small>':''}</span><b>${val}</b></div>`;
+const podium=a=>{if(!a.length)return'';const o=[a[1],a[0],a[2]],h=[70,96,54],m=['🥈','🥇','🥉'];return `<div style="display:flex;align-items:flex-end;justify-content:center;gap:8px;margin:10px 0 4px" dir="ltr">${o.map((x,k)=>x?`<div style="flex:1;text-align:center"><div style="font-size:26px">${m[k]}</div><div style="font-weight:800;font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(x.name)}</div><div style="background:${['#cbd5e1','#f2c14e','#d9a066'][k]};height:${h[k]}px;border-radius:10px 10px 0 0;display:flex;align-items:center;justify-content:center;font-weight:900;color:#1b2b3a">${x.v}</div></div>`:'<div style="flex:1"></div>').join('')}</div>`};
+const offBanner=()=>navigator.onLine?'':`<div class="card" style="background:#fff3cd">📴 ${pick('مفيش إنترنت دلوقتي. تقدر تلعب باقي التطبيق عادي.','You are offline. The rest of the app still works.')}</div>`;
+function mpHome(msg){VIEW=()=>mpHome();dir();mpFlush().catch(()=>{});
+ const n=nick();
+ view(head(pick('المنافسة','Compete'),1)+`<main>${offBanner()}${msg?`<div class="card">${esc(msg)}</div>`:''}
+ <div class="card"><p style="margin:0 0 6px;font-weight:700">${pick('اسمك في المنافسة','Your display name')}</p><input id="mpn" maxlength="20" value="${esc(n)}" placeholder="${pick('اكتب اسم (حتى 20 حرف)','Type a name (max 20)')}" style="width:100%;padding:12px;border-radius:10px;border:1px solid #ccc;font-size:16px"><button class="btn ghost sm" id="mps">${n?pick('تغيير الاسم','Change name'):pick('حفظ الاسم','Save name')}</button><small style="display:block;color:#667">${pick('الاسم والنقاط بس هما اللي بيظهروا للناس. من غير تسجيل ولا إيميل.','Only your name and points are shown to others. No sign-up or email needed.')}</small></div>
+ <button class="btn gold" id="mpl">🏆 ${pick('لوحة المتصدرين','Leaderboard')}<br><small>${pick('ترتيب كل اللاعبين بالنقاط','All players ranked by points')}</small></button>
+ <button class="btn teal" id="mpd">📅 ${pick('التحدي اليومي المرتّب','Ranked daily challenge')}<br><small>${pick('نفس الأسئلة للكل، محاولة واحدة في اليوم','Same questions for everyone, one try a day')}</small></button>
+ <button class="btn" id="mpc">⚔️ ${pick('تحدّي صاحبك','Challenge a friend')}<br><small>${pick('10 أسئلة، كود تبعته لصاحبك','10 questions, send the code to a friend')}</small></button>
+ <div class="card"><p style="margin:0 0 6px;font-weight:700">${pick('عندك كود تحدي؟','Have a challenge code?')}</p><input id="mpj" maxlength="6" dir="ltr" placeholder="ABC123" style="width:100%;padding:12px;border-radius:10px;border:1px solid #ccc;font-size:18px;letter-spacing:3px;text-transform:uppercase"><button class="btn ghost sm" id="mpg">${pick('ادخل التحدي','Join challenge')}</button></div>
+ </main>`,home);
+ const need=()=>{const v=$('#mpn').value.trim().replace(/[<>]/g,'').slice(0,20);if(!v){mpHome(pick('اكتب اسمك الأول','Enter your name first'));return false}if(v!==S.nick){S.nick=v;save()}return true};
+ $('#mps').onclick=()=>{if(need()){mpPush();MP.putProfile(nick(),S.pts).then(()=>mpHome(pick('اتحفظ ✅','Saved ✅')),e=>mpHome(mpErr(e)))}};
+ $('#mpl').onclick=()=>{if(need())mpBoard()};$('#mpd').onclick=()=>{if(need())mpRDaily()};$('#mpc').onclick=()=>{if(need())mpCreate()};
+ $('#mpg').onclick=()=>{if(need()){const c=$('#mpj').value.trim().toUpperCase();if(c.length<4)return mpHome(pick('اكتب الكود','Enter the code'));mpJoin(c)}}}
+async function mpBoard(){VIEW=()=>mpBoard();dir();let me=null,rows=null,stale=false;
+ view(head(pick('لوحة المتصدرين','Leaderboard'),1)+`<main><div class="card">⏳ ${pick('بنحمّل...','Loading...')}</div></main>`,()=>mpHome());
+ try{await MP.putProfile(nick(),S.pts).catch(()=>{});me=await MP.uid();rows=await MP.top(50);try{localStorage.setItem(LBK,JSON.stringify({t:Date.now(),rows,me}))}catch(e){}}catch(e){try{const c=JSON.parse(localStorage.getItem(LBK)||'null');if(c){rows=c.rows;me=c.me;stale=c.t}}catch(x){}if(!rows){view(head(pick('لوحة المتصدرين','Leaderboard'),1)+`<main><div class="card">${esc(mpErr(e))}</div></main>`,()=>mpHome());return}}
+ const idx=rows.findIndex(r=>r.uid===me);
+ view(head(pick('لوحة المتصدرين','Leaderboard'),1)+`<main>${stale?`<div class="card" style="background:#fff3cd">📴 ${pick('آخر نسخة محفوظة من','Last saved copy from')} ${new Date(stale).toLocaleString()}</div>`:''}${podium(rows.slice(0,3).map(r=>({name:r.name,v:r.pts})))}${rows.map((r,i)=>rowH(i,r.name,r.pts+' '+t('pts'),r.uid===me)).join('')||`<div class="card">${pick('لسه مفيش لاعبين. كن الأول!','No players yet. Be the first!')}</div>`}${idx<0?`<div class="card">${pick('أنت برّه أعلى 50. نقاطك','You are outside the top 50. Your points')}: <b>${S.pts}</b></div>`:''}<button class="btn ghost" id="mpr">🔄 ${pick('تحديث','Refresh')}</button></main>`,()=>mpHome());
+ $('#mpr').onclick=mpBoard}
+function itemsFromIds(ids){const m={};allQ().forEach(x=>m[x.id]=x);return ids.map(i=>m[i]).filter(Boolean)}
+async function mpRDaily(){const day=utcDay();view(head(pick('التحدي اليومي المرتّب','Ranked daily'),1)+`<main><div class="card">⏳ ...</div></main>`,()=>mpHome());
+ try{const mine=await MP.dailyMine(day);if(mine)return mpDailyBoard(day);
+  const ids=pickQ(10,allQ(),hash('R'+day)).map(x=>x.id),q=await MP.dailyQ(day,ids,MPV),items=itemsFromIds(q);
+  if(items.length<5)return mpHome(pick('محتاج تحدّث التطبيق لآخر نسخة','Please update the app to the latest version'));
+  view(head(pick('التحدي اليومي المرتّب','Ranked daily'),1)+`<main><div class="card"><p>${pick('10 أسئلة. نتيجتك بتتسجل مرة واحدة النهاردة، والأسرع يكسب لو التعادل.','10 questions. Your score counts once today; faster wins ties.')}</p></div><button class="btn gold" id="mpgo">${pick('ابدأ','Start')}</button></main>`,()=>mpHome());
+  $('#mpgo').onclick=()=>run({mode:'rdaily',items,day})}catch(e){mpHome(mpErr(e))}}
+async function mpDailyBoard(day,note){VIEW=()=>mpDailyBoard(day);dir();let rows,me;
+ try{me=await MP.uid();rows=await MP.dailyBoard(day)}catch(e){return mpHome(mpErr(e))}
+ view(head(pick('ترتيب اليوم','Today\'s ranking'),1)+`<main>${note||''}<div class="card" style="text-align:center"><b>${day}</b> (UTC)</div>${podium(rows.slice(0,3).map(r=>({name:r.name,v:r.s+'/'+r.n})))}${rows.map((r,i)=>rowH(i,r.name,r.s+'/'+r.n+' · '+fmt(r.t),r.uid===me)).join('')||`<div class="card">${pick('لسه مفيش نتايج','No results yet')}</div>`}<button class="btn ghost" id="mpr">🔄 ${pick('تحديث','Refresh')}</button></main>`,()=>mpHome());$('#mpr').onclick=()=>mpDailyBoard(day)}
+async function mpCreate(){view(head(pick('تحدّي صاحبك','Challenge a friend'),1)+`<main><div class="card">⏳ ...</div></main>`,()=>mpHome());
+ try{const items=pickQ(10,allQ()),code=await MP.duelCreate(nick(),items.map(x=>x.id),MPV);mpInvite(code,items)}catch(e){mpHome(mpErr(e))}}
+const dlink=c=>'https://elsayed1334.github.io/ifrs-app/?duel='+c;
+function mpInvite(code,items){VIEW=()=>mpInvite(code,items);dir();const txt=pick('تحداني في إتقان IFRS! الكود: ','Challenge me in Itqan IFRS! Code: ')+code+'\n'+dlink(code);
+ view(head(pick('تحدّي صاحبك','Challenge a friend'),1)+`<main><div class="card" style="text-align:center"><p>${pick('كود التحدي','Challenge code')}</p><div style="font-size:38px;font-weight:900;letter-spacing:6px" dir="ltr">${code}</div><p dir="ltr" style="word-break:break-all;font-size:13px">${dlink(code)}</p></div>
+ <a class="btn teal" style="text-align:center;text-decoration:none;display:block" href="https://wa.me/?text=${encodeURIComponent(txt)}" target="_blank" rel="noopener">📤 ${pick('ابعت على واتساب','Send on WhatsApp')}</a><button class="btn ghost" id="mpcp">📋 ${pick('انسخ الدعوة','Copy invite')}</button>
+ <button class="btn gold" id="mpgo">▶ ${pick('العب دلوقتي','Play now')}</button></main>`,()=>mpHome());
+ $('#mpcp').onclick=()=>{try{navigator.clipboard.writeText(txt)}catch(e){}$('#mpcp').textContent='✅'};$('#mpgo').onclick=()=>run({mode:'duel',side:'a',code,items})}
+async function mpJoin(code){view(head(pick('تحدّي','Challenge'),1)+`<main><div class="card">⏳ ...</div></main>`,()=>mpHome());
+ try{const d=await MP.duelGet(code);if(!d)return mpHome(pick('الكود مش موجود','Code not found'));const me=await MP.uid(),items=itemsFromIds(d.q);
+  if(d.a.uid===me)return d.a.s<0?mpInvite(code,items):mpDuel(code);
+  if(d.b&&d.b.uid!==me)return mpHome(pick('التحدي ده فيه لاعبين اتنين خلاص','This challenge already has two players'));
+  if(d.b&&d.b.uid===me)return d.b.s<0?run({mode:'duel',side:'b',code,items}):mpDuel(code);
+  if(items.length<d.q.length)return mpHome(pick('حدّث التطبيق لآخر نسخة علشان تدخل التحدي','Update the app to the latest version to join'));
+  await MP.duelJoin(code,nick());view(head(pick('تحدّي','Challenge'),1)+`<main><div class="card"><p>${pick('تحدّي من','Challenge from')} <b>${esc(d.a.name)}</b></p><p>${pick('10 أسئلة. الأعلى نتيجة يكسب، والأسرع لو التعادل.','10 questions. Highest score wins; faster wins ties.')}</p></div><button class="btn gold" id="mpgo">▶ ${pick('ابدأ','Start')}</button></main>`,()=>mpHome());$('#mpgo').onclick=()=>run({mode:'duel',side:'b',code,items})}catch(e){mpHome(mpErr(e))}}
+let duelTok=0;
+async function mpDuel(code,note){VIEW=()=>mpDuel(code);dir();const my=++duelTok;let d,me;try{me=await MP.uid();d=await MP.duelGet(code)}catch(e){return mpHome(mpErr(e))}if(!d)return mpHome(pick('الكود مش موجود','Code not found'));
+ const w=MP.duelWinner(d),side=d.a.uid===me?'a':'b',opp=d[side==='a'?'b':'a'];
+ const col=x=>x?`<div style="flex:1;text-align:center;background:#fff;border-radius:14px;padding:12px;box-shadow:0 2px 6px #0b3b5b12"><div style="font-weight:800">${esc(x.name)}${x.uid===me?' ('+pick('أنت','you')+')':''}</div><div style="font-size:30px;font-weight:900">${x.s<0?'…':x.s+'/'+d.q.length}</div><small>${x.s<0?pick('لسه بيلعب','still playing'):fmt(x.t)}</small></div>`:`<div style="flex:1;text-align:center;background:#fff;border-radius:14px;padding:12px"><div style="font-size:26px">⏳</div><small>${pick('مستني الخصم','Waiting for opponent')}</small></div>`;
+ let banner='';if(w){const won=w!=='tie'&&w===side;banner=`<div class="card" style="text-align:center;background:${w==='tie'?'#e8eef5':won?'#e1f7e8':'#fde8e8'}"><div style="font-size:40px">${w==='tie'?'🤝':won?'🏆':'💪'}</div><b>${w==='tie'?pick('تعادل!','It is a tie!'):won?pick('كسبت!','You won!'):pick('الخصم كسب. جرب تاني!','Opponent won. Try again!')}</b><br><small>${pick('الفائز','Winner')}: ${esc(w==='tie'?'-':d[w].name)}</small></div>`;if(won)confetti(30)}
+ else if(!opp)banner=`<div class="card" style="text-align:center">${pick('ابعت الكود لصاحبك','Send the code to your friend')}: <b dir="ltr">${code}</b></div>`;
+ view(head(pick('نتيجة التحدي','Duel result'),1)+`<main>${note||''}${banner}<div style="display:flex;gap:10px" dir="ltr">${col(d.a)}${col(d.b)}</div><button class="btn ghost" id="mpr">🔄 ${pick('تحديث','Refresh')}</button>${!opp?`<a class="btn teal" style="text-align:center;text-decoration:none;display:block" href="https://wa.me/?text=${encodeURIComponent(pick('تحداني في إتقان IFRS! الكود: ','Challenge me in Itqan IFRS! Code: ')+code+'\n'+dlink(code))}" target="_blank" rel="noopener">📤 ${pick('ابعت على واتساب','Send on WhatsApp')}</a>`:''}</main>`,()=>mpHome());
+ $('#mpr').onclick=()=>mpDuel(code);
+ if(!w)setTimeout(()=>{if(duelTok===my&&document.querySelector('#mpr'))mpDuel(code)},7000)}
+async function mpAfter(){const secs=Math.round((Date.now()-G.t0)/1000),n=G.items.length,s=G.ok;
+ const box=document.querySelector('main');const add=h=>{if(box)box.insertAdjacentHTML('afterbegin',h)};
+ const fin=()=>{const b=$('#ba');if(b)b.textContent=pick('رجوع للمنافسة','Back to Compete');if(b)b.onclick=()=>mpHome()};
+ if(G.mode==='rdaily'){const p={k:'d',day:G.day,name:nick(),s,n,t:secs};try{const r=await MP.dailySubmit(p.day,p.name,p.s,p.n,p.t);mpDailyBoard(G.day,`<div class="card" style="text-align:center">✅ ${pick('اتسجلت نتيجتك','Score saved')}: <b>${s}/${n}</b> · ${fmt(secs)}</div>`)}catch(e){setPend(pend().concat([p]));add(`<div class="card" style="background:#fff3cd">${pick('النتيجة هتتبعت أول ما يرجع النت','Your score will be sent when you are back online')}</div>`);fin()}}
+ else{const p={k:'u',code:G.code,side:G.side,name:nick(),s,t:secs};try{await MP.duelScore(p.code,p.side,p.name,p.s,p.t);mpDuel(G.code,`<div class="card" style="text-align:center">✅ ${pick('نتيجتك','Your score')}: <b>${s}/${n}</b> · ${fmt(secs)}</div>`)}catch(e){setPend(pend().concat([p]));add(`<div class="card" style="background:#fff3cd">${pick('النتيجة هتتبعت أول ما يرجع النت. افتح التحدي بالكود بعدين.','Your score will be sent when you are back online. Reopen the duel with the code later.')}</div>`);fin()}}}
 if(A&&A.ver)sync().then(()=>{if(VIEW===home)home()});
-window.__itqan={S,STDS,home,stdPage,run,ask,answer,finish,daily,exam,weak,allQ,get G(){return G},setLang:l=>{S.lang=l;dir();home()}};
+window.__itqan={mpHome,mpJoin,mpBoard,mpRDaily,mpCreate,S,STDS,home,stdPage,run,ask,answer,finish,daily,exam,weak,allQ,get G(){return G},setLang:l=>{S.lang=l;dir();home()}};
 home();
+try{const dq=new URLSearchParams(location.search).get('duel');if(dq&&/^[A-Za-z0-9]{4,8}$/.test(dq)){if(nick())mpJoin(dq.toUpperCase());else mpHome(pick('اكتب اسمك وبعدين ادخل الكود: ','Enter your name, then the code: ')+dq.toUpperCase())}}catch(e){}
 if('serviceWorker'in navigator&&location.protocol.indexOf('http')===0)navigator.serviceWorker.register('sw.js').catch(()=>{});
 })();

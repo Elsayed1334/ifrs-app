@@ -1,0 +1,62 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Private synced progress (email accounts only, verified email). Unchanged.
+    match /users/{uid} {
+      allow read, write: if request.auth != null && request.auth.uid == uid && request.auth.token.email_verified == true;
+    }
+    // Public leaderboard profile: display name + points only.
+    match /profiles/{uid} {
+      allow read: if request.auth != null;
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['name', 'pts', 'upd'])
+        && request.resource.data.name is string && request.resource.data.name.size() >= 1 && request.resource.data.name.size() <= 20
+        && request.resource.data.pts is int && request.resource.data.pts >= 0 && request.resource.data.pts <= 5000000
+        && request.resource.data.upd is int;
+      allow delete: if request.auth != null && request.auth.uid == uid;
+    }
+    // Ranked daily challenge: one shared question list per day, one entry per user per day.
+    match /daily/{day} {
+      allow get: if request.auth != null;
+      allow create: if request.auth != null
+        && request.resource.data.keys().hasOnly(['q', 'ver'])
+        && request.resource.data.q is list && request.resource.data.q.size() >= 5 && request.resource.data.q.size() <= 20;
+      match /entries/{uid} {
+        allow read: if request.auth != null;
+        allow create: if request.auth != null && request.auth.uid == uid
+          && request.resource.data.keys().hasOnly(['name', 's', 'n', 't', 'ts'])
+          && request.resource.data.name is string && request.resource.data.name.size() >= 1 && request.resource.data.name.size() <= 20
+          && request.resource.data.s is int && request.resource.data.s >= 0 && request.resource.data.s <= 20
+          && request.resource.data.n is int && request.resource.data.n >= 5 && request.resource.data.n <= 20
+          && request.resource.data.t is int && request.resource.data.t >= 0;
+      }
+    }
+    // Head-to-head duels, found by a 6-character code (get only, no listing).
+    match /duels/{code} {
+      allow get: if request.auth != null;
+      allow create: if request.auth != null
+        && request.resource.data.keys().hasOnly(['a', 'q', 'ver', 'ts'])
+        && request.resource.data.a.uid == request.auth.uid
+        && request.resource.data.a.s == -1
+        && request.resource.data.q is list && request.resource.data.q.size() >= 5 && request.resource.data.q.size() <= 20;
+      allow update: if request.auth != null && (
+        // joiner takes the free slot
+        (!('b' in resource.data)
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['b'])
+          && request.resource.data.b.uid == request.auth.uid
+          && request.resource.data.b.uid != resource.data.a.uid
+          && request.resource.data.b.s == -1)
+        // creator posts a final score once
+        || (resource.data.a.uid == request.auth.uid && resource.data.a.s == -1
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['a'])
+          && request.resource.data.a.uid == request.auth.uid
+          && request.resource.data.a.s >= 0 && request.resource.data.a.s <= request.resource.data.q.size())
+        // joiner posts a final score once
+        || ('b' in resource.data && resource.data.b.uid == request.auth.uid && resource.data.b.s == -1
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['b'])
+          && request.resource.data.b.uid == request.auth.uid
+          && request.resource.data.b.s >= 0 && request.resource.data.b.s <= request.resource.data.q.size())
+      );
+    }
+  }
+}

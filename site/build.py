@@ -39,7 +39,8 @@ def page(path,title_ar,title_en,body,root,desc_ar='',desc_en=''):
     h=f'''<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title data-ar="{html.escape(title_ar)}" data-en="{html.escape(title_en)}">{html.escape(title_ar)}</title>
 <meta name="description" content="{html.escape(desc_ar or title_ar)} | {html.escape(desc_en or title_en)}">
-<link rel="canonical" href="{SITE+path}"><link rel="icon" href="{r}img/icon.png"><link rel="stylesheet" href="{r}site.css"><script src="{r}site.js"></script></head><body>
+<link rel="canonical" href="{SITE+path}"><link rel="icon" href="{r}img/icon.png"><link rel="stylesheet" href="{r}site.css"><script src="{r}site.js"></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1662736662743964" crossorigin="anonymous"></script></head><body>
 <header class="top"><div class="nav"><a class="brand" href="{r}index.html"><img src="{r}img/icon.png" alt=""><span class="ar">إتقان IFRS</span><span class="en">Itqan IFRS</span></a><span class="sp"></span>
 <a class="l" href="{r}articles/index.html"><span class="ar">مقالات</span><span class="en">Articles</span></a><a class="l" href="{APP}"><span class="ar">افتح التطبيق</span><span class="en">Open the app</span></a><button class="lang" id="lg">English</button></div></header>
 {body}

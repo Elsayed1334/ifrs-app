@@ -47,7 +47,7 @@ const T={
  qs:'questions',mastery:'Mastery',noweak:'No weak spots yet. Take a few standard quizzes first.',breakdown:'Result by standard',time:'Time',weakstd:'Weak standard',left:'left',tdone:'Time is up',dailydone:'Today\'s challenge is done. Come back tomorrow.',days:'day streak',
  warn:'Summaries, examples and questions are original study material, not the official standard text. Check the official IFRS text and your syllabus before the exam.',cnt:'Standards',total:'Total questions',reset:'Reset progress',confirm:'Sure? Tap again',
  mixedN:'20 questions across all standards',timedN:'20 questions in 20 minutes',weakN:'Questions you missed',dailyN:'10 fresh questions every day',exsub:'Worked numbers and journal entries'}};
-const t=k=>T[S.lang][k],L=S.lang==='ar'?0:1,pick=(a,e)=>S.lang==='ar'?a:e;
+const t=k=>T[S.lang][k],pick=(a,e)=>S.lang==='ar'?a:e;
 function dir(){document.documentElement.lang=S.lang;document.documentElement.dir=S.lang==='ar'?'rtl':'ltr';document.title=t('app')+' | '+t('sub')}
 function rng(seed){return function(){seed|=0;seed=seed+0x6D2B79F5|0;let x=Math.imul(seed^seed>>>15,1|seed);x=x+Math.imul(x^x>>>7,61|x)^x;return((x^x>>>14)>>>0)/4294967296}}
 function shuffle(a,r){r=r||Math.random;a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
@@ -104,7 +104,7 @@ const fmt=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
 function ask(){VIEW=ask;dir();const it=G.items[G.i],q=it.q,label=G.mode==='std'?it.s.id:G.mode==='daily'?t('daily'):G.mode==='timed'?t('timed'):G.mode==='weak'?t('weak'):t('mixed');
  G.cur={done:false};
  view(head(`${label} · ${G.i+1}/${G.items.length}${G.timed?' · <span id="tm">'+fmt(G.left)+'</span>':''}`,1)+`<main><div class="bar"><i style="width:${G.i/G.items.length*100}%"></i></div><div class="card"><span class="chip">${esc(it.s.id)}</span><div class="q">${esc(pick(q.a,q.e))}</div>
- ${q.o.map((o,i)=>`<button class="opt" data-i="${i}">${esc(Array.isArray(o)?o[L]:o)}</button>`).join('')}<div id="fb"></div></div><div id="nx"></div></main>`,()=>{if(confirm(pick('تخرج من الاختبار؟','Leave the quiz?'))){clearInterval(timer);home()}});
+ ${q.o.map((o,i)=>`<button class="opt" data-i="${i}">${esc(Array.isArray(o)?o[S.lang==='ar'?0:1]:o)}</button>`).join('')}<div id="fb"></div></div><div id="nx"></div></main>`,()=>{if(confirm(pick('تخرج من الاختبار؟','Leave the quiz?'))){clearInterval(timer);home()}});
  document.querySelectorAll('.opt').forEach(b=>b.onclick=()=>answer(+b.dataset.i))}
 function answer(i){const c=G.cur;if(c.done)return;c.done=true;const it=G.items[G.i],q=it.q,ok=i===q.c,r=S.q[it.id]||(S.q[it.id]={r:0,w:0});
  const instant=G.mode!=='timed';

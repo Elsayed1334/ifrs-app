@@ -1,0 +1,34 @@
+{
+ "ar": [
+  ["p","IFRS 3 بيحكم دمج الأعمال: لما شركة تشتري شركة تانية أو تسيطر عليها. كل دمج بيتحاسب بطريقة الاقتناء، وقلب الطريقة هو سعر الشراء مقابل صافي الأصول القابلة للتحديد بالقيمة العادلة، والفرق هو الشهرة (أو ربح صفقة رابحة)."],
+  ["h","خطوات طريقة الاقتناء"],
+  ["l",["تحديد المشتري: الطرف اللي بيسيطر.","تحديد تاريخ الاقتناء: اليوم اللي بيتم فيه السيطرة فعلًا.","قياس الأصول القابلة للتحديد والالتزامات المكتسبة بالقيمة العادلة في تاريخ الاقتناء (بما فيها أصول لم تكن مسجلة عند البائع، زي أسماء تجارية وعلاقات عملاء).","قياس المقابل المنتقل بالقيمة العادلة: نقد، أسهم، والتزامات مقابل مؤجل أو مشروط.","الفرق = شهرة، أو ربح من صفقة رابحة يعترف بيه في الربح أو الخسارة بعد إعادة التأكد من القياس."]],
+  ["h","حساب الشهرة"],
+  ["x","مثال محلول","اشترت أ 100% من ب مقابل 800,000 نقدًا. صافي أصول ب الدفترية 600,000، وتعديلات القيمة العادلة: عقارات +50,000 واسم تجاري +30,000 (ضريبة مؤجلة على التعديلات 16,000). صافي الأصول بالقيمة العادلة = 600,000 + 80,000 − 16,000 = 664,000. الشهرة = 800,000 − 664,000 = 136,000."],
+  ["h","المقابل المؤجل والمشروط"],
+  ["p","المقابل المؤجل بيتسجل بقيمته الحالية، والفايدة بتتحلل على الربح أو الخسارة مع الوقت. المقابل المشروط (الدفع لو تحققت أهداف معينة) بيتقدر بقيمته العادلة في تاريخ الاقتناء وبيدخل في حساب الشهرة، وبعدين: لو مصنف التزامًا فالتغيرات اللاحقة في قيمته تروح للربح أو الخسارة، ولو مصنف حقوق ملكية فما يُعاد قياسه."],
+  ["h","حصة الأقلية (الحقوق غير المسيطرة)"],
+  ["p","لو مشتريتش 100%، لازم تقيس حصة الأقلية في تاريخ الاقتناء. عندك خيار لكل عملية على حدة: بالقيمة العادلة الكاملة (الشهرة بتشمل نصيب الأقلية)، أو بالحصة النسبية من صافي الأصول القابلة للتحديد (الشهرة للأم بس). الاختيار بيأثر على مبلغ الشهرة وعلى اختبارات الاضمحلال بعدين."],
+  ["h","الشهرة بعد كده"],
+  ["p","الشهرة ما بتهلكش. بتتختبر اضمحلال كل سنة على الأقل وفق IAS 36 على مستوى وحدات توليد النقد المستفيدة من الدمج، وخسارتها لا تُعكس أبدًا."],
+  ["h","تكاليف الاستحواذ"],
+  ["p","أتعاب البنوك والمحامين والاستشاريين الخاصة بالصفقة بتتصرف لما تتحقق، مش بتدخل في المقابل. الاستثناء الوحيد: تكاليف إصدار أدوات دين أو حقوق ملكية بتتعالج وفق IFRS 9 وIAS 32 (خصم من العائد)."],
+  ["p","الخلاصة: قِس كل حاجة بالقيمة العادلة يوم السيطرة، حدد الشهرة، وافتكر إن قرارات اليوم الأول (قياس الأقلية، المقابل المشروط) بتحدد أرقام سنين جاية."]
+ ],
+ "en": [
+  ["p","IFRS 3 governs business combinations: when one company buys another or takes control of it. Every combination is accounted for using the acquisition method, whose core is the purchase price versus the identifiable net assets at fair value. The difference is goodwill (or a bargain purchase gain)."],
+  ["h","Steps of the acquisition method"],
+  ["l",["Identify the acquirer: the party that obtains control.","Determine the acquisition date: the day control actually passes.","Measure the identifiable assets acquired and liabilities assumed at acquisition-date fair value, including assets never on the seller's books, like brands and customer relationships.","Measure the consideration transferred at fair value: cash, shares, deferred and contingent consideration.","The difference is goodwill, or a bargain purchase gain recognised in profit or loss after re-checking the measurement."]],
+  ["h","Computing goodwill"],
+  ["x","Worked example","A buys 100% of B for 800,000 cash. B's carrying net assets are 600,000, with fair value uplifts: property +50,000 and a brand +30,000 (deferred tax on the uplifts 16,000). Net assets at fair value = 600,000 + 80,000 - 16,000 = 664,000. Goodwill = 800,000 - 664,000 = 136,000."],
+  ["h","Deferred and contingent consideration"],
+  ["p","Deferred consideration is recorded at present value, with the interest unwinding to profit or loss over time. Contingent consideration (payable if targets are met) is measured at fair value at the acquisition date and included in the goodwill computation; afterwards, if it is classified as a liability, later changes go to profit or loss, while amounts classified as equity are never remeasured."],
+  ["h","Non-controlling interests"],
+  ["p","If you buy less than 100%, you must measure the non-controlling interest (NCI) at the acquisition date. You have a choice for each deal: full fair value (goodwill includes the NCI share), or the proportionate share of identifiable net assets (goodwill for the parent only). The choice affects the goodwill figure and later impairment testing."],
+  ["h","Goodwill afterwards"],
+  ["p","Goodwill is never amortised. It is tested for impairment at least annually under IAS 36, at the level of the cash-generating units benefiting from the combination, and its impairment is never reversed."],
+  ["h","Acquisition costs"],
+  ["p","Fees for banks, lawyers and consultants on the deal are expensed as incurred; they do not enter the consideration. The only exception: costs of issuing debt or equity instruments are treated under IFRS 9 and IAS 32 (deducted from proceeds)."],
+  ["p","Bottom line: measure everything at fair value on the day control passes, pin down goodwill, and remember that day-one choices (NCI measurement, contingent consideration) shape the numbers for years to come."]
+ ]
+}

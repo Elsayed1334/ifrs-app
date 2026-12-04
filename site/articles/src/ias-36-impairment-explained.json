@@ -1,0 +1,36 @@
+{
+ "ar": [
+  ["p","IAS 36 بيمنع الشركات من تضخيم أصولها: ممنوع الأصل يفضل مسجل بأعلى من اللي ممكن يتسترد منه. لو فيه مؤشرات إن الأصل فقد من قيمته، لازم تعمل اختبار اضمحلال، ولو القيمة الدفترية أكبر من المبلغ القابل للاسترداد، بتسجل خسارة."],
+  ["h","إمتى تعمل اختبار اضمحلال؟"],
+  ["p","قاعدتان: الأولى، الأصول غير الملموسة غير محددة العمر والشهرة بتتختبر كل سنة إجباري، حتى من غير مؤشرات. التانية، باقي الأصول بتتختبر فقط لو فيه مؤشر اضمحلال: خارجي (هبوط سعر السوق، تغيرات تقنية أو قانونية، ارتفاع الفوائد، القيمة السوقية للشركة أقل من صافي أصولها) أو داخلي (تقادم الأصل، أداء أسوأ من المتوقع، خطط لوقف النشاط)."],
+  ["h","المبلغ القابل للاسترداد"],
+  ["p","المبلغ القابل للاسترداد هو الأعلى من: القيمة العادلة ناقص تكاليف الاستبعاد، والقيمة الاستخدامية (القيمة الحالية للتدفقات النقدية المستقبلية المتوقعة من الأصل). بتقارنه بالقيمة الدفترية: لو أعلى منها، مفيش اضمحلال. لو أقل، الفرق خسارة."],
+  ["x","مثال رقمي","آلة قيمتها الدفترية 500,000. قيمتها العادلة ناقص تكاليف البيع 420,000، وقيمتها الاستخدامية 460,000. القابل للاسترداد = الأعلى = 460,000. خسارة الاضمحلال = 500,000 − 460,000 = 40,000، وتروح للربح أو الخسارة (إلا لو الأصل مُعاد تقييمه فتخصم أولًا من فائض إعادة التقييم)."],
+  ["h","وحدات توليد النقد (CGU)"],
+  ["p","كتير من الأصول ما بتولدش نقد لوحدها. ساعتها بتختبر الاضمحلال على مستوى أصغر مجموعة أصول بتولد تدفقات مستقلة إلى حد كبير: وحدة توليد النقد. الشهرة بتتوزع على الوحدات المتوقع استفادتها من الدمج وبتتختبر على مستواها."],
+  ["h","ترتيب توزيع الخسارة على الوحدة"],
+  ["l",["أولًا: تنقص الشهرة المخصصة للوحدة (لو موجودة).","ثانيًا: الباقي بيتوزع على أصول الوحدة الأخرى بنسبة قيمها الدفترية.","بس ممنوع أي أصل ينزل تحت قيمته القابلة للاسترداد الخاصة بيه (لو معلومة) أو تحت صفر؛ الفائض بيتوزع على الباقيين."]],
+  ["h","عكس خسارة الاضمحلال"],
+  ["p","لو الظروف اتحسنت، خسارة الاضمحلال ممكن تتعكس (ما عدا الشهرة: ممنوع عكسها نهائي). العكس بحد أقصى القيمة الدفترية اللي كانت هتبقى موجودة لو مافيش اضمحلال حصل (بعد الإهلاك)، وبيتعرف بيه في الربح أو الخسارة، أو في OCI للأصول المعاد تقييمها."],
+  ["h","إفصاحات مهمة"],
+  ["p","لازم تفصح عن مبلغ الخسائر والعكس وأين سُجلت، وعن الافتراضات الأساسية في حساب القيمة الاستخدامية (معدل الخصم ومعدلات النمو)، واختبارات الحساسية لو تغيير معقول في الافتراضات كان هيخلي القيمة الدفترية تعدي القابلة للاسترداد."],
+  ["p","الخلاصة: دور على المؤشرات، احسب الأعلى من البيع والاستخدام، قارن بالدفتري، وسجل الخسارة بالترتيب: شهرة أولًا وبعدين الباقي بالنسبة. وافتكر: الشهرة لا تعود."]
+ ],
+ "en": [
+  ["p","IAS 36 stops companies from overstating their assets: an asset may not stay on the books above what it can recover. If there are indications an asset has lost value, you must run an impairment test, and if the carrying amount exceeds the recoverable amount, you book a loss."],
+  ["h","When do you test?"],
+  ["p","Two rules. First, indefinite-lived intangibles and goodwill must be tested every year, even with no indicators. Second, everything else is tested only when an indicator exists: external (market price falls, technological or legal changes, rising interest rates, market capitalisation below net assets) or internal (obsolescence, worse-than-expected performance, plans to discontinue)."],
+  ["h","Recoverable amount"],
+  ["p","The recoverable amount is the higher of fair value less costs of disposal and value in use (the present value of expected future cash flows from the asset). Compare it with the carrying amount: if it is higher, there is no impairment. If lower, the gap is the loss."],
+  ["x","Worked example","A machine has a carrying amount of 500,000. Fair value less costs of disposal is 420,000; value in use is 460,000. Recoverable amount = the higher = 460,000. Impairment loss = 500,000 - 460,000 = 40,000, recognised in profit or loss (unless the asset is revalued, in which case the surplus absorbs it first)."],
+  ["h","Cash-generating units"],
+  ["p","Many assets do not generate cash on their own. Then you test impairment at the level of the smallest group of assets producing largely independent inflows: the cash-generating unit (CGU). Goodwill is allocated to the units expected to benefit from the combination and tested at that level."],
+  ["h","Allocating the loss within a unit"],
+  ["l",["First: reduce any goodwill allocated to the unit.","Then: allocate the remainder to the other assets pro rata to their carrying amounts.","But no asset may go below its own recoverable amount (if known) or below zero; the excess is reallocated to the others."]],
+  ["h","Reversing an impairment"],
+  ["p","If conditions improve, an impairment loss may be reversed, except for goodwill, which can never be reversed. The reversal is capped at the carrying amount that would have existed had no impairment occurred (net of depreciation), and it is recognised in profit or loss, or in OCI for revalued assets."],
+  ["h","Key disclosures"],
+  ["p","Disclose the losses and reversals and where they were recognised, the key assumptions behind value in use (discount rate, growth rates), and sensitivity analysis if a reasonable change in assumptions would push the carrying amount above the recoverable amount."],
+  ["p","Bottom line: watch the indicators, compute the higher of selling and using, compare with the carrying amount, and allocate the loss in order: goodwill first, then the rest pro rata. And remember: goodwill never comes back."]
+ ]
+}

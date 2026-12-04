@@ -1,0 +1,36 @@
+{
+ "ar": [
+  ["p","IAS 12 من أكتر المعايير اللي بتدوّخ الطلبة، لكن فكرته بسيطة: الربح المحاسبي مش هو الربح الضريبي، والفرق بينهم لازم يتعالج في القوائم. الأداة الأساسية هي الضريبة المؤجلة: أصول والتزامات ضريبية مؤجلة بتعكس أثر الفروق المؤقتة في المستقبل."],
+  ["h","الفكرة في دقيقة: الفروق المؤقتة"],
+  ["p","كل بند في الميزانية له قيمة دفترية محاسبية وله أساس ضريبي. الفرق بينهم = فرق مؤقت. لو القيمة الدفترية للأصل أكبر من أساسه الضريبي، عندك فرق مؤقت خاضع للضريبة وبتعترف بالتزام ضريبي مؤجل: أنت هتدفع ضريبة أكبر في المستقبل. لو القيمة الدفترية أقل من الأساس الضريبي، فرق مؤقت قابل للخصم وبتعترف بأصل ضريبي مؤجل: هتوفر ضريبة في المستقبل."],
+  ["x","مثال أساسي","معدة قيمتها 100,000، إهلاك محاسبي 10% وضريبي 20%. بعد سنة: القيمة الدفترية 90,000 والأساس الضريبي 80,000. الفرق 10,000 خاضع للضريبة. بمعدل ضريبة 20%: التزام ضريبي مؤجل = 2,000. المعنى: الضريبة خصمت إهلاك أكتر دلوقتي، فهتخصم أقل بعدين، والفرق ده دين عليك."],
+  ["h","القاعدة الذهبية للحفظ"],
+  ["l",["أصل: دفتري أكبر من ضريبي → التزام مؤجل. دفتري أصغر → أصل مؤجل.","التزام: دفتري أكبر من ضريبي → أصل مؤجل. دفتري أصغر → التزام مؤجل.","الخسائر الضريبية المرحلة: أصل ضريبي مؤجل، بس بشرط يكون محتمل توفر أرباح خاضعة مستقبلًا تستوعبها."]],
+  ["h","استثناءات الاعتراف"],
+  ["p","مش كل فرق مؤقت بيترجع ضريبة مؤجلة: الشهرة من دمج الأعمال ما بيترفش ليها التزام مؤجل. والاعتراف الأولي لأصل أو التزام في معاملة مش دمج أعمال وما بتأثرش في الربح المحاسبي ولا الضريبي وقتها، ممنوع تعترف بضريبة مؤجلة عليه (مع تعديلات المعيار الأخيرة اللي وسعت الاستثناء لعقود الإيجار والتفكيك، اللي بقى يُعترف بفروقها). استثناء كمان: أرباح الشركات التابعة غير الموزعة لو الأم مسيطرة على التوزيع ومش متوقع توزيعها في المستقبل المنظور."],
+  ["h","القياس"],
+  ["p","الضريبة المؤجلة بتتقاس بمعدلات الضريبة المتوقع تطبيقها لما الفرق ينعكس، واللي تكون صدرت أو شبه صدرت في تاريخ القوائم. ومش بتتخصم للقيمة الحالية. ولو فيه أصل مؤجل، بتتراجع قابليته للتحقق كل سنة وبتنخفض لو الاحتمال ضعف."],
+  ["h","أين يذهب القيد؟"],
+  ["p","مصروف الضريبة المؤجلة عادة في الربح أو الخسارة، بس بتتبع البند الأصلي: فرق إعادة تقييم الأصول الثابتة يعالج في OCI، وفروق دمج الأعمال بتروح على الشهرة أو على بند الدمج."],
+  ["h","مصروف الضريبة في قائمة الدخل"],
+  ["p","مصروف الضريبة = الضريبة الجارية (على ربح السنة الضريبي) + حركة الضريبة المؤجلة. وعشان كده ممكن يبان مصروف ضريبة في قائمة الدخل حتى لو ما دفعنا ضريبة نقدية، والعكس. تسوية معدل الضريبة الفعلي من أهم الإفصاحات المطلوبة."],
+  ["p","الخلاصة: احسب القيمة الدفترية والأساس الضريبي لكل بند، طبق قاعدة الاتجاه، واضرب في المعدل المتوقع. ومتنساش: المؤجل بيتبع مكان البند الأصلي."]
+ ],
+ "en": [
+  ["p","IAS 12 confuses many students, but its idea is simple: accounting profit is not taxable profit, and the difference has to be dealt with in the statements. The main tool is deferred tax: deferred tax assets and liabilities that capture the future effect of temporary differences."],
+  ["h","The idea in a minute: temporary differences"],
+  ["p","Every balance sheet item has an accounting carrying amount and a tax base. The gap between them is a temporary difference. If an asset's carrying amount exceeds its tax base, you have a taxable temporary difference and recognise a deferred tax liability: you will pay more tax later. If the carrying amount is below the tax base, the difference is deductible and you recognise a deferred tax asset: you will save tax later."],
+  ["x","Basic example","A machine costs 100,000, depreciated at 10% for accounting and 20% for tax. After one year: carrying amount 90,000, tax base 80,000. The 10,000 gap is taxable. At a 20% tax rate the deferred tax liability is 2,000. Meaning: tax relief came earlier, so less relief comes later, and that gap is a debt you owe."],
+  ["h","The golden rule to memorise"],
+  ["l",["Asset: carrying amount above tax base gives a deferred tax liability. Below gives a deferred tax asset.","Liability: carrying amount above tax base gives a deferred tax asset. Below gives a deferred tax liability.","Unused tax losses: a deferred tax asset, but only to the extent future taxable profits are probable."]],
+  ["h","Recognition exceptions"],
+  ["p","Not every temporary difference creates deferred tax: no deferred tax liability is recognised for goodwill from a business combination. Initial recognition of an asset or liability in a transaction that is not a business combination and affects neither accounting nor taxable profit at the time is also exempt (with the recent amendment narrowing this so that leases and decommissioning obligations are now recognised). Another exception: undistributed profits of subsidiaries where the parent controls distribution and it is not probable in the foreseeable future."],
+  ["h","Measurement"],
+  ["p","Deferred tax is measured at the rates expected to apply when the difference reverses, based on laws enacted or substantively enacted by the reporting date. It is never discounted. Deferred tax assets are reviewed each year and written down if recoverability weakens."],
+  ["h","Where does the entry go?"],
+  ["p","Deferred tax normally hits profit or loss, but it follows the underlying item: revaluation differences on fixed assets go through OCI, and business combination differences adjust goodwill or the acquisition accounting."],
+  ["h","Tax expense in the income statement"],
+  ["p","Tax expense = current tax (on the year's taxable profit) plus the movement in deferred tax. That is why the income statement can show tax expense with no cash tax paid, and vice versa. The effective tax rate reconciliation is one of the key required disclosures."],
+  ["p","Bottom line: compute the carrying amount and tax base of each item, apply the direction rule, and multiply by the expected rate. And remember: deferred tax follows wherever the underlying item lives."]
+ ]
+}

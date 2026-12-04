@@ -1,5 +1,37 @@
 [
  {
+  "slug": "ias-12-income-taxes-explained",
+  "std": "IAS 12",
+  "ta": "الضرائب المؤجلة في IAS 12 من غير وجع دماغ",
+  "te": "Deferred tax under IAS 12 without the headache",
+  "da": "القيمة الدفترية مقابل الأساس الضريبي، الفروق المؤقتة، وقاعدة واحدة تحفظها تحل بيها أي مسألة.",
+  "de": "Carrying amount versus tax base, temporary differences, and one memorised rule that solves any question."
+ },
+ {
+  "slug": "ias-36-impairment-explained",
+  "std": "IAS 36",
+  "ta": "اضمحلال الأصول في IAS 36: الاختبار والحساب والعكس",
+  "te": "Impairment under IAS 36: the test, the maths and the reversal",
+  "da": "إمتى تختبر، إزاي تحسب القابل للاسترداد، وإزاي توزع الخسارة على وحدة توليد النقد، بمثال رقمي.",
+  "de": "When to test, how to compute the recoverable amount, and how to allocate the loss across a cash-generating unit, with numbers."
+ },
+ {
+  "slug": "ias-37-provisions-explained",
+  "std": "IAS 37",
+  "ta": "المخصصات في IAS 37: متى تعترف ومتى تكتفي بالإفصاح",
+  "te": "Provisions under IAS 37: when to recognise and when to disclose only",
+  "da": "الشروط الثلاثة للمخصص، القياس بالقيمة المتوقعة، العقود المرهقة وإعادة الهيكلة، والأصول المحتملة.",
+  "de": "The three recognition conditions, expected-value measurement, onerous contracts and restructuring, and contingent assets."
+ },
+ {
+  "slug": "ifrs-3-business-combinations-explained",
+  "std": "IFRS 3",
+  "ta": "دمج الأعمال في IFRS 3: طريقة الاقتناء وحساب الشهرة",
+  "te": "Business combinations under IFRS 3: the acquisition method and goodwill",
+  "da": "خطوات طريقة الاقتناء، القيمة العادلة، المقابل المشروط، وقياس حصة الأقلية، بمثال محلول للشهرة.",
+  "de": "The acquisition method steps, fair values, contingent consideration, and measuring non-controlling interests, with a worked goodwill computation."
+ },
+ {
   "slug": "ifrs-15-revenue-five-steps",
   "std": "IFRS 15",
   "ta": "الإيراد في IFRS 15: نموذج الخمس خطوات خطوة بخطوة",

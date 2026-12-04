@@ -1,0 +1,30 @@
+{
+ "ar": [
+  ["p","أشهر سؤال بيتلخبط فيه أي محاسب في أوله: إيه الفرق بين الأساس النقدي وأساس الاستحقاق؟ الفرق ده هو الفرق بين إنك تشوف فلوسك وإنك تشوف أداءك الحقيقي، والمعايير الدولية كلها مبنية على الثاني."],
+  ["h","التعريف في سطرين"],
+  ["p","الأساس النقدي: سجل الإيراد لما الكاش يدخل والمصروف لما الكاش يخرج. أساس الاستحقاق: سجل الإيراد لما يتحقق والمصروف لما يتكبد، بغض النظر عن حركة الكاش. IFRS مبني على الاستحقاق بالكامل، والنقدي بس متاح لأغراض محدودة ومنشآت صغيرة جدًا في بعض الأنظمة."],
+  ["x","مثال يوضح كل حاجة","في ديسمبر قدمت خدمة بـ 100,000 هتتحصل في فبراير، ودفعت إيجار سنة كاملة 120,000 مقدمًا. نقديًا في ديسمبر: صفر إيراد و120,000 مصروف = خسارة كبيرة وهمية. استحقاقًا: 100,000 إيراد و10,000 إيجار شهر واحد = ربح حقيقي. نفس الحقيقة، صورتين متعاكستين."],
+  ["h","ليه الاستحقاق أصدق؟"],
+  ["l",["بيطابق الإيراد مع مصروفه في نفس الفترة (مبدأ المقابلة)، فيبين ربحية النشاط الفعلية.","بيعرض حقوق والتزامات حقيقية مش بس كاش: مدينون ليك ودائنون عليك.","بيسمح بمقارنة فترات بدون تشوهات توقيت السداد والتحصيل.","ده اللي المحللين والبنوك والمستثمرين بيعتمدوا عليه: رقم 'الكاش بس' مضلل لأي نشاط بيتعامل آجل."]],
+  ["h","بس الكاش مش بيموت"],
+  ["p","عشان كده قائمة التدفقات النقدية موجودة جنب قائمة الدخل: الاستحقاق بيقولك كسبت كام، والتدفقات بيقولك الكاش بقى كام. شركة ممكن تكون رابحة ومفلسة نقديًا في نفس الوقت (مبيعات آجلة ضخمة ومتحصلات متأخرة)، والعكس صحيح. المحلل الشاطر بيقرا الاتنين مع بعض: الربح جودة الأداء، والكاش جودة البقاء."],
+  ["h","فروق بتقع فيها عمليًا"],
+  ["l",["مبيعات آجلة: إيراد استحقاقًا من يوم التسليم، ولا شيء نقديًا لحد التحصيل.","مصروفات مستحقة: رواتب ديسمبر اتدفعت في يناير، استحقاقًا مصروف ديسمبر.","إيراد مقدم: عقد صيانة مدفوع مقدمًا، استحقاقًا التزام يتعترف إيراد بالتدريج مع الخدمة.","الإهلاك: مفهوم استحقاقي خالص، مفيش مقابل له نقديًا بعد شراء الأصل."]],
+  ["p","الخلاصة: النقدي بيتبع الجيب، والاستحقاق بيتبع الحقيقة الاقتصادية. قوائمك الرسمية بالاستحقاق، وعينك دايمًا على التدفقات النقدية جنبها."],
+  ["p","لو حابب تتعمق في قوائم الاستحقاق، ابدأ بمقال IAS 1 على موقعنا وأسئلته في تطبيق إتقان IFRS."]
+ ],
+ "en": [
+  ["p","The most classic confusion for any new accountant: what is the difference between the cash basis and the accrual basis? That difference is the gap between seeing your money and seeing your real performance, and IFRS is built entirely on the second."],
+  ["h","The definition in two lines"],
+  ["p","Cash basis: record revenue when cash comes in and expenses when cash goes out. Accrual basis: record revenue when earned and expenses when incurred, regardless of cash movement. IFRS is built wholly on accrual; the cash basis is only available for limited purposes and very small entities under some regimes."],
+  ["x","One example explains everything","In December you delivered a 100,000 service collectible in February, and prepaid a full year's rent of 120,000. Cash basis in December: zero revenue and 120,000 expense, a big illusory loss. Accrual: 100,000 revenue and 10,000 rent for one month, a real profit. Same facts, two opposite pictures."],
+  ["h","Why accrual is more faithful"],
+  ["l",["It matches revenue with its expense in the same period (the matching principle), showing the activity's actual profitability.","It presents real rights and obligations, not just cash: receivables owed to you and payables owed by you.","It allows period comparisons without the distortions of payment timing.","This is what analysts, banks and investors rely on: a cash-only number is misleading for any business that trades on credit."]],
+  ["h","But cash does not die"],
+  ["p","That is why the cash flow statement sits beside the income statement: accrual tells you how much you earned; cash flows tell you how much cash you have left. A company can be profitable and cash-broke at the same time (huge credit sales with late collections), and the reverse is true too. The smart analyst reads both: profit is the quality of performance, cash is the quality of survival."],
+  ["h","Practical differences you will hit"],
+  ["l",["Credit sales: revenue on delivery under accrual, nothing under cash until collection.","Accrued expenses: December salaries paid in January are a December expense under accrual.","Deferred revenue: a prepaid maintenance contract is a liability under accrual, released to revenue as service is delivered.","Depreciation: a purely accrual concept with no cash counterpart after the asset's purchase."]],
+  ["p","Bottom line: cash follows the pocket; accrual follows economic reality. Your official statements run on accrual, and you keep a permanent eye on the cash flows beside them."],
+  ["p","If you want to go deeper into accrual statements, start with our IAS 1 article and its questions in the Itqan IFRS app."]
+ ]
+}

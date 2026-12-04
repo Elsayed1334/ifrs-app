@@ -1,5 +1,45 @@
 [
  {
+  "slug": "cash-vs-accrual-accounting",
+  "std": "عام",
+  "ta": "الأساس النقدي وأساس الاستحقاق: الفرق اللي بيبني المحاسبة كلها",
+  "te": "Cash versus accrual: the difference all accounting is built on",
+  "da": "تعريف بسيط، مثال واحد يوضح كل حاجة، ليه الاستحقاق أصدق، وليه الكاش لسه مهم، والفروق العملية الشائعة.",
+  "de": "A simple definition, one example that explains it all, why accrual is more faithful, why cash still matters, and the common practical differences."
+ },
+ {
+  "slug": "common-financial-reporting-errors",
+  "std": "عام",
+  "ta": "أشهر 8 أخطاء في إعداد القوائم المالية وإزاي تتجنبها",
+  "te": "The 8 most common financial reporting errors and how to avoid them",
+  "da": "إيراد مبكر، مخصصات وسادة، تصنيف تدفقات، ضريبة مؤجلة منسية، اضمحلال متجاهل، إيجارات خارج الميزانية، وقطع غلط.",
+  "de": "Early revenue, cushion provisions, cash flow misclassification, forgotten deferred tax, ignored impairment, off-balance-sheet leases, and bad cut-off."
+ },
+ {
+  "slug": "accounting-interview-questions-ifrs",
+  "std": "عام",
+  "ta": "أسئلة مقابلات المحاسبة في IFRS: أشهر الأسئلة وإجاباتها النموذجية",
+  "te": "IFRS accounting interview questions: the most common ones with model answers",
+  "da": "أسئلة المفاهيم والمعايير الكبرى والمواقف العملية، ونصائح الإجابة بطريقة تبين الفهم مش الحفظ.",
+  "de": "Concept, big-standard and scenario questions, with answer tips that show understanding rather than memorisation."
+ },
+ {
+  "slug": "ifrs-diploma-study-guide",
+  "std": "عام",
+  "ta": "خطة مذاكرة دبلومة IFRS: من الصفر للامتحان في 3 مراحل",
+  "te": "IFRS diploma study plan: from zero to exam in three phases",
+  "da": "شكل الامتحان، خطة المذاكرة الثلاثية، قواعد إدارة الوقت في القاعة، والأخطاء اللي بتسقط الناس.",
+  "de": "The exam format, the three-phase plan, exam-hall time management, and the mistakes that fail candidates."
+ },
+ {
+  "slug": "ifrs-19-subsidiaries-disclosures",
+  "std": "IFRS 19",
+  "ta": "IFRS 19 الجديد: إفصاحات مخففة للتابعات من 2027",
+  "te": "The new IFRS 19: reduced disclosures for subsidiaries from 2027",
+  "da": "قياس IFRS كامل مع إفصاح مخفف، شروط الأهلية، مثال المجموعات، وليه مهم للمجموعات في المنطقة.",
+  "de": "Full IFRS measurement with reduced disclosure, eligibility conditions, a group example, and why it matters for regional groups."
+ },
+ {
   "slug": "oci-comprehensive-income-explained",
   "std": "IAS 1",
   "ta": "الدخل الشامل الآخر OCI: اللي بيرجع للدخل واللي مش بيرجع",

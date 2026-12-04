@@ -1,0 +1,30 @@
+{
+ "ar": [
+  ["p","IFRS 19 معيار جديد صدر في 2024 ويطبق من 2027: بيسمح للشركات التابعة اللي عليها مساءلة عامة محدودة إنها تطبق المعايير الدولية الكاملة في الاعتراف والقياس، لكن بإفصاحات مخففة جدًا. فكرته: تخفيف عبء التقارير على المجموعات من غير ما يتضرر المستخدمين الحقيقيين لقوائم التابعة."],
+  ["h","مين المؤهل؟"],
+  ["l",["شركة تابعة (أمها بتعد قوائم مجمعة متاحة للعموم وفق IFRS).","مش عليها مساءلة عامة: أسهمها أو سنداتها مش متداولة في سوق عام، ومش مؤسسة بتحتفظ بأصول لصالح الغير كنشاط رئيسي.","الاختيار طوعي: التابعة المؤهلة ممكن تستخدمه أو تفضل على الإفصاحات الكاملة."]],
+  ["h","إيه اللي بيتخفف؟"],
+  ["p","الاعتراف والقياس والعرض زي IFRS الكاملة بالظبط، فالأرقام نفسها ما بتتغيرش. اللي بيتخفف هو الإفصاح: بدل مئات البنود المطلوبة في معايير زي IFRS 7 وIFRS 15 وIAS 24، IFRS 19 بيحدد قائمة مختصرة بأهم الإفصاحات اللي محتاجها مستخدم قوائم شركة تابعة (دائنون، بنوك، وملاك المجموعة)."],
+  ["x","مثال عملي","مجموعة مقيدة عندها 30 شركة تابعة، كل واحدة بتعد قوائم قانونية محلية. قبل IFRS 19: كل تابعة بتكتب إفصاحات IFRS كاملة رغم إن قارئ قوائمها الوحيد تقريبًا البنك والإدارة الأم. بعد IFRS 19: نفس الأرقام، بإيضاحات أخف بكتير، وتوفير وقت وتكلفة مراجعة ضخم على مستوى المجموعة."],
+  ["h","ليه ده مهم في منطقتنا؟"],
+  ["p","المجموعات العائلية والكبرى في السعودية والخليج عندها عشرات الكيانات التابعة غير المقيدة، وكلفة إعداد قوائم IFRS كاملة لكل واحدة عالية. IFRS 19 بيخلي التابعة تقفل قوائمها بسرعة بمعلومات كافية للبنوك والزكاة والمراجع، من غير تضخيم الإيضاحات. وده مكمل لمعيار SMEs: ده للتابعة اللي لازم IFRS كاملة قياسًا، وSMEs للي مسموح لها التبسيط في القياس نفسه."],
+  ["h","نقاط انتقالية"],
+  ["p","التطبيق من فترات تبدأ 1 يناير 2027 أو بعدها، والتطبيق المبكر مسموح. ولو تابعة اختارت IFRS 19 وسحبت الاختيار بعدين، بتتعامل كتغيير سياسة بأثر رجعي. وعلى الشركات متعددة الكيانات تحدد دلوقتي مين في كياناتها مؤهل وجهز القرار قبل موسم القوائم."],
+  ["p","الخلاصة: IFRS 19 = قياس IFRS كامل + إفصاح مخفف للتابعة غير المقيدة. أرقامك زي ما هي، ورقك أقل، ومجموعتك أسرع في القفل."],
+  ["p","تابع المقالات الجاية، وطبق إتقان IFRS هيواكب IFRS 19 بأسئلة فور استقرار متطلباته."]
+ ],
+ "en": [
+  ["p","IFRS 19 is a new standard issued in 2024 and effective from 2027: it lets subsidiaries without public accountability apply full IFRS recognition and measurement, but with heavily reduced disclosures. The idea: lighten the reporting burden on groups without harming the real users of subsidiary statements."],
+  ["h","Who qualifies?"],
+  ["l",["A subsidiary whose parent prepares publicly available consolidated statements under IFRS.","No public accountability: its shares or bonds are not traded in a public market, and it does not hold assets for others as a main business.","The choice is voluntary: an eligible subsidiary can use it or stay with full disclosures."]],
+  ["h","What is reduced?"],
+  ["p","Recognition, measurement and presentation follow full IFRS exactly, so the numbers themselves do not change. What shrinks is disclosure: instead of hundreds of required items across standards like IFRS 7, IFRS 15 and IAS 24, IFRS 19 defines a shortlist of the disclosures a subsidiary's statement users actually need (lenders, banks, and group owners)."],
+  ["x","A practical example","A listed group has 30 subsidiaries, each preparing local statutory statements. Before IFRS 19: every subsidiary writes full IFRS disclosures even though its only real readers are the bank and the parent. After IFRS 19: the same numbers with much lighter notes, and a large saving in time and audit cost across the group."],
+  ["h","Why it matters in our region"],
+  ["p","Family and large groups in Saudi and the Gulf run dozens of unlisted subsidiaries, and preparing full IFRS statements for each one is expensive. IFRS 19 lets a subsidiary close quickly with information sufficient for banks, zakat and auditors, without bloated notes. It complements the SMEs standard: IFRS 19 is for the subsidiary that must use full IFRS measurement, while SMEs is for those allowed simplification in measurement itself."],
+  ["h","Transitional points"],
+  ["p","It applies to periods beginning 1 January 2027 or later, with early application allowed. If a subsidiary uses IFRS 19 and later withdraws the choice, it is treated as a retrospective policy change. Multi-entity groups should identify their eligible entities now and prepare the decision before reporting season."],
+  ["p","Bottom line: IFRS 19 means full IFRS measurement with reduced disclosure for the unlisted subsidiary. Same numbers, less paper, faster group close."],
+  ["p","Keep an eye on the coming articles, and the Itqan IFRS app will track IFRS 19 with questions as its requirements settle."]
+ ]
+}

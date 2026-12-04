@@ -1,0 +1,30 @@
+{
+ "ar": [
+  ["p","مقابلات شغل المحاسبة في الشركات الكبيرة والشركات متعددة الجنسيات بقت بتسأل في المعايير الدولية بشكل مباشر. المقال ده أشهر الأسئلة وإزاي ترد عليها بطريقة تبين إنك فاهم مش حافظ."],
+  ["h","أسئلة المفاهيم الأساسية"],
+  ["l",["'إيه الفرق بين IFRS والمعايير المحلية/الأمريكية؟' ركز على فلسفة المبادئ مقابل القواعد، ومثال أو اتنين (إعادة التقييم، LIFO) من غير ما تدخل في قائمة طويلة.","'اشرح الإطار المفاهيمي.' عرف الأصل والالتزام بالسيطرة والتدفقات المستقبلية، واذكر الارتباط والعرض الأمين كخصائص للمعلومة المفيدة.","'إيه الفرق بين الجوهرية والتحفظ؟' الجوهرية معيار عرض محايد، والتحفظ المفرط نفسه انحياز ممنوع تحت الإطار الحديث."]],
+  ["h","أسئلة المعايير الكبرى"],
+  ["p","IFRS 15: هتتسأل عن الخمس خطوات، فاحفظها بمثال من شغلك (عقد صيانة سنوي، مشروع مقاولة). IFRS 16: سؤال 'إزاي الإيجار الجديد بيأثر على الميزانية وEBITDA؟' سؤال ثابت: جاوب بأصل حق الاستخدام والالتزام، وتحويل مصروف الإيجار لإهلاك وفايدة فيرفع EBITDA. IFRS 9: اعرف مراحل خسائر الائتمان المتوقعة التلاتة بالأرقام."],
+  ["x","سؤال وجواب نموذجي","المحاور: 'شركة باعت بضاعة بـ 1,000,000 بعقد يشمل صيانة سنتين، إزاي IFRS 15 يعالج ده؟' ردك: العقد فيه التزامان أدائيان (بضاعة + خدمة)، يتخصص سعر المعاملة عليهم بنسبة أسعار البيع المستقلة، إيراد البضاعة يتعترف عند التسليم، وإيراد الصيانة يتأجل ويتعترف على مدى السنتين. جملتين تثبت إنك شغال فعلًا."],
+  ["h","أسئلة الموقف العملي"],
+  ["p","'عميل كبير أفلس بعد قفل السنة وقبل اعتماد القوائم، تعمل إيه؟' ده IAS 10 مباشرة: لو التدهور المالي كان موجود يوم الميزانية، عدل المخصص؛ لو الحدث جديد تمامًا، افصح. 'الإدارة عايزة تسجل مخصص كبير السنة دي عشان 'تنضف' الأرباح، رأيك؟' ممنوع المخصصات العامة بدون التزام حالي تحت IAS 37، وده موقف أخلاقي ومهني وضّح فيه إنك تعرف تقول لأ بأسلوب مهني."],
+  ["h","أسئلة تتوقعها في 2026 وما بعدها"],
+  ["p","IFRS 18 والفئات الخمس لقائمة الدخل، وIFRS 19 للتابعات، وأسئلة عن الاستدامة (IFRS S1 وS2) لو الشركة دولية. وجهز إجابة عن تجربة حقيقية: نظام ERP اشتغلت عليه، إقفال شهري شاركت فيه، أو معيار طبقته فعلًا. التجربة بتفرق عن أي حفظ."],
+  ["p","الخلاصة: جهز تعريفات قصيرة بأمثلة من شغلك، احفظ الخمس خطوات وأثر IFRS 16 ومراحل ECL، وتدرب على أسئلة المواقف بنمط 'المعيار يقول... والمعالجة...'."],
+  ["p","تطبيق إتقان IFRS بنوك أسئلته بتدربك على نفس نمط الأسئلة دي بالعربي والإنجليزي، مثالي للتحضير قبل المقابلة بأسبوع."]
+ ],
+ "en": [
+  ["p","Accounting job interviews at large and multinational companies now ask about IFRS directly. This article covers the most common questions and how to answer in a way that shows understanding, not memorisation."],
+  ["h","Core concept questions"],
+  ["l",["'What is the difference between IFRS and local/US GAAP?' Focus on principles versus rules, with one or two examples (revaluation, LIFO) rather than a long list.","'Explain the Conceptual Framework.' Define asset and liability through control and future flows, and mention relevance and faithful representation as the characteristics of useful information.","'What is the difference between materiality and prudence?' Materiality is a neutral presentation threshold, and excessive prudence is itself a bias banned under the current framework."]],
+  ["h","Big-standard questions"],
+  ["p","IFRS 15: you will be asked for the five steps, so keep them with an example from your own work (an annual maintenance contract, a construction project). IFRS 16: 'how does the new lease model affect the balance sheet and EBITDA?' is a fixture: answer with the right-of-use asset and liability, and the rent expense splitting into depreciation and interest, which lifts EBITDA. IFRS 9: know the three expected credit loss stages with numbers."],
+  ["x","A model question and answer","Interviewer: 'A company sells goods for 1,000,000 in a contract including two years of maintenance; how does IFRS 15 treat this?' Your reply: the contract has two performance obligations (goods plus service), the transaction price is allocated by relative standalone selling prices, goods revenue is recognised on delivery, and maintenance revenue is deferred over the two years. Two sentences proving you actually work with this."],
+  ["h","Scenario questions"],
+  ["p","'A major customer went bankrupt after year end but before authorisation; what do you do?' That is straight IAS 10: if the deterioration existed at the reporting date, adjust the allowance; if the event is entirely new, disclose. 'Management wants to book a big provision this year to clean up earnings; your view?' General provisions without a present obligation are prohibited under IAS 37, and this is an ethical and professional moment where you show you can say no professionally."],
+  ["h","Questions to expect in 2026 and beyond"],
+  ["p","IFRS 18 and its five income statement categories, IFRS 19 for subsidiaries, and sustainability questions (IFRS S1 and S2) if the company is international. And prepare an answer about real experience: an ERP you worked on, a monthly close you took part in, or a standard you actually applied. Experience beats any memorisation."],
+  ["p","Bottom line: prepare short definitions with examples from your own work, memorise the five steps, the IFRS 16 effect and the ECL stages, and practise scenario answers in the pattern 'the standard says... so the treatment is...'."],
+  ["p","The Itqan IFRS app's question banks train you on exactly this question style in Arabic and English, ideal for the week before an interview."]
+ ]
+}

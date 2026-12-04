@@ -1,0 +1,30 @@
+{
+ "ar": [
+  ["p","قرارك تاخد دبلومة أو شهادة IFRS (زي دبلوم ACCA DipIFR أو شهادات الزمالة المحلية) قرار صح، بس أغلب الناس بتذاكر غلط: حفظ نصوص بدل تطبيق. الدليل ده خطة عملية من تجربة امتحانات حقيقية."],
+  ["h","اعرف شكل الامتحان الأول"],
+  ["p","دبلوم IFRS عادة امتحان واحد 3 ساعات وربع، 4 أسئلة × 25 درجة، أغلبها حسابات وتطبيق مع جزء نظري. النموذج ده شبه امتحانات ACCA المهنية: سيناريو، بيانات، ومطلوب إعداد أرقام وتفسيرها. يعني المذاكرة النظرية لوحدها مش هتعديك: لازم تحل بإيدك."],
+  ["h","خطة المذاكرة"],
+  ["l",["المرحلة الأولى (40% من الوقت): فهم المعايير الكبرى بالترتيب: IAS 16 وIAS 12 وIFRS 15 وIFRS 16 وIFRS 9 وIAS 37 والتجميع IFRS 3/10. دي بتيجي في كل امتحان تقريبًا.","المرحلة الثانية (40%): حل أسئلة تطبيقية على كل معيار بإيدك على ورق أو إكسل، مش قراءة الحلول. الحل اللي بتكتبه هو اللي بيثبت.","المرحلة التالتة (20%): امتحانات تجريبية كاملة بتوقيت حقيقي، ومراجعة أخطائك وتصنيفها: فهم ولا حساب ولا وقت."]],
+  ["h","قواعد ذهبية في قاعة الامتحان"],
+  ["l",["اقرا المطلوب الأول قبل السيناريو: عشان تعرف تستخرج إيه من البيانات.","وزع الوقت بالدرجات: 25 درجة = حوالي 48 دقيقة، وممنوع تتجاوزها مهما السؤال عاجبك.","اكتب خطوات الحساب: أغلب الدرجات على الطريقة مش الناتج النهائي. لو غلطت في رقم بس خطواتك صح، هتاخد معظم الدرجة.","الجزء النظري: اشرح بجمل قصيرة مباشرة، نقطة لكل فكرة، بمصطلح المعيار الصح."]],
+  ["x","مثال توزيع وقت","سؤال تجميع 25 درجة فيه بيانات كتير: اديله 48 دقيقة مقسمة: 10 قراءة وتحديد المطلوب، 30 حسابات وتوضيحات، 8 مراجعة. اللي بيقع في فخ الكمال في سؤال واحد بيخسر الامتحان كله."],
+  ["h","أخطاء بتسقط ناس كتير"],
+  ["p","حفظ تعريفات من غير فهم (الامتحان بيدي سيناريوهات مش تعريفات)، وقراءة الحلول بدل حلها، وإهمال المعايير الصغيرة (IAS 8 و10 و24 بتيجي دايمًا كجزء من سؤال كبير)، وعدم التدريب على الكتابة بالإنجليزية لو الامتحان إنجليزي."],
+  ["p","الخلاصة: فهم المعايير الكبرى، حل بإيدك، امتحانات تجريبية بتوقيت، وإدارة وقت صارمة. الدرجات في الطريقة مش في الحفظ."],
+  ["p","تطبيق إتقان IFRS معمول بالظبط للخطة دي: بنوك أسئلة على كل معيار، وأسئلة 25 درجة بصيغة الامتحان الحقيقي، ومحاكي امتحان كامل 4 أسئلة بتوقيت 3:15 ساعة."]
+ ],
+ "en": [
+  ["p","Deciding to take an IFRS diploma or certificate (like ACCA's DipIFR or local fellowship certificates) is a sound decision, but most people study the wrong way: memorising texts instead of applying. This guide is a practical plan from real exam experience."],
+  ["h","Know the exam format first"],
+  ["p","An IFRS diploma is usually one exam of 3 hours 15 minutes, 4 questions of 25 marks each, mostly computations and application with a written element. That mirrors ACCA professional exams: a scenario, data, and a requirement to prepare numbers and explain them. Pure theoretical study will not get you through: you must solve with your own hands."],
+  ["h","The study plan"],
+  ["l",["Phase one (40% of your time): understand the major standards in order: IAS 16, IAS 12, IFRS 15, IFRS 16, IFRS 9, IAS 37, and consolidation under IFRS 3/10. These appear in nearly every exam.","Phase two (40%): solve application questions on each standard by hand on paper or Excel, not by reading solutions. The answer you write is the one that sticks.","Phase three (20%): full mock exams under real timing, reviewing and classifying your errors: understanding, arithmetic, or time management."]],
+  ["h","Golden rules inside the exam hall"],
+  ["l",["Read the requirement before the scenario, so you know what to extract from the data.","Allocate time by marks: 25 marks means about 48 minutes, and never overrun no matter how much you like the question.","Write out your workings: most marks are for method, not the final figure. A wrong number with right steps still earns most of the marks.","For the written part: explain in short direct sentences, one point per idea, with the correct standard terminology."]],
+  ["x","A time allocation example","A 25-mark consolidation question packed with data gets 48 minutes split as: 10 reading and pinning the requirement, 30 computations and workings, 8 review. Falling into the perfection trap on one question loses the whole exam."],
+  ["h","Mistakes that fail many candidates"],
+  ["p","Memorising definitions without understanding (the exam gives scenarios, not definitions), reading solutions instead of solving, neglecting the small standards (IAS 8, 10 and 24 always appear inside a big question), and not practising writing in English when the exam is in English."],
+  ["p","Bottom line: understand the major standards, solve by hand, mock exams under timing, and strict time management. Marks live in the method, not in memorisation."],
+  ["p","The Itqan IFRS app is built exactly for this plan: question banks per standard, 25-mark questions in real exam format, and a full exam simulator of 4 questions in 3:15 hours."]
+ ]
+}

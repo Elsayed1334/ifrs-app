@@ -1,0 +1,30 @@
+{
+ "ar": [
+  ["p","الدخل الشامل الآخر (OCI) أكتر جزء في قائمة الدخل بيتفهم غلط: بنود حقيقية بتتحرك فيها ثروة المساهمين، لكنها خارج الربح الصافي. المقال ده يفك اللبس: إيه اللي بيدخل OCI، وليه، وإيه مصيره بعد كده."],
+  ["h","الفكرة الأساسية"],
+  ["p","الربح الصافي بيعكس أداء النشاط، لكن فيه مكاسب وخسائر غير محققة بتحصل على أصول والتزامات ولو دخلت قائمة الدخل هتخلي الأرباح تتقلب بشكل مضلل. الحل: قاعة انتظار اسمها OCI، بتتجمع فيها البنود دي ضمن حقوق الملكية لحد ما مصيرها يتحدد."],
+  ["h","القسمة الذهبية: بيرجع ولا لأ؟"],
+  ["l",["بنود هتتعاد تدويرها للدخل (recycled): فروق تحويل العمليات الأجنبية (تسحب عند بيع الفرع)، أدوات تحوط التدفقات النقدية (تسحب لما التدفق يحصل)، وتحت IAS 39 القديم الأصول المتاحة للبيع.","بنود مش هترجع أبدًا: فروق إعادة تقييم الأصول الثابتة وغير الملموسة (IAS 16/38)، والفروق الاكتوارية في منافع الموظفين المحددة (IAS 19)، ومكاسب استثمارات حقوق ملكية مصنفة FVOCI تحت IFRS 9، وجزء مخاطر الائتمان الخاصة في الالتزامات المالية المصنفة بالقيمة العادلة."]],
+  ["x","مثال","عندك مصنع قيمته الدفترية 2,000,000 وقيمته العادلة 2,800,000: الـ 800,000 تروح OCI واحتياطي إعادة تقييم. لو بعت المصنع بعدين، الاحتياطي ده ممكن يتحول مباشرة للأرباح المبقاة (مش قائمة الدخل) أو يستهلك مع الإهلاك. أما فروق تحويل فرعك الأجنبي المتراكمة، يوم تبيعه بتتسحب كلها لقائمة الدخل كجزء من ربح البيع."],
+  ["h","ليه الفرق مهم عمليًا؟"],
+  ["p","لأن الاحتياطيات المختلفة ليها مصير مختلف: احتياطي إعادة التقييم ممكن يمول توزيعات في بعض الأنظمة القانونية، لكن فروق التحويل ممكن تضرب الدخل بضربة واحدة عند البيع. والمحلل اللي بيقرا EPS بس بيفوته إن الدخل الشامل الكلي هو الصورة الكاملة لحركة الثروة."],
+  ["h","نقاط امتحانية متكررة"],
+  ["l",["إعادة التقييم لأول مرة بزيادة: OCI. عكس انخفاض سابق اتخصم من الدخل: يرجع للدخل بحد ما اتخصم، والزيادة OCI.","الفروق الاكتوارية في IAS 19: OCI ومش بترجع أبدًا، وممكن تتحول داخليًا داخل حقوق الملكية.","تحت IFRS 9، أسهم FVOCI: التوزيعات بس هي اللي بتروح الدخل، وفروق القيمة العادلة عند البيع ما بترجعش الدخل أبدًا."]],
+  ["p","الخلاصة: OCI قاعة انتظار حقوق الملكية. اسأل عن كل بند: بيرجع للدخل ولا لأ؟ تحويل عملات وبعض التحوط = بيرجع. إعادة تقييم واكتواري وأسهم FVOCI = ما بيرجعش."],
+  ["p","أسئلة OCI في تطبيق إتقان IFRS مبعثرة على معايير IAS 1 و16 و19 وIFRS 9، وهتلاقيها مجمعة في الامتحانات التجريبية."]
+ ],
+ "en": [
+  ["p","Other comprehensive income (OCI) is the most misunderstood part of the income statement: real movements in shareholder wealth that bypass net profit. This article clears the fog: what enters OCI, why, and what happens to it afterwards."],
+  ["h","The core idea"],
+  ["p","Net profit reflects business performance, but there are unrealised gains and losses on assets and liabilities that would make earnings swing misleadingly if they passed through profit or loss. The solution: a waiting room called OCI, where these items accumulate within equity until their fate is decided."],
+  ["h","The golden split: recycled or not?"],
+  ["l",["Items that will be recycled to profit or loss: foreign operation translation differences (recycled on disposal of the subsidiary), cash flow hedge instruments (recycled when the hedged flow occurs), and under the old IAS 39, available-for-sale assets.","Items that never return: revaluation surpluses on property and intangibles (IAS 16/38), actuarial differences under defined benefit plans (IAS 19), gains on equity investments designated FVOCI under IFRS 9, and the own-credit portion of financial liabilities at fair value."]],
+  ["x","Example","You hold a plant with a 2,000,000 carrying amount and a 2,800,000 fair value: the 800,000 goes to OCI and a revaluation reserve. When you later sell the plant, that reserve may transfer directly to retained earnings (not profit or loss) or be consumed through depreciation. But your foreign subsidiary's accumulated translation differences are all pulled into profit or loss as part of the disposal gain on the day you sell it."],
+  ["h","Why does the difference matter in practice?"],
+  ["p","Because different reserves have different fates: a revaluation reserve may fund distributions under some legal systems, while translation differences can hit profit in one blow on disposal. And an analyst reading EPS alone misses that total comprehensive income is the full picture of wealth movement."],
+  ["h","Repeated exam points"],
+  ["l",["A first-time upward revaluation: OCI. Reversing a previous downward revaluation that was expensed: back to profit or loss up to the expensed amount, the excess to OCI.","Actuarial differences under IAS 19: OCI, never recycled, though transferable within equity.","Under IFRS 9, FVOCI equities: only dividends reach profit or loss; fair value differences never recycle even on sale."]],
+  ["p","Bottom line: OCI is an equity waiting room. For every item ask: does it return to profit or not? Currency translation and some hedging return. Revaluation, actuarial and FVOCI equities do not."],
+  ["p","OCI questions in the Itqan IFRS app are spread across IAS 1, 16, 19 and IFRS 9, and you will find them gathered in the mock exams."]
+ ]
+}

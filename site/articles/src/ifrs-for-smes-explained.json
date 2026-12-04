@@ -1,0 +1,30 @@
+{
+ "ar": [
+  ["p","معيار IFRS للمنشآت الصغيرة والمتوسطة (IFRS for SMEs) هو النسخة المبسطة من المعايير الدولية الكاملة، مخصوص للشركات اللي مش مطالبة بالمساءلة العامة. حوالي 230 صفحة بدل آلاف الصفحات، ومعالجات أبسط في أغلب المواضيع."],
+  ["h","مين يقدر يستخدمه؟"],
+  ["p","الشرط الأساسي: المنشأة ما يكونش عليها مساءلة عامة، يعني مش مقيدة في بورصة ومش مؤسسة مالية بتحتفظ بأصول لصالح الغير بشكل رئيسي (بنوك وشركات تأمين). الحجم مش هو المعيار الرسمي، لكن عمليًا دي شريحة الشركات العائلية والمتوسطة. وكل دولة بتقرر تبنيه أو تعديله، زي ما حصل في دول عربية كتير."],
+  ["h","أهم التبسيطات"],
+  ["l",["الأدوات المالية: معظمها بالتكلفة المطفأة، والقيمة العادلة بس للمتداولة بشكل واضح. مفيش تعقيدات IFRS 9 الكاملة.","الشهرة: بتهلك على عمر مقدر (حتى 10 سنين لو مفيش تقدير موثوق) مع اختبار اضمحلال عند المؤشرات، مش سنوي إجباري.","الأصول الثابتة والاستثمارية: نموذج التكلفة هو الأساس، والعقار الاستثماري بالقيمة العادلة بس لو قياسها متاح من غير تكلفة أو جهد مبالغ فيه.","البحث والتطوير: كله مصروف، مفيش رسملة تطوير.","المنافع المحددة: تبسيطات في المحاسبة الاكتوارية، والفروق الاكتوارية ممكن تروح الدخل مباشرة.","الإيجارات: تقسيم تمويلي/تشغيلي تقليدي زي IAS 17 القديم، مش نموذج حق الاستخدام."]],
+  ["x","مثال","شركة عائلية عندها عقار مؤجر. تحت IFRS الكاملة لو اختارت نموذج القيمة العادلة هتحتاج تقييم سنوي معتمد وتكلفته عالية. تحت معيار SMEs: بالتكلفة والإهلاك العادي، طالما القيمة العادلة مش متاحة بسهولة. نفس العقار، عبء تقارير أقل بكتير."],
+  ["h","التحديث الدوري"],
+  ["p","المعيار بيتراجع شامل كل بضع سنين. التحديث الأخير (2025) قرب المعيار أكتر للمعايير الكاملة في الإيراد (نموذج خمس خطوات مبسط) والأدوات المالية وإدخال نموذج مستوحى من IFRS 16 للإيجارات، مع تطبيق من 2027. لو شغال بيه راجع النسخة المعتمدة في بلدك وتاريخ نفاذها."],
+  ["h","اختار أنهي؟"],
+  ["p","لو شركتك هتقيد في بورصة أو بتجمع تمويل مؤسسي كبير، IFRS الكاملة هي الطريق. لو شركة عائلية أو متوسطة بتقفل قوائمها للبنوك والضرايب والملاك، معيار SMEs أخف وأرخص وأوضح، وبيقبله معظم المراجعين والبنوك في المنطقة."],
+  ["p","الخلاصة: معيار SMEs = نفس روح IFRS بحجم أصغر: تكلفة بدل قيمة عادلة في أغلب الحالات، شهرة تتهلك، تطوير مصروف، وإيجارات تقليدية."],
+  ["p","وعشان تفهم الفروق بالتفصيل، تطبيق إتقان IFRS بيشرح المعايير الكاملة اللي بُني عليها التبسيط."]
+ ],
+ "en": [
+  ["p","The IFRS for SMEs standard is the simplified version of full IFRS, built for companies without public accountability. Around 230 pages instead of thousands, with simpler treatments across most topics."],
+  ["h","Who can use it?"],
+  ["p","The core condition: the entity has no public accountability, meaning it is not listed and is not a financial institution holding assets for others as a main activity (banks, insurers). Size is not the official criterion, but in practice this is the family-owned and mid-size segment. Each country decides whether to adopt or adapt it, as many Arab countries have done."],
+  ["h","The main simplifications"],
+  ["l",["Financial instruments: mostly at amortised cost, with fair value only for clearly traded ones. None of IFRS 9's full complexity.","Goodwill: amortised over an estimated life (up to 10 years without a reliable estimate) with impairment testing on indicators, not a mandatory annual test.","Fixed and investment property: the cost model is the baseline; investment property at fair value only when measurable without undue cost or effort.","Research and development: all expensed, no development capitalisation.","Defined benefits: actuarial accounting is simplified, and actuarial differences can go straight to profit or loss.","Leases: the traditional finance/operating split like the old IAS 17, not the right-of-use model."]],
+  ["x","Example","A family company owns a rented-out building. Under full IFRS with the fair value model it would need an annual certified valuation at real cost. Under the SMEs standard: cost with ordinary depreciation, as long as fair value is not readily available. Same building, much lighter reporting burden."],
+  ["h","The periodic update"],
+  ["p","The standard is reviewed comprehensively every few years. The latest update (2025) moves it closer to full IFRS on revenue (a simplified five-step model) and financial instruments, and introduces an IFRS 16-inspired lease model, effective from 2027. If you work with it, check the version adopted in your country and its effective date."],
+  ["h","Which one to choose?"],
+  ["p","If your company plans to list or raise large institutional funding, full IFRS is the path. If it is a family or mid-size company closing its books for banks, tax authorities and owners, the SMEs standard is lighter, cheaper and clearer, and most auditors and banks in the region accept it."],
+  ["p","Bottom line: the SMEs standard is the spirit of IFRS at a smaller size: cost instead of fair value in most cases, amortised goodwill, expensed development, and traditional leases."],
+  ["p","To understand the differences in detail, the Itqan IFRS app explains the full standards on which the simplifications were built."]
+ ]
+}

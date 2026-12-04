@@ -1,0 +1,32 @@
+{
+ "ar": [
+  ["p","لو أول مرة تسمع عن المعايير الدولية للتقارير المالية (IFRS) وحاسس إن الموضوع ضخم، المقال ده ليك: هنمشي على الفكرة والتاريخ والهيكل وخطة التعلم، من غير تعقيد."],
+  ["h","إيه هي المعايير الدولية أصلًا؟"],
+  ["p","IFRS مجموعة قواعد محاسبية بيصدرها مجلس معايير المحاسبة الدولية (IASB) عشان قوائم الشركات في أي دولة تتكلم نفس اللغة. لما مستثمر في لندن يقرا قوائم شركة في الرياض وشركة في ساو باولو بنفس القواعد، المقارنة تصبح حقيقية. الهدف: شفافية وقابلية مقارنة عبر الحدود."],
+  ["h","IFRS وIAS: إيه الفرق؟"],
+  ["p","المعايير القديمة اتسمت IAS (International Accounting Standards) واتوقفت عن الصدور من 2001 لما اتأسس IASB، لكنها لسه سارية. المعايير الجديدة بتصدر باسم IFRS. يعني IAS 16 للأصول الثابتة من العهد القديم، وIFRS 16 للإيجارات من العهد الجديد. الاتنين نفس المكانة، وده سبب الخلط الشهير في الترقيم."],
+  ["h","الإطار المفاهيمي: الدستور اللي فوق الكل"],
+  ["p","قبل أي معيار فيه الإطار المفاهيمي (Conceptual Framework): تعريف الأصل والالتزام والإيراد والمصروف، وخصائص المعلومة المفيدة (الارتباط والعرض الأمين)، ومفاهيم القياس. لما معيار ما يغطيش حالة معينة، بترجع للإطار. مش معيار إلزامي بنفسه، لكنه المرجع الفكري لكل المعايير."],
+  ["h","أهم المعايير اللي هتقابلها"],
+  ["l",["IAS 1 لعرض القوائم، وIAS 16 للأصول الثابتة، وIAS 2 للمخزون: أساسيات أي محاسب.","IFRS 15 للإيراد وIFRS 9 للأدوات المالية وIFRS 16 للإيجارات: التلاتة الكبار اللي غيروا المهنة.","IFRS 3 وIFRS 10 للتجميع: لما تشتغل في مجموعات.","IFRS 18 الجديد لعرض قائمة الدخل من 2027: المستقبل القريب."]],
+  ["h","إزاي تبدأ تتعلم؟"],
+  ["p","ابدأ بالإطار المفاهيمي وIAS 1 عشان تفهم اللغة، بعدين IAS 16 وIAS 2 وIAS 12 كقاعدة عملية، وبعدها التلاتة الكبار IFRS 15 و9 و16. اقرأ المعيار بأمثلة محلولة مش نص جاف، وحل أسئلة على كل معيار قبل ما تنتقل للي بعده. ولما تحس إنك جاهز، اختبر نفسك بمحاكي امتحان كامل."],
+  ["p","الخلاصة: IFRS لغة واحدة لقوائم العالم، IAS قديم ساري وIFRS جديد، والإطار المفاهيمي هو المرجع. ابدأ بالأساسيات وتدرج، والتطبيق بالأسئلة أهم من الحفظ."],
+  ["p","تطبيق إتقان IFRS بياخدك في الرحلة دي خطوة بخطوة: شرح كل معيار بالعربي والإنجليزي، وبنوك أسئلة، ومحاكي امتحانات كامل."]
+ ],
+ "en": [
+  ["p","If this is your first time hearing about International Financial Reporting Standards (IFRS) and the topic feels huge, this article is for you: we will walk through the idea, the history, the structure and a learning plan, without the complications."],
+  ["h","What is IFRS, really?"],
+  ["p","IFRS is a set of accounting rules issued by the International Accounting Standards Board (IASB) so that company statements in any country speak the same language. When an investor in London reads statements from a company in Riyadh and another in Sao Paulo under the same rules, comparison becomes real. The goal: transparency and comparability across borders."],
+  ["h","IFRS versus IAS: what is the difference?"],
+  ["p","The older standards were called IAS (International Accounting Standards) and stopped being issued in 2001 when the IASB was formed, but they remain in force. New standards come out as IFRS. So IAS 16 for fixed assets is from the old era, and IFRS 16 for leases is from the new one. Both carry the same weight, which is why the numbering confuses everyone."],
+  ["h","The Conceptual Framework: the constitution above it all"],
+  ["p","Before any standard sits the Conceptual Framework: the definitions of asset, liability, income and expense, the characteristics of useful information (relevance and faithful representation), and measurement concepts. When no standard covers a situation, you fall back to the Framework. It is not binding by itself, but it is the intellectual reference behind every standard."],
+  ["h","The standards you will meet most"],
+  ["l",["IAS 1 for presentation, IAS 16 for fixed assets, IAS 2 for inventory: every accountant's basics.","IFRS 15 for revenue, IFRS 9 for financial instruments and IFRS 16 for leases: the big three that changed the profession.","IFRS 3 and IFRS 10 for consolidation: when you work in groups.","The new IFRS 18 for income statement presentation from 2027: the near future."]],
+  ["h","How do you start learning?"],
+  ["p","Start with the Conceptual Framework and IAS 1 to learn the language, then IAS 16, IAS 2 and IAS 12 as a practical base, then the big three: IFRS 15, 9 and 16. Study each standard through worked examples rather than dry text, and solve questions on each standard before moving to the next. When you feel ready, test yourself with a full exam simulator."],
+  ["p","Bottom line: IFRS is one language for the world's statements, IAS is old but valid and IFRS is new, and the Conceptual Framework is the reference. Start with the basics, build up, and practising questions beats memorising."],
+  ["p","The Itqan IFRS app takes you through that journey step by step: every standard explained in Arabic and English, question banks, and a full exam simulator."]
+ ]
+}

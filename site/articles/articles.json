@@ -1,5 +1,37 @@
 [
  {
+  "slug": "oci-comprehensive-income-explained",
+  "std": "IAS 1",
+  "ta": "الدخل الشامل الآخر OCI: اللي بيرجع للدخل واللي مش بيرجع",
+  "te": "OCI explained: what recycles to profit and what never does",
+  "da": "قاعة انتظار حقوق الملكية: فروق التحويل والتحوط بترجع، وإعادة التقييم والاكتواري وأسهم FVOCI لأ، بأمثلة محلولة.",
+  "de": "The equity waiting room: translation and hedging recycle, revaluation, actuarial and FVOCI equities never do, with worked examples."
+ },
+ {
+  "slug": "ifrs-for-smes-explained",
+  "std": "SMEs",
+  "ta": "معيار IFRS للمنشآت الصغيرة والمتوسطة: النسخة المبسطة باختصار",
+  "te": "IFRS for SMEs: the simplified version in brief",
+  "da": "مين يستخدمه، أهم التبسيطات عن المعايير الكاملة، تحديث 2025، وإزاي تختار بين النسختين.",
+  "de": "Who can use it, the main simplifications versus full IFRS, the 2025 update, and how to choose between the two."
+ },
+ {
+  "slug": "ifrs-vs-us-gaap-differences",
+  "std": "عام",
+  "ta": "IFRS وUS GAAP: الفروق الحقيقية اللي بتتسأل فيها",
+  "te": "IFRS vs US GAAP: the real differences you get asked about",
+  "da": "مبادئ مقابل قواعد، LIFO، إعادة التقييم، استرداد الاضمحلال، ورسملة التطوير، بمثال عملي.",
+  "de": "Principles versus rules, LIFO, revaluation, impairment reversal, and development capitalisation, with a practical example."
+ },
+ {
+  "slug": "intro-to-ifrs-beginners",
+  "std": "عام",
+  "ta": "مدخل للمعايير الدولية IFRS للمبتدئين: منين تبدأ؟",
+  "te": "Introduction to IFRS for beginners: where to start?",
+  "da": "الفكرة والتاريخ، الفرق بين IAS وIFRS، الإطار المفاهيمي، أهم المعايير، وخطة تعلم عملية.",
+  "de": "The idea and history, IAS versus IFRS, the Conceptual Framework, the key standards, and a practical study plan."
+ },
+ {
   "slug": "ias-26-retirement-plans-explained",
   "std": "IAS 26",
   "ta": "قوائم خطط منافع التقاعد في IAS 26: تقرير الخطة نفسها",

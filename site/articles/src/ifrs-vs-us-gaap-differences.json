@@ -1,0 +1,30 @@
+{
+ "ar": [
+  ["p","سؤال بتسأله كتير: إيه الفرق بين المعايير الدولية IFRS والمعايير الأمريكية US GAAP؟ الإجابة المختصرة: نفس الهدف، فلسفتين مختلفتين. IFRS مبني على المبادئ وبيعتمد على حكمك المهني، وUS GAAP مبني على القواعد التفصيلية. بس الشيطان في التفاصيل."],
+  ["h","الفلسفة أولًا"],
+  ["p","IFRS بيديك المبدأ ويسيبلك مساحة الحكم: 'اعترف بالإيراد لما تتحكم في المنفعة ينتقل'. US GAAP بيديك قواعد تفصيلية لكل صناعة وكل حالة تقريبًا. النتيجة: محاسب IFRS بيفكر أكتر، ومحاسب GAAP بيدور على القاعدة. مفيش أحسن مطلق، لكن طريقة تفكيرك كمحاسب بتتشكل بالنظام اللي اتدربت عليه."],
+  ["h","أشهر الفروق الفنية"],
+  ["l",["المخزون: LIFO ممنوع في IFRS ومسموح في GAAP. لو شركة أمريكية بتستخدم LIFO، فرق التضخم بيظهر مباشرة في أرباحها.","الأصول الثابتة: IFRS يسمح بنموذج إعادة التقييم (تزود الأصل لفوق)، GAAP يمنعه: التكلفة التاريخية بس.","استرداد الاضمحلال: مسموح في IFRS (مع استثناء الشهرة)، ممنوع في GAAP.","مصروفات التطوير: IFRS يرسملها بشروط الستة في IAS 38، GAAP غالبًا يحملها مصروف (مع استثناءات برمجيات محددة).","تصنيف الفوائد في التدفقات: IFRS يدي اختيارات، GAAP يقيد الفوائد المدفوعة والمقبوضة والتوزيعات المقبوضة في التشغيلية والمدفوعة في التمويلية."]],
+  ["h","فروق العرض"],
+  ["p","IFRS بيطلب قائمة مركز مالي تالتة لما يحصل إعادة عرض بأثر رجعي، وGAAP مش دايمًا. عرض الدخل الشامل قريب في الاتنين، لكن بنود OCI القابلة لإعادة التدوير بتتعامل بشكل مختلف في التفاصيل. وتسمية القوائم نفسها أحرّ في IFRS."],
+  ["x","مثال عملي","شركة عندها أرض اشتريتها بـ 1,000,000 وقيمتها السوقية 3,000,000. تحت IFRS بنموذج إعادة التقييم: الميزانية ممكن تبين 3,000,000 والفرق في احتياطي إعادة تقييم. تحت GAAP: الأرض تفضل بـ 1,000,000 مهما طلعت قيمتها. نفس الأصل، ميزانيتين مختلفتين بمليونين."],
+  ["h","يعني إيه ليك كمحاسب عربي؟"],
+  ["p","السوق العربي والسعودي تحديدًا IFRS بالكامل. بس لو بتستهدف شغل في شركات أمريكية أو متعددة الجنسيات، أو بتفكر في شهادة CPA بجانب CMA أو دبلومة IFRS، لازم تكون عارف الفروق دي بالظبط لأنها أسئلة مقابلات كلاسيكية. اعرف القاعدة العامة: IFRS = مبادئ وحكم، GAAP = قواعد وتفصيل."],
+  ["p","الخلاصة: نفس الوجهة، طريقين. LIFO، إعادة التقييم، استرداد الاضمحلال، والتطوير: دي الفروق الأربعة اللي بتسأل فيها دايمًا."],
+  ["p","تطبيق إتقان IFRS بيركز على المعايير الدولية بالتفصيل، وبنوك الأسئلة فيه بتغطي النقاط اللي بتختلف فيها عن GAAP."]
+ ],
+ "en": [
+  ["p","A question that comes up a lot: what is the difference between IFRS and US GAAP? The short answer: same goal, two philosophies. IFRS is principle-based and leans on your professional judgement; US GAAP is rule-based and detailed. But the devil is in the details."],
+  ["h","Philosophy first"],
+  ["p","IFRS gives you the principle and leaves room for judgement: 'recognise revenue when control of the benefit transfers'. US GAAP gives you detailed rules for nearly every industry and case. The result: the IFRS accountant thinks more; the GAAP accountant looks up the rule. Neither is absolutely better, but your thinking style as an accountant is shaped by the system you trained on."],
+  ["h","The most famous technical differences"],
+  ["l",["Inventory: LIFO is banned under IFRS and allowed under GAAP. If an American company uses LIFO, inflation shows up directly in its profits.","Fixed assets: IFRS allows the revaluation model (push the asset upward); GAAP forbids it: historical cost only.","Impairment reversal: allowed under IFRS (except goodwill), prohibited under GAAP.","Development costs: IFRS capitalises them under IAS 38's six criteria; GAAP mostly expenses them, with specific software exceptions.","Interest classification in cash flows: IFRS gives choices; GAAP fixes interest paid and received and dividends received in operating, dividends paid in financing."]],
+  ["h","Presentation differences"],
+  ["p","IFRS requires a third balance sheet when a retrospective restatement occurs; GAAP does not always. Comprehensive income presentation is similar in both, but the details of recyclable OCI items differ. Even statement naming is freer under IFRS."],
+  ["x","A practical example","A company holds land bought for 1,000,000 with a market value of 3,000,000. Under IFRS with the revaluation model, the balance sheet can show 3,000,000 with the difference in a revaluation reserve. Under GAAP, the land stays at 1,000,000 no matter how high its value climbs. Same asset, two balance sheets two million apart."],
+  ["h","What does this mean for you as an Arab accountant?"],
+  ["p","The Arab market, and Saudi specifically, is fully IFRS. But if you are targeting work with American or multinational companies, or considering the CPA alongside a CMA or an IFRS diploma, you need to know these differences precisely because they are classic interview questions. Remember the general rule: IFRS means principles and judgement, GAAP means rules and detail."],
+  ["p","Bottom line: same destination, two roads. LIFO, revaluation, impairment reversal, and development costs: the four differences you will always be asked about."],
+  ["p","The Itqan IFRS app focuses on the international standards in depth, and its question banks cover exactly the points where they differ from GAAP."]
+ ]
+}

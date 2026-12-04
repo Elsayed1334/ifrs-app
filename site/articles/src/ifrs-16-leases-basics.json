@@ -1,100 +1,40 @@
 {
  "ar": [
-  [
-   "p",
-   "قبل IFRS 16 كان المستأجر بيفرّق بين إيجار تمويلي وتشغيلي، والتشغيلي ما كانش بيظهر في قائمة المركز المالي. IFRS 16 غيّر ده: المستأجر بيعمل نموذج واحد لمعظم العقود."
-  ],
-  [
-   "h",
-   "إيه اللي بيتسجل في بداية العقد؟"
-  ],
-  [
-   "l",
-   [
-    "التزام الإيجار: القيمة الحالية للدفعات الإيجارية غير المسددة، مخصومة بسعر الفائدة الضمني في العقد، أو بمعدل الاقتراض الإضافي للمستأجر لو مش معروف.",
-    "أصل حق الاستخدام: التزام الإيجار + أي دفعات مقدمة + التكاليف المباشرة الأولية + تقدير تكاليف التفكيك لو فيه."
-   ]
-  ],
-  [
-   "h",
-   "بعد كده"
-  ],
-  [
-   "l",
-   [
-    "الأصل بيتهلك (عادة بالقسط الثابت على مدة العقد أو العمر الإنتاجي أيهما أقصر لو الملكية مش هتنتقل).",
-    "الالتزام بتتضاف عليه الفائدة وبتنقص بالدفعات. مصروف الفائدة بيتحسب بسعر الخصم على الرصيد."
-   ]
-  ],
-  [
-   "x",
-   "مثال مبسّط",
-   "عقد 3 سنين، دفعة سنوية 10,000 في آخر السنة، ومعدل الخصم 10%. القيمة الحالية = 10,000 × 2.4869 = 24,869. القيد: مدين أصل حق استخدام 24,869 / دائن التزام إيجار 24,869. الفائدة في السنة الأولى = 2,487."
-  ],
-  [
-   "h",
-   "استثناءان اختياريان"
-  ],
-  [
-   "p",
-   "العقود قصيرة الأجل (12 شهراً أو أقل) والأصول منخفضة القيمة: ممكن تُصرف دفعاتها بالقسط الثابت من غير ما تسجّل أصل والتزام."
-  ],
-  [
-   "h",
-   "المؤجر"
-  ],
-  [
-   "p",
-   "المؤجر لسه بيصنّف العقد: تمويلي (بينقل معظم المخاطر والمنافع) أو تشغيلي (بيحتفظ بالأصل وبيسجل إيراد إيجار بالقسط الثابت)."
-  ]
+  ["p","قبل IFRS 16 كان المستأجر بيفرّق بين إيجار تمويلي وتشغيلي، والتشغيلي ما كانش بيظهر في قائمة المركز المالي أصلًا، فكانت الشركات بتحجز طيارات ومخازن بعقود تشغيلية من غير ما يظهر عليها مليم التزام. IFRS 16 قفل الباب ده: المستأجر بيستخدم نموذج واحد لمعظم العقود، أصل حق استخدام والتزام إيجار، فبقى الميزان بيعكس حقيقة الالتزامات."],
+  ["h","العقد ده إيجار أصلًا؟"],
+  ["p","العقد بيبقى إيجار (أو بيحتوي على إيجار) لو بيديك الحق في التحكم في استخدام أصل محدد لفترة مقابل مقابل مادي. الشرطين المهمين: فيه أصل محدد (صراحة أو ضمنًا، والمورّد ماعندوش حق استبدال جوهري)، وأنت اللي بتوجه استخدام الأصل وبتحصل على معظم منافعه الاقتصادية طوال فترة الاستخدام. عقود الخدمة العادية مش إيجار."],
+  ["h","إيه اللي بيتسجل في بداية العقد؟"],
+  ["l",["التزام الإيجار: القيمة الحالية للدفعات الإيجارية غير المسددة، مخصومة بسعر الفائدة الضمني في العقد، أو بمعدل الاقتراض الإضافي للمستأجر لو مش معروف.","الدفعات اللي بتدخل في القياس: الثابتة، والمتغيرة المرتبطة بمؤشر أو سعر، ومبلغ ضمان القيمة المتبقية المتوقع دفعه، وسعر التنفيذ لخيار الشراء لو متأكد بشكل معقول إنك هتستخدمه، وغرامات الإنهاء لو المدة بتفترض الإنهاء.","أصل حق الاستخدام: التزام الإيجار + أي دفعات مقدمة قبل أو عند بداية العقد + التكاليف المباشرة الأولية + تقدير تكاليف التفكيك والإزالة لو فيه التزام."]],
+  ["h","مدة الإيجار"],
+  ["p","المدة = الفترة غير القابلة للإلغاء + فترات التجديد لو متأكد بشكل معقول إنك هتجدد + فترات ما بعد الإنهاء لو متأكد بشكل معقول إنك مش هتنهي. تقدير المدة مهم لأنه بيغير القيمة الحالية كلها."],
+  ["h","القياس اللاحق"],
+  ["l",["الأصل بيتهلك (عادة بالقسط الثابت على مدة العقد، أو على العمر الإنتاجي لو الملكية هتنتقل أو فيه خيار شراء شبه مؤكد).","الالتزام بيزيد بالفائدة وبينقص بالدفعات: مصروف الفائدة = سعر الخصم × رصيد الالتزام أول المدة، فبتكون الفايدة أكبر في السنين الأولى.","لو الدفعات اتغيرت بسبب تغير مؤشر أو إعادة تقدير للمدة، بتعيد قياس الالتزام وتعدل الأصل في المقابل."]],
+  ["x","مثال محلول","عقد 3 سنين، دفعة سنوية 10,000 في آخر كل سنة، ومعدل الخصم 10%. القيمة الحالية = 10,000 × 2.4869 = 24,869. القيد في البداية: مدين أصل حق استخدام 24,869 / دائن التزام إيجار 24,869. فايدة السنة الأولى = 24,869 × 10% = 2,487، والرصيد بعد الدفعة = 24,869 + 2,487 − 10,000 = 17,356. الإهلاك السنوي = 24,869 ÷ 3 = 8,290 تقريبًا. لاحظ: مجموع مصروف الفايدة والإهلاك في السنين الأولى أكبر من الدفعة النقدية، ودي نقطة امتحانية كلاسيكية."],
+  ["h","استثناءان اختياريان"],
+  ["p","العقود قصيرة الأجل (12 شهرًا أو أقل من غير خيار شراء) وعقود الأصول منخفضة القيمة لما تكون جديدة (زي اللابتوبات والأثاث الصغير): ممكن تصرف دفعاتها بالقسط الثابت على مدة العقد من غير ما تسجل أصل والتزام. القرار بيبقى حسب فئة الأصل للمنخفضة القيمة، وعقد بعقد للقصيرة الأجل."],
+  ["h","محاسبة المؤجر"],
+  ["p","المؤجر لسه بيصنف العقد: إيجار تمويلي لو بينقل معظم مخاطر ومنافع ملكية الأصل (يبطل الاعتراف بالأصل ويسجل مدين استثمار في الإيجار ويعترف بفايدة على مدى المدة)، أو تشغيلي لو بيحتفظ بالمخاطر والمنافع (يفضل الأصل عنده ويترسمل الإهلاك، وإيراد الإيجار يعترف بيه بالقسط الثابت). يعني التوازن الطبيعي باقي: المستأجر رسمل تقريبًا كل حاجة، والمؤجر بيصنف."],
+  ["h","البيع وإعادة الاستئجار في سطرين"],
+  ["p","لو بعت أصل واستأجرته تاني، بتقيس أصل حق الاستخدام بالجزء المحتفظ بيه من القيمة الدفترية السابقة، وبتعترف في الربح أو الخسارة بس بالحقوق اللي اتنقلت فعلًا للمشتري-المؤجر. الموضوع ده موضوع امتحاني متكرر."],
+  ["p","الخلاصة: IFRS 16 = أصل حق استخدام والتزام إيجار لكل عقد تقريبًا، إهلاك على الأصل وفايدة على الالتزام، واستثناءين بس للقصير والمنخفض. من هنا كل التفاصيل بتتفرع."]
  ],
  "en": [
-  [
-   "p",
-   "Before IFRS 16, lessees split leases into finance and operating, and operating leases stayed off the balance sheet. IFRS 16 changed that: lessees use one model for most leases."
-  ],
-  [
-   "h",
-   "What is recognised at the start?"
-  ],
-  [
-   "l",
-   [
-    "Lease liability: the present value of the lease payments not yet paid, discounted at the rate implicit in the lease, or the lessee's incremental borrowing rate if that cannot be determined.",
-    "Right-of-use asset: the lease liability + any payments made at or before the start + initial direct costs + an estimate of restoration costs, if any."
-   ]
-  ],
-  [
-   "h",
-   "Afterwards"
-  ],
-  [
-   "l",
-   [
-    "The asset is depreciated (usually straight-line over the lease term, or the shorter of term and useful life if ownership does not transfer).",
-    "The liability grows with interest and falls with payments. Interest is the discount rate times the opening balance."
-   ]
-  ],
-  [
-   "x",
-   "Simple example",
-   "3-year lease, 10,000 paid at the end of each year, discount rate 10%. Present value = 10,000 x 2.4869 = 24,869. Entry: Dr right-of-use asset 24,869 / Cr lease liability 24,869. Year 1 interest = 2,487."
-  ],
-  [
-   "h",
-   "Two optional exemptions"
-  ],
-  [
-   "p",
-   "Short-term leases (12 months or less) and leases of low-value assets: the payments can be expensed straight-line without recognising an asset and a liability."
-  ],
-  [
-   "h",
-   "Lessors"
-  ],
-  [
-   "p",
-   "Lessors still classify leases as finance (most risks and rewards transferred) or operating (asset kept, rental income recognised straight-line)."
-  ]
+  ["p","Before IFRS 16, lessees split leases into finance and operating, and operating leases never appeared on the balance sheet at all, so companies could run fleets of aircraft and warehouses through operating contracts with not a single pound of liability shown. IFRS 16 closed that door: lessees use one model for almost every lease, a right-of-use asset and a lease liability, so the balance sheet finally reflects the real obligations."],
+  ["h","Is this contract even a lease?"],
+  ["p","A contract is (or contains) a lease if it gives you the right to control the use of an identified asset for a period of time in exchange for consideration. The two key conditions: there is an identified asset (explicitly or implicitly, and the supplier has no substantive substitution right), and you direct how the asset is used and obtain most of its economic benefits over the period. Ordinary service contracts are not leases."],
+  ["h","What is recognised at the start?"],
+  ["l",["Lease liability: the present value of the lease payments not yet paid, discounted at the rate implicit in the lease, or the lessee's incremental borrowing rate if that cannot be readily determined.","Payments included in the measurement: fixed payments, variable payments linked to an index or a rate, amounts expected under residual value guarantees, the exercise price of a purchase option you are reasonably certain to exercise, and termination penalties if the term assumes termination.","Right-of-use asset: the lease liability + payments made at or before commencement + initial direct costs + an estimate of dismantling and restoration costs where an obligation exists."]],
+  ["h","The lease term"],
+  ["p","The term is the non-cancellable period plus renewal periods you are reasonably certain to take, plus periods after a termination option you are reasonably certain not to use. Estimating the term matters because it drives the entire present value."],
+  ["h","Subsequent measurement"],
+  ["l",["The asset is depreciated, usually straight-line over the lease term, or over its useful life if ownership transfers or a purchase option is reasonably certain.","The liability grows with interest and falls with payments: interest expense = the discount rate times the opening balance, so interest is heavier in the early years.","If payments change because an index moves or the term is reassessed, you remeasure the liability and adjust the asset accordingly."]],
+  ["x","Worked example","A 3-year lease, 10,000 paid at the end of each year, discount rate 10%. Present value = 10,000 x 2.4869 = 24,869. Opening entry: Dr right-of-use asset 24,869 / Cr lease liability 24,869. Year 1 interest = 24,869 x 10% = 2,487, and the balance after payment = 24,869 + 2,487 - 10,000 = 17,356. Annual depreciation = 24,869 / 3 = about 8,290. Notice that interest plus depreciation exceeds the cash payment in the early years, a classic exam point."],
+  ["h","Two optional exemptions"],
+  ["p","Short-term leases (12 months or less with no purchase option) and leases of assets that are low value when new (like laptops and small furniture): payments can be expensed straight-line over the term without recognising an asset and a liability. The election is by class of asset for low-value items, and lease by lease for short-term ones."],
+  ["h","Lessor accounting"],
+  ["p","Lessors still classify each lease: a finance lease transfers most of the risks and rewards of ownership (derecognise the asset, recognise a lease receivable and interest income over the term); an operating lease keeps those risks and rewards (the asset stays and is depreciated, with rental income on a straight-line basis). The symmetry remains: the lessee capitalises almost everything, the lessor classifies."],
+  ["h","Sale and leaseback in two lines"],
+  ["p","If you sell an asset and lease it back, you measure the right-of-use asset at the retained portion of the previous carrying amount, and recognise in profit or loss only the rights actually transferred to the buyer-lessor. A recurring exam topic."],
+  ["p","Bottom line: IFRS 16 means a right-of-use asset and a lease liability for nearly every lease, depreciation on the asset and interest on the liability, with only the short-term and low-value exemptions. Everything else grows from here."]
  ]
 }

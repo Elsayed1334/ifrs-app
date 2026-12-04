@@ -1,0 +1,34 @@
+{
+ "ar": [
+  ["p","IFRS 9 جي يحل محل IAS 39 وبسّط عالم الأدوات المالية على 3 أعمدة: التصنيف والقياس، والاضمحلال بنموذج خسائر الائتمان المتوقعة، ومحاسبة التحوط. أغلب أسئلة الامتحانات بتلعب في أول اتنين."],
+  ["h","تصنيف الأصول المالية: اختبارين مش ثلاثة"],
+  ["p","التصنيف بيعتمد على حاجتين مع بعض: نموذج العمل (إزاي بتحصل على التدفقات من الأصل: تحصيل فقط، ولا تحصيل وبيع، ولا تداول)، واختبار خصائص التدفقات التعاقدية SPPI (هل التدفقات عبارة عن أصل ومبلغ وفايدة بس؟). النتيجة واحدة من 3 فئات: التكلفة المطفأة (Amortised Cost)، القيمة العادلة من خلال الدخل الشامل الآخر (FVOCI)، والقيمة العادلة من خلال الربح أو الخسارة (FVTPL)."],
+  ["l",["تكلفة مطفأة: نموذج عمل تحصيل + اجتياز SPPI. زي سندات محتفظ بيها للاستحقاق وقروض مقدمة.","FVOCI: نموذج عمل تحصيل وبيع + اجتياز SPPI. الفوائد والاضمحلال في الربح أو الخسارة، وفروق القيمة العادلة في OCI.","FVTPL: أي حاجة مش داخلة في الاتنين دول: أسهم للتداول، مشتقات، وأدوات فشلت في SPPI.","استثناء مهم: الاستثمارات في حقوق الملكية (أسهم) مش للتداول ممكن تختار ليها FVOCI بشكل نهائي، ووقتها حتى التوزيعات بتفضل في الربح أو الخسارة لكن مكاسب البيع مبتتدوّرش للربح أبدًا."]],
+  ["h","الالتزامات المالية"],
+  ["p","أغلب الالتزامات بتتقاس بالتكلفة المطفأة بمعدل الفائدة الفعلي. الالتزامات المحتفظ بيها للتداول والمشتقات بالقيمة العادلة من خلال الربح أو الخسارة. لو اخترت قياس التزام بالقيمة العادلة، الجزء الخاص بتغير مخاطر الائتمان الخاصة بيك بيروح OCI مش الربح أو الخسارة."],
+  ["h","الاضمحلال: نموذج الخسائر المتوقعة"],
+  ["p","الفكرة الكبيرة: ما تستناش الخسارة تحصل عشان تعترف بيها. نموذج خسائر الائتمان المتوقعة (ECL) بيشتغل على 3 مراحل. المرحلة 1: أصل جديد أو مخاطره الائتمانية ما زادتش بشكل جوهري، اعترف بخسائر 12 شهرًا المتوقعة وحسب الفايدة على إجمالي الرصيد. المرحلة 2: المخاطر زادت بشكل جوهري منذ الاعتراف الأول، اعترف بخسائر مدى الحياة كاملة والفايدة لسه على إجمالي الرصيد. المرحلة 3: الأصل تعثر فعلًا، خسائر مدى الحياة والفايدة على الرصيد الصافي بعد المخصص."],
+  ["x","مثال سريع","بنك عنده محفظة قروض بـ 1,000,000. معدل التخلف المتوقع خلال 12 شهرًا 2% ومعدل الخسارة عند التخلف 40%. مخصص المرحلة 1 = 1,000,000 × 2% × 40% = 8,000. لو اتضح إن شريحة من القروض زادت مخاطرها بشكل جوهري واحتمال التخلف على مدى الحياة 10%، المخصص للشريحة دي بيتحسب على مدى الحياة مش 12 شهرًا."],
+  ["h","المدخل المبسط"],
+  ["p","للمدينين التجاريين وأصول العقود من غير عنصر تمويل جوهري، فيه مدخل مبسط: خسائر ائتمان متوقعة على مدى الحياة من اليوم الأول، ومن غير تتبع مراحل. عمليًا بيتعمل بجدول مخصصات حسب أعمار المديونية."],
+  ["h","إلغاء الاعتراف وإعادة التصنيف"],
+  ["p","الأصل المالي بيتلغى اعترافه لما تنتهي حقوق التدفقات التعاقدية أو لما تنقله وتنقل معاه كل المخاطر والمنافع جوهريًا. إعادة التصنيف نادرة وبتحصل فقط لو نموذج العمل نفسه اتغير، وبيتم بأثر مستقبلي."],
+  ["p","الخلاصة: حدد نموذج العمل، طبق اختبار SPPI، وبعدين راقب جودة الائتمان: من 12 شهرًا لمدى الحياة لمتعثر. دي خريطة IFRS 9 كلها."]
+ ],
+ "en": [
+  ["p","IFRS 9 replaced IAS 39 and organised financial instruments around three pillars: classification and measurement, impairment through expected credit losses, and hedge accounting. Most exam questions live in the first two."],
+  ["h","Classifying financial assets: two tests, not three"],
+  ["p","Classification depends on two things together: the business model (how you generate cash flows from the asset: hold to collect, hold to collect and sell, or trade), and the SPPI test of contractual cash flow characteristics (are the flows solely payments of principal and interest?). The result is one of three categories: amortised cost, fair value through other comprehensive income (FVOCI), and fair value through profit or loss (FVTPL)."],
+  ["l",["Amortised cost: a hold-to-collect business model plus passing SPPI. Think bonds held to maturity and loans granted.","FVOCI: a hold-to-collect-and-sell model plus passing SPPI. Interest and impairment go to profit or loss; fair value movements go to OCI.","FVTPL: everything that does not fit the other two: trading shares, derivatives, and instruments that fail SPPI.","Key exception: equity investments not held for trading can be irrevocably designated at FVOCI; then even disposal gains never recycle to profit or loss."]],
+  ["h","Financial liabilities"],
+  ["p","Most liabilities are measured at amortised cost using the effective interest rate. Liabilities held for trading and derivatives sit at FVTPL. If you choose the fair value option for a liability, the part of the change caused by your own credit risk goes to OCI, not profit or loss."],
+  ["h","Impairment: the expected credit loss model"],
+  ["p","The big idea: do not wait for a loss to happen before recognising it. The ECL model runs in three stages. Stage 1: a new asset or one whose credit risk has not increased significantly; recognise 12-month expected losses and compute interest on the gross balance. Stage 2: credit risk has increased significantly since initial recognition; recognise lifetime expected losses, with interest still on the gross balance. Stage 3: the asset is credit-impaired; lifetime losses, and interest is computed on the net balance after the allowance."],
+  ["x","Quick example","A bank holds a loan portfolio of 1,000,000. The 12-month probability of default is 2% and the loss given default is 40%. The Stage 1 allowance = 1,000,000 x 2% x 40% = 8,000. If a slice of the portfolio shows a significant increase in credit risk with a 10% lifetime default probability, that slice is measured over its lifetime, not 12 months."],
+  ["h","The simplified approach"],
+  ["p","For trade receivables and contract assets without a significant financing component, there is a simplified approach: lifetime expected credit losses from day one, with no stage tracking. In practice this is done with a provision matrix by age of the debt."],
+  ["h","Derecognition and reclassification"],
+  ["p","A financial asset is derecognised when the contractual rights to its cash flows expire, or when you transfer it together with substantially all its risks and rewards. Reclassification is rare and only happens when the business model itself changes; it applies prospectively."],
+  ["p","Bottom line: set the business model, run the SPPI test, then watch credit quality move from 12-month, to lifetime, to credit-impaired. That is the whole map of IFRS 9."]
+ ]
+}

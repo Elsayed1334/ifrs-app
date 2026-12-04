@@ -1,0 +1,36 @@
+{
+ "ar": [
+  ["p","IFRS 15 هو المعيار اللي بيحكم الاعتراف بالإيراد من العقود مع العملاء. القاعدة الأساسية بسيطة: تعترف بالإيراد بالشكل اللي يعكس انتقال السلعة أو الخدمة للعميل، وبالمبلغ اللي تتوقع إنك تستحقه في المقابل. بس التطبيق العملي بيحتاج تمر على 5 خطوات بالترتيب."],
+  ["h","الخطوة 1: حدد العقد"],
+  ["p","مش كل اتفاق بيبقى عقد محاسبي. لازم يتحقق كل ده: الطرفان وافقوا على العقد، حقوق كل طرف وشروط الدفع واضحة، العقد له مضمون تجاري، وتحصيل المقابل محتمل (احتمال راجح). لو تحصيل الفلوس مش محتمل من الأول، مفيش اعتراف بإيراد لحد ما تتحسن الأمور."],
+  ["h","الخطوة 2: حدد التزامات الأداء"],
+  ["p","التزام الأداء هو وعد بنقل سلعة أو خدمة متميزة. السلعة أو الخدمة بتبقى متميزة لو الشرطين دول اتحققوا: العميل يقدر يستفيد منها لوحدها أو مع موارد متاحة ليه، ووعد نقلها منفصل عن باقي الوعود في العقد. لو البنود متداخلة بقوة (زي تصميم وبناء خط إنتاج مخصوص)، بتتعامل كالتزام واحد."],
+  ["h","الخطوة 3: حدد سعر المعاملة"],
+  ["p","سعر المعاملة هو المقابل اللي تتوقع تستحقه. هنا بيظهر التقدير: لو فيه مقابل متغير (حوافز، خصومات، غرامات، عمولات أداء) بتقدّره بالقيمة المتوقعة أو القيمة الأكثر احتمالًا، وبعدين بتطبق قيد المقابل المتغير: ميعترفش إلا بالجزء اللي من المرجح جدًا إنه مش هينعكس بعدين. ولو العقد فيه عنصر تمويل جوهري (العميل بيدفع بعد فترة طويلة أو مقدمًا بكتير)، بتعدل السعر بأثر القيمة الزمنية للنقود."],
+  ["h","الخطوة 4: وزع السعر على التزامات الأداء"],
+  ["p","التوزيع بيتم بنسبة أسعار البيع المستقلة لكل التزام. لو بعت جهاز مع عقد صيانة في صفقة واحدة، بتقسم إجمالي المقابل على الاتنين بنسبة سعر كل واحد لو اتباع لوحده. الخصم على الصفقة بيتوزع بنفس النسبة إلا لو عندك دليل إنه بيخص التزام معين."],
+  ["h","الخطوة 5: اعترف بالإيراد"],
+  ["p","السؤال الحاسم: هل السيطرة بتنتقل على مدى فترة ولا في نقطة زمنية؟ الإيراد بيعترف على مدى فترة لو واحد من 3 شروط اتحقق: العميل بيستلم وبياكل المنفعة أول بأول (زي خدمات النظافة)، أو أداؤك بيبني أصل والعميل بيسيطر عليه أثناء بنائه، أو أداؤك مبيبقاش له استخدام بديل عندك وليك حق في الأجر عن الأداء المنجز لحد النهارده. لو مفيش ولا شرط، الاعتراف في نقطة زمنية عند انتقال السيطرة: ملكية قانونية، حيازة فعلية، مخاطر ومنافع، قبول العميل، وحق في الدفع."],
+  ["x","مثال رقمي سريع","عقد بيع جهاز بـ 800 وخدمة صيانة سنة بـ 400 (سعراهما المستقلان 1000 و500). سعر المعاملة 1200. التوزيع: الجهاز 1200 × 1000/1500 = 800 يعترف عند التسليم (نقطة زمنية)، والصيانة 1200 × 500/1500 = 400 تعترف على مدى السنة (على مدى فترة)، يعني حوالي 33.3 كل شهر."],
+  ["h","نقاط بتتكرر في الامتحانات"],
+  ["l",["الأصيل والوكيل: لو بتسيطر على السلعة قبل نقلها للعميل فأنت أصيل وتعترف بالإجمالي، ولو بترتب البيع لطرف تالت فأنت وكيل وتعترف بالعمولة الصافية بس.","الضمان: ضمان الجودة القانوني مخصص وفق IAS 37، لكن الضمان كخدمة منفصلة (العميل يقدر يشتريه لوحده) بيبقى التزام أداء مستقل.","حق الإرجاع: تعترف بالإيراد بقدر الوحدات اللي مش متوقع إرجاعها، والباقي التزام استرداد مع أصل استرداد للبضاعة الراجعة.","تكاليف الحصول على العقد (زي عمولات البيع): تترسمل وتطفأ على فترة الاستفادة لو كانت ستُسترد، إلا لو فترتها سنة أو أقل فتُصرف فورًا."]],
+  ["p","الخلاصة: IFRS 15 بيخلي الاعتراف بالإيراد قصة انتقال سيطرة، مش مجرد توقيع عقد أو تحصيل نقدية. امشِ على الخمس خطوات بالترتيب وأي سؤال امتحان هيتحل معاك."]
+ ],
+ "en": [
+  ["p","IFRS 15 governs revenue from contracts with customers. The core principle is simple: recognise revenue in a way that depicts the transfer of goods or services to the customer, at the amount you expect to be entitled to. Applying it in practice means walking through five steps in order."],
+  ["h","Step 1: Identify the contract"],
+  ["p","Not every arrangement is an accounting contract. All of these must hold: the parties have approved the contract, each party's rights and the payment terms are identifiable, the contract has commercial substance, and collection of the consideration is probable. If collection is not probable from the start, there is no revenue until things improve."],
+  ["h","Step 2: Identify the performance obligations"],
+  ["p","A performance obligation is a promise to transfer a distinct good or service. A good or service is distinct if two conditions are met: the customer can benefit from it on its own or with readily available resources, and the promise to transfer it is separately identifiable from the other promises. If items are highly interrelated, like designing and building a customised production line, they are one obligation."],
+  ["h","Step 3: Determine the transaction price"],
+  ["p","The transaction price is the consideration you expect to be entitled to. Judgement appears here: variable consideration (bonuses, discounts, penalties, performance fees) is estimated using the expected value or the most likely amount, and then constrained: recognise only the portion that is highly probable not to reverse later. If the contract contains a significant financing component, adjust the price for the time value of money."],
+  ["h","Step 4: Allocate the price to the performance obligations"],
+  ["p","Allocation is based on relative standalone selling prices. If you sell a device bundled with a maintenance contract, the total consideration is split between the two in proportion to the price of each when sold separately. A bundle discount is allocated in the same proportion unless you have evidence it relates to a specific obligation."],
+  ["h","Step 5: Recognise the revenue"],
+  ["p","The decisive question: does control pass over time or at a point in time? Revenue is recognised over time if one of three criteria is met: the customer receives and consumes the benefits as you perform (cleaning services), your work creates or enhances an asset the customer controls as it is built, or your work has no alternative use to you and you have an enforceable right to payment for performance to date. Otherwise, recognise at a point in time when control transfers: legal title, physical possession, risks and rewards, customer acceptance, and a right to payment."],
+  ["x","Quick worked example","A contract sells a device for 800 and a one-year maintenance service for 400 (standalone prices 1,000 and 500). Transaction price is 1,200. Allocation: the device gets 1,200 x 1,000/1,500 = 800, recognised on delivery (point in time); maintenance gets 1,200 x 500/1,500 = 400, recognised over the year (over time), about 33.3 each month."],
+  ["h","Frequent exam points"],
+  ["l",["Principal versus agent: if you control the good before it passes to the customer you are a principal and recognise gross; if you only arrange the sale for a third party you are an agent and recognise the net fee only.","Warranties: a legal quality-assurance warranty is a provision under IAS 37, but a warranty sold as a separate service is a distinct performance obligation.","Right of return: recognise revenue only for units not expected to be returned; the rest is a refund liability with a return asset for the goods coming back.","Costs of obtaining a contract (like sales commissions): capitalise and amortise over the benefit period if recoverable, unless the period is one year or less, in which case expense them at once."]],
+  ["p","Bottom line: IFRS 15 makes revenue recognition a story of control transfer, not just signing a contract or collecting cash. Walk the five steps in order and any exam question becomes manageable."]
+ ]
+}

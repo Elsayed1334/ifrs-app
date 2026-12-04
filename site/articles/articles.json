@@ -1,11 +1,35 @@
 [
  {
+  "slug": "ifrs-15-revenue-five-steps",
+  "std": "IFRS 15",
+  "ta": "الإيراد في IFRS 15: نموذج الخمس خطوات خطوة بخطوة",
+  "te": "Revenue under IFRS 15: the five-step model step by step",
+  "da": "إمتى وبكام تعترف بالإيراد؟ شرح نموذج الخمس خطوات بمثال رقمي: العقد، التزامات الأداء، السعر، التوزيع، والاعتراف.",
+  "de": "When and how much revenue to recognise? The five-step model with worked numbers: contract, performance obligations, price, allocation and recognition."
+ },
+ {
+  "slug": "ifrs-9-financial-instruments-explained",
+  "std": "IFRS 9",
+  "ta": "IFRS 9 ببساطة: تصنيف الأدوات المالية واضمحلالها",
+  "te": "IFRS 9 in plain words: classification and impairment of financial instruments",
+  "da": "إزاي IFRS 9 بيصنف الأصول المالية (تكلفة مطفأة، قيمة عادلة) وإزاي بيحسب خسائر الائتمان المتوقعة على 3 مراحل.",
+  "de": "How IFRS 9 classifies financial assets (amortised cost, fair value) and computes expected credit losses in 3 stages."
+ },
+ {
+  "slug": "ias-16-ppe-explained",
+  "std": "IAS 16",
+  "ta": "العقارات والآلات والمعدات في IAS 16: الاعتراف والقياس والإهلاك",
+  "te": "Property, plant and equipment under IAS 16: recognition, measurement and depreciation",
+  "da": "من تكلفة الاقتناء للإهلاك لإعادة التقييم: كل اللي محتاج تعرفه عن IAS 16 بأمثلة رقمية.",
+  "de": "From acquisition cost to depreciation and revaluation: IAS 16 essentials with worked numbers."
+ },
+ {
   "slug": "ifrs-16-leases-basics",
   "std": "IFRS 16",
-  "ta": "عقود الإيجار في IFRS 16: الفكرة في دقيقتين",
-  "te": "IFRS 16 leases: the idea in two minutes",
-  "da": "المستأجر يعترف بأصل حق استخدام والتزام إيجار. إزاي تحسبهم وإيه الاستثناءات.",
-  "de": "The lessee recognises a right-of-use asset and a lease liability. How they are measured and the exemptions."
+  "ta": "عقود الإيجار في IFRS 16: الدليل الكامل للمستأجر والمؤجر",
+  "te": "Leases under IFRS 16: the complete guide for lessees and lessors",
+  "da": "نموذج واحد لكل العقود تقريبًا: أصل حق الاستخدام والتزام الإيجار، القياس والفائدة والإهلاك، والاستثناءات، بمثال محلول.",
+  "de": "One model for nearly every lease: the right-of-use asset and lease liability, measurement, interest and depreciation, and the exemptions, with a worked example."
  },
  {
   "slug": "ias-2-inventories-basics",

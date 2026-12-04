@@ -1,0 +1,36 @@
+{
+ "ar": [
+  ["p","IAS 19 بيغطي كل مزايا الموظفين: مرتبات وإجازات ومكافآت ومعاشات تقاعدية. الجزء السهل هو المزايا قصيرة الأجل، والجزء اللي بيكسر الدماغ هو خطط المنافع المحددة. خلينا ناخدهم بالترتيب."],
+  ["h","المزايا قصيرة الأجل"],
+  ["p","المرتبات والإجازات السنوية والإجازات المرضية المتراكمة: تعترف بمصروف والتزام لما الموظف يقدم الخدمة، من غير خصم للقيمة الحالية. الإجازات المتراكمة اللي بتتنقل للسنة الجاية بتتحسب كالتزام بأفضل تقدير."],
+  ["h","مزايا ما بعد الخدمة: نوعان من الخطط"],
+  ["p","خطط الاشتراكات المحددة: الشركة بتدفع اشتراك ثابت لصندوق ومخلصة، المخاطرة على الموظف. المحاسبة بسيطة: مصروف بالاشتراك المستحق عن الفترة. خطط المنافع المحددة: الشركة وعدت بمعاش محسوب (عادة من المرتب الأخير وسنين الخدمة)، والمخاطرة الاستثمارية والإكتوارية عليها. هنا بقى الشغل الحقيقي."],
+  ["h","قائمة المركز المالي في خطط المنافع المحددة"],
+  ["p","بتعرض صافي الالتزام (أو الأصل) المحدد: القيمة الحالية لالتزام المنفعة المحددة ناقص القيمة العادلة لأصول الخطة. الالتزام بيتقدر اكتواريًا بطريقة وحدة الائتمان المسقطة، ومخفوم بعائد سندات الشركات عالية الجودة بعملة ومدة الالتزام."],
+  ["h","مكونات المصروف: 3 حاجات في 3 أماكن"],
+  ["l",["تكلفة الخدمة (الحالية والسابقة وتسويات الإنهاء): في الربح أو الخسارة.","صافي فائدة الالتزام أو الأصل: في الربح أو الخسارة كمان (بمعدل الخصم على الرصيد الافتتاحي).","إعادة القياس (فروق إكتوارية وتغير الافتراضات والعائد الفعلي على أصول الخطة فوق معدل الخصم): في الدخل الشامل الآخر، وممنوع إعادة تدويرها للربح أو الخسارة أبدًا."]],
+  ["x","مثال سريع","التزام أول المدة 1,000,000 وأصول خطة 700,000، معدل الخصم 5%. صافي الفايدة = (1,000,000 − 700,000) × 5% = 15,000 مصروف في الربح أو الخسارة. لو العائد الفعلي على الأصول 60,000 بينما 35,000 متوقع بمعدل الخصم، الفرق 25,000 يروح لـ OCI."] ,
+  ["h","الخدمة السابقة والتسويات"],
+  ["p","لو عدلت الخطة أو قللتها، أثر التغيير في الالتزام بسبب خدمات سابقة بيتعرف بيه فورًا في الربح أو الخسارة وقت التعديل، مش على مدى فترة الاستحقاق. نقطة امتحانية كلاسيكية."],
+  ["h","مزايا إنهاء الخدمة"],
+  ["p","بتعترف بيها في التاريخ الأسبق من: لما الشركة ماتقدرش تسحب العرض، ولما تعترف بتكاليف إعادة هيكلة مرتبطة وفق IAS 37."],
+  ["p","الخلاصة: اشتراكات محددة = مصروف بسيط. منافع محددة = صافي التزام في الميزانية، خدمة وفايدة في الدخل، وإعادة قياس في OCI بلا رجعة."]
+ ],
+ "en": [
+  ["p","IAS 19 covers every employee benefit: salaries, leave, bonuses and pensions. The easy part is short-term benefits; the brain-breaker is defined benefit plans. Let us take them in order."],
+  ["h","Short-term benefits"],
+  ["p","Salaries, annual leave and accumulating sick leave: recognise an expense and a liability as the employee renders service, with no discounting. Accumulating leave carried into next year is measured as a liability at best estimate."],
+  ["h","Post-employment benefits: two kinds of plans"],
+  ["p","Defined contribution plans: the company pays a fixed contribution to a fund and is done; the risk sits with the employee. Accounting is simple: expense the contribution due for the period. Defined benefit plans: the company promised a pension computed from final salary and years of service, and the investment and actuarial risks sit with the company. That is where the real work is."],
+  ["h","The balance sheet under defined benefit plans"],
+  ["p","You present the net defined benefit liability (or asset): the present value of the defined benefit obligation less the fair value of plan assets. The obligation is estimated actuarially using the projected unit credit method, discounted at the yield on high-quality corporate bonds matching the currency and duration of the obligation."],
+  ["h","Components of the expense: three things in three places"],
+  ["l",["Service cost (current, past and settlement gains or losses): in profit or loss.","Net interest on the net liability or asset: also profit or loss (the discount rate applied to the opening balance).","Remeasurements (actuarial gains and losses, assumption changes, and the actual return on plan assets above the discount rate): in OCI, and never recycled to profit or loss."]],
+  ["x","Quick example","Opening obligation 1,000,000 and plan assets 700,000, discount rate 5%. Net interest = (1,000,000 - 700,000) x 5% = 15,000 expense in profit or loss. If the actual return on assets is 60,000 against 35,000 expected at the discount rate, the 25,000 difference goes to OCI."],
+  ["h","Past service cost and settlements"],
+  ["p","If you amend or curtail a plan, the change in the obligation for past service hits profit or loss immediately at the amendment date, not spread over vesting. A classic exam point."],
+  ["h","Termination benefits"],
+  ["p","Recognise them at the earlier of: when the company can no longer withdraw the offer, and when it recognises related restructuring costs under IAS 37."],
+  ["p","Bottom line: defined contribution means a simple expense. Defined benefit means a net liability on the balance sheet, service cost and interest in profit or loss, and remeasurements in OCI with no way back."]
+ ]
+}

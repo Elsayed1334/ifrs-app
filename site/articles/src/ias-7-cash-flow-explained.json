@@ -1,0 +1,32 @@
+{
+ "ar": [
+  ["p","IAS 7 هو معيار قائمة التدفقات النقدية: القائمة اللي بترد على سؤال بسيط بقائمة الدخل ما بتجاوبش عليه، وهو النقد دخل منين وراح فين. الربح رأي، لكن النقد حقيقة."],
+  ["h","هيكل القائمة: 3 أنشطة"],
+  ["l",["التشغيلية: نتائج النشاط اليومي. التحصيل من العملاء، الدفع للموردين والموظفين والضرائب.","الاستثمارية: شراء وبيع الأصول طويلة الأجل، وقروض مقدمة لغيرك، وتوزيعات وفوائد مقبوضة.","التمويلية: إصدار أسهم وسدادها، قروض جديدة وسدادها، وتوزيعات وفوائد مدفوعة (باختيارات عرض محددة)."]],
+  ["h","التشغيلية: مباشرة ولا غير مباشرة؟"],
+  ["p","الطريقة المباشرة بتعرض المتحصلات والمدفوعات الفعلية، والمعيار يشجعها لكنها مش إلزامية. الطريقة غير المباشرة بتبدأ من الربح قبل الضريبة (وبتعديل IFRS 18 الجديد، من ربح التشغيل) وتعدله بالبنود غير النقدية (إهلاك، مخصصات، مكاسب وخسائر بيع أصول) وبحركة رأس المال العامل (مخزون ومدينون ودائنون). أغلب الشركات بتستخدم غير المباشرة."],
+  ["x","مثال سريع","الربح قبل الضريبة 200,000، إهلاك 30,000، ربح بيع معدات 10,000، زيادة مدينون 15,000، نقص مخزون 5,000، زيادة دائنون 8,000. التدفق التشغيلي = 200,000 + 30,000 − 10,000 − 15,000 + 5,000 + 8,000 = 218,000 قبل الفوائد والضرائب."],
+  ["h","تصنيف الفوائد والتوزيعات"],
+  ["p","هنا الاختيارات: الفوائد المدفوعة ممكن تشغيلية أو تمويلية، والمقبوضة تشغيلية أو استثمارية، والتوزيعات المقبوضة تشغيلية أو استثمارية، والمدفوعة تمويلية أو تشغيلية. المهم الاتساق والإفصاح. وللمؤسسات المالية قواعدها الخاصة: الفوائد عندها تشغيلية."],
+  ["h","النقد وما يعادله"],
+  ["p","القائمة بتربط الرصيد الافتتاحي بالختامي للنقد وما يعادله: نقد بالصندوق والبنوك، واستثمارات قصيرة الأجل عالية السيولة (استحقاق 3 شهور أو أقل عند الاقتناء) ومخاطر تغير قيمتها ضئيلة. السحب على المكشوف البنكي المسدد عند الطلب بيدخل ضمن النقد في القائمة حتى لو ظهر التزامًا في الميزانية."],
+  ["h","معاملات غير نقدية"],
+  ["p","شراء أصل بإصدار أسهم أو بعقد إيجار ما يظهرش في قائمة التدفقات أصلًا لأنه مفيهوش نقد، لكنه بيتفصح عنه في الإيضاحات. وكمان لازم إفصاح بتسوية التغيرات في الالتزامات التمويلية (نقدية وغير نقدية) من افتتاحي لختامي."],
+  ["p","الخلاصة: قسم التدفقات على الأنشطة الثلاثة، ابدأ التشغيلية من الربح وعدله، واحذر البنود غير النقدية. القائمة اللي بتبان فيها الصحة الحقيقية للنشاط."]
+ ],
+ "en": [
+  ["p","IAS 7 is the statement of cash flows standard: the statement that answers the simple question the income statement cannot, namely where cash came from and where it went. Profit is an opinion; cash is a fact."],
+  ["h","Structure: three activities"],
+  ["l",["Operating: the results of day-to-day business. Collections from customers, payments to suppliers, employees and tax authorities.","Investing: buying and selling long-term assets, loans made to others, and interest and dividends received.","Financing: issuing and repaying shares, new borrowings and repayments, and dividends and interest paid (with defined presentation choices)."]],
+  ["h","Operating: direct or indirect?"],
+  ["p","The direct method shows actual cash receipts and payments; the standard encourages it but does not require it. The indirect method starts from profit before tax (under the new IFRS 18 amendment, from operating profit) and adjusts for non-cash items (depreciation, provisions, gains and losses on disposals) and for working capital movements (inventory, receivables, payables). Most companies use the indirect method."],
+  ["x","Quick example","Profit before tax is 200,000, depreciation 30,000, a 10,000 gain on equipment disposal, receivables up 15,000, inventory down 5,000, payables up 8,000. Operating cash flow = 200,000 + 30,000 - 10,000 - 15,000 + 5,000 + 8,000 = 218,000 before interest and tax."],
+  ["h","Classifying interest and dividends"],
+  ["p","Here are the choices: interest paid can be operating or financing, interest received operating or investing, dividends received operating or investing, and dividends paid financing or operating. Consistency and disclosure are what matter. Financial institutions have their own rules: interest is operating for them."],
+  ["h","Cash and cash equivalents"],
+  ["p","The statement reconciles the opening to the closing balance of cash and cash equivalents: cash on hand and at banks, plus highly liquid short-term investments (maturity of three months or less at acquisition) with insignificant value-change risk. A bank overdraft repayable on demand counts as part of cash in the statement even though it sits as a liability on the balance sheet."],
+  ["h","Non-cash transactions"],
+  ["p","Buying an asset by issuing shares or through a lease never appears in the cash flow statement because no cash moved, but it is disclosed in the notes. A reconciliation of changes in financing liabilities (cash and non-cash) from opening to closing is also required."],
+  ["p","Bottom line: split the flows across the three activities, start operating from profit and adjust it, and watch for non-cash items. This is the statement where the real health of the business shows."]
+ ]
+}

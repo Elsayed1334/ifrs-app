@@ -1,0 +1,32 @@
+{
+ "ar": [
+  ["p","IFRS 10 بيحدد إمتى تجمع قوائم شركة تانية مع قوائمك. القاعدة الوحيدة هي السيطرة: لو بتسيطر على منشأة، بتجمعها، مهما كانت نسبة ملكيتك. والسيطرة ليها تعريف محدد من 3 عناصر لازم يجتمعوا."],
+  ["h","عناصر السيطرة الثلاثة"],
+  ["l",["القوة على المستثمر فيه: حقوق حالية بتديك القدرة على توجيه الأنشطة ذات الصلة (اللي بتأثر فعليًا في العوائد)، زي حقوق التصويت أو حقوق تعيين الإدارة أو حقوق تعاقدية.","التعرض لعوائد متغيرة من المشاركة في المستثمر فيه: أرباح وتوزيعات وقيمة متبقية، وممكن تكون سالبة كمان.","القدرة على استخدام القوة للتأثير في حجم عوائدك."]],
+  ["p","الأغلبية التصويتية عادة بتدي سيطرة، بس مش دايمًا: حقوق الأقلية الوقائية ممكن تلغيها، وحقوق تعاقدية ممكن تدي سيطرة من غير أغلبية (سيطرة فعلية بأقلية كبيرة وباقي الأسهم موزعة على ناس كتير)."],
+  ["h","إزاي بتتم التجميع عمليًا؟"],
+  ["l",["اجمع بنود الأصول والالتزامات وحقوق الملكية والإيرادات والمصروفات سطر بسطر.","اطرح القيمة الدفترية لاستثمار الأم في التابعة مقابل حصتها في حقوق ملكية التابعة، والفرق شهرة وفق IFRS 3.","احسب واعرض حصة الأقلية في حقوق الملكية وفي نتيجة السنة.","احذف كل الأرصدة والمعاملات البينية: مبيعات وتحصيلات وقروض وتوزيعات بين شركات المجموعة.","وحّد السياسات المحاسبية والتواريخ؛ لو تاريخ قوائم التابعة مختلف، اظبط الفروق الجوهرية."]],
+  ["h","أرباح بينية غير محققة"],
+  ["p","لو التابعة باعت للأم مخزون بربح 20,000 والمخزون لسه عند الأم آخر السنة، الربح ده غير محقق على مستوى المجموعة ولازم يتحذف: تنقص المخزون وتنقص أرباح البائع. ولو البيع من الأم للتابعة، الأثر كله على الأم. لو من التابعة للأم، جزء بيخص الأقلية. دي من أكتر النقاط الامتحانية تكرارًا."],
+  ["h","الكيانات ذات الغرض الخاص والوكالة"],
+  ["p","مش مهم شكل الملكية؛ المهم مين بياخد القرارات اللي بتسوق العوائد. ولو أنت بتتصرف كوكيل نيابة عن طرف تالت، مش بتسيطر أصلًا، فما تجمعش. لكن المدير اللي بيملك وبيتحكم في القرارات لمصلحته هو أصيل ويجمع."],
+  ["h","فقدان السيطرة"],
+  ["p","لو بعت جزء وفقدت السيطرة: شيل أصول والتزامات وشهرة التابعة، اعترف بالمقابل وبأي حصة متبقية بالقيمة العادلة، والفرق يروح للربح أو الخسارة. ولو الحصة المتبقية بقت زميلة، بتتحاسب بطريقة حقوق الملكية وفق IAS 28 من تاريخها."],
+  ["p","الخلاصة: السؤال مش نسبة الملكية، السؤال مين بيوجه الأنشطة ذات الصلة. لو الإجابة أنت، اجمع سطر بسطر، احذف البيني، وأظهر الأقلية."]
+ ],
+ "en": [
+  ["p","IFRS 10 decides when you combine another entity's statements with yours. The single rule is control: if you control an entity you consolidate it, whatever your ownership percentage. Control has a precise three-element definition, and all three must be present."],
+  ["h","The three elements of control"],
+  ["l",["Power over the investee: existing rights that give you the current ability to direct the relevant activities (the ones that genuinely affect returns), such as voting rights, rights to appoint management, or contractual rights.","Exposure to variable returns from involvement with the investee: profits, dividends, residual values, and they can be negative too.","The ability to use your power to affect the amount of your returns."]],
+  ["p","A voting majority usually gives control, but not always: protective minority rights can neutralise it, and contractual rights or a large minority holding with the rest widely dispersed can create de facto control without a majority."],
+  ["h","How consolidation works in practice"],
+  ["l",["Combine assets, liabilities, equity, income and expenses line by line.","Eliminate the parent's investment against its share of the subsidiary's equity; the difference is goodwill under IFRS 3.","Measure and present the non-controlling interest in equity and in the year's result.","Eliminate all intragroup balances and transactions: sales, receivables, loans and dividends between group companies.","Align accounting policies and reporting dates; if the subsidiary's date differs, adjust for material effects in the gap."]],
+  ["h","Unrealised intragroup profits"],
+  ["p","If the subsidiary sold inventory to the parent at a profit of 20,000 and the stock is still with the parent at year end, that profit is unrealised at group level and must be eliminated: reduce inventory and reduce the seller's profit. If the parent sold downstream to the subsidiary, the whole effect lands on the parent. If upstream, part belongs to the NCI. One of the most repeated exam points."],
+  ["h","Structured entities and agency"],
+  ["p","Ownership form does not matter; what matters is who makes the decisions that drive returns. If you act as an agent on behalf of someone else, you do not control, so do not consolidate. A manager who holds a stake and steers decisions for their own benefit is a principal and consolidates."],
+  ["h","Losing control"],
+  ["p","If you sell a stake and lose control: remove the subsidiary's assets, liabilities and goodwill, recognise the consideration and any retained stake at fair value, and take the difference to profit or loss. If the retained stake becomes an associate, it is equity accounted under IAS 28 from that date."],
+  ["p","Bottom line: the question is not the ownership percentage, it is who directs the relevant activities. If the answer is you, consolidate line by line, eliminate the intragroup, and show the minority."]
+ ]
+}

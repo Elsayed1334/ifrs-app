@@ -1,5 +1,37 @@
 [
  {
+  "slug": "ias-33-eps-explained",
+  "std": "IAS 33",
+  "ta": "ربحية السهم في IAS 33: الأساسية والمخففة بأمثلة محلولة",
+  "te": "EPS under IAS 33: basic and diluted with worked examples",
+  "da": "المتوسط المرجح للأسهم، أسهم المنحة، أثر السندات القابلة للتحويل والخيارات، والأدوات مضادة التخفيف.",
+  "de": "Weighted average shares, bonus issues, the effect of convertibles and options, and anti-dilutive instruments."
+ },
+ {
+  "slug": "ias-7-cash-flow-explained",
+  "std": "IAS 7",
+  "ta": "قائمة التدفقات النقدية في IAS 7: النقد دخل منين وراح فين",
+  "te": "The cash flow statement under IAS 7: where cash came from and went",
+  "da": "الأنشطة الثلاثة، المباشرة وغير المباشرة، تصنيف الفوائد والتوزيعات، والنقد وما يعادله، بمثال رقمي.",
+  "de": "The three activities, direct versus indirect, classifying interest and dividends, and cash equivalents, with numbers."
+ },
+ {
+  "slug": "ifrs-10-consolidation-explained",
+  "std": "IFRS 10",
+  "ta": "القوائم المجمعة في IFRS 10: نموذج السيطرة الواحد",
+  "te": "Consolidation under IFRS 10: the single control model",
+  "da": "شروط السيطرة الثلاثة، استبعاد الأرصدة والأرباح الداخلية، حصة الأقلية، والاستثمار في زميلة، بمثال تجميع.",
+  "de": "The three control criteria, eliminating intra-group balances and profits, non-controlling interests, and associates, with a consolidation example."
+ },
+ {
+  "slug": "ias-19-employee-benefits-explained",
+  "std": "IAS 19",
+  "ta": "منافع الموظفين في IAS 19: المكافآت ومكافأة نهاية الخدمة",
+  "te": "Employee benefits under IAS 19: bonuses and end-of-service",
+  "da": "القصيرة الأجل، المساهمة المحددة، والمنفعة المحددة: صافي الالتزام، عناصر التكلفة، والفروق الاكتوارية، بمثال رقمي.",
+  "de": "Short-term benefits, defined contribution, and defined benefit: net liability, cost components, and actuarial differences, with numbers."
+ },
+ {
   "slug": "ias-12-income-taxes-explained",
   "std": "IAS 12",
   "ta": "الضرائب المؤجلة في IAS 12 من غير وجع دماغ",

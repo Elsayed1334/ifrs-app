@@ -1,0 +1,34 @@
+{
+ "ar": [
+  ["p","IAS 33 بيحدد إزاي تحسب ربحية السهم: الرقم اللي بيتفرج عليه المستثمرين أول حاجة. فيه رقمين لازم تطلعهم لو شركتك مقيدة: ربحية السهم الأساسية والمخففة."],
+  ["h","ربحية السهم الأساسية"],
+  ["p","المعادلة: صافي الربح العائد لمساهمي الأسهم العادية (بعد توزيعات الأسهم الممتازة) ÷ المتوسط المرجح لعدد الأسهم العادية القائمة خلال الفترة. المقام بيتأثر بتوقيت الإصدارات: سهم اتصدر في نص السنة يتحسب بنصف وزنه."],
+  ["x","مثال أساسي","ربح العام 1,000,000. أسهم قائمة أول السنة 400,000، وإصدار جديد 100,000 سهم في 1 يوليو. المتوسط المرجح = 400,000 + 100,000 × 6/12 = 450,000. ربحية السهم الأساسية = 1,000,000 ÷ 450,000 = 2.22."],
+  ["h","أسهم المنحة والقضايا المجانية"],
+  ["p","لو الشركة وزعت أسهم منحة أو قامت بتجزئة أسهم، عدد الأسهم بيتعدل بأثر رجعي لكل الفترات المعروضة، كأن المنحة كانت موجودة من زمان. نفس القاعدة لعنصر المنحة في إصدار حقوق أولوية: بيتعمل معامل تعديل بسعر ما قبل الإصدار على السعر النظري بعده."],
+  ["h","ربحية السهم المخففة"],
+  ["p","الفكرة: لو كل الأدوات القابلة للتحويل لأسهم عادية اتحولت فعلًا (خيارات، سندات قابلة للتحويل، أسهم ممتازة قابلة للتحويل)، ربحية السهم هتبقى كام؟ بتعدل البسط والمقام: البسط يزيد بأثر الفايدة بعد الضريبة على السندات القابلة للتحويل (لأنها هتوفر)، والمقام يزيد بالأسهم الجديدة. ولو أثر أداة معينة بيزود ربحية السهم، بيتستبعد (مضاد للتخفيف)."],
+  ["x","مثال تخفيف","نفس المثال، وفيه سندات قابلة للتحويل بفايدة 50,000 قبل الضريبة (معدل 20%) تتحول لـ 80,000 سهم. البسط = 1,000,000 + 50,000 × 80% = 1,040,000. المقام = 450,000 + 80,000 = 530,000. المخففة = 1,040,000 ÷ 530,000 = 1.96. أقل من الأساسية 2.22، فتُعرض."],
+  ["h","الخيارات بالطريقة الخاصة"],
+  ["p","خيارات الأسهم بتتعامل بطريقة أسهم الخزينة النظرية: بتحسب عدد الأسهم اللي هتتباع بسعر التنفيذ، وتطرحها من أسهم الخيار؛ الباقي بس هو اللي بيدخل في المقام (لأنه بيتصدر مجانًا فعليًا). البسط ما بيتغيرش."],
+  ["h","العرض والإفصاح"],
+  ["p","الرقمان بيتعرضوا في قائمة الدخل لكل فئة أسهم عادية، ولكل الفترات المعروضة، حتى لو سالبة. والتسوية بين الربح المستخدم وعدد الأسهم بتتفصح في الإيضاحات."],
+  ["p","الخلاصة: أساسية = الربح على المتوسط المرجح. مخففة = افترض التحويل كله، عدل البسط والمقام، واستبعد أي أداة مضادة للتخفيف."]
+ ],
+ "en": [
+  ["p","IAS 33 defines how to compute earnings per share, the first number investors look at. If your company is listed, you must present two figures: basic EPS and diluted EPS."],
+  ["h","Basic EPS"],
+  ["p","The formula: profit attributable to ordinary shareholders (after preference dividends) divided by the weighted average number of ordinary shares outstanding during the period. The denominator is timing-sensitive: a share issued halfway through the year carries half weight."],
+  ["x","Basic example","Profit for the year is 1,000,000. Shares outstanding at the start: 400,000, plus a new issue of 100,000 on 1 July. Weighted average = 400,000 + 100,000 x 6/12 = 450,000. Basic EPS = 1,000,000 / 450,000 = 2.22."],
+  ["h","Bonus issues and free distributions"],
+  ["p","If the company makes a bonus issue or a share split, the share count is adjusted retrospectively for all periods presented, as if the bonus had always existed. The same logic applies to the bonus element in a rights issue, using an adjustment factor of the pre-issue price over the theoretical ex-rights price."],
+  ["h","Diluted EPS"],
+  ["p","The idea: if every instrument convertible into ordinary shares actually converted (options, convertible bonds, convertible preference shares), what would EPS be? Adjust both sides: the numerator rises by the after-tax interest saved on convertible bonds, and the denominator rises by the new shares. If a particular instrument would increase EPS, it is excluded as anti-dilutive."],
+  ["x","Dilution example","Same case, plus convertible bonds paying 50,000 interest before tax (rate 20%) convertible into 80,000 shares. Numerator = 1,000,000 + 50,000 x 80% = 1,040,000. Denominator = 450,000 + 80,000 = 530,000. Diluted EPS = 1,040,000 / 530,000 = 1.96. Below basic 2.22, so it is presented."],
+  ["h","Options under the treasury share method"],
+  ["p","Share options use the notional treasury share method: compute how many shares the exercise proceeds would buy back at the average market price, and subtract them from the option shares; only the remainder enters the denominator, since those shares are effectively issued free. The numerator is unchanged."],
+  ["h","Presentation and disclosure"],
+  ["p","Both figures appear on the face of the income statement for each class of ordinary shares and for all periods presented, even when negative. The reconciliation of profit and share count is disclosed in the notes."],
+  ["p","Bottom line: basic means profit over the weighted average. Diluted means assume full conversion, adjust both sides, and drop anything anti-dilutive."]
+ ]
+}

@@ -39,16 +39,18 @@ function home(){VIEW=home;dir();const tot=allQ().length,dd=S.ddone===today();
  `<main><button class="btn gold" id="bd">📅 ${t('daily')} ${dd?'✅':''}<br><small>${t('dailyN')}</small></button>
  <div class="grid2"><button class="btn teal" id="bm">📝 ${t('mixed')}<br><small>${t('mixedN')}</small></button><button class="btn" id="bt">⏱ ${t('timed')}<br><small>${t('timedN')}</small></button></div>
  <button class="btn ghost" id="bw">🎯 ${t('weak')} <small>(${t('weakN')})</small></button>
+ <h2>${pick('امتحان كل ٣ معايير','Exam per 3 standards')}</h2><div class="grid2">${Array.from({length:Math.ceil(STDS.length/3)},(_,k)=>`<button class="btn ghost sm gx" data-k="${k}">${STDS.slice(k*3,k*3+3).map(x=>esc(x.id)).join(' + ')}</button>`).join('')}</div>
  <h2>${t('std')} <span class="chip">${STDS.length}</span> <span class="chip">${tot} ${t('qs')}</span></h2>
  ${STDS.map(s=>{const m=mastery(s);return `<button class="std" data-id="${esc(s.id)}"><span class="code">${esc(s.id)}</span><span class="t">${esc(pick(s.ta,s.te))}<small>${esc(pick(s.te,s.ta))}</small></span><span class="ring ${ringCls(m)}">${m}%</span></button>`}).join('')}
  <div class="warn">${t('warn')}</div><button class="btn ghost sm" id="br">${t('reset')}</button></main>`);
  $('#bd').onclick=daily;$('#bm').onclick=()=>exam('mixed');$('#bt').onclick=()=>exam('timed');$('#bw').onclick=weak;
+ document.querySelectorAll('.gx').forEach(b=>b.onclick=()=>grp(+b.dataset.k));
  document.querySelectorAll('.std').forEach(b=>b.onclick=()=>stdPage(STDS.find(s=>s.id===b.dataset.id),'sum'));
  let c=0;$('#br').onclick=function(){if(!c){c=1;this.textContent=t('confirm');return}try{localStorage.removeItem(KEY)}catch(e){}location.reload()}}
 function lines(a){return a.map(x=>x)}
 function stdPage(s,tab){VIEW=()=>stdPage(s,tab);dir();const m=mastery(s);
  let body='';
- if(tab==='sum')body=(s.rep?`<div class="warn" style="background:#fdecea;border-color:#e57373"><b>${esc(pick(s.rep.a,s.rep.e))}</b></div>`:'')+`<div class="card sum"><h3 style="margin:0 0 6px">${pick('الملخص المختصر','Concise summary')}</h3><ul>${(pick(s.sa,s.se)).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>${(s.les&&s.les.length?'<h3 style="margin:14px 4px 0;color:var(--navy)">'+pick('الشرح الكامل','Full explanation')+'</h3>':'')}${(s.les||[]).map(l=>`<div class="card les"><h3>${esc(pick(l.ta,l.te))}</h3><pre>${esc(pick(l.a,l.e))}</pre></div>`).join('')}<div class="warn">${t('warn')}</div>`;
+ if(tab==='sum')body=(s.rep?`<div class="warn" style="background:#fdecea;border-color:#e57373"><b>${esc(pick(s.rep.a,s.rep.e))}</b></div>`:'')+`<div class="card sum"><h3 style="margin:0 0 6px">${pick('الملخص المختصر','Concise summary')}</h3><ul>${(pick(s.sa,s.se)).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>${(window.TREES&&window.TREES[s.id]?'<div class="card les"><h3>'+pick('🌳 شجرة الفهم','🌳 Concept tree')+'</h3><pre class="tree">'+esc(pick(window.TREES[s.id].a,window.TREES[s.id].e))+'</pre></div>':'')}${(s.les&&s.les.length?'<h3 style="margin:14px 4px 0;color:var(--navy)">'+pick('الشرح الكامل','Full explanation')+'</h3>':'')}${(s.les||[]).map(l=>`<div class="card les"><h3>${esc(pick(l.ta,l.te))}</h3><pre>${esc(pick(l.a,l.e))}</pre></div>`).join('')}<div class="warn">${t('warn')}</div>`;
  else if(tab==='ex')body=s.ex.map(e=>`<div class="card ex"><h3>${esc(pick(e.ta,e.te))}</h3><pre>${esc(pick(e.a,e.e))}</pre></div>`).join('')||'';
  else body=`<div class="card"><div class="rowb"><b>${t('mastery')}</b><span class="ring ${ringCls(m)}">${m}%</span></div><div class="bar"><i style="width:${m}%"></i></div><div class="rowb"><span>${s.q.length} ${t('qs')}</span><span>${stStat(s).best?t('score')+': '+stStat(s).best+'%':''}</span></div></div><button class="btn gold" id="bs">▶ ${t('start')}</button>`;
  view(head(esc(s.id),1)+`<main><div class="card" style="margin-top:12px"><div style="font-size:18px;font-weight:800">${esc(pick(s.ta,s.te))}</div><div style="opacity:.7">${esc(pick(s.te,s.ta))}</div></div>
@@ -60,6 +62,7 @@ let G,timer;
 function pickQ(n,pool,seed){const r=seed?rng(seed):Math.random;return shuffle(pool,r).slice(0,n)}
 function daily(){if(S.ddone===today()){view(head(t('daily'),1)+`<main><div class="card"><div class="big">✅</div><p style="text-align:center">${t('dailydone')}</p><p style="text-align:center"><b>${S.days}</b> ${t('days')}</p></div><button class="btn" id="bh">${t('home')}</button></main>`,home);$('#bh').onclick=home;return}
  run({mode:'daily',items:pickQ(10,allQ(),hash(today())),mult:2})}
+function grp(k){const ss=STDS.slice(k*3,k*3+3),pool=[];ss.forEach(x=>x.q.forEach((q,i)=>pool.push({s:x,q,id:qid(x,i)})));run({mode:'group',gk:k,items:pickQ(Math.min(20,pool.length),pool)})}
 function exam(kind){run({mode:kind,items:pickQ(20,allQ()),timed:kind==='timed',instant:kind!=='timed'&&false})}
 function weak(){const a=allQ().filter(x=>{const r=S.q[x.id];return r&&r.w>r.r}),extra=allQ().filter(x=>{const r=S.q[x.id];return r&&r.w>0&&r.w<=r.r});
  const pool=a.concat(extra);if(!pool.length){view(head(t('weak'),1)+`<main><div class="card">${t('noweak')}</div></main>`,home);return}
@@ -89,7 +92,7 @@ function finish(timeup){clearInterval(timer);const n=G.items.length,answered=G.r
  view(head(t('score'),1)+`<main><div class="card"><div class="big">${pc}%</div><div style="text-align:center;font-weight:700">${G.ok} ${t('of')} ${n}${timeup?' · '+t('tdone'):''}</div><div class="bar"><i style="width:${pc}%"></i></div>${extra}</div>
  <h2>${t('breakdown')}</h2>${Object.values(by).map(b=>{const m=Math.round(b.c/b.n*100);return `<div class="std" style="cursor:default"><span class="code">${esc(b.s.id)}</span><span class="t">${esc(pick(b.s.ta,b.s.te))}${m<60?'<small>⚠ '+t('weakstd')+'</small>':''}</span><span class="ring ${ringCls(m)}">${b.c}/${b.n}</span></div>`}).join('')}
  <button class="btn gold" id="ba">${t('again')}</button><button class="btn ghost" id="bh">${t('home')}</button></main>`,home);
- $('#ba').onclick=()=>{if(G.mode==='std')stdPage(G.s,'quiz');else if(G.mode==='daily')home();else if(G.mode==='weak')weak();else exam(G.mode)};$('#bh').onclick=home}
+ $('#ba').onclick=()=>{if(G.mode==='std')stdPage(G.s,'quiz');else if(G.mode==='daily')home();else if(G.mode==='weak')weak();else if(G.mode==='group')grp(G.gk);else exam(G.mode)};$('#bh').onclick=home}
 window.__itqan={S,STDS,home,stdPage,run,ask,answer,finish,daily,exam,weak,allQ,get G(){return G},setLang:l=>{S.lang=l;dir();home()}};
 home();
 if('serviceWorker'in navigator&&location.protocol.indexOf('http')===0)navigator.serviceWorker.register('sw.js').catch(()=>{});

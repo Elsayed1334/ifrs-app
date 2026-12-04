@@ -42,3 +42,5 @@ h2{font-size:19px;margin:16px 2px 8px;color:var(--navy)}
 .warn{color:#92400e;background:#fffbeb;border-radius:12px;padding:10px;font-size:13px;line-height:1.6;margin:10px 0}
 
 .les h3{margin:0 0 8px;font-size:16px;color:var(--navy)}.les pre{white-space:pre-wrap;font:inherit;line-height:1.9;margin:0}.les{border-inline-start:4px solid var(--gold,#f5b942)}
+.tree{direction:ltr;text-align:left;font-family:monospace;line-height:1.5;white-space:pre-wrap}
+.gx{font-size:12px}

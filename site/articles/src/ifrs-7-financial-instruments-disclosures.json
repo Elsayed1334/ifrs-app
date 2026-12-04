@@ -1,0 +1,34 @@
+{
+ "ar": [
+  ["p","IFRS 7 هو معيار الإفصاحات الخاص بالأدوات المالية: مش بيحدد قياس ولا اعتراف (ده شغل IFRS 9)، هو بيحدد إيه اللي تقوله في الإيضاحات عشان قارئ القوائم يفهم أهمية الأدوات المالية والمخاطر اللي جاية منها."],
+  ["h","شقين رئيسيين"],
+  ["l",["أهمية الأدوات المالية: القيم الدفترية حسب فئات IFRS 9، إيرادات ومصروفات الفوائد، مكاسب وخسائر القيمة العادلة، خسائر الائتمان، والتحويلات بين الفئات.","طبيعة وحجم المخاطر: ائتمانية، وسيولة، وسوق (عملة وفايدة وأسعار)، وإزاي الشركة بتدير كل خطر."]],
+  ["h","مخاطر الائتمان"],
+  ["p","بتفصح عن الحد الأقصى للتعرض الائتماني، وجودة الأصول الائتمانية، وتحليل آجال المديونيات المتأخرة، وحركة مخصص خسائر الائتمان المتوقعة (ECL) من افتتاحي لختامي مقسم بمراحل IFRS 9 الثلاثة. وده أثقل جزء في الإفصاح منذ IFRS 9."],
+  ["h","مخاطر السيولة"],
+  ["p","تحليل استحقاقات الالتزامات المالية بالتدفقات التعاقدية غير المخصومة (مش القيم الدفترية) على فترات زمنية، يشمل الفوائد المستقبلية. النقطة الامتحانية المهمة: الأرقام هنا أكبر من الميزانية لأنها إجمالي التدفقات التعاقدية."],
+  ["h","مخاطر السوق"],
+  ["p","إفصاح كمي عن التعرض للعملة والفايدة والأسعار، مع تحليل حساسية (sensitivity analysis) لكل نوع: لو العملة تحركت 10% أو الفايدة 1%، الأثر على الربح وحقوق الملكية كام. ولو الشركة بتستخدم value at risk أو نموذج داخلي، بتفصح عنه بدل التحليل البسيط."],
+  ["x","مثال","عندك قرض دولاري بـ 5,000,000. تحليل الحساسية: لو الريال (أو الجنيه) ضعف 10% قدام الدولار، الالتزام يزيد بما يعادل 500,000 وحدة عملة محلية، والأثر مباشرة على قائمة الدخل. ده نوع الإفصاح اللي IFRS 7 بيطلبه لكل خطر سوق."],
+  ["h","تحويلات الأصول المالية"],
+  ["p","لو بعت مدينين أو أوراق مالية ولسه محتفظ بجزء من المخاطر (زي خصم مدينين بحق الرجوع)، الإفصاحات الخاصة بالتحويلات بتبين إيه اللي اتشال من الميزانية وإيه اللي فضل تعرضك له. التحويل من غير شطب حقيقي من أشهر مناطق مراجعة الحسابات."],
+  ["p","الخلاصة: IFRS 7 = وضوح المخاطر. أرقام الفئات، حركة مخصص ECL، استحقاقات السيولة غير المخصومة، وتحليل حساسية لكل خطر سوق."],
+  ["p","أسئلة IFRS 7 وIFRS 9 في تطبيق إتقان IFRS بتغطي الفئات والمخاطر بالأمثلة."]
+ ],
+ "en": [
+  ["p","IFRS 7 is the financial instruments disclosure standard: it sets neither measurement nor recognition (that is IFRS 9's job); it sets what you say in the notes so the reader understands the significance of financial instruments and the risks they bring."],
+  ["h","Two main parts"],
+  ["l",["Significance of financial instruments: carrying amounts by IFRS 9 category, interest income and expense, fair value gains and losses, credit losses, and transfers between categories.","Nature and extent of risks: credit, liquidity, and market (currency, interest rate, price), and how the entity manages each one."]],
+  ["h","Credit risk"],
+  ["p","Disclose the maximum credit exposure, the credit quality of assets, an ageing analysis of overdue balances, and the movement of the expected credit loss (ECL) allowance from opening to closing, split by IFRS 9's three stages. This has been the heaviest disclosure block since IFRS 9."],
+  ["h","Liquidity risk"],
+  ["p","A maturity analysis of financial liabilities using undiscounted contractual cash flows (not carrying amounts) over time bands, including future interest. The key exam point: these figures are bigger than the balance sheet numbers because they are gross contractual flows."],
+  ["h","Market risk"],
+  ["p","Quantitative disclosure of currency, interest rate and price exposures, with a sensitivity analysis for each: if the currency moves 10% or rates move 1%, what is the effect on profit and equity? If the entity uses value at risk or an internal model, that is disclosed instead of the simple analysis."],
+  ["x","Example","You carry a USD 5,000,000 loan. The sensitivity analysis: if the local currency weakens 10% against the dollar, the liability grows by the local equivalent of 500,000, flowing straight to profit or loss. This is the kind of disclosure IFRS 7 requires for every market risk."],
+  ["h","Transfers of financial assets"],
+  ["p","If you sell receivables or securities but keep some of the risks (like discounting receivables with recourse), the transfer disclosures show what left the balance sheet and what exposure you kept. A transfer without true derecognition is one of the most audited areas."],
+  ["p","Bottom line: IFRS 7 means risk transparency. Category numbers, the ECL allowance movement, undiscounted liquidity maturities, and a sensitivity analysis per market risk."],
+  ["p","The IFRS 7 and IFRS 9 questions in the Itqan IFRS app cover categories and risks with examples."]
+ ]
+}

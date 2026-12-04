@@ -1,0 +1,30 @@
+{
+ "ar": [
+  ["p","IAS 38 للأصول غير الملموسة: برامج، براءات اختراع، تراخيص، علامات تجارية، وأبحاث وتطوير. الأصل غير الملموس مورد يمكن تحديده، من غير وجود مادي، بتحكم فيه الشركة ومتوقع يجيب منافع مستقبلية."],
+  ["h","شروط الاعتراف"],
+  ["l",["يمكن تحديده: قابل للفصل (ممكن يتباع أو يترخص لوحده) أو ناشئ عن حقوق تعاقدية أو قانونية.","السيطرة: الشركة تقدر تستفيد منه وتمنع غيرها.","منافع اقتصادية مستقبلية محتملة، وقياس موثوق للتكلفة.","الشهرة المتولدة داخليًا ممنوع ترسملها نهائيًا: مش قابلة للتحديد."]],
+  ["h","البحث والتطوير"],
+  ["p","أشهر قاعدة في المعيار: مصروفات البحث (research) تتحمل فورًا مهما حصل، لأن منفعتها المستقبلية غير مؤكدة. مصروفات التطوير (development) تترسمل بس لما تتحقق معايير PIRATE الستة كلها: الجدوى الفنية، نية الإتمام، القدرة على الاستخدام أو البيع، وجود منفعة مستقبلية محتملة، توفر الموارد الفنية والمالية، والقدرة على قياس التكلفة بموثوقية. واحد ناقص = مصروف."],
+  ["x","مثال","شركة صرفت 300,000 على أبحاث سوق وتجارب أولية (بحث: مصروف فوري)، وبعدين 500,000 على مرحلة تطوير منتج حققت المعايير الستة في 1 يوليو. الـ 500,000 اللي بعد 1 يوليو تترسمل، وأي مصروف تطوير قبلها كان مصروف وممنوع يرجع يترسمل بأثر رجعي."],
+  ["h","القياس اللاحق"],
+  ["p","بالتكلفة ناقص الإهلاك والاضمحلال. أصل بعمر محدد يتهلك على عمره، وطريقة الإهلاك بتعكس نمط استهلاك المنفعة. أصل بعمر غير محدد ما يتهلكش، لكن يتختبر اضمحلال كل سنة. نموذج إعادة التقييم مسموح نظريًا بس عمليًا شبه مستحيل: لازم سوق نشط للأصل نفسه، وده نادر في الأصول غير الملموسة."],
+  ["h","غلطات شائعة"],
+  ["l",["ترسمل مصروفات دعاية وتدريب وافتتاح فروع: ممنوعة، مصروف فوري حتى لو منفعتها مستقبلية، لأن الشركة مش بتسيطر على المنفعة بالشكل الكافي.","الخلط بين بحث وتطوير في مشروع واحد: المرحلة هي اللي بتحدد، مش اسم المشروع.","نسيان اختبار الاضمحلال السنوي للأصول غير محددة العمر."]],
+  ["p","الخلاصة: بحث = مصروف، تطوير مستوفي الشروط الستة = رسملة، شهرة داخلية = ممنوعة، عمر محدد = إهلاك، غير محدد = اختبار سنوي."],
+  ["p","أسئلة IAS 38 في تطبيق إتقان IFRS بتحطك في سيناريوهات بحث وتطوير تحدد فيها القرار الصح."]
+ ],
+ "en": [
+  ["p","IAS 38 covers intangible assets: software, patents, licences, trademarks, and research and development. An intangible is an identifiable resource, without physical substance, controlled by the company and expected to bring future benefits."],
+  ["h","Recognition criteria"],
+  ["l",["Identifiable: separable (can be sold or licensed on its own) or arising from contractual or legal rights.","Control: the company can benefit from it and keep others out.","Probable future economic benefits, and a reliably measurable cost.","Internally generated goodwill can never be capitalised: it is not identifiable."]],
+  ["h","Research and development"],
+  ["p","The standard's most famous rule: research expenditure is expensed immediately no matter what, because its future benefit is uncertain. Development expenditure is capitalised only when all six PIRATE criteria are met: technical feasibility, intention to complete, ability to use or sell, probable future benefit, availability of technical and financial resources, and ability to measure the cost reliably. One missing criterion means expense."],
+  ["x","Example","A company spends 300,000 on market studies and early trials (research: immediate expense), then 500,000 on a development phase that met all six criteria from 1 July. The post-July 500,000 is capitalised, and any development spend before that stays expensed and can never be capitalised retrospectively."],
+  ["h","Subsequent measurement"],
+  ["p","At cost less amortisation and impairment. A finite-life asset is amortised over its life, with the method reflecting the consumption pattern of benefits. An indefinite-life asset is not amortised but tested for impairment annually. The revaluation model is allowed in theory but almost impossible in practice: it needs an active market for that exact asset, which is rare for intangibles."],
+  ["h","Common mistakes"],
+  ["l",["Capitalising advertising, training and start-up costs: prohibited, immediate expense even if the benefit is future, because the company cannot control that benefit tightly enough.","Confusing research and development within one project: the phase decides, not the project name.","Forgetting the annual impairment test for indefinite-life assets."]],
+  ["p","Bottom line: research is expensed, qualifying development is capitalised, internal goodwill is banned, finite life means amortisation, indefinite life means annual testing."],
+  ["p","The IAS 38 questions in the Itqan IFRS app put you in research-and-development scenarios where you make the right call."]
+ ]
+}

@@ -1,5 +1,37 @@
 [
  {
+  "slug": "ifrs-7-financial-instruments-disclosures",
+  "std": "IFRS 7",
+  "ta": "إفصاحات الأدوات المالية في IFRS 7: وضوح المخاطر",
+  "te": "Financial instrument disclosures under IFRS 7: risk transparency",
+  "da": "فئات IFRS 9، حركة مخصص ECL، استحقاقات السيولة غير المخصومة، وتحليل الحساسية لكل خطر سوق، بمثال.",
+  "de": "IFRS 9 categories, the ECL allowance movement, undiscounted liquidity maturities, and sensitivity analysis per market risk, with an example."
+ },
+ {
+  "slug": "ias-28-associates-explained",
+  "std": "IAS 28",
+  "ta": "الاستثمار في الزميلة في IAS 28: طريقة حقوق الملكية خطوة بخطوة",
+  "te": "Associates under IAS 28: the equity method step by step",
+  "da": "النفوذ المؤثر من 20% لـ 50%، التكلفة زائد نصيب الأرباح ناقص التوزيعات، والشهرة الداخلية، بمثال رقمي.",
+  "de": "Significant influence from 20% to 50%, cost plus share of profit minus dividends, and embedded goodwill, with numbers."
+ },
+ {
+  "slug": "ias-10-events-after-reporting-explained",
+  "std": "IAS 10",
+  "ta": "الأحداث اللاحقة لتاريخ الميزانية في IAS 10: تعديل ولا إفصاح؟",
+  "te": "Events after the reporting period under IAS 10: adjust or disclose?",
+  "da": "الأحداث المعدلة وغير المعدلة، أمثلة الامتحانات الكلاسيكية، فرض الاستمرارية، والتوزيعات المعلنة، بمثال.",
+  "de": "Adjusting and non-adjusting events, classic exam examples, the going concern override, and declared dividends, with an example."
+ },
+ {
+  "slug": "ias-38-intangibles-explained",
+  "std": "IAS 38",
+  "ta": "الأصول غير الملموسة في IAS 38: البحث والتطوير وقواعد الترسملة",
+  "te": "Intangibles under IAS 38: research, development and capitalisation rules",
+  "da": "بحث = مصروف وتطوير مستوفي الشروط الستة = رسملة، الشهرة الداخلية الممنوعة، والعمر المحدد وغير المحدد، بمثال.",
+  "de": "Research is expensed, six-criteria development is capitalised, internal goodwill is banned, and finite versus indefinite lives, with an example."
+ },
+ {
   "slug": "ias-34-interim-reporting-explained",
   "std": "IAS 34",
   "ta": "التقارير المالية المرحلية في IAS 34: كل ربع سنة مصغرة",

@@ -4,6 +4,7 @@ import os,json,html
 D=os.path.dirname(os.path.abspath(__file__))
 APK='https://github.com/Elsayed1334/ifrs-app/releases/latest/download/itqan-ifrs.apk'
 REL='https://github.com/Elsayed1334/ifrs-app/releases/latest'
+PLAY=''  # Google Play listing URL once live; empty = under review
 APP='https://itqan-ifrs.com/'
 SITE=APP+'site/'
 CSS='''
@@ -57,6 +58,7 @@ feat=[('📚','١٤ معيار IFRS/IAS وغيرها: ٤٣ معيار','43 stand
 ('🌍','عربي وإنجليزي بضغطة','Arabic and English in one tap','الواجهة والمحتوى كله بلغتين، وكل الاختيارات في النسخة الإنجليزية إنجليزي 100%.','The interface and all content in two languages, and the English version is fully English.')]
 feat[0]=('📚','٤٣ معيار: IFRS وIAS والاستدامة','43 standards: IFRS, IAS and sustainability',feat[0][3],feat[0][4])
 cards=''.join(f'<div class="card"><h3><span class="ar">{a} {b}</span><span class="en">{a} {c}</span></h3><p class="ar">{d}</p><p class="en">{e}</p></div>' for a,b,c,d,e in feat)
+playbtn=(f'<a class="btn w" style="background:#0f9d58;color:#fff" href="{PLAY}"><span class="ar">حمّله من Google Play</span><span class="en">Get it on Google Play</span></a>' if PLAY else '')
 body=f'''<section class="hero"><div class="in"><div class="t"><h1><span class="ar">إتقان IFRS</span><span class="en">Itqan IFRS</span></h1>
 <p class="ar">ذاكر معايير IFRS وIAS بالعربي والإنجليزي: شرح، أمثلة محلولة، أكتر من ٧٠٠ سؤال، أسئلة امتحان طويلة وامتحانات تجريبية كاملة. وتنافس مع أصحابك.</p>
 <p class="en">Study IFRS and IAS in Arabic and English: explanations, worked examples, 700+ questions, long exam-style questions and full mock exams. Compete with your friends.</p>
@@ -65,9 +67,17 @@ body=f'''<section class="hero"><div class="in"><div class="t"><h1><span class="a
 <div class="shots">{shot('home','','Home screen')}{shot('std','','Standard summary')}{shot('quiz','','Quiz')}{shot('compete','','Compete')}</div></div></section>
 <main><div class="num"><div><b>43</b><span class="ar">معيار</span><span class="en">standards</span></div><div><b>729</b><span class="ar">سؤال MCQ</span><span class="en">MCQs</span></div><div><b>34</b><span class="ar">سؤال طويل</span><span class="en">long questions</span></div><div><b>10</b><span class="ar">امتحان تجريبي</span><span class="en">mock exams</span></div></div>
 <h2><span class="ar">المميزات</span><span class="en">Features</span></h2><div class="grid">{cards}</div>
-<h2><span class="ar">إزاي تبدأ</span><span class="en">Get started</span></h2>
-<ol class="steps ar"><li>اضغط زر التحميل فوق.</li><li>افتح ملف itqan-ifrs.apk من التحميلات واسمح بالتثبيت من المصدر ده لو الجهاز طلب.</li><li>افتح التطبيق وابدأ بأي معيار، أو جرّب التحدي اليومي.</li></ol>
-<ol class="steps en"><li>Tap the download button above.</li><li>Open itqan-ifrs.apk from your downloads and allow installs from this source if asked.</li><li>Open the app and start with any standard, or try the daily challenge.</li></ol>
+<h2 id="download"><span class="ar">حمّل التطبيق</span><span class="en">Get the app</span></h2><div class="grid">
+<div class="card"><h3><span class="ar">🤖 أندرويد</span><span class="en">🤖 Android</span></h3>
+<p class="ar">حمّل ملف التثبيت (APK) دلوقتي. نسخة Google Play قيد المراجعة، وأول ما تتقبل هيتضاف لينك المتجر هنا.</p><p class="en">Download the installer (APK) now. The Google Play listing is under review; the store link will be added here once approved.</p>
+<a class="btn g" href="{APK}"><span class="ar">⬇ حمّل نسخة أندرويد (APK)</span><span class="en">⬇ Download for Android (APK)</span></a>{playbtn}
+<ol class="steps ar"><li>افتح ملف itqan-ifrs.apk من التحميلات بعد ما يخلّص.</li><li>اسمح بالتثبيت من المتصفح لو الجهاز سأل (Install unknown apps).</li><li>افتح التطبيق وابدأ بأي معيار، أو جرّب التحدي اليومي. التحديثات بتتثبت فوق النسخة القديمة من نفس الرابط.</li></ol>
+<ol class="steps en"><li>Open itqan-ifrs.apk from your downloads once it finishes.</li><li>Allow installs from your browser if the phone asks (Install unknown apps).</li><li>Open the app and start with any standard, or try the daily challenge. Updates install over the old version from the same link.</li></ol></div>
+<div class="card"><h3><span class="ar">🍏 آيفون</span><span class="en">🍏 iPhone</span></h3>
+<p class="ar">على الآيفون التطبيق بيشتغل من Safari ويتثبت على الشاشة الرئيسية زي أي تطبيق، من غير App Store:</p><p class="en">On iPhone the app runs from Safari and installs on your Home Screen like any app, no App Store needed:</p>
+<ol class="steps ar"><li>افتح <a href="{APP}">itqan-ifrs.com</a> في متصفح Safari (لازم Safari مش متصفح تاني).</li><li>اضغط زر المشاركة (مربع ومنه سهم لفوق) في شريط Safari.</li><li>اختار «إضافة إلى الشاشة الرئيسية» (Add to Home Screen).</li><li>اضغط «إضافة». أيقونة إتقان هتظهر على شاشتك وتفتح التطبيق كامل الشاشة ويشتغل أوفلاين.</li></ol>
+<ol class="steps en"><li>Open <a href="{APP}">itqan-ifrs.com</a> in Safari (it must be Safari, not another browser).</li><li>Tap the Share button (a square with an arrow pointing up) in the Safari bar.</li><li>Choose "Add to Home Screen".</li><li>Tap "Add". The Itqan icon appears on your Home Screen and opens the app full screen, working offline.</li></ol>
+<a class="btn g" href="{APP}"><span class="ar">افتح التطبيق في Safari</span><span class="en">Open the app in Safari</span></a></div></div>
 <h2><span class="ar">أحدث المقالات</span><span class="en">Latest articles</span></h2><div id="arts" class="grid"></div>
 @@ARTJS@@
 <p class="note"><span class="ar">ملحوظة: التطبيق للمذاكرة ومش بديل عن النص الرسمي للمعايير. مفيش اختبارات رسمية أو أسئلة ماضية منسوخة.</span><span class="en">Note: this is a study aid, not a replacement for the official standards. No official papers or past questions are copied.</span></p></main>'''

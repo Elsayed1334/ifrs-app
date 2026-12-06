@@ -70,6 +70,7 @@ function home(){VIEW=home;dir();const tot=allQ().length,dd=S.ddone===today();
  view(head(`<div class="stats"><div class="stat"><b>${S.pts}</b><span>${t('pts')}</span></div><div class="stat"><b>${totals()}</b><span>${t('done')}</span></div><div class="stat"><b>${S.days}🔥</b><span>${t('days')}</span></div></div>`)+
  `<main><button class="btn ghost sm" id="bacc">👤 ${A&&A.ver?esc(A.email):pick('تسجيل / إنشاء حساب','Sign in / Register')}</button>
  <button class="btn teal" id="bmp">🏆 ${pick('المنافسة والتحديات','Compete and challenges')}<br><small>${pick('لوحة المتصدرين، تحدي يومي مرتّب، تحدّي صاحبك','Leaderboard, ranked daily, challenge a friend')}</small></button>
+ <button class="btn gold" id="bsp">⭐ ${pick('ادعم التطبيق','Support the app')}<br><small>${pick('التطبيق مجاني — ودعمك تطوعي','The app is free — support is voluntary')}</small></button>
  <button class="btn gold" id="bd">📅 ${t('daily')} ${dd?'✅':''}<br><small>${t('dailyN')}</small></button>
  <div class="grid2"><button class="btn teal" id="bm">📝 ${t('mixed')}<br><small>${t('mixedN')}</small></button><button class="btn" id="bt">⏱ ${t('timed')}<br><small>${t('timedN')}</small></button></div>
  <button class="btn ghost" id="bw">🎯 ${t('weak')} <small>(${t('weakN')})</small></button>
@@ -80,12 +81,28 @@ function home(){VIEW=home;dir();const tot=allQ().length,dd=S.ddone===today();
  <h2>${t('std')} <span class="chip">${STDS.length}</span> <span class="chip">${tot} ${t('qs')}</span></h2>
  ${STDS.map(s=>{const m=mastery(s);return `<button class="std" data-id="${esc(s.id)}"><span class="code">${esc(s.id)}</span><span class="t">${esc(pick(s.ta,s.te))}<small>${esc(pick(s.te,s.ta))}</small></span><span class="ring ${ringCls(m)}">${m}%</span></button>`}).join('')}
  <button class="btn ghost sm" id="br">${t('reset')}</button></main>`);
- $('#bacc').onclick=()=>accView();$('#bd').onclick=daily;$('#bmp').onclick=()=>mpHome();$('#bm').onclick=()=>exam('mixed');$('#bt').onclick=()=>exam('timed');$('#bw').onclick=weak;
+ $('#bacc').onclick=()=>accView();$('#bsp').onclick=()=>supportView();$('#bd').onclick=daily;$('#bmp').onclick=()=>mpHome();$('#bm').onclick=()=>exam('mixed');$('#bt').onclick=()=>exam('timed');$('#bw').onclick=weak;
  document.querySelectorAll('.lq').forEach(b=>b.onclick=()=>lqPage(b.dataset.id));
  document.querySelectorAll('.sess').forEach(b=>b.onclick=()=>sessPage(b.dataset.id));document.querySelectorAll('.mk').forEach(b=>b.onclick=()=>mockPage(b.dataset.id));
  document.querySelectorAll('.gx').forEach(b=>b.onclick=()=>grp(+b.dataset.k));
  document.querySelectorAll('.std:not(.lq):not(.sess):not(.mk)').forEach(b=>b.onclick=()=>stdPage(STDS.find(s=>s.id===b.dataset.id),'sum'));
  let c=0;$('#br').onclick=function(){if(!c){c=1;this.textContent=t('confirm');return}try{localStorage.removeItem(KEY)}catch(e){}location.reload()}}
+function supportView(){VIEW=()=>supportView();dir();
+ const BANK={name:pick('السيد ابراهيم السيد اسماعيل','Elsayed Ibrahim Elsayed Ismail'),bank:pick('مصرف الراجحي','Al Rajhi Bank'),acc:'077010010006080450838',iban:'SA62 8000 0856 6080 1045 0838',swift:'RJHISARI'};
+ const row=(lbl,val)=>'<div class="bank-row"><div><div class="bank-lbl">'+lbl+'</div><div class="bank-val" dir="ltr">'+val+'</div></div><button class="btn ghost sm cp" data-v="'+val+'">'+pick('نسخ','Copy')+'</button></div>';
+ view(head(pick('ادعم التطبيق','Support the app'),1)+'<main><div class="card"><div class="big">⭐</div>'+
+ '<p>'+pick('إتقان IFRS تطبيق مجاني وسيفضل مجاني للكل. لو حابب تدعم تطويره واستمراره وتغطية تكاليفه، دعمك تطوعي تمامًا وليس شرطًا لاستخدام التطبيق، وجزاك الله خيرًا.','Itqan IFRS is a free app and will stay free for everyone. If you would like to support its development and running costs, your support is completely voluntary and never required to use the app. Thank you.')+'</p>'+
+ '<div class="support-ways"><div class="support-way">'+pick('١) شارك التطبيق مع زمايلك وصحابك المحاسبين — الدال على الخير كفاعله','1) Share the app with your accountant friends and colleagues')+'</div>'+
+ '<div class="support-way">'+pick('٢) قيّم التطبيق وابعتلنا رأيك أو اقتراحك على الإيميل','2) Rate the app and email us your feedback or suggestions')+'</div>'+
+ '<div class="support-way">'+pick('٣) للقادرين: دعم مالي تطوعي على الحساب البنكي التالي','3) For those able: voluntary financial support to the bank account below')+'</div></div>'+
+ '<button class="btn teal" id="shapp" style="width:100%">'+pick('مشاركة التطبيق','Share the app')+'</button>'+
+ '<a class="btn ghost" style="width:100%;display:block;text-align:center;margin-top:8px" href="mailto:elsayedi870@gmail.com?subject='+encodeURIComponent(pick('رأيي في تطبيق إتقان IFRS','My feedback on Itqan IFRS'))+'">'+pick('قيّم / ابعت رأيك بالإيميل','Rate / email your feedback')+'</a>'+
+ '<h2 style="margin-top:16px">'+pick('الدعم المالي التطوعي','Voluntary financial support')+'</h2>'+
+ '<div class="bank-card">'+row(pick('اسم المستفيد','Beneficiary'),BANK.name)+row(pick('البنك','Bank'),BANK.bank)+row(pick('رقم الحساب','Account number'),BANK.acc)+row(pick('رقم الآيبان (IBAN)','IBAN'),BANK.iban)+row(pick('كود السويفت (SWIFT)','SWIFT code'),BANK.swift)+'</div>'+
+ '<div id="cpmsg" style="text-align:center;color:var(--teal);font-weight:700;min-height:22px"></div></div></main>',home);
+ $('#shapp').onclick=()=>{const txt=pick('تطبيق إتقان IFRS لمذاكرة معايير التقارير المالية الدولية بالعربي والإنجليزي — مجاني: ','Itqan IFRS - free IFRS/IAS study app in Arabic and English: ')+'https://itqan-ifrs.com';if(navigator.share){navigator.share({title:'Itqan IFRS',text:txt,url:'https://itqan-ifrs.com'}).catch(()=>{})}else if(navigator.clipboard){navigator.clipboard.writeText(txt)}};
+ document.querySelectorAll('.cp').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.v);$('#cpmsg').textContent=pick('تم النسخ ✓','Copied ✓');setTimeout(()=>$('#cpmsg').textContent='',1600)}catch(e){}});
+}
 function lines(a){return a.map(x=>x)}
 function stdPage(s,tab){VIEW=()=>stdPage(s,tab);dir();const m=mastery(s);
  let body='';

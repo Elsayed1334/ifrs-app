@@ -37,12 +37,12 @@ function accView(msg,mode){VIEW=()=>accView();dir();const ar=S.lang==='ar';
 const $=s=>document.querySelector(s),app=$('#app');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const T={
- ar:{app:'إتقان IFRS',sub:'Itqan IFRS',pts:'نقطة',strk:'أفضل سلسلة',done:'أسئلة صحيحة',lang:'English',std:'المعايير',daily:'التحدي اليومي (نقاط ×2)',mixed:'امتحان مختلط',timed:'امتحان بالوقت',weak:'نقاط الضعف',
+ ar:{app:'إتقان IFRS',sub:'المعايير الدولية بالعربي',pts:'نقطة',strk:'أفضل سلسلة',done:'أسئلة صحيحة',lang:'English',std:'المعايير',daily:'التحدي اليومي (نقاط ×2)',mixed:'امتحان مختلط',timed:'امتحان بالوقت',weak:'نقاط الضعف',
  sum:'الملخص',ex:'الأمثلة',quiz:'اختبار',start:'ابدأ الاختبار',next:'التالي',finish:'إنهاء',score:'النتيجة',again:'إعادة',home:'الرئيسية',q:'سؤال',of:'من',why:'التفسير',correct:'إجابة صحيحة!',wrong:'إجابة خاطئة',
  qs:'سؤال',mastery:'الإتقان',noweak:'مفيش نقاط ضعف لسه. اختبر نفسك في كام معيار الأول.',breakdown:'النتيجة حسب المعيار',time:'الوقت',weakstd:'معيار ضعيف',left:'متبقي',tdone:'خلص الوقت',dailydone:'خلصت تحدي النهاردة. تعالى بكرة.',days:'يوم متتالي',
  warn:'المحتوى ملخصات وأمثلة وأسئلة من تأليفنا لأغراض المذاكرة، وليس نصاً رسمياً للمعايير. راجع نص IFRS الرسمي والمنهج المعتمد عند الامتحان.',cnt:'عدد المعايير',total:'إجمالي الأسئلة',reset:'مسح التقدم',confirm:'تأكيد؟ اضغط تاني',
  mixedN:'20 سؤال من كل المعايير',timedN:'20 سؤال في 20 دقيقة',weakN:'أسئلة غلطت فيها',dailyN:'10 أسئلة جديدة كل يوم',exsub:'شروحات بالأرقام وقيود اليومية'},
- en:{app:'Itqan IFRS',sub:'إتقان IFRS',pts:'pts',strk:'Best streak',done:'Correct answers',lang:'عربي',std:'Standards',daily:'Daily challenge (2x points)',mixed:'Mixed exam',timed:'Timed exam',weak:'Weak spots',
+ en:{app:'Itqan IFRS',sub:'International Standards in Arabic',pts:'pts',strk:'Best streak',done:'Correct answers',lang:'عربي',std:'Standards',daily:'Daily challenge (2x points)',mixed:'Mixed exam',timed:'Timed exam',weak:'Weak spots',
  sum:'Summary',ex:'Examples',quiz:'Quiz',start:'Start quiz',next:'Next',finish:'Finish',score:'Score',again:'Retry',home:'Home',q:'Question',of:'of',why:'Explanation',correct:'Correct!',wrong:'Wrong',
  qs:'questions',mastery:'Mastery',noweak:'No weak spots yet. Take a few standard quizzes first.',breakdown:'Result by standard',time:'Time',weakstd:'Weak standard',left:'left',tdone:'Time is up',dailydone:'Today\'s challenge is done. Come back tomorrow.',days:'day streak',
  warn:'Summaries, examples and questions are original study material, not the official standard text. Check the official IFRS text and your syllabus before the exam.',cnt:'Standards',total:'Total questions',reset:'Reset progress',confirm:'Sure? Tap again',

@@ -6,20 +6,12 @@
   el.id='vcWidget';
   el.style.cssText='position:fixed;bottom:14px;inset-inline-start:14px;z-index:9999;background:rgba(17,24,39,.92);color:#fff;border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:7px 14px;font-size:12.5px;line-height:1.5;font-family:inherit;box-shadow:0 4px 14px rgba(0,0,0,.25);direction:rtl;display:none;backdrop-filter:blur(4px)';
   el.innerHTML='<span style="opacity:.85">👁️ إجمالي الزيارات: <b id="vcTotal">—</b></span><span style="margin:0 8px;opacity:.35">|</span><span style="opacity:.85">🟢 النشطون الآن: <b id="vcActive">—</b></span>';
-  function show(){el.style.display='block'}
-  function cb(d){
-    try{
+  function load(){
+    fetch(EP+'?_='+Date.now()).then(function(r){return r.json()}).then(function(d){
       document.getElementById('vcTotal').textContent=Number(d.total||0).toLocaleString('ar-EG');
       document.getElementById('vcActive').textContent=Number(d.active||0).toLocaleString('ar-EG');
-      show();
-    }catch(e){}
-  }
-  window.__vcCb=cb;
-  function load(){
-    var s=document.createElement('script');
-    s.src=EP+'?callback=__vcCb&_='+Date.now();
-    s.onerror=function(){el.style.display='none'};
-    document.body.appendChild(s);
+      el.style.display='block';
+    }).catch(function(){el.style.display='none'});
   }
   function start(){document.body.appendChild(el);load();setInterval(load,30000)}
   if(document.body)start();else document.addEventListener('DOMContentLoaded',start);

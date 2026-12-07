@@ -71,6 +71,7 @@ function home(){VIEW=home;dir();const tot=allQ().length,dd=S.ddone===today();
  `<main><button class="btn ghost sm" id="bacc">👤 ${A&&A.ver?esc(A.email):pick('تسجيل / إنشاء حساب','Sign in / Register')}</button>
  <button class="btn teal" id="bmp">🏆 ${pick('المنافسة والتحديات','Compete and challenges')}<br><small>${pick('لوحة المتصدرين، تحدي يومي مرتّب، تحدّي صاحبك','Leaderboard, ranked daily, challenge a friend')}</small></button>
  <button class="btn gold" id="bsp">⭐ ${pick('ادعم التطبيق','Support the app')}<br><small>${pick('التطبيق مجاني — ودعمك تطوعي','The app is free — support is voluntary')}</small></button>
+ <button class="btn teal" id="bcm">💬 ${pick('مجتمع المحاسبين','Accountants community')}<br><small>${pick('شات مباشر + أسئلة محاسبية والناس ترد عليها','Live chat + accounting questions answered by everyone')}</small></button>
  <button class="btn gold" id="bd">📅 ${t('daily')} ${dd?'✅':''}<br><small>${t('dailyN')}</small></button>
  <div class="grid2"><button class="btn teal" id="bm">📝 ${t('mixed')}<br><small>${t('mixedN')}</small></button><button class="btn" id="bt">⏱ ${t('timed')}<br><small>${t('timedN')}</small></button></div>
  <button class="btn ghost" id="bw">🎯 ${t('weak')} <small>(${t('weakN')})</small></button>
@@ -81,7 +82,7 @@ function home(){VIEW=home;dir();const tot=allQ().length,dd=S.ddone===today();
  <h2>${t('std')} <span class="chip">${STDS.length}</span> <span class="chip">${tot} ${t('qs')}</span></h2>
  ${STDS.map(s=>{const m=mastery(s);return `<button class="std" data-id="${esc(s.id)}"><span class="code">${esc(s.id)}</span><span class="t">${esc(pick(s.ta,s.te))}<small>${esc(pick(s.te,s.ta))}</small></span><span class="ring ${ringCls(m)}">${m}%</span></button>`}).join('')}
  <button class="btn ghost sm" id="br">${t('reset')}</button></main>`);
- $('#bacc').onclick=()=>accView();$('#bsp').onclick=()=>supportView();$('#bd').onclick=daily;$('#bmp').onclick=()=>mpHome();$('#bm').onclick=()=>exam('mixed');$('#bt').onclick=()=>exam('timed');$('#bw').onclick=weak;
+ $('#bacc').onclick=()=>accView();$('#bsp').onclick=()=>supportView();$('#bd').onclick=daily;$('#bmp').onclick=()=>mpHome();$('#bcm').onclick=()=>community('chat');$('#bm').onclick=()=>exam('mixed');$('#bt').onclick=()=>exam('timed');$('#bw').onclick=weak;
  document.querySelectorAll('.lq').forEach(b=>b.onclick=()=>lqPage(b.dataset.id));
  document.querySelectorAll('.sess').forEach(b=>b.onclick=()=>sessPage(b.dataset.id));document.querySelectorAll('.mk').forEach(b=>b.onclick=()=>mockPage(b.dataset.id));
  document.querySelectorAll('.gx').forEach(b=>b.onclick=()=>grp(+b.dataset.k));
@@ -247,8 +248,91 @@ async function mpAfter(){const secs=Math.round((Date.now()-G.t0)/1000),n=G.items
  const fin=()=>{const b=$('#ba');if(b)b.textContent=pick('رجوع للمنافسة','Back to Compete');if(b)b.onclick=()=>mpHome()};
  if(G.mode==='rdaily'){const p={k:'d',day:G.day,name:nick(),s,n,t:secs};try{const r=await MP.dailySubmit(p.day,p.name,p.s,p.n,p.t);mpDailyBoard(G.day,`<div class="card" style="text-align:center">✅ ${pick('اتسجلت نتيجتك','Score saved')}: <b>${s}/${n}</b> · ${fmt(secs)}</div>`)}catch(e){setPend(pend().concat([p]));add(`<div class="card" style="background:#fff3cd">${pick('النتيجة هتتبعت أول ما يرجع النت','Your score will be sent when you are back online')}</div>`);fin()}}
  else{const p={k:'u',code:G.code,side:G.side,name:nick(),s,t:secs};try{await MP.duelScore(p.code,p.side,p.name,p.s,p.t);mpDuel(G.code,`<div class="card" style="text-align:center">✅ ${pick('نتيجتك','Your score')}: <b>${s}/${n}</b> · ${fmt(secs)}</div>`)}catch(e){setPend(pend().concat([p]));add(`<div class="card" style="background:#fff3cd">${pick('النتيجة هتتبعت أول ما يرجع النت. افتح التحدي بالكود بعدين.','Your score will be sent when you are back online. Reopen the duel with the code later.')}</div>`);fin()}}}
+/* ---------- مجتمع المحاسبين: شات مباشر + أسئلة وأجوبة (Firestore REST) ---------- */
+const CM_BASE='https://firestore.googleapis.com/v1/projects/'+FB.p+'/databases/(default)/documents';
+async function cmTok(){
+  let n=null;try{n=JSON.parse(localStorage.getItem('itqan-anon')||'null')}catch(e){}
+  if(n&&n.uid){
+    if(Date.now()<n.exp)return n.tok;
+    try{const r=await fetch('https://securetoken.googleapis.com/v1/token?key='+FB.k,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:'grant_type=refresh_token&refresh_token='+encodeURIComponent(n.rt)});
+      if(r.ok){const j=await r.json();n.tok=j.id_token;n.rt=j.refresh_token||n.rt;n.exp=Date.now()+(+j.expires_in||3600)*1000-60000;localStorage.setItem('itqan-anon',JSON.stringify(n));return n.tok}}catch(e){}
+  }
+  const r=await fetch('https://identitytoolkit.googleapis.com/v1/accounts:signUp?key='+FB.k,{method:'POST',headers:{'Content-Type':'application/json'},body:'{"returnSecureToken":true}'});
+  if(!r.ok)throw new Error('AUTH');const j=await r.json();
+  const nn={uid:j.localId,tok:j.idToken,rt:j.refreshToken,exp:Date.now()+(+j.expiresIn||3600)*1000-60000};
+  localStorage.setItem('itqan-anon',JSON.stringify(nn));return nn.tok;
+}
+function cmDec(d){const o={};for(const k in (d.fields||{})){const v=d.fields[k];o[k]='stringValue'in v?v.stringValue:+v.integerValue}return o}
+async function cmList(path){const r=await fetch(CM_BASE+'/'+path);if(r.status===404)return[];const j=await r.json().catch(()=>({}));return(j.documents||[]).map(d=>Object.assign({id:d.name.split('/').pop()},cmDec(d)))}
+async function cmCreate(path,fields){const t=await cmTok();const f={};for(const k in fields)f[k]=typeof fields[k]==='string'?{stringValue:fields[k]}:{integerValue:String(fields[k])};
+  const r=await fetch(CM_BASE+'/'+path,{method:'POST',headers:{Authorization:'Bearer '+t,'Content-Type':'application/json'},body:JSON.stringify({fields:f})});if(!r.ok)throw new Error('E'+r.status)}
+async function cmBumpAc(qid,ac){try{const t=await cmTok();await fetch(CM_BASE+'/questions/'+qid+'?updateMask.fieldPaths=ac',{method:'PATCH',headers:{Authorization:'Bearer '+t,'Content-Type':'application/json'},body:'{"fields":{"ac":{"integerValue":"'+ac+'"}}}'})}catch(e){}}
+const cmWhen=ts=>{const d=new Date(ts),n=new Date();const hm=((d.getHours()+11)%12+1)+':'+String(d.getMinutes()).padStart(2,'0')+(d.getHours()<12?' \u0635':' \u0645');return (d.toDateString()===n.toDateString()?'':d.getDate()+'/'+(d.getMonth()+1)+' ')+hm};
+const cmGetName=inp=>{const nm=(nick()||(inp&&inp.value.trim().replace(/[<>]/g,''))).slice(0,20);if(nm&&!nick()){S.nick=nm;save()}return nm};
+let cmTab='chat',cmPollT=0,cmLastSend=0;
+function community(tab){
+  cmTab=tab||cmTab;VIEW=()=>community(cmTab);dir();clearInterval(cmPollT);
+  const tabs=`<div style="display:flex;gap:8px;margin-bottom:10px"><button class="btn ${cmTab==='chat'?'teal':'ghost'} sm" id="ctc" style="flex:1">\ud83d\udcac ${pick('الشات العام','Public chat')}</button><button class="btn ${cmTab==='qa'?'teal':'ghost'} sm" id="ctq" style="flex:1">\u2753 ${pick('أسئلة وأجوبة','Q&A')}</button></div>`;
+  const nameRow=nick()?'':`<div class="card"><input id="cmn" maxlength="20" placeholder="${pick('اسمك اللي هيظهر للناس','Your display name')}" style="width:100%;padding:10px;border-radius:10px;border:1px solid #ccc;font-family:inherit;box-sizing:border-box"></div>`;
+  view(head(pick('مجتمع المحاسبين','Accountants community'),1)+`<main>${tabs}${nameRow}<div id="cmBody"><div class="card">\u23f3 ...</div></div></main>`,home);
+  $('#ctc').onclick=()=>community('chat');$('#ctq').onclick=()=>community('qa');
+  if(cmTab==='chat')cmChat();else cmQA();
+}
+async function cmChat(){
+  const body=$('#cmBody');if(!body)return;
+  body.innerHTML=`<div id="cmList"><div class="card">\u23f3 ...</div></div>
+    <div style="display:flex;gap:8px;margin-top:8px"><input id="cmm" maxlength="500" placeholder="${pick('اكتب رسالتك...','Write your message...')}" style="flex:1;padding:12px;border-radius:12px;border:1px solid #ccc;font-family:inherit"><button class="btn teal" id="cms" style="width:auto">\u27a4</button></div>
+    <small style="opacity:.6">${pick('شات عام لكل المحاسبين — بيتحدّث تلقائي كل شوية','Public chat for all accountants, auto-refreshes')}</small>`;
+  const load=async()=>{try{const a=await cmList('chat?orderBy=ts%20desc&pageSize=40');a.reverse();const el=$('#cmList');if(!el)return;
+    el.innerHTML=a.length?a.map(m=>`<div class="card" style="padding:8px 10px;${m.name===nick()?'background:#e1f7e8':''}"><b>${esc(m.name)}</b> <small style="opacity:.6">${cmWhen(m.ts)}</small><div>${esc(m.text)}</div></div>`).join(''):`<div class="card">${pick('لسه مفيش رسايل — ابدأ الكلام \ud83d\udc4b','No messages yet, say hi \ud83d\udc4b')}</div>`}catch(e){}};
+  await load();clearInterval(cmPollT);cmPollT=setInterval(()=>{if(!$('#cmList'))return clearInterval(cmPollT);load()},10000);
+  const send=async()=>{
+    const v=$('#cmm').value.trim();if(!v)return;
+    const nm=cmGetName($('#cmn'));if(!nm){alert(pick('اكتب اسمك الأول','Enter your name first'));return}
+    if(Date.now()-cmLastSend<3000)return;cmLastSend=Date.now();
+    $('#cmm').value='';
+    try{await cmCreate('chat',{name:nm,text:v.slice(0,500),ts:Date.now()});load()}catch(e){alert(pick('حصلت مشكلة في الإرسال — جرب تاني','Send failed, try again'))}
+  };
+  $('#cms').onclick=send;$('#cmm').onkeydown=e=>{if(e.key==='Enter')send()};
+}
+async function cmQA(){
+  const body=$('#cmBody');if(!body)return;
+  body.innerHTML=`<div class="card"><b>${pick('اسأل سؤال محاسبي / IFRS','Ask an accounting / IFRS question')}</b>
+    <textarea id="qna" maxlength="600" rows="3" placeholder="${pick('اكتب سؤالك بشكل واضح...','Write your question clearly...')}" style="width:100%;padding:10px;border-radius:10px;border:1px solid #ccc;font-family:inherit;margin-top:6px;box-sizing:border-box"></textarea>
+    <button class="btn gold" id="qns">${pick('انشر السؤال','Post question')}</button></div>
+    <div id="qnList"><div class="card">\u23f3 ...</div></div>`;
+  $('#qns').onclick=async()=>{
+    const v=$('#qna').value.trim();if(!v)return;
+    const nm=cmGetName($('#cmn'));if(!nm){alert(pick('اكتب اسمك الأول','Enter your name first'));return}
+    try{await cmCreate('questions',{name:nm,text:v.slice(0,600),ts:Date.now(),ac:0});cmQA()}catch(e){alert(pick('حصلت مشكلة — جرب تاني','Something went wrong, try again'))}
+  };
+  try{
+    const a=await cmList('questions?orderBy=ts%20desc&pageSize=50');const el=$('#qnList');if(!el)return;
+    el.innerHTML=a.length?a.map(q=>`<button class="std qn" data-id="${q.id}"><span class="t">${esc(q.text)}<small>${esc(q.name)} · ${cmWhen(q.ts)}</small></span><span class="chip">${q.ac||0} \ud83d\udcac</span></button>`).join(''):`<div class="card">${pick('لسه مفيش أسئلة','No questions yet')}</div>`;
+    [...document.querySelectorAll('.qn')].forEach(b=>b.onclick=()=>cmQ(b.dataset.id));
+  }catch(e){const el=$('#qnList');if(el)el.innerHTML=`<div class="card">${pick('مشكلة في التحميل','Loading failed')}</div>`}
+}
+async function cmQ(qid){
+  VIEW=()=>cmQ(qid);dir();
+  view(head(pick('السؤال والإجابات','Question and answers'),1)+`<main><div id="qBody"><div class="card">\u23f3 ...</div></div></main>`,()=>community('qa'));
+  try{
+    const r=await fetch(CM_BASE+'/questions/'+qid);const q=cmDec(await r.json());
+    const a=await cmList('questions/'+qid+'/answers?orderBy=ts%20asc&pageSize=100');
+    const nameRow=nick()?'':`<input id="ansN" maxlength="20" placeholder="${pick('اسمك','Your name')}" style="padding:10px;border-radius:10px;border:1px solid #ccc;font-family:inherit;margin-top:8px">`;
+    $('#qBody').innerHTML=`<div class="card"><b>${esc(q.text)}</b><br><small style="opacity:.6">${esc(q.name)} · ${cmWhen(q.ts)}</small></div>
+      ${a.map(x=>`<div class="card" style="padding:8px 10px"><b>${esc(x.name)}</b> <small style="opacity:.6">${cmWhen(x.ts)}</small><div>${esc(x.text)}</div></div>`).join('')||`<div class="card">${pick('لسه مفيش ردود — شارك بعلمك','No answers yet, share what you know')}</div>`}
+      ${nameRow}
+      <div style="display:flex;gap:8px;margin-top:8px"><input id="ans" maxlength="600" placeholder="${pick('اكتب ردك...','Write your answer...')}" style="flex:1;padding:12px;border-radius:12px;border:1px solid #ccc;font-family:inherit"><button class="btn teal" id="ansS" style="width:auto">\u27a4</button></div>`;
+    const send=async()=>{
+      const v=$('#ans').value.trim();if(!v)return;
+      const nm=cmGetName($('#ansN'));if(!nm){alert(pick('اكتب اسمك الأول','Enter your name first'));return}
+      try{await cmCreate('questions/'+qid+'/answers',{name:nm,text:v.slice(0,600),ts:Date.now()});cmBumpAc(qid,(q.ac||0)+1);cmQ(qid)}catch(e){alert(pick('حصلت مشكلة — جرب تاني','Something went wrong, try again'))}
+    };
+    $('#ansS').onclick=send;$('#ans').onkeydown=e=>{if(e.key==='Enter')send()};
+  }catch(e){const el=$('#qBody');if(el)el.innerHTML=`<div class="card">${pick('مشكلة في التحميل','Loading failed')}</div>`}
+}
 if(A&&A.ver)sync().then(()=>{if(VIEW===home)home()});
-window.__itqan={mpHome,mpJoin,mpBoard,mpRDaily,mpCreate,S,STDS,home,stdPage,run,ask,answer,finish,daily,exam,weak,allQ,get G(){return G},setLang:l=>{S.lang=l;dir();home()}};
+window.__itqan={community,mpHome,mpJoin,mpBoard,mpRDaily,mpCreate,S,STDS,home,stdPage,run,ask,answer,finish,daily,exam,weak,allQ,get G(){return G},setLang:l=>{S.lang=l;dir();home()}};
 home();
 try{const dq=new URLSearchParams(location.search).get('duel');if(dq&&/^[A-Za-z0-9]{4,8}$/.test(dq)){if(nick())mpJoin(dq.toUpperCase());else mpHome(pick('اكتب اسمك وبعدين ادخل الكود: ','Enter your name, then the code: ')+dq.toUpperCase())}}catch(e){}
 if('serviceWorker'in navigator&&location.protocol.indexOf('http')===0)navigator.serviceWorker.register('sw.js').catch(()=>{});

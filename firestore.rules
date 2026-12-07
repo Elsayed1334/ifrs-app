@@ -58,5 +58,34 @@ service cloud.firestore {
           && request.resource.data.b.s >= 0 && request.resource.data.b.s <= request.resource.data.q.size())
       );
     }
+    // Public accountants community: live chat + Q&A. Anyone reads; any signed-in user (incl. anonymous) writes.
+    match /chat/{id} {
+      allow read: if true;
+      allow create: if request.auth != null
+        && request.resource.data.keys().hasOnly(['name', 'text', 'ts'])
+        && request.resource.data.name is string && request.resource.data.name.size() >= 1 && request.resource.data.name.size() <= 24
+        && request.resource.data.text is string && request.resource.data.text.size() >= 1 && request.resource.data.text.size() <= 500
+        && request.resource.data.ts is int;
+    }
+    match /questions/{id} {
+      allow read: if true;
+      allow create: if request.auth != null
+        && request.resource.data.keys().hasOnly(['name', 'text', 'ts', 'ac'])
+        && request.resource.data.name is string && request.resource.data.name.size() >= 1 && request.resource.data.name.size() <= 24
+        && request.resource.data.text is string && request.resource.data.text.size() >= 1 && request.resource.data.text.size() <= 600
+        && request.resource.data.ts is int
+        && request.resource.data.ac is int && request.resource.data.ac == 0;
+      allow update: if request.auth != null
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['ac'])
+        && request.resource.data.ac is int && request.resource.data.ac >= 0 && request.resource.data.ac <= 5000;
+      match /answers/{aid} {
+        allow read: if true;
+        allow create: if request.auth != null
+          && request.resource.data.keys().hasOnly(['name', 'text', 'ts'])
+          && request.resource.data.name is string && request.resource.data.name.size() >= 1 && request.resource.data.name.size() <= 24
+          && request.resource.data.text is string && request.resource.data.text.size() >= 1 && request.resource.data.text.size() <= 600
+          && request.resource.data.ts is int;
+      }
+    }
   }
 }

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://itqan-ifrs.com/sitemap.xml

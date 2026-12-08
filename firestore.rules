@@ -99,5 +99,10 @@ service cloud.firestore {
         && request.resource.data.ok is int && request.resource.data.ok >= 0 && request.resource.data.ok <= 1
         && (!request.resource.data.keys().hasAny(['role']) || (request.resource.data.role is string && request.resource.data.role.size() <= 60));
     }
+    // Zomala (SOCPA site) points, leaderboard and synced progress. Any signed-in user (incl. anonymous) manages only their own doc.
+    match /zomala_users/{uid} {
+      allow read: if request.auth != null;
+      allow create, update: if request.auth != null && request.auth.uid == uid;
+    }
   }
 }

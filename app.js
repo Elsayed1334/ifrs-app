@@ -68,7 +68,8 @@ let VIEW=home;
 function totals(){const c=Object.values(S.q).filter(r=>r.r>0).length;return c}
 function home(){VIEW=home;dir();const tot=allQ().length,dd=S.ddone===today();
  view(head(`<div class="stats"><div class="stat"><b>${S.pts}</b><span>${t('pts')}</span></div><div class="stat"><b>${totals()}</b><span>${t('done')}</span></div><div class="stat"><b>${S.days}🔥</b><span>${t('days')}</span></div></div>`)+
- `<main><button class="btn ghost sm" id="bacc">👤 ${A&&A.ver?esc(A.email):pick('تسجيل / إنشاء حساب','Sign in / Register')}</button>
+ `<main><a class="card promo" href="https://elsayed1334.github.io/zomala/" target="_blank" rel="noopener">🎓 ${pick('إتقان SOCPA — تحضير زمالة المحاسبين السعوديين بالعربي','Itqan SOCPA — Saudi fellowship exam prep in Arabic')} ⬅</a>
+ <button class="btn ghost sm" id="bacc">👤 ${A&&A.ver?esc(A.email):pick('تسجيل / إنشاء حساب','Sign in / Register')}</button>
  <h2>📚 ${pick('الشرح — ','Explanations — ')}${t('std')} <span class="chip">${STDS.length}</span> <span class="chip">${tot} ${t('qs')}</span></h2>
  ${STDS.map(s=>{const m=mastery(s);return `<button class="std" data-id="${esc(s.id)}"><span class="code">${esc(s.id)}</span><span class="t">${esc(pick(s.ta,s.te))}<small>${esc(pick(s.te,s.ta))}</small></span><span class="ring ${ringCls(m)}">${m}%</span></button>`}).join('')}
  <h2>📝 ${pick('الاختبارات والأسئلة','Tests and questions')}</h2>

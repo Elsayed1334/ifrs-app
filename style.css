@@ -60,3 +60,32 @@ h2{font-size:19px;margin:16px 2px 8px;color:var(--navy)}
 .amt:active{background:var(--navy,#0b3b5b);color:#fff}
 .amt b{font-size:18px}
 .amtmsg{color:var(--teal,#0e8a72);font-weight:700;min-height:22px;margin:8px 2px;font-size:14px}
+
+/* dark mode */
+html[data-theme=dark] body{background:#0e1b26;color:#e4edf5}
+html[data-theme=dark] header.h{background:linear-gradient(135deg,#0a2438,#0d3247);box-shadow:0 6px 18px #0008}
+html[data-theme=dark] .card,html[data-theme=dark] .std,html[data-theme=dark] .support-way,html[data-theme=dark] .bank-card{background:#16293a;box-shadow:0 2px 8px #0006;color:#e4edf5}
+html[data-theme=dark] .btn.ghost{background:#16293a;color:#9fc6e8;box-shadow:0 2px 0 #0a1826;border-color:#ffffff22}
+html[data-theme=dark] h2{color:#cfe3f5}
+html[data-theme=dark] .big{color:#9fc6e8}
+html[data-theme=dark] .opt{background:#16293a;border-color:#ffffff22;color:#e4edf5}
+html[data-theme=dark] .opt.sel{background:#1d3348;border-color:#9fc6e8}
+html[data-theme=dark] .opt.ok{background:#123b33;border-color:#2dd4bf}
+html[data-theme=dark] .opt.no{background:#3a1c1c;border-color:#e74c3c}
+html[data-theme=dark] .why{background:#3a3118}
+html[data-theme=dark] .warn{background:#3a3118;color:#f0e0a0}
+html[data-theme=dark] .ex pre{background:#12202d}
+html[data-theme=dark] .tab{background:#1d3348;color:#9fc6e8}
+html[data-theme=dark] .tab.on{background:#0b3b5b}
+html[data-theme=dark] .chip{background:#1d3348;color:#9fc6e8}
+html[data-theme=dark] .bar{background:#1d3348}
+html[data-theme=dark] .ring{background:#1d3348}
+html[data-theme=dark] .ring.g{background:#123b33;color:#4ade80}
+html[data-theme=dark] .ring.y{background:#3a3118;color:#fbbf24}
+html[data-theme=dark] .ring.r{background:#3a1c1c;color:#f87171}
+html[data-theme=dark] .amt{background:#16293a;border-color:#9fc6e8;color:#9fc6e8}
+html[data-theme=dark] .bank-row{border-color:#ffffff18}
+html[data-theme=dark] .bank-lbl{color:#8fa8bd}
+html[data-theme=dark] .bank-val{color:#9fc6e8}
+html[data-theme=dark] input,html[data-theme=dark] textarea,html[data-theme=dark] select{background:#0e1b26!important;color:#e4edf5!important;border-color:#ffffff33!important}
+html[data-theme=dark] #dmt{color:#f6b73c}

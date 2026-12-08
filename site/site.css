@@ -38,3 +38,27 @@ html[lang=ar] a.ar,html[lang=en] a.en{display:inline-block}
 .supstrip{background:linear-gradient(135deg,#b08d2f,#d4af37);padding:10px 16px;text-align:center}
 .supstrip a{color:#fff;text-decoration:none;font-weight:700;font-size:15px}
 .supstrip a:hover{text-decoration:underline}
+
+/* dark mode */
+html[data-theme=dark]{--navy:#9fc6e8;--teal:#2dd4bf;--bg:#0e1b26;--ink:#e4edf5}
+html[data-theme=dark] body{background:var(--bg);color:var(--ink)}
+html[data-theme=dark] header.top{background:#12283a;box-shadow:0 1px 8px #0009}
+html[data-theme=dark] .card,html[data-theme=dark] article.p,html[data-theme=dark] .num div{background:#16293a;box-shadow:0 2px 8px #0006}
+html[data-theme=dark] .card[style*="background:#eef7f6"]{background:#123b33}
+html[data-theme=dark] .note{background:#3a3118;color:#f0e0a0}
+html[data-theme=dark] a{color:#9fc6e8}
+html[data-theme=dark] .nav .brand{color:#cfe3f5}
+html[data-theme=dark] .bankrow{border-color:#ffffff18}
+html[data-theme=dark] .bankrow .lbl{color:#8fa8bd}
+html[data-theme=dark] .cpb,html[data-theme=dark] .amt{background:#16293a}
+html[data-theme=dark] .thx{background:#123b33}
+html[data-theme=dark] .brandtag{background:#123b33}
+html[data-theme=dark] .hero{background:linear-gradient(135deg,#0a2438,#0d3247)}
+html[data-theme=dark] .shots img{border-color:#1d3348}
+html[data-theme=dark] #dmt{color:#f6b73c;border-color:#ffffff33}
+html[data-theme=dark] [style*="background:#fff;"],html[data-theme=dark] [style*="background:#fff""]{background:#16293a!important}
+html[data-theme=dark] [style*="color:#0b3b5b"]{color:#9fc6e8!important}
+html[data-theme=dark] [style*="color:#0d2c54"]{color:#9fc6e8!important}
+html[data-theme=dark] [style*="color:#5b7186"],html[data-theme=dark] [style*="color:#556"],html[data-theme=dark] [style*="color:#667"]{color:#8fa8bd!important}
+html[data-theme=dark] input,html[data-theme=dark] textarea,html[data-theme=dark] select{background:#0e1b26!important;color:var(--ink)!important;border-color:#ffffff33!important}
+html[data-theme=dark] table th,html[data-theme=dark] table td{border-color:#ffffff18!important}

@@ -61,9 +61,9 @@ const allQ=()=>{const a=[];STDS.forEach(s=>s.q.forEach((q,i)=>a.push({s,q,id:qid
 const stStat=s=>S.st[s.id]||{n:0,c:0,best:0};
 function mastery(s){let seen=0,right=0;s.q.forEach((q,i)=>{const r=S.q[qid(s,i)];if(r){seen++;if(r.r>r.w)right++}});return s.q.length?Math.round(right/s.q.length*100):0}
 const ringCls=m=>m>=70?'g':m>=35?'y':(m>0?'r':'');
-function head(inner,backTo){return `<header class="h"><div class="hr">${backTo?'<button class="back" id="bk">'+(S.lang==='ar'?'→':'←')+'</button>':'<div class="brand">'+t('app')+'<small>'+t('sub')+'</small></div>'}${backTo?'<div class="pill">'+inner+'</div>':''}<button class="lang" id="lg">${t('lang')}</button></div>${backTo?'':inner}</header>`}
+function head(inner,backTo){return `<header class="h"><div class="hr">${backTo?'<button class="back" id="bk">'+(S.lang==='ar'?'→':'←')+'</button>':'<div class="brand">'+t('app')+'<small>'+t('sub')+'</small></div>'}${backTo?'<div class="pill">'+inner+'</div>':''}<button class="lang" id="dmt" title="Dark mode">🌙</button><button class="lang" id="lg">${t('lang')}</button></div>${backTo?'':inner}</header>`}
 const adB=on=>{try{if(window.Android&&typeof Android.ads==='function')Android.ads(!!on)}catch(e){}},adI=()=>{try{if(window.Android&&typeof Android.interstitial==='function')setTimeout(()=>Android.interstitial(),1200)}catch(e){}};
-function view(h,back){adB(VIEW===home);app.innerHTML=h;const lg=$('#lg');if(lg)lg.onclick=()=>{S.lang=S.lang==='ar'?'en':'ar';save();dir();VIEW()};const bk=$('#bk');if(bk&&back)bk.onclick=back;window.scrollTo(0,0)}
+function view(h,back){adB(VIEW===home);app.innerHTML=h;const lg=$('#lg');if(lg)lg.onclick=()=>{S.lang=S.lang==='ar'?'en':'ar';save();dir();VIEW()};const dmt=$('#dmt');if(dmt)dmt.onclick=()=>{const hd=document.documentElement;if(hd.dataset.theme==='dark'){delete hd.dataset.theme;try{localStorage.removeItem('itqan-theme')}catch(e){}}else{hd.dataset.theme='dark';try{localStorage.setItem('itqan-theme','dark')}catch(e){}}};const bk=$('#bk');if(bk&&back)bk.onclick=back;window.scrollTo(0,0)}
 let VIEW=home;
 function totals(){const c=Object.values(S.q).filter(r=>r.r>0).length;return c}
 function home(){VIEW=home;dir();const tot=allQ().length,dd=S.ddone===today();

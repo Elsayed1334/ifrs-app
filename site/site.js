@@ -2,7 +2,7 @@
 (function(){var q='';try{q=new URLSearchParams(location.search).get('lang')||''}catch(e){}
 var L=(q==='en'||q==='ar')?q:(localStorage.getItem('itqan-site-lang')||((navigator.language||'ar').slice(0,2)==='en'?'en':'ar'));
 function set(l){L=l;document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';localStorage.setItem('itqan-site-lang',l);var b=document.getElementById('lg');if(b)b.textContent=l==='ar'?'English':'عربي';var t=document.querySelector('title[data-ar]');if(t)document.title=t.getAttribute('data-'+l)}
-set(L);document.addEventListener('DOMContentLoaded',function(){set(L);var b=document.getElementById('lg');if(b)b.onclick=function(){set(L==='ar'?'en':'ar')}})})();
+set(L);document.addEventListener('DOMContentLoaded',function(){set(L);var b=document.getElementById('lg');if(b)b.onclick=function(){set(L==='ar'?'en':'ar')}var d=document.getElementById('dmt');if(d)d.onclick=function(){var h=document.documentElement;if(h.dataset.theme==='dark'){delete h.dataset.theme;try{localStorage.removeItem('itqan-theme')}catch(e){}}else{h.dataset.theme='dark';try{localStorage.setItem('itqan-theme','dark')}catch(e){}}}})})();
 
 /* DipIFR countdown. ACCA June 2027: centre-based week Jun 7-11 with DipIFR on Thu Jun 10; remote session Fri Jun 11. Exact options are in the ACCA Exam Planner. */
 window.DIP_EXAM={date:'2027-06-10',session:{ar:'جلسة يونيو 2027',en:'June 2027 session'},approx:false,

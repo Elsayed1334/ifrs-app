@@ -53,3 +53,10 @@ h2{font-size:19px;margin:16px 2px 8px;color:var(--navy)}
 .bank-row:last-child{border-bottom:none}
 .bank-lbl{font-size:12px;color:#5b7186}
 .bank-val{font-size:15px;font-weight:700;letter-spacing:.5px;color:var(--navy)}
+/* support amounts */
+.amtlbl{font-size:14px;opacity:.85;margin:10px 0 6px}
+.amts{display:flex;gap:8px;flex-wrap:wrap}
+.amt{flex:1 1 28%;border:2px solid var(--navy,#0b3b5b);background:#fff;border-radius:10px;padding:10px 4px;font-size:15px;cursor:pointer;color:var(--navy,#0b3b5b)}
+.amt:active{background:var(--navy,#0b3b5b);color:#fff}
+.amt b{font-size:18px}
+.amtmsg{color:var(--teal,#0e8a72);font-weight:700;min-height:22px;margin:8px 2px;font-size:14px}

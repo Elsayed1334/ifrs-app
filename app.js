@@ -72,6 +72,7 @@ function home(){VIEW=home;dir();const tot=allQ().length,dd=S.ddone===today();
  <button class="btn teal" id="bmp">🏆 ${pick('المنافسة والتحديات','Compete and challenges')}<br><small>${pick('لوحة المتصدرين، تحدي يومي مرتّب، تحدّي صاحبك','Leaderboard, ranked daily, challenge a friend')}</small></button>
  <button class="btn gold" id="bsp">⭐ ${pick('ادعم الموقع والتطبيق','Support the site and app')}<br><small>${pick('التطبيق مجاني — ودعمك تطوعي','The app is free — support is voluntary')}</small></button>
  <button class="btn teal" id="bcm">💬 ${pick('مجتمع المحاسبين','Accountants community')}<br><small>${pick('شات مباشر + أسئلة محاسبية والناس ترد عليها','Live chat + accounting questions answered by everyone')}</small></button>
+ <a class="btn ghost" href="https://t.me/MahasabaBasata" target="_blank" rel="noopener" style="text-decoration:none">✈️ ${pick('سؤال اليوم على تلجرام','Daily question on Telegram')}<br><small>${pick('اشترك ويوصلك سؤال IFRS كل صباح','Subscribe for a daily IFRS question every morning')}</small></a>
  <button class="btn gold" id="bd">📅 ${t('daily')} ${dd?'✅':''}<br><small>${t('dailyN')}</small></button>
  <div class="grid2"><button class="btn teal" id="bm">📝 ${t('mixed')}<br><small>${t('mixedN')}</small></button><button class="btn" id="bt">⏱ ${t('timed')}<br><small>${t('timedN')}</small></button></div>
  <button class="btn ghost" id="bw">🎯 ${t('weak')} <small>(${t('weakN')})</small></button>

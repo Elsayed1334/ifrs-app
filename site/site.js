@@ -4,14 +4,20 @@ var L=(q==='en'||q==='ar')?q:(localStorage.getItem('itqan-site-lang')||((navigat
 function set(l){L=l;document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';localStorage.setItem('itqan-site-lang',l);var b=document.getElementById('lg');if(b)b.textContent=l==='ar'?'English':'عربي';var t=document.querySelector('title[data-ar]');if(t)document.title=t.getAttribute('data-'+l)}
 set(L);document.addEventListener('DOMContentLoaded',function(){set(L);var b=document.getElementById('lg');if(b)b.onclick=function(){set(L==='ar'?'en':'ar')}})})();
 
-/* DipIFR exam countdown. Update DIP_EXAM.date when ACCA announces the official June 2027 session date. */
-window.DIP_EXAM={date:'2027-06-01',session:{ar:'جلسة يونيو 2027',en:'June 2027 session'},approx:true};
+/* DipIFR countdown. ACCA June 2027: centre-based week Jun 7-11 with DipIFR on Thu Jun 10; remote session Fri Jun 11. Exact options are in the ACCA Exam Planner. */
+window.DIP_EXAM={date:'2027-06-10',session:{ar:'جلسة يونيو 2027',en:'June 2027 session'},approx:false,
+ note:{ar:'مراكز الاختبار 7 – 11 يونيو وDipIFR الخميس 10 يونيو 2027؛ الجلسة عن بُعد الجمعة 11 يونيو — موعدك الدقيق من مخطط الامتحانات Exam Planner',en:'Centre week Jun 7-11, DipIFR Thursday Jun 10, 2027; remote session Friday Jun 11 — your exact date is set in the ACCA Exam Planner'},
+ src:'https://www.accaglobal.com/gb/en/student/exam-entry-and-administration/exam-timetables.html'};
 document.addEventListener('DOMContentLoaded',function(){
   var el=document.getElementById('dipcd');if(!el)return;
   var L=document.documentElement.lang||'ar';
-  var days=Math.max(0,Math.ceil((new Date(window.DIP_EXAM.date+'T09:00:00')-new Date())/86400000));
+  var X=window.DIP_EXAM;
+  var days=Math.max(0,Math.ceil((new Date(X.date+'T09:00:00')-new Date())/86400000));
   var txt=L==='ar'
-    ?('⏳ فاضل '+(window.DIP_EXAM.approx?'تقريبًا ':'')+days+' يوم على امتحان DipIFR — '+window.DIP_EXAM.session.ar)
-    :('⏳ '+(window.DIP_EXAM.approx?'About ':'')+days+' days to the DipIFR exam — '+window.DIP_EXAM.session.en);
+    ?('⏳ فاضل '+days+' يوم على امتحان DipIFR بمراكز الاختبار (الخميس 10 يونيو 2027)')
+    :('⏳ '+days+' days to the centre-based DipIFR exam (Thursday Jun 10, 2027)');
   el.querySelector('b').textContent=txt;
+  var s=el.querySelector('small');if(!s){s=document.createElement('small');s.style.cssText='display:block;font-size:12px;margin-top:3px;font-weight:normal';el.appendChild(s)}
+  s.textContent=X.note[L==='ar'?'ar':'en']+' ↗';
+  el.href=X.src;el.target='_blank';el.rel='noopener';
 });

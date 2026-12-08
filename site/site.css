@@ -62,3 +62,5 @@ html[data-theme=dark] [style*="color:#0d2c54"]{color:#9fc6e8!important}
 html[data-theme=dark] [style*="color:#5b7186"],html[data-theme=dark] [style*="color:#556"],html[data-theme=dark] [style*="color:#667"]{color:#8fa8bd!important}
 html[data-theme=dark] input,html[data-theme=dark] textarea,html[data-theme=dark] select{background:#0e1b26!important;color:var(--ink)!important;border-color:#ffffff33!important}
 html[data-theme=dark] table th,html[data-theme=dark] table td{border-color:#ffffff18!important}
+html[data-theme=dark] [style*="background:#fff7e6"]{background:#3a3118!important;border-color:#6b5a1e!important}
+html[data-theme=dark] [style*="background:#eef3fa"],html[data-theme=dark] [style*="background:#f3f7fd"]{background:#16293a!important}

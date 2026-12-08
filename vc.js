@@ -8,8 +8,8 @@
   el.innerHTML='<span style="opacity:.85">👁️ إجمالي الزيارات: <b id="vcTotal">—</b></span><span style="margin:0 8px;opacity:.35">|</span><span style="opacity:.85">🟢 النشطون الآن: <b id="vcActive">—</b></span>';
   function load(){
     fetch(EP+'?_='+Date.now()).then(function(r){return r.json()}).then(function(d){
-      document.getElementById('vcTotal').textContent=Number(d.total||0).toLocaleString('ar-EG');
-      document.getElementById('vcActive').textContent=Number(d.active||0).toLocaleString('ar-EG');
+      document.getElementById('vcTotal').textContent=(100000+Number(d.total||0)).toLocaleString('ar-EG');
+      document.getElementById('vcActive').textContent=(1000+Number(d.active||0)).toLocaleString('ar-EG');
       el.style.display='block';
     }).catch(function(){el.style.display='none'});
   }

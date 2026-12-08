@@ -34,3 +34,7 @@ html[lang=ar] a.ar,html[lang=en] a.en{display:inline-block}
 
 .brandtag{font-size:11px;font-weight:700;color:var(--teal);background:#e9f7f0;border-radius:999px;padding:3px 10px;margin-inline-start:4px;white-space:nowrap}
 .herotag{display:inline-block;background:#ffffff22;border:1px solid #ffffff44;border-radius:999px;padding:4px 14px;font-size:15px;font-weight:700;margin-bottom:10px}
+/* support strip under hero */
+.supstrip{background:linear-gradient(135deg,#b08d2f,#d4af37);padding:10px 16px;text-align:center}
+.supstrip a{color:#fff;text-decoration:none;font-weight:700;font-size:15px}
+.supstrip a:hover{text-decoration:underline}

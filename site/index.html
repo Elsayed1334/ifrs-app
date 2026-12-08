@@ -66,7 +66,71 @@ document.querySelectorAll('#amts .amt').forEach(function(b){b.onclick=function()
 document.getElementById('dnbtn').onclick=function(){var t=document.getElementById('thx');t.style.display='block';t.scrollIntoView({behavior:'smooth',block:'center'})};
 </script>
 <h2><span class="ar">آراء المستخدمين</span><span class="en">What users say</span></h2><div id="revs" class="grid"></div>
-<script>fetch('reviews.json').then(function(r){return r.json()}).then(function(a){var L=document.documentElement.lang;var el=document.getElementById('revs');if(!a.length){el.innerHTML='<div class="card"><p>'+(L==='ar'?'كن أول واحد يشاركنا رأيه في التطبيق — رأيك بيساعدنا نطوره وبيشجع غيرك يذاكر.':'Be the first to share your feedback on the app — it helps us improve and encourages others to study.')+'</p><p><a href="https://github.com/Elsayed1334/ifrs-app/issues">'+(L==='ar'?'شارك رأيك':'Share your feedback')+'</a></p></div>';return}el.innerHTML=a.map(function(x){var s='★'.repeat(x.stars||5);return '<div class="card"><p style="color:#b08d2f;font-size:18px">'+s+'</p><p>\u201c'+(L==='ar'?x.ar:x.en)+'\u201d</p><p style="font-size:13px;color:#667">'+(L==='ar'?x.name_ar:x.name_en)+'</p></div>'}).join('')}).catch(function(){})</script>
+<div style="text-align:center;margin:10px 0"><button class="btn w" id="revbtn" style="background:var(--teal);color:#fff;border:0;cursor:pointer;font:inherit"><span class="ar">💬 شارك رأيك</span><span class="en">💬 Share your feedback</span></button></div>
+<div id="revform" class="card" style="display:none;max-width:520px;margin:10px auto;text-align:start">
+<div class="amtlbl"><span class="ar">اسمك:</span><span class="en">Your name:</span></div><input id="rvname" maxlength="40" style="width:100%;padding:10px;border-radius:10px;border:1px solid #0b3b5b33;font:inherit" placeholder="">
+<div class="amtlbl" style="margin-top:8px"><span class="ar">صفاتك (اختياري — مثل: طالب زمالة):</span><span class="en">Your role (optional):</span></div><input id="rvrole" maxlength="60" style="width:100%;padding:10px;border-radius:10px;border:1px solid #0b3b5b33;font:inherit">
+<div class="amtlbl" style="margin-top:8px"><span class="ar">تقييمك:</span><span class="en">Your rating:</span></div><div id="rvstars" style="font-size:26px;cursor:pointer;color:#b08d2f;letter-spacing:4px">★★★★★</div>
+<div class="amtlbl" style="margin-top:8px"><span class="ar">رأيك في التطبيق:</span><span class="en">Your feedback:</span></div><textarea id="rvtext" rows="4" maxlength="600" style="width:100%;padding:10px;border-radius:10px;border:1px solid #0b3b5b33;font:inherit;resize:vertical"></textarea>
+<input id="rvhp" type="text" style="position:absolute;left:-9999px;top:-9999px" tabindex="-1" autocomplete="off">
+<p id="rverr" style="color:#c0392b;font-weight:700;min-height:20px;font-size:14px"></p>
+<button class="btn g" id="rvsend" style="border:0;cursor:pointer"><span class="ar">إرسال الرأي</span><span class="en">Send feedback</span></button></div>
+<div id="rvthx" class="thx" style="display:none;max-width:520px;margin:10px auto"><span class="ar">🌟 شكرًا لمشاركتك! رأيك اتسجل وهيظهر في قسم الآراء. تقييمك بيساعدنا نطور إتقان IFRS.</span><span class="en">🌟 Thank you for sharing! Your feedback is saved and will appear in the reviews section. It helps us improve Itqan IFRS.</span></div>
+<script>
+(function(){
+var KEY='AIzaSyCWFxI-jWaO6XjdHCC8AAb780wjeWThg8U',PID='itqan-ifrs';
+var BASE='https://firestore.googleapis.com/v1/projects/'+PID+'/databases/(default)/documents';
+function L(){return document.documentElement.lang}
+function esc(x){var d=document.createElement('div');d.textContent=x;return d.innerHTML}
+function card(x){var s='★'.repeat(Math.max(1,Math.min(5,x.stars||5)));
+ return '<div class="card"><p style="color:#b08d2f;font-size:18px">'+s+'</p><p>\u201c'+esc(L()==='ar'?(x.ar||x.text||''):(x.en||x.text||x.ar||''))+'\u201d</p><p style="font-size:13px;color:#667">'+esc(L()==='ar'?(x.name_ar||x.name||''):(x.name_en||x.name||x.name_ar||''))+(x.role?' · '+esc(x.role):'')+'</p></div>'}
+var el=document.getElementById('revs');
+function paint(list){el.innerHTML=list.map(card).join('')||'<div class="card"><p>'+(L()==='ar'?'كن أول واحد يشاركنا رأيه في التطبيق.':'Be the first to share your feedback.')+'</p></div>'}
+function fromDoc(d){var f=d.fields||{};return {text:(f.text&&f.text.stringValue)||'',name:(f.name&&f.name.stringValue)||'',role:(f.role&&f.role.stringValue)||'',stars:+((f.stars&&f.stars.integerValue)||5),ts:+((f.ts&&f.ts.integerValue)||0)}}
+fetch(BASE+':runQuery',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({structuredQuery:{from:[{collectionId:'testimonials'}],where:{fieldFilter:{field:{fieldPath:'ok'},op:'EQUAL',value:{integerValue:'1'}}},limit:30}})}).then(function(r){return r.json()}).then(function(a){
+ var list=(Array.isArray(a)?a:[]).filter(function(x){return x.document}).map(function(x){return fromDoc(x.document)});
+ list.sort(function(x,y){return y.ts-x.ts});list=list.slice(0,6);
+ if(list.length){paint(list);return}
+ return fetch('reviews.json').then(function(r){return r.json()}).then(function(a){paint(a)});
+}).catch(function(){fetch('reviews.json').then(function(r){return r.json()}).then(paint).catch(function(){})});
+// form
+var fb=document.getElementById('revbtn'),ff=document.getElementById('revform');
+var opened=0,stars=5;
+fb.onclick=function(){ff.style.display='block';fb.style.display='none';opened=Date.now()};
+var st=document.getElementById('rvstars');
+st.onclick=function(e){var r=st.getBoundingClientRect();var w=r.width/5;stars=Math.max(1,Math.min(5,Math.ceil((e.clientX-r.left)/w)));
+ st.textContent='★'.repeat(stars)+'☆'.repeat(5-stars)};
+function err(m){document.getElementById('rverr').textContent=m}
+var tokP=null;
+function tok(){if(tokP)return tokP;
+ tokP=fetch('https://identitytoolkit.googleapis.com/v1/accounts:signUp?key='+KEY,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({returnSecureToken:true})}).then(function(r){return r.json()}).then(function(j){if(!j.idToken)throw new Error('AUTH');return j.idToken});
+ return tokP}
+document.getElementById('rvsend').onclick=function(){
+ var ar=L()==='ar';
+ var name=document.getElementById('rvname').value.trim();
+ var role=document.getElementById('rvrole').value.trim();
+ var text=document.getElementById('rvtext').value.trim();
+ if(document.getElementById('rvhp').value){err('');return}
+ if(Date.now()-opened<3000){err(ar?'راجع كتابتك ثم اضغط إرسال مرة تانية.':'Please review, then press send again.');return}
+ if(name.length<2){err(ar?'اكتب اسمك من فضلك.':'Please enter your name.');return}
+ if(text.length<10){err(ar?'اكتب رأيك (10 أحرف على الأقل).':'Please write your feedback (10+ characters).');return}
+ var last=+((localStorage.getItem('rv-last'))||0);
+ if(Date.now()-last<600000){err(ar?'أرسلت رأيك مؤخرًا — شكرًا! جرب لاحقًا.':'You recently sent feedback. Thank you!');return}
+ var b=document.getElementById('rvsend');b.disabled=true;b.style.opacity=.6;
+ tok().then(function(tk){
+  var fields={name:{stringValue:name.slice(0,40)},text:{stringValue:text.slice(0,600)},stars:{integerValue:String(stars)},ts:{integerValue:String(Date.now())},ok:{integerValue:'1'}};
+  if(role)fields.role={stringValue:role.slice(0,60)};
+  return fetch(BASE+'/testimonials',{method:'POST',headers:{'Content-Type':'application/json','Authorization':'Bearer '+tk},body:JSON.stringify({fields:fields})});
+ }).then(function(r){if(!r.ok)throw new Error('W');
+  localStorage.setItem('rv-last',String(Date.now()));
+  ff.style.display='none';document.getElementById('rvthx').style.display='block';
+  var list=[{text:text,name:name,role:role,stars:stars,ts:Date.now()}].concat(Array.from(el.children).map(function(){return null}).filter(Boolean));
+  var first=card({text:text,name:name,role:role,stars:stars});
+  el.insertAdjacentHTML('afterbegin',first);
+ }).catch(function(){err(ar?'حصلت مشكلة في الإرسال — جرب تاني بعد شوية.':'Something went wrong; please try again shortly.');b.disabled=false;b.style.opacity=1});
+};
+})();
+</script>
 <p class="note"><span class="ar">ملحوظة: التطبيق للمذاكرة ومش بديل عن النص الرسمي للمعايير. مفيش اختبارات رسمية أو أسئلة ماضية منسوخة.</span><span class="en">Note: this is a study aid, not a replacement for the official standards. No official papers or past questions are copied.</span></p></main>
 <footer><div class="in"><p><span class="ar">إتقان IFRS تطبيق مذاكرة مستقل. المحتوى من تأليفنا وليس نصاً رسمياً للمعايير ولا تابعاً لـ ACCA أو IFRS Foundation. راجع النص الرسمي والمنهج المعتمد.</span><span class="en">Itqan IFRS is an independent study app. Content is original and is not the official standard text, nor affiliated with ACCA or the IFRS Foundation. Check the official text and your syllabus.</span></p>
 <p><a href="privacy.html"><span class="ar">سياسة الخصوصية</span><span class="en">Privacy policy</span></a> · <a href="about.html"><span class="ar">عن التطبيق</span><span class="en">About</span></a> · <a href="https://github.com/Elsayed1334/ifrs-app/releases/latest"><span class="ar">كل الإصدارات</span><span class="en">All releases</span></a> · <a href="https://github.com/Elsayed1334/ifrs-app/issues"><span class="ar">تواصل</span><span class="en">Contact</span></a></p></div></footer><script src="/vc.js?v=2"></script></body></html>

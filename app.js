@@ -70,7 +70,7 @@ function home(){VIEW=home;dir();const tot=allQ().length,dd=S.ddone===today();
  view(head(`<div class="stats"><div class="stat"><b>${S.pts}</b><span>${t('pts')}</span></div><div class="stat"><b>${totals()}</b><span>${t('done')}</span></div><div class="stat"><b>${S.days}🔥</b><span>${t('days')}</span></div></div>`)+
  `<main><button class="btn ghost sm" id="bacc">👤 ${A&&A.ver?esc(A.email):pick('تسجيل / إنشاء حساب','Sign in / Register')}</button>
  <button class="btn teal" id="bmp">🏆 ${pick('المنافسة والتحديات','Compete and challenges')}<br><small>${pick('لوحة المتصدرين، تحدي يومي مرتّب، تحدّي صاحبك','Leaderboard, ranked daily, challenge a friend')}</small></button>
- <button class="btn gold" id="bsp">⭐ ${pick('ادعم التطبيق','Support the app')}<br><small>${pick('التطبيق مجاني — ودعمك تطوعي','The app is free — support is voluntary')}</small></button>
+ <button class="btn gold" id="bsp">⭐ ${pick('ادعم الموقع والتطبيق','Support the site and app')}<br><small>${pick('التطبيق مجاني — ودعمك تطوعي','The app is free — support is voluntary')}</small></button>
  <button class="btn teal" id="bcm">💬 ${pick('مجتمع المحاسبين','Accountants community')}<br><small>${pick('شات مباشر + أسئلة محاسبية والناس ترد عليها','Live chat + accounting questions answered by everyone')}</small></button>
  <button class="btn gold" id="bd">📅 ${t('daily')} ${dd?'✅':''}<br><small>${t('dailyN')}</small></button>
  <div class="grid2"><button class="btn teal" id="bm">📝 ${t('mixed')}<br><small>${t('mixedN')}</small></button><button class="btn" id="bt">⏱ ${t('timed')}<br><small>${t('timedN')}</small></button></div>
@@ -91,8 +91,8 @@ function home(){VIEW=home;dir();const tot=allQ().length,dd=S.ddone===today();
 function supportView(){VIEW=()=>supportView();dir();
  const BANK={name:pick('السيد ابراهيم السيد اسماعيل','Elsayed Ibrahim Elsayed Ismail'),bank:pick('مصرف الراجحي','Al Rajhi Bank'),acc:'077010010006080450838',iban:'SA62 8000 0856 6080 1045 0838',swift:'RJHISARI'};
  const row=(lbl,val)=>'<div class="bank-row"><div><div class="bank-lbl">'+lbl+'</div><div class="bank-val" dir="ltr">'+val+'</div></div><button class="btn ghost sm cp" data-v="'+val+'">'+pick('نسخ','Copy')+'</button></div>';
- view(head(pick('ادعم التطبيق','Support the app'),1)+'<main><div class="card"><div class="big">⭐</div>'+
- '<p>'+pick('إتقان IFRS تطبيق مجاني وسيفضل مجاني للكل. دعمك التطوعي بيساعدنا نستمر في تطويره بشكل دائم، ومش شرط لاستخدام التطبيق، وجزاك الله خيرًا.','Itqan IFRS is a free app and will stay free for everyone. Your voluntary support helps us keep developing it permanently, and it is never required to use the app. Thank you.')+'</p>'+
+ view(head(pick('ادعم الموقع والتطبيق','Support the site and app'),1)+'<main><div class="card"><div class="big">⭐</div>'+
+ '<p>'+pick('إتقان IFRS تطبيق مجاني وسيفضل مجاني للكل. دعمك التطوعي بيساعدنا نستمر في تطوير الموقع والتطبيق بشكل دائم، ومش شرط لاستخدام التطبيق، وجزاك الله خيرًا.','Itqan IFRS is a free app and will stay free for everyone. Your voluntary support helps us keep developing the site and app permanently, and it is never required to use the app. Thank you.')+'</p>'+
  '<div class="support-ways"><div class="support-way">'+pick('١) شارك التطبيق مع زمايلك وصحابك المحاسبين — الدال على الخير كفاعله','1) Share the app with your accountant friends and colleagues')+'</div>'+
  '<div class="support-way">'+pick('٢) قيّم التطبيق وابعتلنا رأيك أو اقتراحك على الإيميل','2) Rate the app and email us your feedback or suggestions')+'</div>'+
  '<div class="support-way">'+pick('٣) للقادرين: دعم مالي تطوعي على الحساب البنكي التالي','3) For those able: voluntary financial support to the bank account below')+'</div></div>'+

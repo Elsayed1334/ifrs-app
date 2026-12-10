@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /databases/
 Sitemap: https://itqan-ifrs.com/sitemap.xml

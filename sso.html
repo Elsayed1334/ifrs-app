@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<title>Itqan SSO</title>
+</head>
+<body>
+<script>
+/* إتقان شبكة — صفحة الجسر: بتقرأ جلسة Firebase المحفوظة على itqan-ifrs.com
+   وتبعتها لمواقع الشبكة (elsayed1334.github.io) عشان تدخل بنفس الحساب من غير ما تكتبه تاني.
+   مش بتسجّل أي حاجة ولا بتبعت التوكن لأي أصل تاني. */
+(function () {
+  var TARGET = 'https://elsayed1334.github.io';
+  var sent = false;
+
+  function post(msg) {
+    if (sent) return;
+    sent = true;
+    try { if (window.parent && window.parent !== window) window.parent.postMessage(msg, TARGET); } catch (e) { }
+  }
+
+  function fromIdb() {
+    return new Promise(function (res, rej) {
+      if (!window.indexedDB) return rej(new Error('no-idb'));
+      var req = indexedDB.open('firebaseLocalStorageDb');
+      req.onupgradeneeded = function () {
+        try { req.transaction.abort(); } catch (e) { }
+        rej(new Error('no-db'));
+      };
+      req.onerror = function () { rej(req.error || new Error('open')); };
+      req.onsuccess = function () {
+        var db = req.result;
+        if (!db.objectStoreNames.contains('firebaseLocalStorage')) { db.close(); return res([]); }
+        var out = [];
+        var tx = db.transaction('firebaseLocalStorage', 'readonly');
+        var st = tx.objectStore('firebaseLocalStorage');
+        var cur = st.openCursor();
+        cur.onerror = function () { db.close(); rej(new Error('read')); };
+        cur.onsuccess = function (e) {
+          var c = e.target.result;
+          if (c) { out.push(c.value); c.continue(); return; }
+          db.close();
+          res(out);
+        };
+      };
+    });
+  }
+
+  function pick(items) {
+    for (var i = 0; i < items.length; i++) {
+      var v = items[i] && items[i].value;
+      var stm = v && v.stsTokenManager;
+      if (stm && stm.refreshToken) {
+        return { type: 'itqan-net-sso', rt: stm.refreshToken, uid: v.uid || '', email: v.email || '', name: v.displayName || '' };
+      }
+    }
+    return null;
+  }
+
+  function fromStorage() {
+    try {
+      for (var i = 0; i < localStorage.length; i++) {
+        var k = localStorage.key(i) || '';
+        if (k.indexOf('firebase:authUser:') !== 0) continue;
+        var v = JSON.parse(localStorage.getItem(k) || 'null');
+        var stm = v && v.stsTokenManager;
+        if (stm && stm.refreshToken) return { type: 'itqan-net-sso', rt: stm.refreshToken, uid: v.uid || '', email: v.email || '', name: v.displayName || '' };
+      }
+    } catch (e) { }
+    return null;
+  }
+
+  fromIdb().then(function (items) {
+    post(pick(items) || fromStorage() || { type: 'itqan-net-sso', none: true });
+  }).catch(function () {
+    post(fromStorage() || { type: 'itqan-net-sso', none: true });
+  });
+})();
+</script>
+</body>
+</html>

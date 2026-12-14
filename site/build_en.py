@@ -26,6 +26,8 @@ FIXED = {
     'ابحث عن مصطلح...': 'Search for a term...',
     'ابحث عن مصطلح': 'Search for a term',
     'International Standards in Arabic': 'IFRS and IAS study app',
+    '<span>عام</span>': '<span>General</span>',
+    'مقالات': 'Articles',
 }
 
 HEAD_EXTRA = ('<link rel="alternate" hreflang="ar" href="{ar}">'
@@ -88,6 +90,9 @@ class EN(HTMLParser):
         self.desc_en = DESC_EN.get(relpath, '')
         self.canon_en = ''
         self.depth = relpath.count("/") + 1
+        self.lang_stack = []
+        self.ar = 0
+        self.en = 0
 
     # ---- helpers ----
     def attrs_str(self, attrs):
@@ -124,17 +129,20 @@ class EN(HTMLParser):
         if 'ar' in cls:
             self.drop += 1
             self.stack.append((tag, True))
+            self.lang_stack.append('ar')
             return
         if tag == 'html':
             a = [(k, v) for k, v in attrs if k not in ('lang', 'dir', 'data-lang')]
             a = [('lang', 'en'), ('dir', 'ltr'), ('data-lang', 'en')] + a
             self.emit('<html%s>' % self.attrs_str(a))
             self.stack.append((tag, False))
+            self.lang_stack.append(None)
             return
         if tag == 'title':
             self.title_en = TITLE_EN.get(self.rel) or d.get('data-en') or ''
             self.skip_title = True
             self.stack.append((tag, False))
+            self.lang_stack.append(None)
             self.emit('<title>%s</title>' % html.escape(self.title_en))
             return
         if 'en' in cls:
@@ -145,10 +153,12 @@ class EN(HTMLParser):
                 a.append(('class', ' '.join(cls2)))
             self.emit('<%s%s>' % (tag, self.attrs_str(a)))
             self.stack.append((tag, False))
+            self.lang_stack.append('en')
             return
         attrs = [(k, fix_asset(v, self.depth) if k in ('src', 'href', 'data-src', 'poster') and v else v) for k, v in attrs]
         self.emit('<%s%s>' % (tag, self.attrs_str(attrs)))
         self.stack.append((tag, False))
+        self.lang_stack.append(None)
 
     def handle_startendtag(self, tag, attrs):
         self.emit('<%s%s/>' % (tag, self.attrs_str(attrs)))
@@ -161,6 +171,8 @@ class EN(HTMLParser):
         if not self.stack:
             return
         t, dropped = self.stack.pop()
+        if self.lang_stack:
+            self.lang_stack.pop()
         if dropped:
             self.drop = max(0, self.drop - 1)
             return
@@ -177,6 +189,12 @@ class EN(HTMLParser):
         self.emit('</%s>' % tag)
 
     def handle_data(self, data):
+        t = data.strip()
+        if t and not self.skip and self.lang_stack:
+            if 'ar' in self.lang_stack:
+                self.ar += len(t)
+            elif 'en' in self.lang_stack:
+                self.en += len(t)
         if self.skip_title or self.drop:
             return
         if self.skip:                       # script / style: keep verbatim
@@ -207,6 +225,16 @@ def convert(src, relpath):
     return out
 
 
+AR_RE = re.compile(r'[\u0600-\u06FF]')
+
+
+def coverage(src):
+    """Rough language balance of a source page: (arabic chars, english chars)."""
+    a = EN(src)
+    a.feed(open(src, encoding='utf-8').read())
+    return a.ar, a.en
+
+
 def main():
     pages = []
     for root, dirs, files in os.walk(D):
@@ -215,12 +243,43 @@ def main():
             if f.endswith('.html'):
                 pages.append(os.path.relpath(os.path.join(root, f), D).replace(os.sep, '/'))
     pages.sort()
+    written, skipped = 0, []
     for rel in pages:
         src = os.path.join(D, rel)
         dst = os.path.join(D, 'en', rel)
+        ar, en = coverage(src)
+        out = convert(src, rel)
+        # only ship a page in English when the source really has an English version
+        arabic_left = len(AR_RE.findall(re.sub(r'<script.*?</script>', '', out, flags=re.S))) - 6  # the عربي switch label
+        if arabic_left > 30 or (ar > 200 and en < ar * 0.6):
+            skipped.append(rel)
+            if os.path.exists(dst):
+                os.remove(dst)
+            continue
         os.makedirs(os.path.dirname(dst), exist_ok=True)
-        open(dst, 'w', encoding='utf-8').write(convert(src, rel))
-    print('wrote %d English pages under site/en/' % len(pages))
+        open(dst, 'w', encoding='utf-8').write(out)
+        written += 1
+    print('wrote %d English pages under site/en/; skipped %d without a full English version%s'
+          % (written, len(skipped), (': ' + ', '.join(skipped[:8]) + (' ...' if len(skipped) > 8 else '')) if skipped else ''))
+    sync_sitemap()
+
+
+def sync_sitemap():
+    """Keep the English URLs in sitemap.xml in step with the pages that exist."""
+    sm = os.path.join(D, '..', 'sitemap.xml')
+    if not os.path.exists(sm):
+        return
+    s = open(sm, encoding='utf-8').read()
+    s = re.sub(r'\s*<url><loc>https://itqan-ifrs\.com/site/en/[^<]*</loc>[^<]*</url>', '', s)
+    lines = []
+    for root, dirs, files in os.walk(os.path.join(D, 'en')):
+        for f in sorted(files):
+            if f.endswith('.html'):
+                rel = os.path.relpath(os.path.join(root, f), os.path.join(D, 'en')).replace(os.sep, '/')
+                lines.append('  <url><loc>https://itqan-ifrs.com/site/en/%s</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>' % rel)
+    s = s.replace('</urlset>', '\n'.join(lines) + '\n</urlset>')
+    open(sm, 'w', encoding='utf-8').write(s)
+    print('sitemap: %d English URLs' % len(lines))
 
 
 if __name__ == '__main__':

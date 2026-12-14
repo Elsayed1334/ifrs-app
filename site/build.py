@@ -66,7 +66,7 @@ feat[0]=('📚','٤٣ معيار: IFRS وIAS والاستدامة','43 standards
 cards=''.join(f'<div class="card"><h3><span class="ar">{a} {b}</span><span class="en">{a} {c}</span></h3><p class="ar">{d}</p><p class="en">{e}</p></div>' for a,b,c,d,e in feat)
 playbtn=(f'<a class="btn w" style="background:#0f9d58;color:#fff" href="{PLAY}"><span class="ar">حمّله من Google Play</span><span class="en">Get it on Google Play</span></a>' if PLAY else '')
 body=f'''<section class="hero"><div class="in"><div class="t"><h1><span class="ar">إتقان IFRS</span><span class="en">Itqan IFRS</span></h1>
-<p class="ar">ذاكر معايير IFRS وIAS بالعربي والإنجليزي: شرح، أمثلة محلولة، أكتر من ٧٠٠ سؤال، أسئلة امتحان طويلة وامتحانات تجريبية كاملة. وتنافس مع أصحابك.</p>
+<p class="ar">ذاكر معايير IFRS وIAS بالعربي والإنجليزي: شرح، أمثلة محلولة، ٧٤٦ سؤال، أسئلة امتحان طويلة وامتحانات تجريبية كاملة. وتنافس مع أصحابك.</p>
 <p class="en">Study IFRS and IAS in Arabic and English: explanations, worked examples, 700+ questions, long exam-style questions and full mock exams. Compete with your friends.</p>
 <a class="btn g" href="{APK}"><span class="ar">⬇ حمّل تطبيق أندرويد (APK)</span><span class="en">⬇ Download the Android app (APK)</span></a><a class="btn w" href="{APP}"><span class="ar">جرّبه على المتصفح</span><span class="en">Try it in your browser</span></a>
 <p style="font-size:14px" class="ar">مجاني. بعد التحميل افتح الملف واسمح بالتثبيت من المتصفح. التحديثات بتتثبت فوق النسخة القديمة.</p><p style="font-size:14px" class="en">Free. After downloading, open the file and allow installs from your browser. Updates install over the old version.</p></div>

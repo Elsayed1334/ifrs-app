@@ -35,3 +35,17 @@ document.addEventListener('DOMContentLoaded',function(){
   s.textContent=X.note[L==='ar'?'ar':'en']+' ↗';
   el.href=X.src;el.target='_blank';el.rel='noopener';
 });
+
+/* --- قناة مهنة على تلجرام | MIHNA jobs channel on Telegram --- */
+(function(){
+  var H = "<!-- قناة مهنة على تلجرام | MIHNA jobs channel on Telegram -->\n<div class=\"mihna-ch\" dir=\"auto\">\n  <a href=\"https://t.me/MIHNA870\" target=\"_blank\" rel=\"noopener\">\n    <span class=\"mihna-ch-ic\" aria-hidden=\"true\">✈️</span>\n    <span class=\"mihna-ch-tx\"><b><span class=\"mihna-ar\">قناة مهنة على تلجرام</span><span class=\"mihna-en\">MIHNA jobs channel on Telegram</span></b><span><span class=\"mihna-ar\">وظائف محاسبين جديدة كل يوم — السعودية ومصر</span><span class=\"mihna-en\">New accounting jobs in Saudi Arabia and Egypt, daily</span></span></span>\n    <span class=\"mihna-ch-go\"><span class=\"mihna-ar\">انضم ←</span><span class=\"mihna-en\">Join →</span></span>\n  </a>\n</div>\n<style>\n.mihna-ch{margin:16px auto 0;max-width:720px;font:inherit;line-height:1.45}\n.mihna-ch a{display:flex;align-items:center;gap:10px;padding:9px 12px;border:1px solid rgba(128,128,128,.3);border-radius:12px;background:rgba(128,128,128,.06);color:inherit;text-decoration:none}\n.mihna-ch a:hover{background:rgba(128,128,128,.12)}\n.mihna-ch-ic{flex:0 0 28px;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#229ED9;color:#fff;font-size:14px;line-height:1}\n.mihna-ch-tx{display:flex;flex-direction:column;gap:1px;min-width:0}\n.mihna-ch-tx b{font-size:13.5px;font-weight:700}\n.mihna-ch-tx span span{font-size:12px;opacity:.72}\n.mihna-ch-go{margin-inline-start:auto;white-space:nowrap;font-size:12px;font-weight:700;color:#229ED9;border:1px solid rgba(34,158,217,.45);border-radius:99px;padding:4px 10px}\n.mihna-ch .mihna-en{display:none}\nhtml[lang=\"en\"] .mihna-ch .mihna-ar{display:none}\nhtml[lang=\"en\"] .mihna-ch .mihna-en{display:inline}\n@media(max-width:430px){.mihna-ch-tx>span:last-child{display:none}.mihna-ch{margin:12px auto 0}}\n</style>";
+  function add(){
+    if(document.querySelector('.mihna-ch')) return;
+    var host=document.querySelector('footer .in')||document.querySelector('footer')||document.body;
+    if(!host) return;
+    var box=document.createElement('div');
+    box.innerHTML=H;
+    while(box.firstChild){host.insertBefore(box.firstChild, host.firstChild);}
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',add);}else{add();}
+})();

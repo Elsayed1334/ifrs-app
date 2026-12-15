@@ -4,7 +4,7 @@
   'use strict';
 
   var C = {
-  "site": "quiz",
+  "site": "itqan",
   "endpoint": "https://script.google.com/macros/s/AKfycbxkGXn_EiSAMazoupqMXaziXm1fAynqWAJLkykjrFM-lbs1oxygzWJWPXq8lvGlWgBl/exec",
   "accent": "#0b3b5b",
   "ar": {

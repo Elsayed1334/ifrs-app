@@ -94,3 +94,11 @@ a.promo{display:block;text-decoration:none;color:inherit;padding:10px 14px;font-
 html[data-theme=dark] a.promo{border-color:#14b8a688;color:#9fc6e8}
 
 .tst{position:fixed;bottom:80px;left:50%;transform:translateX(-50%);background:#222;color:#fff;padding:12px 18px;border-radius:12px;z-index:99;max-width:90%;text-align:center;box-shadow:0 4px 16px rgba(0,0,0,.3);font-size:15px}
+
+/* ---- desktop: use the width instead of a 720px phone column ---- */
+@media (min-width:1000px){
+  #app{max-width:1080px}
+  main{padding:16px 22px}
+  header.h{padding:18px 22px 20px;border-radius:0 0 26px 26px}
+  .stats{max-width:640px}
+}

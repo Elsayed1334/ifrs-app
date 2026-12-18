@@ -1,4 +1,4 @@
-window.AUDIO=["IAS 1", "IAS 2", "IAS 7", "IAS 8", "IAS 10", "IAS 12", "IAS 16", "IAS 19", "IAS 21", "IAS 36", "IAS 32", "IAS 37", "IAS 38", "IFRS 2", "IFRS 3", "IFRS 5", "IFRS 9", "IFRS 13", "IFRS 15", "IFRS 16"];
+window.AUDIO=["IAS 1", "IAS 2", "IAS 7", "IAS 8", "IAS 10", "IAS 12", "IAS 16", "IAS 19", "IAS 21", "IAS 36", "IAS 32", "IAS 37", "IAS 38", "IFRS 2", "IFRS 3", "IFRS 5", "IFRS 9", "IFRS 13", "IFRS 15", "IFRS 16", "IAS 40", "IAS 41", "CF", "IAS 20", "IAS 23", "IAS 34", "IFRS 1", "IFRS 17", "IAS 29", "IFRS 8"];
 (function(){
 const KEY='itqan-ifrs-v1',STDS=window.STD||[];(window.DEEP||[]).forEach(d=>{const s=STDS.find(x=>x.id===d.id);if(!s)return;s.les=(s.les||[]).concat(d.les||[]);if(d.rep)s.rep=d.rep;s.ex=s.ex.concat(d.ex||[]);s.q=s.q.concat(d.q||[])});
 let S;try{S=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){S=null}

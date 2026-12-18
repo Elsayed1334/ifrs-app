@@ -203,7 +203,7 @@ html body > main,html body > #app,html body > #main,html body > .app,html body >
 html body img,html body video,html body iframe,html body canvas,html body svg{max-width:100%}
 
 /* brand logo */
-.brand{display:flex;align-items:center;gap:8px;min-width:0}
-.brand img{width:28px;height:28px;border-radius:8px;object-fit:cover;flex:0 0 auto;display:block}
+.brand{display:flex;align-items:center;gap:7px;min-width:0}
+.brand img{width:26px;height:26px;border-radius:8px;object-fit:cover;flex:0 0 auto;display:block}
 .brand .bt{display:flex;flex-direction:column;line-height:1.15;min-width:0}
-.brand small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.brand small{white-space:nowrap;font-size:11px;letter-spacing:.2px}

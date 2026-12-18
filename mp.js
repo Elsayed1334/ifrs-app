@@ -11,7 +11,7 @@ function encF(o){const f={};for(const k in o)if(o[k]!==undefined)f[k]=enc(o[k]);
 function dec(v){if('stringValue'in v)return v.stringValue;if('integerValue'in v)return +v.integerValue;if('doubleValue'in v)return v.doubleValue;if('booleanValue'in v)return v.booleanValue;if('arrayValue'in v)return(v.arrayValue.values||[]).map(dec);if('mapValue'in v)return decF(v.mapValue.fields||{});return null}
 function decF(f){const o={};for(const k in f)o[k]=dec(f[k]);return o}
 const docOut=d=>d&&d.fields?decF(d.fields):null;
-async function f(url,opt){const c=typeof AbortController!=='undefined'?new AbortController():null;const to=c&&setTimeout(()=>c.abort(),15000);try{const r=await fetch(url,Object.assign({signal:c&&c.signal},opt));let j=null;try{j=await r.json()}catch(e){}return{ok:r.ok,status:r.status,j}}finally{if(to)clearTimeout(to)}}
+async function f(url,opt){const c=typeof AbortController!=='undefined'?new AbortController():null;const to=c&&setTimeout(()=>c.abort(),15000);try{const r=await fetch(url,Object.assign({signal:c&&c.signal,referrer:'https://itqan-ifrs.com/',referrerPolicy:'origin'},opt));let j=null;try{j=await r.json()}catch(e){}return{ok:r.ok,status:r.status,j}}finally{if(to)clearTimeout(to)}}
 async function anon(){
  if(N&&N.uid){if(Date.now()<N.exp)return N;const r=await f('https://securetoken.googleapis.com/v1/token?key='+KEYAPI,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:'grant_type=refresh_token&refresh_token='+encodeURIComponent(N.rt)});
   if(r.ok){N.tok=r.j.id_token;N.rt=r.j.refresh_token||N.rt;N.exp=Date.now()+(+r.j.expires_in||3600)*1000-60000;LS.setItem(NK,JSON.stringify(N));return N}

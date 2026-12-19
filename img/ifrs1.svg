@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="750" viewBox="0 0 760 750" font-family="Noto Naskh Arabic, Noto Sans Arabic, Segoe UI, Tahoma, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b3b5b"/><stop offset="1" stop-color="#12507a"/></linearGradient></defs>
+<rect width="760" height="750" fill="#f4f8fb"/>
+<rect x="0" y="0" width="760" height="120" fill="url(#g)"/>
+<text x="732" y="46" fill="#ffffff" font-size="27" font-weight="700" text-anchor="end">التطبيق لأول مرة للمعايير الدولية</text>
+<text x="732" y="82" fill="#bcd6e8" font-size="16" text-anchor="end">First-time Adoption of IFRS</text>
+<rect x="624" y="88" width="108" height="24" rx="12" fill="#f2c14e"/>
+<text x="678" y="105" fill="#0b3b5b" font-size="14" font-weight="700" text-anchor="middle">IFRS 1</text>
+<rect x="24" y="150" width="712" height="74" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="187.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="193.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">1</text>
+<text x="674" y="180" fill="#14324a" font-size="16.5" text-anchor="end">تطبق المنشأة IFRS 1 في أول قوائم مالية تصرح فيها صراحة وبلا تحفظ</text>
+<text x="674" y="206" fill="#14324a" font-size="16.5" text-anchor="end">بالالتزام بـ IFRS.</text>
+<rect x="24" y="234" width="712" height="48" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="258.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="264.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">2</text>
+<text x="674" y="264" fill="#14324a" font-size="16.5" text-anchor="end">تاريخ التحول: بداية أقدم فترة مقارنة.</text>
+<rect x="24" y="292" width="712" height="48" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="316.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="322.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">3</text>
+<text x="674" y="322" fill="#14324a" font-size="16.5" text-anchor="end">تُعد قائمة مركز مالي افتتاحية بـ IFRS في تاريخ التحول.</text>
+<rect x="24" y="350" width="712" height="74" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="387.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="393.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">4</text>
+<text x="674" y="380" fill="#14324a" font-size="16.5" text-anchor="end">تُطبق المعايير السارية في نهاية فترة أول قوائم IFRS بأثر رجعي،</text>
+<text x="674" y="406" fill="#14324a" font-size="16.5" text-anchor="end">بإعفاءات اختيارية واستثناءات إلزامية.</text>
+<rect x="24" y="434" width="712" height="74" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="471.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="477.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">5</text>
+<text x="674" y="464" fill="#14324a" font-size="16.5" text-anchor="end">إعفاءات: التكلفة المفترضة للأصول الثابتة، تجميع الأعمال السابقة،</text>
+<text x="674" y="490" fill="#14324a" font-size="16.5" text-anchor="end">عقود الإيجار، فروق الترجمة التراكمية.</text>
+<rect x="24" y="518" width="712" height="74" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="555.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="561.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">6</text>
+<text x="674" y="548" fill="#14324a" font-size="16.5" text-anchor="end">استثناءات إلزامية: التقديرات، إلغاء الاعتراف بالأدوات المالية،</text>
+<text x="674" y="574" fill="#14324a" font-size="16.5" text-anchor="end">المحاسبة التحوطية.</text>
+<rect x="24" y="602" width="712" height="48" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="626.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="632.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">7</text>
+<text x="674" y="632" fill="#14324a" font-size="16.5" text-anchor="end">يُفصح عن تسوية حقوق الملكية والدخل من المعايير السابقة إلى IFRS.</text>
+<text x="732" y="716" fill="#5b7a92" font-size="13.5" text-anchor="end">إتقان IFRS · 24 سؤال · 8 مثال محلول · 3 بطاقة شرح</text>
+<text x="28" y="716" fill="#5b7a92" font-size="13" text-anchor="start">itqan-ifrs.com</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="756" viewBox="0 0 760 756" font-family="Noto Naskh Arabic, Noto Sans Arabic, Segoe UI, Tahoma, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b3b5b"/><stop offset="1" stop-color="#12507a"/></linearGradient></defs>
+<rect width="760" height="756" fill="#f4f8fb"/>
+<rect x="0" y="0" width="760" height="120" fill="url(#g)"/>
+<text x="732" y="46" fill="#ffffff" font-size="27" font-weight="700" text-anchor="end">عقود التأمين</text>
+<text x="732" y="82" fill="#bcd6e8" font-size="16" text-anchor="end">Insurance Contracts</text>
+<rect x="624" y="88" width="108" height="24" rx="12" fill="#f2c14e"/>
+<text x="678" y="105" fill="#0b3b5b" font-size="14" font-weight="700" text-anchor="middle">IFRS 17</text>
+<rect x="24" y="150" width="712" height="74" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="187.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="193.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">1</text>
+<text x="674" y="180" fill="#14324a" font-size="16.5" text-anchor="end">يحل محل IFRS 4 ويوفر نموذجاً موحداً للاعتراف والقياس والعرض</text>
+<text x="674" y="206" fill="#14324a" font-size="16.5" text-anchor="end">والإفصاح.</text>
+<rect x="24" y="234" width="712" height="74" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="271.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="277.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">2</text>
+<text x="674" y="264" fill="#14324a" font-size="16.5" text-anchor="end">النموذج العام: التدفقات المستقبلية المقدرة + تعديل المخاطر غير</text>
+<text x="674" y="290" fill="#14324a" font-size="16.5" text-anchor="end">المالية + هامش الخدمة التعاقدية (CSM).</text>
+<rect x="24" y="318" width="712" height="48" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="342.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="348.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">3</text>
+<text x="674" y="348" fill="#14324a" font-size="16.5" text-anchor="end">CSM يمثل الربح غير المكتسب ويُعترف به على فترة الخدمة.</text>
+<rect x="24" y="376" width="712" height="48" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="400.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="406.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">4</text>
+<text x="674" y="406" fill="#14324a" font-size="16.5" text-anchor="end">لا يُعترف بربح يوم أول؛ العقد المثقل بخسائر يُعترف بخسارته فوراً.</text>
+<rect x="24" y="434" width="712" height="48" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="458.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="464.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">5</text>
+<text x="674" y="464" fill="#14324a" font-size="16.5" text-anchor="end">مستوى التجميع: محافظ ثم مجموعات حسب الربحية والسنة.</text>
+<rect x="24" y="492" width="712" height="48" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="516.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="522.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">6</text>
+<text x="674" y="522" fill="#14324a" font-size="16.5" text-anchor="end">نهج توزيع الأقساط (PAA) مبسط لعقود الأجل القصير (سنة أو أقل).</text>
+<rect x="24" y="550" width="712" height="48" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="574.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="580.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">7</text>
+<text x="674" y="580" fill="#14324a" font-size="16.5" text-anchor="end">نهج الرسوم المتغيرة (VFA) للعقود ذات المشاركة المباشرة.</text>
+<rect x="24" y="608" width="712" height="48" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="632.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="638.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">8</text>
+<text x="674" y="638" fill="#14324a" font-size="16.5" text-anchor="end">عرض إيراد التأمين ومصروف خدمات التأمين ونتيجة التمويل منفصلة.</text>
+<text x="732" y="722" fill="#5b7a92" font-size="13.5" text-anchor="end">إتقان IFRS · 24 سؤال · 8 مثال محلول · 3 بطاقة شرح</text>
+<text x="28" y="722" fill="#5b7a92" font-size="13" text-anchor="start">itqan-ifrs.com</text>
+</svg>

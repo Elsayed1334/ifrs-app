@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="964" viewBox="0 0 760 964" font-family="Noto Naskh Arabic, Noto Sans Arabic, Segoe UI, Tahoma, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b3b5b"/><stop offset="1" stop-color="#12507a"/></linearGradient></defs>
+<rect width="760" height="964" fill="#f4f8fb"/>
+<rect x="0" y="0" width="760" height="120" fill="url(#g)"/>
+<text x="732" y="46" fill="#ffffff" font-size="27" font-weight="700" text-anchor="end">الأدوات المالية</text>
+<text x="732" y="82" fill="#bcd6e8" font-size="16" text-anchor="end">Financial Instruments</text>
+<rect x="624" y="88" width="108" height="24" rx="12" fill="#f2c14e"/>
+<text x="678" y="105" fill="#0b3b5b" font-size="14" font-weight="700" text-anchor="middle">IFRS 9</text>
+<rect x="24" y="150" width="712" height="100" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="200.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="206.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">1</text>
+<text x="674" y="180" fill="#14324a" font-size="16.5" text-anchor="end">تصنيف الأصول المالية يعتمد على نموذج الأعمال وخصائص التدفقات</text>
+<text x="674" y="206" fill="#14324a" font-size="16.5" text-anchor="end">(SPPI): التكلفة المطفأة، القيمة العادلة من خلال OCI، أو القيمة</text>
+<text x="674" y="232" fill="#14324a" font-size="16.5" text-anchor="end">العادلة من خلال الربح أو الخسارة (FVTPL).</text>
+<rect x="24" y="260" width="712" height="74" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="297.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="303.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">2</text>
+<text x="674" y="290" fill="#14324a" font-size="16.5" text-anchor="end">التكلفة المطفأ: يُحتفظ بالأصل لتحصيل التدفقات التعاقدية والتدفقات</text>
+<text x="674" y="316" fill="#14324a" font-size="16.5" text-anchor="end">أصل وفائدة فقط.</text>
+<rect x="24" y="344" width="712" height="100" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="394.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="400.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">3</text>
+<text x="674" y="374" fill="#14324a" font-size="16.5" text-anchor="end">FVOCI للديون: الاحتفاظ للتحصيل والبيع. أدوات الملكية: FVTPL</text>
+<text x="674" y="400" fill="#14324a" font-size="16.5" text-anchor="end">افتراضياً أو خيار FVOCI غير قابل للإلغاء (بدون إعادة تصنيف</text>
+<text x="674" y="426" fill="#14324a" font-size="16.5" text-anchor="end">الأرباح).</text>
+<rect x="24" y="454" width="712" height="74" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="491.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="497.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">4</text>
+<text x="674" y="484" fill="#14324a" font-size="16.5" text-anchor="end">الالتزامات المالية: التكلفة المطفأة غالباً، أو FVTPL للمحتفظ بها</text>
+<text x="674" y="510" fill="#14324a" font-size="16.5" text-anchor="end">للمتاجرة أو بالخيار.</text>
+<rect x="24" y="538" width="712" height="100" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="588.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="594.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">5</text>
+<text x="674" y="568" fill="#14324a" font-size="16.5" text-anchor="end">الاضمحلال بنموذج الخسائر الائتمانية المتوقعة (ECL): 12 شهراً</text>
+<text x="674" y="594" fill="#14324a" font-size="16.5" text-anchor="end">للمرحلة 1، وعمر الأداة عند زيادة جوهرية في المخاطر (2) أو اضمحلال</text>
+<text x="674" y="620" fill="#14324a" font-size="16.5" text-anchor="end">ائتماني (3).</text>
+<rect x="24" y="648" width="712" height="74" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="685.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="691.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">6</text>
+<text x="674" y="678" fill="#14324a" font-size="16.5" text-anchor="end">للمدينين التجاريين نهج مبسط: ECL مدى الحياة دائماً (مصفوفة</text>
+<text x="674" y="704" fill="#14324a" font-size="16.5" text-anchor="end">مخصصات).</text>
+<rect x="24" y="732" width="712" height="74" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="769.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="775.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">7</text>
+<text x="674" y="762" fill="#14324a" font-size="16.5" text-anchor="end">الاعتراف الأولي بالقيمة العادلة مع إضافة تكاليف المعاملة لغير</text>
+<text x="674" y="788" fill="#14324a" font-size="16.5" text-anchor="end">FVTPL.</text>
+<rect x="24" y="816" width="712" height="48" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="840.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="846.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">8</text>
+<text x="674" y="846" fill="#14324a" font-size="16.5" text-anchor="end">محاسبة التحوط: القيمة العادلة، التدفق النقدي، وصافي الاستثمار.</text>
+<text x="732" y="930" fill="#5b7a92" font-size="13.5" text-anchor="end">إتقان IFRS · 32 سؤال · 8 مثال محلول · 3 بطاقة شرح</text>
+<text x="28" y="930" fill="#5b7a92" font-size="13" text-anchor="start">itqan-ifrs.com</text>
+</svg>

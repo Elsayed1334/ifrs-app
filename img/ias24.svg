@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="698" viewBox="0 0 760 698" font-family="Noto Naskh Arabic, Noto Sans Arabic, Segoe UI, Tahoma, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b3b5b"/><stop offset="1" stop-color="#12507a"/></linearGradient></defs>
+<rect width="760" height="698" fill="#f4f8fb"/>
+<rect x="0" y="0" width="760" height="120" fill="url(#g)"/>
+<text x="732" y="46" fill="#ffffff" font-size="27" font-weight="700" text-anchor="end">الإفصاح عن الأطراف ذات العلاقة</text>
+<text x="732" y="82" fill="#bcd6e8" font-size="16" text-anchor="end">Related Party Disclosures</text>
+<rect x="624" y="88" width="108" height="24" rx="12" fill="#f2c14e"/>
+<text x="678" y="105" fill="#0b3b5b" font-size="14" font-weight="700" text-anchor="middle">IAS 24</text>
+<rect x="24" y="150" width="712" height="74" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="187.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="193.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">1</text>
+<text x="674" y="180" fill="#14324a" font-size="16.5" text-anchor="end">الغرض: الإفصاح عن العلاقات والمعاملات والأرصدة مع الأطراف ذات</text>
+<text x="674" y="206" fill="#14324a" font-size="16.5" text-anchor="end">العلاقة.</text>
+<rect x="24" y="234" width="712" height="74" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="271.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="277.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">2</text>
+<text x="674" y="264" fill="#14324a" font-size="16.5" text-anchor="end">تشمل: الشركة الأم والتابعة والزميلة والمشروع المشترك، وكبار</text>
+<text x="674" y="290" fill="#14324a" font-size="16.5" text-anchor="end">المسؤولين الإداريين، وأقارب مقربين، وخطط منافع ما بعد التوظيف.</text>
+<rect x="24" y="318" width="712" height="48" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="342.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="348.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">3</text>
+<text x="674" y="348" fill="#14324a" font-size="16.5" text-anchor="end">يُفصح عن العلاقة بين الأم والتابعة حتى بدون معاملات.</text>
+<rect x="24" y="376" width="712" height="48" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="400.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="406.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">4</text>
+<text x="674" y="406" fill="#14324a" font-size="16.5" text-anchor="end">يُفصح عن تعويضات كبار المسؤولين في الإجمال بحسب الفئات.</text>
+<rect x="24" y="434" width="712" height="48" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="458.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="464.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">5</text>
+<text x="674" y="464" fill="#14324a" font-size="16.5" text-anchor="end">يُفصح عن طبيعة المعاملات والمبالغ والأرصدة والمخصصات والشروط.</text>
+<rect x="24" y="492" width="712" height="48" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="516.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="522.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">6</text>
+<text x="674" y="522" fill="#14324a" font-size="16.5" text-anchor="end">لا يعني كون الطرف ذا علاقة أن المعاملة بشروط غير تجارية.</text>
+<rect x="24" y="550" width="712" height="48" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="574.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="580.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">7</text>
+<text x="674" y="580" fill="#14324a" font-size="16.5" text-anchor="end">إعفاء جزئي للمنشآت الحكومية.</text>
+<text x="732" y="664" fill="#5b7a92" font-size="13.5" text-anchor="end">إتقان IFRS · 26 سؤال · 8 مثال محلول · 3 بطاقة شرح</text>
+<text x="28" y="664" fill="#5b7a92" font-size="13" text-anchor="start">itqan-ifrs.com</text>
+</svg>

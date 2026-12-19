@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="892" viewBox="0 0 760 892" font-family="Noto Naskh Arabic, Noto Sans Arabic, Segoe UI, Tahoma, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b3b5b"/><stop offset="1" stop-color="#12507a"/></linearGradient></defs>
+<rect width="760" height="892" fill="#f4f8fb"/>
+<rect x="0" y="0" width="760" height="120" fill="url(#g)"/>
+<text x="732" y="46" fill="#ffffff" font-size="27" font-weight="700" text-anchor="end">الإطار المفاهيمي للتقرير المالي</text>
+<text x="732" y="82" fill="#bcd6e8" font-size="16" text-anchor="end">Conceptual Framework</text>
+<rect x="624" y="88" width="108" height="24" rx="12" fill="#f2c14e"/>
+<text x="678" y="105" fill="#0b3b5b" font-size="14" font-weight="700" text-anchor="middle">CF</text>
+<rect x="24" y="150" width="712" height="74" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="187.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="193.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">1</text>
+<text x="674" y="180" fill="#14324a" font-size="16.5" text-anchor="end">هدف التقارير المالية العامة: تقديم معلومات مفيدة للمستثمرين</text>
+<text x="674" y="206" fill="#14324a" font-size="16.5" text-anchor="end">والمقرضين والدائنين لاتخاذ قرارات.</text>
+<rect x="24" y="234" width="712" height="48" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="258.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="264.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">2</text>
+<text x="674" y="264" fill="#14324a" font-size="16.5" text-anchor="end">الخصائص الأساسية: الملاءمة والتمثيل الصادق.</text>
+<rect x="24" y="292" width="712" height="74" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="329.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="335.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">3</text>
+<text x="674" y="322" fill="#14324a" font-size="16.5" text-anchor="end">الخصائص المعززة: القابلية للمقارنة، القابلية للتحقق، التوقيت،</text>
+<text x="674" y="348" fill="#14324a" font-size="16.5" text-anchor="end">القابلية للفهم.</text>
+<rect x="24" y="376" width="712" height="74" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="413.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="419.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">4</text>
+<text x="674" y="406" fill="#14324a" font-size="16.5" text-anchor="end">الأصل: مورد اقتصادي حالي تسيطر عليه المنشأة نتيجة أحداث سابقة.</text>
+<text x="674" y="432" fill="#14324a" font-size="16.5" text-anchor="end">الالتزام: واجب حالي لنقل مورد اقتصادي نتيجة أحداث سابقة.</text>
+<rect x="24" y="460" width="712" height="48" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="484.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="490.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">5</text>
+<text x="674" y="490" fill="#14324a" font-size="16.5" text-anchor="end">حقوق الملكية: الحصة المتبقية في الأصول بعد خصم الالتزامات.</text>
+<rect x="24" y="518" width="712" height="74" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="555.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="561.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">6</text>
+<text x="674" y="548" fill="#14324a" font-size="16.5" text-anchor="end">الدخل: زيادة في الأصول أو نقص في الالتزامات تزيد حقوق الملكية (غير</text>
+<text x="674" y="574" fill="#14324a" font-size="16.5" text-anchor="end">المساهمات). المصروفات عكسها.</text>
+<rect x="24" y="602" width="712" height="74" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="639.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="645.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">7</text>
+<text x="674" y="632" fill="#14324a" font-size="16.5" text-anchor="end">أساسا القياس: التكلفة التاريخية والقيمة الجارية (القيمة العادلة،</text>
+<text x="674" y="658" fill="#14324a" font-size="16.5" text-anchor="end">قيمة الاستخدام، التكلفة الجارية).</text>
+<rect x="24" y="686" width="712" height="48" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="710.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="716.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">8</text>
+<text x="674" y="716" fill="#14324a" font-size="16.5" text-anchor="end">الاستمرارية افتراض أساسي.</text>
+<rect x="24" y="744" width="712" height="48" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="768.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="774.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">9</text>
+<text x="674" y="774" fill="#14324a" font-size="16.5" text-anchor="end">الإطار لا يحل محل معيار محدد.</text>
+<text x="732" y="858" fill="#5b7a92" font-size="13.5" text-anchor="end">إتقان IFRS · 26 سؤال · 8 مثال محلول · 3 بطاقة شرح</text>
+<text x="28" y="858" fill="#5b7a92" font-size="13" text-anchor="start">itqan-ifrs.com</text>
+</svg>

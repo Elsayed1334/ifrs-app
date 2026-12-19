@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="802" viewBox="0 0 760 802" font-family="Noto Naskh Arabic, Noto Sans Arabic, Segoe UI, Tahoma, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b3b5b"/><stop offset="1" stop-color="#12507a"/></linearGradient></defs>
+<rect width="760" height="802" fill="#f4f8fb"/>
+<rect x="0" y="0" width="760" height="120" fill="url(#g)"/>
+<text x="732" y="46" fill="#ffffff" font-size="27" font-weight="700" text-anchor="end">عقود الإيجار</text>
+<text x="732" y="82" fill="#bcd6e8" font-size="16" text-anchor="end">Leases</text>
+<rect x="624" y="88" width="108" height="24" rx="12" fill="#f2c14e"/>
+<text x="678" y="105" fill="#0b3b5b" font-size="14" font-weight="700" text-anchor="middle">IFRS 16</text>
+<rect x="24" y="150" width="712" height="74" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="187.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="193.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">1</text>
+<text x="674" y="180" fill="#14324a" font-size="16.5" text-anchor="end">المستأجر: نموذج واحد؛ يعترف بأصل حق استخدام والتزام إيجار لمعظم</text>
+<text x="674" y="206" fill="#14324a" font-size="16.5" text-anchor="end">العقود.</text>
+<rect x="24" y="234" width="712" height="74" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="271.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="277.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">2</text>
+<text x="674" y="264" fill="#14324a" font-size="16.5" text-anchor="end">استثناءان اختياريان: العقود قصيرة الأجل (12 شهراً أو أقل) والأصول</text>
+<text x="674" y="290" fill="#14324a" font-size="16.5" text-anchor="end">منخفضة القيمة، تُصرف دفعاتها بالقسط الثابت.</text>
+<rect x="24" y="318" width="712" height="74" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="355.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="361.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">3</text>
+<text x="674" y="348" fill="#14324a" font-size="16.5" text-anchor="end">التزام الإيجار أولياً = القيمة الحالية للدفعات غير المسددة مخصومة</text>
+<text x="674" y="374" fill="#14324a" font-size="16.5" text-anchor="end">بسعر الفائدة الضمني أو معدل الاقتراض الإضافي.</text>
+<rect x="24" y="402" width="712" height="74" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="439.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="445.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">4</text>
+<text x="674" y="432" fill="#14324a" font-size="16.5" text-anchor="end">أصل حق الاستخدام = الالتزام + دفعات مقدمة + تكاليف مباشرة أولية +</text>
+<text x="674" y="458" fill="#14324a" font-size="16.5" text-anchor="end">تكاليف التفكيك.</text>
+<rect x="24" y="486" width="712" height="74" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="523.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="529.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">5</text>
+<text x="674" y="516" fill="#14324a" font-size="16.5" text-anchor="end">لاحقاً: يُهلك الأصل، ويُحتسب على الالتزام فائدة وتخفض الدفعات</text>
+<text x="674" y="542" fill="#14324a" font-size="16.5" text-anchor="end">الالتزام.</text>
+<rect x="24" y="570" width="712" height="48" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="594.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="600.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">6</text>
+<text x="674" y="600" fill="#14324a" font-size="16.5" text-anchor="end">المؤجر: تصنيف عقد تمويلي (نقل معظم المخاطر والمنافع) أو تشغيلي.</text>
+<rect x="24" y="628" width="712" height="74" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="665.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="671.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">7</text>
+<text x="674" y="658" fill="#14324a" font-size="16.5" text-anchor="end">عقد التمويلي: إلغاء الأصل والاعتراف بذمة إيجار مدينة. التشغيلي:</text>
+<text x="674" y="684" fill="#14324a" font-size="16.5" text-anchor="end">الاحتفاظ بالأصل وإيراد إيجار بالقسط الثابت.</text>
+<text x="732" y="768" fill="#5b7a92" font-size="13.5" text-anchor="end">إتقان IFRS · 32 سؤال · 8 مثال محلول · 3 بطاقة شرح</text>
+<text x="28" y="768" fill="#5b7a92" font-size="13" text-anchor="start">itqan-ifrs.com</text>
+</svg>

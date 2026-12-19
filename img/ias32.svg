@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="834" viewBox="0 0 760 834" font-family="Noto Naskh Arabic, Noto Sans Arabic, Segoe UI, Tahoma, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b3b5b"/><stop offset="1" stop-color="#12507a"/></linearGradient></defs>
+<rect width="760" height="834" fill="#f4f8fb"/>
+<rect x="0" y="0" width="760" height="120" fill="url(#g)"/>
+<text x="732" y="46" fill="#ffffff" font-size="27" font-weight="700" text-anchor="end">الأدوات المالية: العرض</text>
+<text x="732" y="82" fill="#bcd6e8" font-size="16" text-anchor="end">Financial Instruments: Presentation</text>
+<rect x="624" y="88" width="108" height="24" rx="12" fill="#f2c14e"/>
+<text x="678" y="105" fill="#0b3b5b" font-size="14" font-weight="700" text-anchor="middle">IAS 32</text>
+<rect x="24" y="150" width="712" height="48" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="174.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="180.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">1</text>
+<text x="674" y="180" fill="#14324a" font-size="16.5" text-anchor="end">التصنيف بين التزام وحقوق ملكية بحسب الجوهر لا الشكل.</text>
+<rect x="24" y="208" width="712" height="74" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="245.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="251.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">2</text>
+<text x="674" y="238" fill="#14324a" font-size="16.5" text-anchor="end">الأداة التزام إذا كان على المصدر التزام تعاقدي بتسليم نقد أو أصل</text>
+<text x="674" y="264" fill="#14324a" font-size="16.5" text-anchor="end">مالي، أو بتبادل بشروط غير مواتية.</text>
+<rect x="24" y="292" width="712" height="74" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="329.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="335.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">3</text>
+<text x="674" y="322" fill="#14324a" font-size="16.5" text-anchor="end">حقوق الملكية: حصة متبقية في أصول المنشأة بعد خصم الالتزامات، بلا</text>
+<text x="674" y="348" fill="#14324a" font-size="16.5" text-anchor="end">التزام تعاقدي بالسداد.</text>
+<rect x="24" y="376" width="712" height="48" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="400.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="406.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">4</text>
+<text x="674" y="406" fill="#14324a" font-size="16.5" text-anchor="end">الأسهم الممتازة القابلة للاسترداد إلزامياً التزام.</text>
+<rect x="24" y="434" width="712" height="74" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="471.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="477.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">5</text>
+<text x="674" y="464" fill="#14324a" font-size="16.5" text-anchor="end">الأدوات المركبة (سندات قابلة للتحويل) تُقسم: مكون التزام بالقيمة</text>
+<text x="674" y="490" fill="#14324a" font-size="16.5" text-anchor="end">الحالية والباقي حقوق ملكية.</text>
+<rect x="24" y="518" width="712" height="48" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="542.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="548.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">6</text>
+<text x="674" y="548" fill="#14324a" font-size="16.5" text-anchor="end">أسهم الخزينة تُخصم من حقوق الملكية دون أرباح أو خسائر.</text>
+<rect x="24" y="576" width="712" height="74" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="613.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="619.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">7</text>
+<text x="674" y="606" fill="#14324a" font-size="16.5" text-anchor="end">المقاصة: فقط إذا وُجد حق قانوني ملزم حالياً والنية للتسوية بالصافي</text>
+<text x="674" y="632" fill="#14324a" font-size="16.5" text-anchor="end">أو التحقق والسداد معاً.</text>
+<rect x="24" y="660" width="712" height="74" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="697.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="703.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">8</text>
+<text x="674" y="690" fill="#14324a" font-size="16.5" text-anchor="end">الفوائد والتوزيعات على الالتزام مصروف، وعلى حقوق الملكية في</text>
+<text x="674" y="716" fill="#14324a" font-size="16.5" text-anchor="end">الحقوق.</text>
+<text x="732" y="800" fill="#5b7a92" font-size="13.5" text-anchor="end">إتقان IFRS · 26 سؤال · 8 مثال محلول · 3 بطاقة شرح</text>
+<text x="28" y="800" fill="#5b7a92" font-size="13" text-anchor="start">itqan-ifrs.com</text>
+</svg>

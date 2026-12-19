@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="886" viewBox="0 0 760 886" font-family="Noto Naskh Arabic, Noto Sans Arabic, Segoe UI, Tahoma, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b3b5b"/><stop offset="1" stop-color="#12507a"/></linearGradient></defs>
+<rect width="760" height="886" fill="#f4f8fb"/>
+<rect x="0" y="0" width="760" height="120" fill="url(#g)"/>
+<text x="732" y="46" fill="#ffffff" font-size="27" font-weight="700" text-anchor="end">القطاعات التشغيلية</text>
+<text x="732" y="82" fill="#bcd6e8" font-size="16" text-anchor="end">Operating Segments</text>
+<rect x="624" y="88" width="108" height="24" rx="12" fill="#f2c14e"/>
+<text x="678" y="105" fill="#0b3b5b" font-size="14" font-weight="700" text-anchor="middle">IFRS 8</text>
+<rect x="24" y="150" width="712" height="48" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="174.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="180.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">1</text>
+<text x="674" y="180" fill="#14324a" font-size="16.5" text-anchor="end">يُطبق على المنشآت المدرجة (أو التي في طور الإدراج).</text>
+<rect x="24" y="208" width="712" height="100" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="258.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="264.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">2</text>
+<text x="674" y="238" fill="#14324a" font-size="16.5" text-anchor="end">القطاع التشغيلي: مكون ينتج إيرادات ويتكبد مصروفات، ويراجع المسؤول</text>
+<text x="674" y="264" fill="#14324a" font-size="16.5" text-anchor="end">الرئيسي عن اتخاذ القرارات التشغيلية (CODM) نتائجه بانتظام لتوزيع</text>
+<text x="674" y="290" fill="#14324a" font-size="16.5" text-anchor="end">الموارد، وتتوافر عنه معلومات مالية منفصلة.</text>
+<rect x="24" y="318" width="712" height="100" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="368.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="374.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">3</text>
+<text x="674" y="348" fill="#14324a" font-size="16.5" text-anchor="end">القطاع المرفوع عنه التقرير: يتجاوز أحد الحدود الكمية 10%: الإيراد</text>
+<text x="674" y="374" fill="#14324a" font-size="16.5" text-anchor="end">(بما فيه بين القطاعات)، الربح أو الخسارة المطلق (الأكبر من مجموع</text>
+<text x="674" y="400" fill="#14324a" font-size="16.5" text-anchor="end">الأرباح أو مجموع الخسائر)، أو الأصول.</text>
+<rect x="24" y="428" width="712" height="74" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="465.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="471.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">4</text>
+<text x="674" y="458" fill="#14324a" font-size="16.5" text-anchor="end">يجب أن تغطي القطاعات المرفوع عنها 75% على الأقل من إيراد المنشأة</text>
+<text x="674" y="484" fill="#14324a" font-size="16.5" text-anchor="end">الخارجي.</text>
+<rect x="24" y="512" width="712" height="48" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="536.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="542.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">5</text>
+<text x="674" y="542" fill="#14324a" font-size="16.5" text-anchor="end">يجوز تجميع قطاعات متشابهة اقتصادياً بمعايير محددة.</text>
+<rect x="24" y="570" width="712" height="74" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="607.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="613.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">6</text>
+<text x="674" y="600" fill="#14324a" font-size="16.5" text-anchor="end">الإفصاح: الربح أو الخسارة والأصول والالتزامات (إن قُدمت للـ CODM)</text>
+<text x="674" y="626" fill="#14324a" font-size="16.5" text-anchor="end">وبنود معينة، مع تسويق للمجاميع الموحدة.</text>
+<rect x="24" y="654" width="712" height="74" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="691.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="697.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">7</text>
+<text x="674" y="684" fill="#14324a" font-size="16.5" text-anchor="end">إفصاحات على مستوى المنشأة: المنتجات والخدمات، المناطق الجغرافية،</text>
+<text x="674" y="710" fill="#14324a" font-size="16.5" text-anchor="end">والعملاء الرئيسيون (10% أو أكثر من الإيراد).</text>
+<rect x="24" y="738" width="712" height="48" rx="14" fill="#ffffff" stroke="#dbe6ef"/>
+<circle cx="704" cy="762.0" r="17" fill="#0b3b5b"/>
+<text x="704" y="768.0" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">8</text>
+<text x="674" y="768" fill="#14324a" font-size="16.5" text-anchor="end">القياس بحسب ما يراجعه الـ CODM وليس بالضرورة IFRS.</text>
+<text x="732" y="852" fill="#5b7a92" font-size="13.5" text-anchor="end">إتقان IFRS · 26 سؤال · 10 مثال محلول · 5 بطاقة شرح</text>
+<text x="28" y="852" fill="#5b7a92" font-size="13" text-anchor="start">itqan-ifrs.com</text>
+</svg>

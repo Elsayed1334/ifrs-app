@@ -80,6 +80,9 @@ function confetti(n){const fx=$('#fx');for(let i=0;i<(n||24);i++){const e=docume
 // data helpers
 const qid=(s,i)=>s.id+'#'+i;
 const allQ=()=>{const a=[];STDS.forEach(s=>s.q.forEach((q,i)=>a.push({s,q,id:qid(s,i)})));return a};
+const pastAll=()=>{const a=[];(window.PAST||[]).forEach(p=>(p.q||[]).forEach((q,i)=>a.push({s:{id:p.id},q,id:p.id+'#'+i})));return a};
+function pastPool(pid){const p=(window.PAST||[]).find(x=>x.id===pid);if(!p)return;const items=(p.q||[]).map((q,i)=>({s:{id:p.id},q,id:p.id+'#'+i}));run({mode:'past',items:pickQ(Math.min(20,items.length),items)})}
+function pastAllRun(){const items=pastAll();if(!items.length)return;run({mode:'past',items:pickQ(20,items)})}
 const stStat=s=>S.st[s.id]||{n:0,c:0,best:0};
 function mastery(s){let seen=0,right=0;s.q.forEach((q,i)=>{const r=S.q[qid(s,i)];if(r){seen++;if(r.r>r.w)right++}});return s.q.length?Math.round(right/s.q.length*100):0}
 const ringCls=m=>m>=70?'g':m>=35?'y':(m>0?'r':'');
@@ -100,6 +103,7 @@ function home(){VIEW=home;dir();const tot=allQ().length,dd=S.ddone===today();
  ${(window.LONGQ&&window.LONGQ.length)?`<h2>${pick('أسئلة امتحان طويلة (25 درجة)','Exam-style long questions (25 marks)')} <span class="chip">${window.LONGQ.length}</span></h2>${window.LONGQ.map(x=>`<button class="std lq" data-id="${x.id}"><span class="code">${esc(x.std)}</span><span class="t">${esc(pick(x.ta,x.te))}<small>${S.lq[x.id]&&S.lq[x.id].sh?'✅ '+(S.lq[x.id].s?S.lq[x.id].s+'/'+x.req.reduce((a,b)=>a+b.m,0):''):''}</small></span></button>`).join('')}`:''}
  ${(window.MOCKS&&window.MOCKS.length)?`<h2>${pick('امتحانات تجريبية كاملة (٣ ساعات و١٥ دقيقة)','Full mock exams (3h15m)')} <span class="chip">${window.MOCKS.length}</span></h2>${window.MOCKS.map(x=>`<button class="std mk" data-id="${x.id}"><span class="code">${esc(x.id)}</span><span class="t">${esc(pick(x.a,x.e))}<small>${pick('٤ أسئلة طويلة + مؤقت','4 long questions + timer')}</small></span></button>`).join('')}`:''}
  ${(window.SESSIONS&&window.SESSIONS.length)?`<h2>${pick('تدريب على جلسات الامتحان (بأسلوبها)','Exam-session practice (in the style of)')} <span class="chip">${window.SESSIONS.length}</span></h2>${window.SESSIONS.map(x=>`<button class="std sess" data-id="${x.id}"><span class="code">${esc(x.id)}</span><span class="t">${esc(pick('جلسة '+x.a,x.e+' session'))}<small>${pick('٤ أسئلة × ٢٥ درجة + الأخطاء الشائعة','4 questions × 25 marks + common mistakes')}</small></span></button>`).join('')}`:''}
+ ${(window.PAST&&window.PAST.length)?`<h2>${pick('بنك أسئلة الامتحانات السابقة','Past-exam question bank')} <span class="chip">${pastAll().length}</span></h2><div class="grid2">${window.PAST.map(p=>`<button class="btn ghost sm pst" data-id="${p.id}">${esc(pick(p.a,p.e))}<br><small>${p.q.length} ${pick('سؤال','questions')}</small></button>`).join('')}</div><button class="btn teal" id="bpa">📚 ${pick('امتحان شامل من البنك (20 سؤال)','Mixed bank exam (20 questions)')}</button>`:''}
  <h2>${pick('امتحان كل ٣ معايير','Exam per 3 standards')}</h2><div class="grid2">${Array.from({length:Math.ceil(STDS.length/3)},(_,k)=>`<button class="btn ghost sm gx" data-k="${k}">${STDS.slice(k*3,k*3+3).map(x=>esc(x.id)).join(' + ')}</button>`).join('')}</div>
  <h2>${pick('أدوات الموقع','Website tools')}</h2><div class="grid2">
  <a class="btn teal" href="${siteURL('glossary.html')}" style="text-decoration:none">📖 ${pick('القاموس','Glossary')}<br><small>${pick('مصطلحات IFRS بالعربي والإنجليزي','IFRS terms in Arabic and English')}</small></a>
@@ -115,7 +119,7 @@ function home(){VIEW=home;dir();const tot=allQ().length,dd=S.ddone===today();
  $('#bacc').onclick=()=>accView();$('#bsp').onclick=()=>supportView();$('#bd').onclick=daily;$('#bmp').onclick=()=>mpHome();$('#bcm').onclick=()=>community('chat');$('#bm').onclick=()=>exam('mixed');$('#bt').onclick=()=>exam('timed');$('#bw').onclick=weak;
  document.querySelectorAll('.lq').forEach(b=>b.onclick=()=>lqPage(b.dataset.id));
  document.querySelectorAll('.sess').forEach(b=>b.onclick=()=>sessPage(b.dataset.id));document.querySelectorAll('.mk').forEach(b=>b.onclick=()=>mockPage(b.dataset.id));
- document.querySelectorAll('.gx').forEach(b=>b.onclick=()=>grp(+b.dataset.k));
+ document.querySelectorAll('.gx').forEach(b=>b.onclick=()=>grp(+b.dataset.k));document.querySelectorAll('.pst').forEach(b=>b.onclick=()=>pastPool(b.dataset.id));const bpa=$('#bpa');if(bpa)bpa.onclick=pastAllRun;
  document.querySelectorAll('.std:not(.lq):not(.sess):not(.mk)').forEach(b=>b.onclick=()=>stdPage(STDS.find(s=>s.id===b.dataset.id),'sum'));
  let c=0;$('#br').onclick=function(){if(!c){c=1;this.textContent=t('confirm');return}try{localStorage.removeItem(KEY)}catch(e){}location.reload()}}
 function supportView(){VIEW=()=>supportView();dir();

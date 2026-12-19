@@ -1,8 +1,9 @@
 {
  "enabled": true,
  "testMode": false,
- "banner": "ca-app-pub-1662736662743964/6557224235",
- "interstitial": "ca-app-pub-1662736662743964/8724222579",
+ "appId": "ca-app-pub-8041922156508973~3549410805",
+ "banner": "ca-app-pub-8041922156508973/7643055714",
+ "interstitial": "ca-app-pub-8041922156508973/1077647361",
  "minIntervalSec": 180,
  "startAfterSessions": 2
 }

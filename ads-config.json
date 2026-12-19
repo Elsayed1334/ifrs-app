@@ -1,8 +1,8 @@
 {
-  "enabled": false,
-  "testMode": false,
-  "banner": "",
-  "interstitial": "",
-  "minIntervalSec": 180,
-  "startAfterSessions": 2
+ "enabled": true,
+ "testMode": false,
+ "banner": "ca-app-pub-1662736662743964/6557224235",
+ "interstitial": "ca-app-pub-1662736662743964/8724222579",
+ "minIntervalSec": 180,
+ "startAfterSessions": 2
 }

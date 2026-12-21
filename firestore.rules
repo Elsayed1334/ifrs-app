@@ -6,6 +6,9 @@ service cloud.firestore {
       allow read, write: if request.auth != null && request.auth.uid == uid && request.auth.token.email_verified == true;
     }
     // مكتبة تصاميم طرّز: كل مستخدم يكتب/يقرا تصاميمه هو بس (subcollection)
+    // ملاحظة: مش بنشترط email_verified هنا — الوصول مقفول على auth.uid == uid أصلاً،
+    // والحساب غير المتحقق مابيوصلش لتصميمات حد تاني؛ واشتراط التحقق كان هيمنع
+    // مستخدمين شرعيين (حسابات اتضافت من الكونسول) من المزامنة من غير داعي.
     match /users/{uid}/designs/{docId} {
       allow read, write: if request.auth != null && request.auth.uid == uid;
     }

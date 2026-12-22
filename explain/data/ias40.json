@@ -1,0 +1,145 @@
+{
+  "id": "IAS 40",
+  "slug": "ias-40",
+  "ar_title": "الاستثمار العقاري",
+  "en_title": "Investment Property",
+  "ar_sub": "عقار للإيجار أو الزيادة الرأسمالية — مش للاستخدام ولا للبيع",
+  "en_sub": "property held to earn rent or capital gain, not for use or sale",
+  "ar_full": "IAS 40 — الاستثمار العقاري",
+  "en_full": "IAS 40 — Investment Property",
+  "ar_desc": "شرح مفصل لمعيار IAS 40: التعريف، نموذج التكلفة والقيمة العادلة، التحويلات، أمثلة محلولة، وأخطاء الامتحان.",
+  "ar": {
+    "idea": [
+      {"t": "p", "x": "العقار ممكن يكون واحد من تلاتة: مستخدم في التشغيل (IAS 16)، مخزون للبيع (IAS 2)، أو محتفظ به للإيجار/الزيادة الرأسمالية (IAS 40). التصنيف هو أول سؤال وأهمه."},
+      {"t": "p", "x": "الاستثمار العقاري بيولّد تدفقات نقدية مستقلة عن باقي أنشطة الشركة. عشان كده المعيار بيسمح بقياسه بالقيمة العادلة مع تغيراتها في قائمة الدخل — وهو استثناء مهم عن باقي المعايير اللي بتمنع إعادة تقييم الأصول للقيمة العادلة عبر الأرباح."},
+      {"t": "p", "x": "سياسة القياس: نموذج التكلفة (زي IAS 16) أو نموذج القيمة العادلة. الاختيار سياسة محاسبية تُطبق على كل الاستثمارات العقارية."},
+      {"t": "note", "x": "العقار المؤجر لأطراف مرتبطة أو المؤجر تشغيليًا لشركة تابعة: يُعرض في القوائم المجمعة كاستثمار عقاري لو مش هيستخدم داخليًا."}
+    ],
+    "tree": [
+      {"t": "tree", "x": [
+        {"t": "تعريف", "c": [
+          {"t": "أرض أو مبنى محتفظ به للإيجار"},
+          {"t": "أو للزيادة الرأسمالية"},
+          {"t": "أو للاتنين، وليس للاستخدام أو البيع العادي"}
+        ]},
+        {"t": "استثناءات", "c": [
+          {"t": "عقار مستخدم في الإنتاج → IAS 16"},
+          {"t": "عقار للبيع في سياق العمل → IAS 2"},
+          {"t": "عقار مؤجر تمويليًا → يُعامل كأصل مالي"},
+          {"t": "أصل حق استخدام لإيجار تشغيلي → IFRS 16 عادةً"}
+        ]},
+        {"t": "القياس", "c": [
+          {"t": "تكلفة: استهلاك + هبوط"},
+          {"t": "قيمة عادلة: تغيرات في الأرباح"},
+          {"t": "لا استهلاك تحت نموذج القيمة العادلة"},
+          {"t": "القيمة العادلة يجب الإفصاح عنها حتى في نموذج التكلفة"
+        ]},
+        {"t": "التحويلات", "c": [
+          {"t": "من مخزون لاستثمار: فرق في الأرباح"},
+          {"t": "من استخدام داخلي لاستثمار: فرق في إعادة التقييم/OCI"},
+          {"t": "من استثمار لاستخدام داخلي: القيمة العادلة تصبح التكلفة"},
+          {"t": "التاريخ هو تاريخ تغيّر الاستخدام"}
+        ]}
+      ]}
+    ],
+    "steps": [
+      {"t": "table", "head": ["المرحلة", "القاعدة", "ملاحظة"],
+       "rows": [
+         ["التصنيف", "استثمار عقاري أم لا؟", "القرار بيحدد المعيار كله"],
+         ["الاعتراف الأول", "التكلفة + تكاليف المعاملة", "بدون تكاليف عامة"],
+         ["سياسة القياس", "تكلفة أو قيمة عادلة", "تُطبق على الكل"],
+         ["قيمة عادلة", "تغيرات في الأرباح", "بدون استهلاك"],
+         ["تحويل", "حسب نوع التحويل", "تاريخ تغير الاستخدام"],
+         ["إفصاح", "الأساليب والافتراضات", "حتى مع نموذج التكلفة"]
+       ]},
+      {"t": "p", "x": "لو استخدمت نموذج القيمة العادلة، ممنوع تحول لنموذج التكلفة بعد كده (التغيير لأكثر تمثيلًا فقط) — في الامتحان ده بيظهر كسؤال سياسة."}
+    ],
+    "examples": [
+      {"t": "p", "x": "مثال ١ — القياس بالقيمة العادلة"},
+      {"t": "p", "x": "عقار تكلفته ١٠٠٠٠٠٠، قيمته العادلة آخر السنة ١١٢٠٠٠٠."},
+      {"t": "calc", "x": [["القيمة العادلة", "١١٢٠٠٠٠"], ["التكلفة", "(١٠٠٠٠٠٠)"], ["ربح إعادة قياس", "١٢٠٠٠٠"]]},
+      {"t": "je", "x": [["استثمار عقاري", "١٢٠٠٠٠", ""], ["ربح قيمة عادلة", "", "١٢٠٠٠٠"]]},
+      {"t": "p", "x": "مثال ٢ — نموذج التكلفة"},
+      {"t": "p", "x": "نفس العقار، عمر ٥٠ سنة، بدون قيمة متبقية."},
+      {"t": "calc", "x": [["استهلاك سنوي ١٠٠٠٠٠٠÷٥٠", "٢٠٠٠٠"], ["القيمة الدفترية آخر السنة", "٩٨٠٠٠٠"], ["الإفصاح عن القيمة العادلة", "١١٢٠٠٠٠"]]},
+      {"t": "p", "x": "مثال ٣ — تحويل من استخدام داخلي لاستثمار"},
+      {"t": "p", "x": "مبنى مستخدم قيمته الدفترية ٨٠٠٠٠٠ وقيمته العادلة ٩٥٠٠٠٠ عند التحويل. الفرق ١٥٠٠٠٠ يُعالج كإعادة تقييم حسب IAS 16 (OCI)."}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "تصنيف عقار مستخدم جزئيًا في التشغيل كاستثمار عقاري بالكامل.",
+        "احتساب استهلاك مع نموذج القيمة العادلة.",
+        "وضع تغيرات القيمة العادلة في الدخل الشامل بدل الأرباح.",
+        "معالجة تحويل من مخزون لاستثمار عقاري كإعادة تقييم بدل ربح/خسارة في الأرباح.",
+        "عدم الإفصاح عن القيمة العادلة عند استخدام نموذج التكلفة."
+      ]}
+    ]
+  },
+  "en": {
+    "idea": [
+      {"t": "p", "x": "A property can be one of three things: used in operations (IAS 16), inventory for sale (IAS 2), or held to earn rent or capital appreciation (IAS 40). Classification is the first and most important question."},
+      {"t": "p", "x": "Investment property generates cash flows largely independent of the rest of the business. That is why the standard allows fair value through profit or loss, an exception to how most standards treat revaluation."},
+      {"t": "p", "x": "The policy is either the cost model or the fair value model, applied to all investment property."},
+      {"t": "note", "x": "Property leased to a related party or to a subsidiary is investment property in the separate statements if it is not used internally."}
+    ],
+    "tree": [
+      {"t": "tree", "x": [
+        {"t": "Definition", "c": [
+          {"t": "Land or building held to earn rentals"},
+          {"t": "Or for capital appreciation"},
+          {"t": "Or both, but not for own use or ordinary sale"}
+        ]},
+        {"t": "Excluded", "c": [
+          {"t": "Owner-occupied property: IAS 16"},
+          {"t": "Property held for sale in the ordinary course: IAS 2"},
+          {"t": "Property leased out under a finance lease: a financial asset"},
+          {"t": "Right-of-use assets for operating leases: IFRS 16"}
+        ]},
+        {"t": "Measurement", "c": [
+          {"t": "Cost model: depreciate and impair"},
+          {"t": "Fair value model: changes go to profit or loss"},
+          {"t": "No depreciation under fair value"},
+          {"t": "Fair value is disclosed even under the cost model"}
+        ]},
+        {"t": "Transfers", "c": [
+          {"t": "Inventory to investment property: difference in profit or loss"},
+          {"t": "Owner-occupied to investment property: revaluation treatment"},
+          {"t": "Investment property to owner-occupied: fair value becomes cost"},
+          {"t": "Use the date the use changes"}
+        ]}
+      ]}
+    ],
+    "steps": [
+      {"t": "table", "head": ["Stage", "Rule", "Note"],
+       "rows": [
+         ["Classification", "Is it investment property?", "This decides the whole treatment"],
+         ["Initial recognition", "Cost plus transaction costs", "No general overheads"],
+         ["Measurement policy", "Cost or fair value", "Applied to all"],
+         ["Fair value model", "Changes to profit or loss", "No depreciation"],
+         ["Transfers", "Depends on the direction", "Date of change of use"],
+         ["Disclosure", "Methods and assumptions", "Even under the cost model"]
+       ]},
+      {"t": "p", "x": "Once the fair value model is used, moving to the cost model is effectively closed off; a change is only allowed if it gives more relevant information."}
+    ],
+    "examples": [
+      {"t": "p", "x": "Example 1 — fair value model"},
+      {"t": "p", "x": "A property costing 1,000,000 has a fair value of 1,120,000 at year end."},
+      {"t": "calc", "x": [["Fair value", "1,120,000"], ["Cost", "(1,000,000)"], ["Fair value gain", "120,000"]]},
+      {"t": "je", "x": [["Investment property", "120,000", ""], ["Fair value gain", "", "120,000"]]},
+      {"t": "p", "x": "Example 2 — cost model"},
+      {"t": "p", "x": "The same property, 50-year life, nil residual value."},
+      {"t": "calc", "x": [["Depreciation 1,000,000 / 50", "20,000"], ["Carrying amount", "980,000"], ["Fair value disclosed", "1,120,000"]]},
+      {"t": "p", "x": "Example 3 — transfer from owner-occupied"},
+      {"t": "p", "x": "A building with carrying amount 800,000 and fair value 950,000 at transfer date. The 150,000 is treated as a revaluation under IAS 16, through OCI."}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "Classifying a partly owner-occupied building entirely as investment property.",
+        "Depreciating under the fair value model.",
+        "Putting fair value changes in OCI instead of profit or loss.",
+        "Treating a transfer from inventory as a revaluation instead of profit or loss.",
+        "Failing to disclose fair value under the cost model."
+      ]}
+    ]
+  }
+}

@@ -140,8 +140,22 @@ def index_page(items):
 <script>(function(){var K='itqan_explain_lang';function set(l){document.documentElement.lang=l;document.documentElement.dir=(l==='ar'?'rtl':'ltr');var b=document.getElementById('lg');if(b)b.textContent=(l==='ar'?'English':'العربية');try{localStorage.setItem(K,l);}catch(e){}}document.getElementById('lg').onclick=function(){set(document.documentElement.lang==='ar'?'en':'ar');};var s='ar';try{s=localStorage.getItem(K)||'ar';}catch(e){}set(s);})();</script>
 </body></html>""" % cards
 
+def validate_all():
+    """يتأكد إن كل ملفات JSON سليمة قبل ما نكتب أي صفحة — ملف مكسور يوقف التوليد كله"""
+    bad = []
+    for f in sorted(os.listdir(DATA)):
+        if not f.endswith('.json'):
+            continue
+        try:
+            json.load(open(os.path.join(DATA, f), encoding='utf-8'))
+        except Exception as e:
+            bad.append('%s: %s' % (f, e))
+    if bad:
+        raise SystemExit('JSON غير سليم — التوليد اتوقف:\n' + '\n'.join(bad))
+
 def main():
     want = sys.argv[1:] or None
+    validate_all()
     items = []
     for f in sorted(os.listdir(DATA)):
         if not f.endswith('.json'):

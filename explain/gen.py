@@ -103,6 +103,7 @@ def page(d):
  <nav class="chips">%(chips)s</nav>
  %(body)s
  <div class="cta"><span class="ar">عايز تختبر نفسك في المعيار ده؟ افتح التطبيق وابدأ أسئلة %(id)s.</span><span class="en">Want to test yourself on this standard? Open the app and start the %(id)s questions.</span> <a class="btn" href="../"><span class="ar">افتح التطبيق</span><span class="en">Open the app</span></a></div>
+<div class="printfoot"><span class="ar">من إعداد شبكة إتقان — السيد إبراهيم</span><span class="en">Prepared by Itqan Network — Elsayed Ibrahim</span></div>
  <p class="fine"><span class="ar">محتوى أصلي مكتوب لـ إتقان IFRS — مش منقول من مواد ACCA أو BPP أو أي مادة محمية. المعايير نفسها صادرة عن IASB ومتاحة للاطلاع العام.</span><span class="en">Original content written for Itqan IFRS — not copied from ACCA, BPP or any copyrighted study material. The standards themselves are issued by the IASB and publicly available.</span></p>
 </main>
 <footer><div class="in"><span class="ar">إتقان IFRS — مجاني دائماً.</span><span class="en">Itqan IFRS — free, always.</span></div></footer>
@@ -138,6 +139,7 @@ def all_page(items):
 <main>
  <p class="pdfhint"><span class="ar">ده ملف واحد فيه كل الشروح (%d معيار). اضغط «تحميل PDF» واختار «حفظ كـ PDF» — كل معيار يبدأ في صفحة جديدة على ورق A4.</span><span class="en">One file with every deep dive (%d standards). Press "Save as PDF" and choose "Save as PDF" — each standard starts on a new A4 page.</span></p>
  %s
+<div class="printfoot"><span class="ar">من إعداد شبكة إتقان — السيد إبراهيم</span><span class="en">Prepared by Itqan Network — Elsayed Ibrahim</span></div>
 </main>
 <footer><div class="in"><span class="ar">إتقان IFRS — مجاني دائماً.</span><span class="en">Itqan IFRS — free, always.</span></div></footer>
 <script>document.getElementById('pb').onclick=function(){window.print();};(function(){var K='itqan_explain_lang';function set(l){document.documentElement.lang=l;document.documentElement.dir=(l==='ar'?'rtl':'ltr');var b=document.getElementById('lg');if(b)b.textContent=(l==='ar'?'English':'العربية');try{localStorage.setItem(K,l);}catch(e){}}document.getElementById('lg').onclick=function(){set(document.documentElement.lang==='ar'?'en':'ar');};var s='ar';try{s=localStorage.getItem(K)||'ar';}catch(e){}set(s);})();</script>

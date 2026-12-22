@@ -1,0 +1,321 @@
+{
+ "id": "Conceptual Framework",
+ "slug": "conceptual-framework",
+ "ar_title": "الإطار المفاهيمي",
+ "en_title": "Conceptual Framework for Financial Reporting",
+ "ar_sub": "الأساس اللي بُنيَت عليه كل المعايير: هدف، خصائص، عناصر، واعتراف وقياس",
+ "en_sub": "the ground every standard stands on: objective, characteristics, elements, recognition and measurement",
+ "ar_full": "الإطار المفاهيمي — التقارير المالية",
+ "en_full": "Conceptual Framework for Financial Reporting",
+ "ar_desc": "شرح مفصل للإطار المفاهيمي: هدف التقارير المالية، الخصائص النوعية الأساسية والمعززة، تعريف الأصول والالتزامات والحقوق، معايير الاعتراف، وأسس القياس، مع أمثلة محلولة.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "الإطار المفاهيمي مش معيار — هو **دستور** المعايير. لما يحصل غموض في معيار، أو لما ينزل موضوع جديد، المعايير بتُبنى وتُفسَّر على أساسه. نسخة ٢٠١٨ غيّرت تعريفات مهمة، خصوصًا الأصل والالتزام."
+   },
+   {
+    "t": "p",
+    "x": "الهدف: توفير معلومات مالية **مفيدة** للمستثمرين والمقرضين والدائنين الحاليين والمرتقبين في قراراتهم بشأن توفير الموارد للمنشأة. المستخدم الأساسي مش الإدارة ولا الجهات الرقابية — هو المستثمر والمقرض."
+   },
+   {
+    "t": "p",
+    "x": "الخصائص النوعية: **أساسية** — الملاءمة (قيمة تنبؤية أو تأكيدية) والتمثيل الصادق (كامل ومحايد وخالي من الخطأ). **معززة** — القابلية للمقارنة، والقابلية للتحقق، والتوقيت، وقابلية الفهم. والتكلفة قيد على كل ما سبق."
+   },
+   {
+    "t": "note",
+    "x": "تعريف الأصل الجديد (٢٠١٨): «حق حالي في منفعة اقتصادية يسيطر عليه الكيان نتيجة أحداث سابقة» — التركيز على **الحق** و**المنفعة المحتملة**، بدون شرط «التدفق المتوقع بدرجة كبيرة»."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "الإطار المفاهيمي",
+      "c": [
+       {
+        "t": "الهدف",
+        "c": [
+         {
+          "t": "معلومات مفيدة للمستثمرين والمقرضين"
+         }
+        ]
+       },
+       {
+        "t": "الخصائص النوعية",
+        "c": [
+         {
+          "t": "أساسية: الملاءمة والتمثيل الصادق"
+         },
+         {
+          "t": "معززة: المقارنة والتحقق والتوقيت والفهم"
+         },
+         {
+          "t": "قيد التكلفة"
+         }
+        ]
+       },
+       {
+        "t": "العناصر",
+        "c": [
+         {
+          "t": "أصل: حق حالي في منفعة اقتصادية"
+         },
+         {
+          "t": "التزام: التزام حالي بتحويل منفعة"
+         },
+         {
+          "t": "حقوق الملكية والإيراد والمصروف"
+         }
+        ]
+       },
+       {
+        "t": "الاعتراف والقياس",
+        "c": [
+         {
+          "t": "الملاءمة والتمثيل الصادق"
+         },
+         {
+          "t": "التكلفة التاريخية"
+         },
+         {
+          "t": "القيمة الحالية"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "السؤال",
+     "الأساس",
+     "مثال"
+    ],
+    "rows": [
+     [
+      "هل البند أصل؟",
+      "حق + منفعة محتملة + سيطرة",
+      "عقد إيجار يمنح حق استخدام"
+     ],
+     [
+      "هل هو التزام؟",
+      "التزام حالي بتحويل منفعة",
+      "ضمان مبيعات"
+     ],
+     [
+      "هل يُعترف به؟",
+      "ملاءمة + تمثيل صادق",
+      "مخصص محتمل بقيمة موثوقة"
+     ],
+     [
+      "بأي قيمة؟",
+      "تكلفة تاريخية أو قيمة حالية",
+      "أدوات مالية بالقيمة العادلة"
+     ],
+     [
+      "هل المعلومة مفيدة؟",
+      "خصائص نوعية + تكلفة",
+      "إفصاح عن الحكم والتقدير"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "ابدأ من الهدف: مين المستخدم وإيه القرار اللي بياخده؟",
+     "اختبر العنصر: أصل/التزام/حق ملكية/إيراد/مصروف.",
+     "اختبر الاعتراف: هل الاعتراف بيه ملائم وصادق؟",
+     "اختبر القياس: أي أساس أقرب لطبيعة البند؟",
+     "اختبر العرض: هل التجميع والتصنيف يخدم القرار؟"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — تطبيق تعريف الأصل: شركة دفعت ٥٠٠٫٠٠٠ لتطوير قاعدة عملاء داخلية. مفيش سيطرة على العملاء (بيقدروا يمشوا) ومفيش حق قابل للتحديد → مش أصل، تُصرف مصروفًا."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — تعريف الالتزام: شركة أعلنت سياسة إرجاع المنتجات لمدة ٣٠ يومًا. عندها التزام ضمني (توقع معقول من العملاء) → مخصص إرجاع يُعترف به، مش مجرد سياسة إدارية."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٣ — الملاءمة ضد التكلفة: تقدير قيمة أصل غير ملموس بنموذج معقد يكلّف ٤٠٠٫٠٠٠ ويغيّر الرقم ٢٪ — التكلفة أكبر من المنفعة، فالأفضل إفصاح مبسط مع توضيح عدم التأكد."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "استخدام الإطار كمبرر لتجاوز معيار صريح (المعيار يغلب).",
+     "الاعتقاد إن «الاحتمال الكبير» شرط في تعريف الأصل (اتشال في ٢٠١٨).",
+     "إغفال التكلفة كقيد على الإفصاح.",
+     "الخلط بين الخصائص الأساسية والمعززة.",
+     "تجاهل أن الهدف هو قرار المستثمر مش إرضاء كل الأطراف."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "The Conceptual Framework is not a standard — it is the **constitution** behind the standards. Where a standard is silent or ambiguous, or a new topic appears, standards are built and interpreted on its basis. The 2018 revision changed important definitions, especially of an asset and a liability."
+   },
+   {
+    "t": "p",
+    "x": "Objective: provide financial information **useful** to existing and potential investors, lenders and other creditors in decisions about providing resources to the entity. The primary users are not management or regulators — they are investors and lenders."
+   },
+   {
+    "t": "p",
+    "x": "Qualitative characteristics: **fundamental** — relevance (predictive or confirmatory value) and faithful representation (complete, neutral, free from error); **enhancing** — comparability, verifiability, timeliness and understandability. Cost constrains all of them."
+   },
+   {
+    "t": "note",
+    "x": "The 2018 asset definition: 'a present right to an economic benefit controlled by the entity as a result of past events' — focused on the **right** and the **potential** benefit, with no 'probable flow' threshold."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "Conceptual Framework",
+      "c": [
+       {
+        "t": "Objective",
+        "c": [
+         {
+          "t": "Useful information for investors and lenders"
+         }
+        ]
+       },
+       {
+        "t": "Qualitative characteristics",
+        "c": [
+         {
+          "t": "Fundamental: relevance, faithful representation"
+         },
+         {
+          "t": "Enhancing: comparability, verifiability, timeliness, understandability"
+         },
+         {
+          "t": "Cost constraint"
+         }
+        ]
+       },
+       {
+        "t": "Elements",
+        "c": [
+         {
+          "t": "Asset: present right to an economic benefit"
+         },
+         {
+          "t": "Liability: present obligation to transfer a benefit"
+         },
+         {
+          "t": "Equity, income, expenses"
+         }
+        ]
+       },
+       {
+        "t": "Recognition and measurement",
+        "c": [
+         {
+          "t": "Relevance and faithful representation"
+         },
+         {
+          "t": "Historical cost"
+         },
+         {
+          "t": "Current value"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "Question",
+     "Basis",
+     "Example"
+    ],
+    "rows": [
+     [
+      "Is it an asset?",
+      "Right + potential benefit + control",
+      "A lease giving a right to use"
+     ],
+     [
+      "Is it a liability?",
+      "Present obligation to transfer a benefit",
+      "A sales warranty"
+     ],
+     [
+      "Recognise it?",
+      "Relevance + faithful representation",
+      "A provision with a reliable estimate"
+     ],
+     [
+      "At what amount?",
+      "Historical cost or current value",
+      "Financial instruments at fair value"
+     ],
+     [
+      "Is the information useful?",
+      "Qualitative characteristics plus cost",
+      "Disclosure of judgement and estimation"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "Start from the objective: who is the user and what decision are they making?",
+     "Test the element: asset, liability, equity, income or expense.",
+     "Test recognition: does recognising it give relevant and faithful information?",
+     "Test measurement: which basis fits the nature of the item?",
+     "Test presentation: does the aggregation and classification serve the decision?"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — applying the asset definition: 500,000 spent developing an internal customer base. There is no control (customers can leave) and no identifiable right, so it is not an asset — it is expensed."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — the liability definition: a 30-day returns policy creates a constructive obligation (customers' valid expectation), so a refund provision is recognised — it is not merely an internal policy."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — relevance versus cost: valuing an intangible with a complex model that costs 400,000 and moves the number by 2% costs more than it informs, so simplified disclosure with the uncertainty stated is better."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Using the Framework to override an explicit standard (the standard prevails).",
+     "Believing 'probable' is still part of the asset definition (removed in 2018).",
+     "Ignoring cost as a constraint on disclosure.",
+     "Confusing the fundamental and enhancing characteristics.",
+     "Forgetting the objective is investor decisions, not pleasing every party."
+    ]
+   }
+  ]
+ }
+}

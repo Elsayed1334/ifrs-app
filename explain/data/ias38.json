@@ -1,0 +1,357 @@
+{
+ "id": "IAS 38",
+ "slug": "ias-38",
+ "ar_title": "الأصول غير الملموسة",
+ "en_title": "Intangible Assets",
+ "ar_sub": "الشهرة مش هنا — والباقي لازم يتعرف ويتقاس ويتستهلك لو له عمر",
+ "en_sub": "goodwill is not here — the rest must be identified, measured, and amortised if it has a life",
+ "ar_full": "IAS 38 — الأصول غير الملموسة",
+ "en_full": "IAS 38 — Intangible Assets",
+ "ar_desc": "شرح مفصل لمعيار IAS 38: تعريف الأصل غير الملموس وشروط الاعتراف، الشهرة الداخلية والمصروفات البحثية والتطويرية، العمر الإنتاجي والاستهلاك، إعادة التقييم، وأمثلة محلولة بالأرقام.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "الأصل غير الملموس أصل **قابل للتحديد** وغير نقدي وبدون جوهر مادي. شرطان للاعتراف: **قابلية التحديد** (قابل للفصل أو ناتج عن حقوق تعاقدية/قانونية) و**السيطرة** (تقدر تمنع الآخرين من الانتفاع) و**منافع اقتصادية مستقبلية** — ومش شرط إنك تملك ورقة ملكية مسجلة."
+   },
+   {
+    "t": "p",
+    "x": "اللي **بيتصرف مصروفًا** على طول: البحث، والعلامات التجارية والولاء المُنشأة داخليًا، وتكاليف التأسيس، والتدريب. واللي **بيُرسمل**: التطوير لو استوفى شروط (جدوى فنية، نية إكمال، قدرة على الاستخدام أو البيع، توليد منافع، توافر موارد، قياس موثوق)."
+   },
+   {
+    "t": "p",
+    "x": "الشهرة المُنشأة داخليًا **ممنوعة** — مش أصل. الشهرة المشتراة في اندماج تُعامل تحت IFRS 3 ومش تحت IAS 38، وبتتفرز للاختبار السنوي للهبوط مش للاستهلاك."
+   },
+   {
+    "t": "note",
+    "x": "العمر: لو محدد (patent ١٠ سنوات، ترخيص ٥ سنوات) → استهلاك على العمر. لو **غير محدد** (علامة تجارية مشتراة) → لا استهلاك، لكن اختبار هبوط سنوي إلزامي."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "الأصول غير الملموسة",
+      "c": [
+       {
+        "t": "الاعتراف",
+        "c": [
+         {
+          "t": "قابل للتحديد"
+         },
+         {
+          "t": "سيطرة"
+         },
+         {
+          "t": "منافع مستقبلية"
+         },
+         {
+          "t": "قياس موثوق"
+         }
+        ]
+       },
+       {
+        "t": "المصدر",
+        "c": [
+         {
+          "t": "شراء منفصل → بالتكلفة"
+         },
+         {
+          "t": "اندماج → بالقيمة العادلة (IFRS 3)"
+         },
+         {
+          "t": "داخلي → بحث مصروف / تطوير مرسمل"
+         }
+        ]
+       },
+       {
+        "t": "بعد الاعتراف",
+        "c": [
+         {
+          "t": "نموذج التكلفة"
+         },
+         {
+          "t": "نموذج إعادة التقييم (بس بسوق نشط)"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "البند",
+     "مرسمل؟",
+     "ملاحظة"
+    ],
+    "rows": [
+     [
+      "بحث",
+      "لا",
+      "مصروف دائمًا"
+     ],
+     [
+      "تطوير مستوفي الشروط",
+      "نعم",
+      "من تاريخ استيفاء الشروط فقط"
+     ],
+     [
+      "علامة تجارية مُنشأة داخليًا",
+      "لا",
+      "ممنوعة"
+     ],
+     [
+      "برمجيات مطورة داخليًا",
+      "نعم لو استوفت الشروط",
+      "تشمل رواتب فريق التطوير"
+     ],
+     [
+      "شهرة داخلية",
+      "لا",
+      "ممنوعة"
+     ],
+     [
+      "ترخيص مشترى ٥ سنوات",
+      "نعم",
+      "يُستهلك على ٥ سنوات"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "اختبر قابلية التحديد والسيطرة والمنافع.",
+     "لو داخلي: افصل مرحلة البحث (مصروف) عن التطوير (رسملة عند استيفاء الشروط).",
+     "قِس بالتكلفة أول مرة.",
+     "حدد العمر الإنتاجي: محدد → استهلاك؛ غير محدد → اختبار هبوط سنوي.",
+     "أفصح عن الأعمار والاستهلاك والمبالغ المرسملة."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — تطوير برمجية"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "مرحلة البحث (٦ شهور)",
+      "(١٢٠٫٠٠٠) مصروف"
+     ],
+     [
+      "مرحلة التطوير بعد استيفاء الشروط",
+      "٤٨٠٫٠٠٠ مرسمل"
+     ],
+     [
+      "العمر الإنتاجي",
+      "٤ سنوات"
+     ],
+     [
+      "استهلاك سنوي",
+      "١٢٠٫٠٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — علامة تجارية مشتراة بـ ٦٠٠٫٠٠٠ عمرها غير محدد → لا استهلاك، واختبار هبوط سنوي. لو القيمة القابلة للاسترداد ٥٥٠٫٠٠٠ → خسارة هبوط ٥٠٫٠٠٠."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٣ — ترخيص ٥ سنوات بـ ٣٠٠٫٠٠٠ يُستهلك ٦٠٫٠٠٠ سنويًا؛ ولو الترخيص اتوقف استخدامه قبل نهاية العمر، يُستهلك المتبقي فورًا أو يُختبر للهبوط."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "رسملة مرحلة البحث أو تكاليف التأسيس.",
+     "الاعتراف بشهرة مُنشأة داخليًا.",
+     "إهمال الاستهلاك لأصل عمره محدد.",
+     "استخدام نموذج إعادة التقييم بدون سوق نشط.",
+     "رسملة تدريب أو إعلان كأصل غير ملموس."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "An intangible asset is **identifiable**, non-monetary and without physical substance. Recognition needs identifiability (separable, or arising from contractual or legal rights), **control** (you can restrict others' access) and future economic benefits — a registered title is not required."
+   },
+   {
+    "t": "p",
+    "x": "Expensed immediately: research, internally generated brands and customer loyalty, start-up costs and training. Capitalised: development that meets the criteria (technical feasibility, intention and ability to complete, ability to use or sell, probable benefits, available resources, reliable measurement)."
+   },
+   {
+    "t": "p",
+    "x": "Internally generated **goodwill is prohibited** — it is not an asset. Goodwill acquired in a business combination is dealt with under IFRS 3, not IAS 38, and is tested annually for impairment rather than amortised."
+   },
+   {
+    "t": "note",
+    "x": "Useful life: finite (a 10-year patent, a 5-year licence) → amortise; indefinite (an acquired brand) → no amortisation but a mandatory annual impairment test."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "Intangible assets",
+      "c": [
+       {
+        "t": "Recognition",
+        "c": [
+         {
+          "t": "Identifiable"
+         },
+         {
+          "t": "Control"
+         },
+         {
+          "t": "Future benefits"
+         },
+         {
+          "t": "Reliable measurement"
+         }
+        ]
+       },
+       {
+        "t": "Source",
+        "c": [
+         {
+          "t": "Separate purchase → cost"
+         },
+         {
+          "t": "Business combination → fair value (IFRS 3)"
+         },
+         {
+          "t": "Internal → research expensed / development capitalised"
+         }
+        ]
+       },
+       {
+        "t": "After recognition",
+        "c": [
+         {
+          "t": "Cost model"
+         },
+         {
+          "t": "Revaluation model (active market only)"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "Capitalise?",
+     "Note"
+    ],
+    "rows": [
+     [
+      "Research",
+      "No",
+      "Always expensed"
+     ],
+     [
+      "Development meeting the criteria",
+      "Yes",
+      "Only from the date the criteria are met"
+     ],
+     [
+      "Internally generated brand",
+      "No",
+      "Prohibited"
+     ],
+     [
+      "Internally developed software",
+      "Yes if criteria met",
+      "Includes the development team's salaries"
+     ],
+     [
+      "Internal goodwill",
+      "No",
+      "Prohibited"
+     ],
+     [
+      "Purchased 5-year licence",
+      "Yes",
+      "Amortised over five years"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "Test identifiability, control and benefits.",
+     "For internal projects: separate the research phase (expense) from development (capitalise once the criteria are met).",
+     "Measure initially at cost.",
+     "Determine the useful life: finite → amortise; indefinite → annual impairment test.",
+     "Disclose the useful lives, amortisation and amounts capitalised."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — software development"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Research phase (six months)",
+      "(120,000) expensed"
+     ],
+     [
+      "Development after the criteria are met",
+      "480,000 capitalised"
+     ],
+     [
+      "Useful life",
+      "4 years"
+     ],
+     [
+      "Annual amortisation",
+      "120,000"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — an acquired brand at 600,000 with an indefinite life: no amortisation, annual impairment test. If the recoverable amount is 550,000, recognise a 50,000 impairment loss."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — a five-year licence at 300,000 is amortised at 60,000 a year; if it stops being used before the end of its life, the remaining amount is written off or tested for impairment."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Capitalising the research phase or start-up costs.",
+     "Recognising internally generated goodwill.",
+     "Failing to amortise an asset with a finite life.",
+     "Using the revaluation model without an active market.",
+     "Capitalising training or advertising as an intangible."
+    ]
+   }
+  ]
+ }
+}

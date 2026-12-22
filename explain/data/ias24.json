@@ -1,0 +1,353 @@
+{
+ "id": "IAS 24",
+ "slug": "ias-24",
+ "ar_title": "الإفصاح عن الأطراف ذات العلاقة",
+ "en_title": "Related Party Disclosures",
+ "ar_sub": "مين «طرف ذو علاقة»، وإيه اللي لازم يتكشف عن المعاملات معاه",
+ "en_sub": "who counts as a related party, and what must be disclosed about dealings with them",
+ "ar_full": "IAS 24 — الإفصاح عن الأطراف ذات العلاقة",
+ "en_full": "IAS 24 — Related Party Disclosures",
+ "ar_desc": "شرح مفصل لمعيار IAS 24: تعريف الطرف ذي العلاقة، أطراف السيطرة والسيطرة المشتركة والتأثير الجوهري والإدارة الرئيسية، المعاملات والأرصدة المطلوب الإفصاح عنها، ومكافآت الإدارة، بأمثلة محلولة.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "فكرة المعيار إن القوائم المالية تُقرأ في ضوء علاقات الشركة. لو طرف يقدر يأثر في قراراتها أو هي تأثر فيه، فالمعاملة معاه مش معاملة سوق عادية — لازم القارئ يعرفها."
+   },
+   {
+    "t": "p",
+    "x": "الطرف ذو العلاقة يشمل: من يسيطر أو يسيطر عليه أو تحت سيطرة مشتركة (شركة أم، شركات شقيقة، أفراد مسيطرون)، ومن له تأثير جوهري، والإدارة الرئيسية (KMP) وأقاربهم المقربون، وخطط مكافآت الموظفين لما تكون لصالح موظفي الشركة."
+   },
+   {
+    "t": "p",
+    "x": "المطلوب **إفصاح** مش تعديل أرقام: طبيعة العلاقة، طبيعة المعاملة ومبالغها، الأرصدة القائمة وشروطها وضماناتها، المخصصات للذمم المشكوك فيها، والمصروف المعترف به خلال الفترة. ومكافآت الإدارة الرئيسية تُفصح إجمالًا لكل فئة."
+   },
+   {
+    "t": "note",
+    "x": "استثناءان مهمان: (١) المعاملة مع طرف حكومي لا تُفصح لمجرد كونها حكومية — تُفصح لو مؤثرة. (٢) المعاملات العادية مع العملاء في السوق المفتوح مش محتاجة إفصاح."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "الأطراف ذات العلاقة",
+      "c": [
+       {
+        "t": "سيطرة",
+        "c": [
+         {
+          "t": "الشركة الأم والشركات التابعة"
+         },
+         {
+          "t": "فرد مسيطر"
+         },
+         {
+          "t": "أقارب مقربون"
+         }
+        ]
+       },
+       {
+        "t": "تأثير جوهري",
+        "c": [
+         {
+          "t": "شركات شقيقة"
+         },
+         {
+          "t": "مستثمر بحصة مؤثرة"
+         }
+        ]
+       },
+       {
+        "t": "إدارة رئيسية (KMP)",
+        "c": [
+         {
+          "t": "مديرون تنفيذيون وغير تنفيذيين"
+         },
+         {
+          "t": "مكافآت تُفصح إجمالًا"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "البند",
+     "هل يُفصح؟",
+     "التفصيل"
+    ],
+    "rows": [
+     [
+      "بيع بضاعة لشركة شقيقة",
+      "نعم",
+      "المبلغ + الرصيد + الشروط"
+     ],
+     [
+      "إيجار مبنى من شركة يملكها مدير",
+      "نعم",
+      "طبيعة العلاقة + القيمة الإيجارية"
+     ],
+     [
+      "قرض لمدير",
+      "نعم",
+      "المبلغ + الفايدة + الضمانات"
+     ],
+     [
+      "معاملة مع جهة حكومية",
+      "لو مؤثرة",
+      "مش لمجرد كونها حكومية"
+     ],
+     [
+      "بيع لعملاء عاديين بسعر السوق",
+      "لا",
+      "معاملة سوق عادية"
+     ],
+     [
+      "مكافآت الإدارة الرئيسية",
+      "نعم",
+      "إجمالي لكل فئة"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "اعمل خريطة الأطراف: من يسيطر، من له تأثير جوهري، مين الإدارة الرئيسية وأقاربهم.",
+     "اجمع المعاملات والأرصدة مع كل طرف خلال الفترة.",
+     "أفصح عن طبيعة العلاقة قبل الأرقام — القارئ لازم يفهم ليه الطرف «ذو علاقة».",
+     "أفصح عن الأرصدة القائمة وشروطها والضمانات والمخصصات.",
+     "افصل مكافآت الإدارة الرئيسية لفئات: منافع قصيرة الأجل، ما بعد الخدمة، إنهاء الخدمة، أسهم."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — إيجار من طرف ذي علاقة: الشركة استأجرت مبنى إداريًا من شركة يملكها عضو مجلس إدارة بـ ٣٦٠٫٠٠٠ سنويًا (السوقي ٣٠٠٫٠٠٠). الإفصاح: طبيعة العلاقة، قيمة المعاملة ٣٦٠٫٠٠٠، الرصيد المستحق ٣٠٫٠٠٠، شرط السداد ٣٠ يومًا. وكون السعر أعلى من السوق معلومة جوهرية للمستخدم."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — مكافآت الإدارة الرئيسية"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "منافع قصيرة الأجل (رواتب ومزايا)",
+      "١٫٨٠٠٫٠٠٠"
+     ],
+     [
+      "مزايا ما بعد الخدمة (معاش)",
+      "٤٠٠٫٠٠٠"
+     ],
+     [
+      "مزايا إنهاء الخدمة",
+      "٢٠٠٫٠٠٠"
+     ],
+     [
+      "مدفوعات بالأسهم",
+      "١٥٠٫٠٠٠"
+     ],
+     [
+      "الإجمالي",
+      "٢٫٥٥٠٫٠٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "مثال ٣ — قرض لمدير: ٥٠٠٫٠٠٠ بفايدة ٣٪ والسوق ٨٪ — الفرق منفعة بشرط ضمني. الإفصاح يشمل المبلغ والفايدة والشروط والضمانات، وده يخلي المستخدم يشوف إن الشروط مش تجارية."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "الاكتفاء بذكر الأرقام بدون طبيعة العلاقة.",
+     "إغفال أقارب الإدارة الرئيسية والأفراد المسيطرين.",
+     "الإفصاح عن كل معاملة حكومية كأنها طرف ذو علاقة، أو إغفال المؤثرة منها.",
+     "تجميع مكافآت الإدارة في رقم واحد بدون الفئات.",
+     "الاعتقاد إن المعاملة بسعر السوق مش محتاجة إفصاح — الإفصاح عن العلاقة والأرقام مطلوب."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "The premise: financial statements are read in the light of the entity's relationships. Where one party can influence the other's decisions, a transaction with them is not an arm's-length market deal — the reader needs to know."
+   },
+   {
+    "t": "p",
+    "x": "Related parties include those that control, are controlled by, or are under common control with the entity (parent, subsidiaries, controlling individuals), those with significant influence, key management personnel (KMP) and their close family, and post-employment benefit plans for the entity's own employees."
+   },
+   {
+    "t": "p",
+    "x": "The requirement is **disclosure**, not adjustment: the nature of the relationship, the nature and amount of transactions, outstanding balances with their terms and guarantees, allowances for doubtful balances, and expenses recognised in the period. KMP compensation is disclosed in total by category."
+   },
+   {
+    "t": "note",
+    "x": "Two exceptions: a transaction with a government is not disclosed merely because the counterparty is a government — only where it is material; and ordinary customer dealings at market terms need no disclosure."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "Related parties",
+      "c": [
+       {
+        "t": "Control",
+        "c": [
+         {
+          "t": "Parent and subsidiaries"
+         },
+         {
+          "t": "Controlling individual"
+         },
+         {
+          "t": "Close family members"
+         }
+        ]
+       },
+       {
+        "t": "Significant influence",
+        "c": [
+         {
+          "t": "Associates"
+         },
+         {
+          "t": "Investor with significant influence"
+         }
+        ]
+       },
+       {
+        "t": "Key management personnel",
+        "c": [
+         {
+          "t": "Executive and non-executive directors"
+         },
+         {
+          "t": "Compensation disclosed in total"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "Disclose?",
+     "Detail"
+    ],
+    "rows": [
+     [
+      "Sale of goods to an associate",
+      "Yes",
+      "Amount + balance + terms"
+     ],
+     [
+      "Rent of a building from a director's company",
+      "Yes",
+      "Nature of relationship + rent"
+     ],
+     [
+      "Loan to a director",
+      "Yes",
+      "Amount + interest + security"
+     ],
+     [
+      "Transaction with a government entity",
+      "If material",
+      "Not merely because it is government"
+     ],
+     [
+      "Sales to ordinary customers at market price",
+      "No",
+      "Ordinary course of business"
+     ],
+     [
+      "KMP compensation",
+      "Yes",
+      "Total by category"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "Map the parties: who controls, who has significant influence, who is KMP and their close family.",
+     "Gather the transactions and balances with each party for the period.",
+     "State the nature of the relationship before the numbers — the reader must see why the party is related.",
+     "Disclose outstanding balances, their terms, guarantees and any allowances.",
+     "Split KMP compensation into short-term, post-employment, termination and share-based."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — rent from a related party: offices leased from a company owned by a board member for 360,000 a year when the market rent is 300,000. Disclosure: the relationship, the 360,000 transaction, the 30,000 balance outstanding and 30-day terms. That the price is above market is itself material."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — KMP compensation"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Short-term benefits (salary and allowances)",
+      "1,800,000"
+     ],
+     [
+      "Post-employment benefits",
+      "400,000"
+     ],
+     [
+      "Termination benefits",
+      "200,000"
+     ],
+     [
+      "Share-based payments",
+      "150,000"
+     ],
+     [
+      "Total",
+      "2,550,000"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — a 500,000 loan to a director at 3% when the market rate is 8%: the gap is an implicit benefit. Disclosure covers the amount, the rate, the terms and any security, which is what lets the reader see the terms are not commercial."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Giving the numbers without the nature of the relationship.",
+     "Leaving out close family of KMP and controlling individuals.",
+     "Treating every government transaction as related-party, or omitting the material ones.",
+     "Lumping KMP compensation into one figure without the categories.",
+     "Assuming a market-price transaction needs no disclosure — the relationship and amounts still do."
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,397 @@
+{
+ "id": "IAS 33",
+ "slug": "ias-33",
+ "ar_title": "ربحية السهم",
+ "en_title": "Earnings per Share",
+ "ar_sub": "الرقم اللي كل مستثمر بيبصله — ومين بيدخل فيه ومين بيتشال منه",
+ "en_sub": "the number every investor reads — and what goes in and out of it",
+ "ar_full": "IAS 33 — ربحية السهم",
+ "en_full": "IAS 33 — Earnings per Share",
+ "ar_desc": "شرح مفصل لمعيار IAS 33: ربحية السهم الأساسية والمخفّضة، متوسط عدد الأسهم المرجح، إصدار المنحة وتجزئة الأسهم وحقوق الأولوية، طريقة أسهم الخزينة، ومتى تُستبعد الأدوات المضادة للتخفيف.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "ربحية السهم = الربح المنسوب لحملة الأسهم العادية ÷ متوسط عدد الأسهم المرجح. البسط مش «صافي الربح» على طول: لازم يُخصم منه أرباح الأسهم الممتازة وأي مبالغ بتخص حملة أدوات تانية."
+   },
+   {
+    "t": "p",
+    "x": "المقام بيتحرك بالوقت: أي إصدار أو إعادة شراء بيتوزن بعدد الشهور اللي الأسهم كانت موجودة فيها. الاستثناء: **إصدار المنحة وتجزئة الأسهم** مش بتيجي بفلوس، فبتُعامَل كأنها موجودة من أول السنة — وبتُعاد بها أرقام السنة السابقة للمقارنة."
+   },
+   {
+    "t": "p",
+    "x": "الربحية المخفّضة بتجاوب على سؤال: لو كل الأدوات القابلة للتحويل اتحولت والموارد الإضافية اتستخدمت، السهم كان هيبقى كام؟ بنزوّد البسط (الفايدة بعد الضريبة اللي كانت هتتوقف) والمقام (الأسهم الجديدة)، ونستبعد أي أداة **مضادة للتخفيف** بترفع ربحية السهم."
+   },
+   {
+    "t": "note",
+    "x": "قاعدة سريعة: أداة تُستبعد لو تأثيرها يزوّد ربحية السهم. الترتيب مهم — كل أداة تُختبر لوحدها بعد ترتيبها من الأقل تخفيفًا للأكبر."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "ربحية السهم",
+      "c": [
+       {
+        "t": "أساسية",
+        "c": [
+         {
+          "t": "البسط: ربح − أرباح ممتازة"
+         },
+         {
+          "t": "المقام: متوسط الأسهم المرجح"
+         },
+         {
+          "t": "تعديل إصدار المنحة وتجزئة الأسهم"
+         }
+        ]
+       },
+       {
+        "t": "مخفّضة",
+        "c": [
+         {
+          "t": "سندات قابلة للتحويل"
+         },
+         {
+          "t": "خيارات (طريقة أسهم الخزينة)"
+         },
+         {
+          "t": "أسهم مشروطة"
+         },
+         {
+          "t": "استبعاد الأدوات المضادة للتخفيف"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "الحالة",
+     "تأثير المقام",
+     "ملاحظة"
+    ],
+    "rows": [
+     [
+      "إصدار جديد نقدًا",
+      "وزن بالشهور من تاريخ الإصدار",
+      "بسعر السوق الكامل"
+     ],
+     [
+      "إعادة شراء",
+      "طرح موزون بالشهور",
+      "من تاريخ الشراء"
+     ],
+     [
+      "إصدار منحة",
+      "كل السنة بمعامل التعديل",
+      "تُعاد السنة السابقة"
+     ],
+     [
+      "تجزئة الأسهم",
+      "كل السنة",
+      "تُعاد السنة السابقة"
+     ],
+     [
+      "حقوق أولوية",
+      "معامل تعديل خاص",
+      "سعر الإصدار أقل من السوق"
+     ],
+     [
+      "خيارات الموظفين",
+      "أسهم إضافية = (السوق − التنفيذ) ÷ السوق",
+      "طريقة أسهم الخزينة"
+     ],
+     [
+      "سند قابل للتحويل",
+      "الأسهم المحتملة كاملة",
+      "يُضاف البسط: فايدة بعد ضريبة"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "ابدأ بالربح المنسوب لحملة الأسهم العادية بعد خصم أرباح الأسهم الممتازة.",
+     "احسب متوسط الأسهم المرجح بالشهور، وطبّق معاملات تعديل المنحة والتجزئة على كل الفترات المعروضة.",
+     "اختبر كل أداة مخفّفة لوحدها: هل تقلل ربحية السهم؟ لو لأ استبعدها.",
+     "رتّب الأدوات من الأقل تخفيفًا للأكبر وطبّقها بالترتيب.",
+     "اعرض الرقمين (أساسي ومخفّض) بنفس الوضوح، مع ربح أو خسارة السنة السابقة."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — ربحية أساسية"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "صافي ربح السنة",
+      "١٫٠٠٠٫٠٠٠"
+     ],
+     [
+      "أرباح أسهم ممتازة",
+      "(١٠٠٫٠٠٠)"
+     ],
+     [
+      "الربح المنسوب للأسهم العادية",
+      "٩٠٠٫٠٠٠"
+     ],
+     [
+      "٨٠٠٫٠٠٠ سهم من ١ يناير + ٢٠٠٫٠٠٠ إصدار ١ يوليو × ٦/١٢",
+      "٩٠٠٫٠٠٠"
+     ],
+     [
+      "ربحية السهم الأساسية",
+      "١٫٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — إصدار منحة (١ لكل ٤) في ١ أكتوبر: معامل التعديل ١٫٢٥. الأسهم القديمة ٨٠٠٫٠٠٠ × ١٫٢٥ = ١٫٠٠٠٫٠٠٠ للسنة كلها، وإصدار يوليو ٢٠٠٫٠٠٠ × ١٫٢٥ = ٢٥٠٫٠٠٠ × ٦/١٢ = ١٢٥٫٠٠٠. المتوسط ١٫١٢٥٫٠٠٠ → ربحية السهم ٠٫٨٠، وربحية السنة السابقة تُعاد بنفس المعامل."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٣ — ربحية مخفّضة"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "سندات قابلة للتحويل ١٫٠٠٠٫٠٠٠ بفايدة ٥٪ وضريبة ٢٠٪ → توفير الفايدة",
+      "٤٠٫٠٠٠"
+     ],
+     [
+      "أسهم محتملة من التحويل",
+      "٢٥٠٫٠٠٠"
+     ],
+     [
+      "الأثر التزايدي = ٤٠٫٠٠٠ ÷ ٢٥٠٫٠٠٠",
+      "٠٫١٦ (أقل من ١٫٠٠ → مخفّض)"
+     ],
+     [
+      "الربحية المخفّضة = ٩٤٠٫٠٠٠ ÷ ١٫١٥٠٫٠٠٠",
+      "٠٫٨١٧"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "نسيان خصم أرباح الأسهم الممتازة من البسط.",
+     "عدم إعادة أرقام السنة السابقة بعد إصدار المنحة أو تجزئة الأسهم.",
+     "وزن إصدار المنحة بالشهور (وهو مش بتيجي بموارد).",
+     "إضافة الفايدة كاملة بدل الفايدة بعد الضريبة عند تخفيف السندات.",
+     "إدخال أداة مضادة للتخفيف ترفع ربحية السهم.",
+     "استخدام عدد الأسهم آخر السنة بدل المتوسط المرجح."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "EPS = profit attributable to ordinary shareholders ÷ the weighted average number of ordinary shares. The numerator is not simply net profit: preference dividends and amounts attributable to other instruments come out first."
+   },
+   {
+    "t": "p",
+    "x": "The denominator moves with time: every issue or buy-back is weighted by the months the shares existed. The exception is a **bonus issue or share split** — no resources come in, so it is treated as if it had always existed and prior-year figures are restated."
+   },
+   {
+    "t": "p",
+    "x": "Diluted EPS answers: if every dilutive instrument converted and the extra resources were used, what would each share earn? Add the after-tax interest saved to the numerator, add the new shares to the denominator, and exclude any **anti-dilutive** instrument that would raise EPS."
+   },
+   {
+    "t": "note",
+    "x": "Rule of thumb: an instrument is excluded if its effect increases EPS. Test each separately, in order from least to most dilutive."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "Earnings per share",
+      "c": [
+       {
+        "t": "Basic",
+        "c": [
+         {
+          "t": "Numerator: profit less preference dividends"
+         },
+         {
+          "t": "Denominator: weighted average shares"
+         },
+         {
+          "t": "Adjust for bonus issue and splits"
+         }
+        ]
+       },
+       {
+        "t": "Diluted",
+        "c": [
+         {
+          "t": "Convertible debt"
+         },
+         {
+          "t": "Options (treasury stock method)"
+         },
+         {
+          "t": "Contingently issuable shares"
+         },
+         {
+          "t": "Exclude anti-dilutive instruments"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "Event",
+     "Effect on denominator",
+     "Note"
+    ],
+    "rows": [
+     [
+      "New issue for cash",
+      "Weight from the issue date",
+      "At full market price"
+     ],
+     [
+      "Buy-back",
+      "Deduct, weighted from purchase date",
+      "From the date of purchase"
+     ],
+     [
+      "Bonus issue",
+      "Whole year at the adjustment factor",
+      "Restate the prior year"
+     ],
+     [
+      "Share split",
+      "Whole year",
+      "Restate the prior year"
+     ],
+     [
+      "Rights issue",
+      "Special adjustment factor",
+      "Exercise price below market"
+     ],
+     [
+      "Employee options",
+      "Incremental shares = (market − exercise) ÷ market",
+      "Treasury stock method"
+     ],
+     [
+      "Convertible bond",
+      "All potential shares",
+      "Add after-tax interest to the numerator"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "Start with profit attributable to ordinary shareholders after preference dividends.",
+     "Compute the weighted average shares by months and apply bonus/split factors to every period presented.",
+     "Test each potentially dilutive instrument: does it reduce EPS? If not, exclude it.",
+     "Rank the instruments from least to most dilutive and apply them in that order.",
+     "Present basic and diluted EPS with equal prominence, including the prior year."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — basic EPS"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Profit for the year",
+      "1,000,000"
+     ],
+     [
+      "Preference dividends",
+      "(100,000)"
+     ],
+     [
+      "Profit attributable to ordinary shareholders",
+      "900,000"
+     ],
+     [
+      "800,000 at 1 Jan + 200,000 issued 1 July × 6/12",
+      "900,000"
+     ],
+     [
+      "Basic EPS",
+      "1.00"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — bonus issue of 1 for 4 on 1 October: adjustment factor 1.25. Existing shares 800,000 × 1.25 = 1,000,000 for the full year; the July issue 200,000 × 1.25 = 250,000 × 6/12 = 125,000. Weighted average 1,125,000 → EPS 0.80, and the prior year is restated by the same factor."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — diluted EPS"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Convertible 1,000,000 at 5%, tax 20% → interest saved",
+      "40,000"
+     ],
+     [
+      "Potential shares on conversion",
+      "250,000"
+     ],
+     [
+      "Incremental effect = 40,000 ÷ 250,000",
+      "0.16 (below 1.00 → dilutive)"
+     ],
+     [
+      "Diluted EPS = 940,000 ÷ 1,150,000",
+      "0.817"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Forgetting to deduct preference dividends from the numerator.",
+     "Not restating the prior year after a bonus issue or split.",
+     "Time-weighting a bonus issue that brought in no resources.",
+     "Adding back gross interest instead of after-tax interest for convertible debt.",
+     "Including an anti-dilutive instrument that raises EPS.",
+     "Using the closing number of shares instead of the weighted average."
+    ]
+   }
+  ]
+ }
+}

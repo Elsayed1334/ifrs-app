@@ -1,0 +1,381 @@
+{
+ "id": "IAS 41",
+ "slug": "ias-41",
+ "ar_title": "الزراعة",
+ "en_title": "Agriculture",
+ "ar_sub": "الأصول البيولوجية بتتقاس بالقيمة العادلة كل تاريخ تقرير — مش بالتكلفة",
+ "en_sub": "biological assets are measured at fair value every reporting date — not at cost",
+ "ar_full": "IAS 41 — الزراعة",
+ "en_full": "IAS 41 — Agriculture",
+ "ar_desc": "شرح مفصل لمعيار IAS 41: الأصول البيولوجية والمنتج الزراعي، القيمة العادلة ناقص تكاليف البيع، الفرق بين النباتات الحاملة والمحصول، المنح الحكومية، وأمثلة محلولة.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IAS 41 بيحكم الأصول اللي بتكبر وتتغير لوحدها: الحيوانات والنباتات الحية (أصول بيولوجية) والمنتج الزراعي لحظة الحصاد. قيمتها مش مرتبطة باللي دفعته، لكن بحالتها البيولوجية النهاردة — فبتتقاس بالقيمة العادلة ناقص تكاليف البيع."
+   },
+   {
+    "t": "p",
+    "x": "الاستثناء المهم: **النباتات الحاملة** (bearer plants) زي النخيل والأشجار المثمرة بقت تحت IAS 16 بتكلفة وبتُستهلك، لأنها أصل إنتاجي مش منتج للبيع. المحصول نفسه لحظة الحصاد تحت IAS 41، وبعد الحصاد يبقى مخزون تحت IAS 2."
+   },
+   {
+    "t": "p",
+    "x": "التغير في القيمة العادلة كل فترة بيتحول لأرباح أو خسائر في قائمة الدخل تحت بند منفصل — مش للدخل الشامل الآخر. يعني ممكن شركة تحقق ربح من غير ما تبيع حاجة."
+   },
+   {
+    "t": "note",
+    "x": "سلسلة القياس: أصل بيولوجي (IAS 41 بالقيمة العادلة) → لحظة الحصاد (IAS 41) → بعد الحصاد (IAS 2 بالتكلفة = القيمة العادلة عند الحصاد)."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "الأصول الزراعية",
+      "c": [
+       {
+        "t": "أصل بيولوجي (IAS 41)",
+        "c": [
+         {
+          "t": "حيوان أو نبات حي للبيع أو للإنتاج"
+         },
+         {
+          "t": "القيمة العادلة ناقص تكاليف البيع"
+         },
+         {
+          "t": "التغير → أرباح أو خسائر"
+         }
+        ]
+       },
+       {
+        "t": "نبات حامل (IAS 16)",
+        "c": [
+         {
+          "t": "نخيل وأشجار مثمرة وشاي"
+         },
+         {
+          "t": "تكلفة ناقص استهلاك"
+         },
+         {
+          "t": "المحصول عليه → IAS 41 عند الحصاد"
+         }
+        ]
+       },
+       {
+        "t": "منتج زراعي (IAS 41 ثم IAS 2)",
+        "c": [
+         {
+          "t": "قمح محصود، لبن، خشب مقطوع"
+         },
+         {
+          "t": "قيمة عادلة عند الحصاد ثم تكلفة"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "البند",
+     "المعيار",
+     "القياس",
+     "الربح أو الخسارة"
+    ],
+    "rows": [
+     [
+      "ماشية للتسمين",
+      "IAS 41",
+      "قيمة عادلة ناقص تكاليف بيع كل تاريخ",
+      "التغير → قائمة الدخل"
+     ],
+     [
+      "نخيل زيت (حامل)",
+      "IAS 16",
+      "تكلفة ناقص استهلاك",
+      "لا يوجد ربح قيمة عادلة"
+     ],
+     [
+      "ثمار النخيل عند الحصاد",
+      "IAS 41",
+      "قيمة عادلة ناقص تكاليف بيع",
+      "الفرق → قائمة الدخل"
+     ],
+     [
+      "الثمار بعد الحصاد",
+      "IAS 2",
+      "التكلفة = القيمة العادلة عند الحصاد",
+      "لا"
+     ],
+     [
+      "منحة حكومية غير مشروطة",
+      "IAS 41",
+      "دخل عند استحقاقها",
+      "دخل"
+     ],
+     [
+      "منحة مشروطة",
+      "IAS 41",
+      "دخل عند استيفاء الشروط",
+      "دخل"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "حدد: أصل بيولوجي ولا نبات حامل ولا منتج محصود؟",
+     "لو أصل بيولوجي: قِس بالقيمة العادلة ناقص تكاليف البيع، ولو مفيش سوق نشط استخدم بدائل (آخر سعر معاملة، أسعار أصول مشابهة، القيمة الحالية للتدفقات).",
+     "سجّل الفرق في قائمة الدخل تحت بند منفصل.",
+     "لحظة الحصاد: حوّل للمخزون بالقيمة العادلة ناقص تكاليف البيع.",
+     "المنح الحكومية: غير المشروطة دخل عند الاستحقاق، والمشروطة عند استيفاء الشروط."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — جسر حركة القطيع"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "رصيد أول المدة (١ يناير)",
+      "٤٢٠٫٠٠٠"
+     ],
+     [
+      "مشتريات خلال السنة",
+      "٦٠٫٠٠٠"
+     ],
+     [
+      "مبيعات بسعر البيع",
+      "(٣٠٫٠٠٠)"
+     ],
+     [
+      "رصيد آخر المدة (٣١ ديسمبر)",
+      "٤٩٠٫٠٠٠"
+     ],
+     [
+      "التغير في القيمة العادلة (الباقي)",
+      "٤٠٫٠٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "الرصيد آخر المدة = ١٠٠ رأس قيمتها العادلة ٥٠٠٫٠٠٠ ناقص تكاليف بيع ١٠٫٠٠٠ = ٤٩٠٫٠٠٠. ربح القيمة العادلة ٤٠٫٠٠٠ يتحول لقائمة الدخل، مش لحقوق الملكية."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — الحصاد: قمح قيمته العادلة ٨٠٫٠٠٠ وتكاليف بيعه ٢٫٠٠٠ → المخزون بـ ٧٨٫٠٠٠ (وده تكلفته تحت IAS 2 بعد كده). لو اتباع بـ ٨٥٫٠٠٠ فالفايدة ٧٫٠٠٠ في بند البيع مش في بند القيمة العادلة."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٣ — منحة مشروطة: منحة ١٠٠٫٠٠٠ بشرط عدم بيع القطيع ٣ سنوات → تُعترف دخلًا عند استيفاء الشرط، وأي دخل مؤجل يُطفأ في نفس اللحظة."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "معالجة النخيل والأشجار المثمرة كأصل بيولوجي بالقيمة العادلة بدل IAS 16.",
+     "نسيان أن تكاليف البيع تُخصم من القيمة العادلة.",
+     "وضع التغير في القيمة العادلة في الدخل الشامل الآخر بدل قائمة الدخل.",
+     "الاستمرار في قياس المخزون الزراعي بالقيمة العادلة بعد الحصاد.",
+     "إغفال الإفصاح عن الطرق والافتراضات المستخدمة في تقدير القيمة العادلة."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IAS 41 governs assets that grow and change on their own: living animals and plants (biological assets) and agricultural produce at the point of harvest. Their value tracks biological state today, not what was paid — so they are measured at fair value less costs to sell."
+   },
+   {
+    "t": "p",
+    "x": "The key carve-out: **bearer plants** (oil palms, fruit trees) fall under IAS 16 and are depreciated at cost, because they are the productive asset rather than the produce. The produce itself is IAS 41 at harvest, then IAS 2 inventory afterwards."
+   },
+   {
+    "t": "p",
+    "x": "The change in fair value each period goes to **profit or loss** as a separate line, not to other comprehensive income — so an entity can report a gain without selling anything."
+   },
+   {
+    "t": "note",
+    "x": "Measurement chain: biological asset (IAS 41 at fair value) → harvest (still IAS 41) → after harvest (IAS 2 at cost = fair value at harvest)."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "Agricultural assets",
+      "c": [
+       {
+        "t": "Biological asset (IAS 41)",
+        "c": [
+         {
+          "t": "Living animal or plant held for sale or production"
+         },
+         {
+          "t": "Fair value less costs to sell"
+         },
+         {
+          "t": "Change → profit or loss"
+         }
+        ]
+       },
+       {
+        "t": "Bearer plant (IAS 16)",
+        "c": [
+         {
+          "t": "Palms, fruit trees, tea bushes"
+         },
+         {
+          "t": "Cost less depreciation"
+         },
+         {
+          "t": "Produce → IAS 41 at harvest"
+         }
+        ]
+       },
+       {
+        "t": "Agricultural produce (IAS 41 then IAS 2)",
+        "c": [
+         {
+          "t": "Harvested wheat, milk, felled timber"
+         },
+         {
+          "t": "Fair value at harvest, then cost"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "Standard",
+     "Measurement",
+     "Gain or loss"
+    ],
+    "rows": [
+     [
+      "Cattle held for beef",
+      "IAS 41",
+      "Fair value less costs to sell each date",
+      "Change → profit or loss"
+     ],
+     [
+      "Oil palms (bearer)",
+      "IAS 16",
+      "Cost less depreciation",
+      "No fair value gain"
+     ],
+     [
+      "Palm fruit at harvest",
+      "IAS 41",
+      "Fair value less costs to sell",
+      "Difference → profit or loss"
+     ],
+     [
+      "Fruit after harvest",
+      "IAS 2",
+      "Cost = fair value at harvest",
+      "None"
+     ],
+     [
+      "Unconditional government grant",
+      "IAS 41",
+      "Income when receivable",
+      "Income"
+     ],
+     [
+      "Conditional grant",
+      "IAS 41",
+      "Income when conditions are met",
+      "Income"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "Classify: biological asset, bearer plant, or harvested produce?",
+     "Biological asset: fair value less costs to sell; where no active market exists use alternatives (last transaction price, prices of similar assets, present value of cash flows).",
+     "Recognise the difference in profit or loss as a separate line.",
+     "At harvest, transfer to inventory at fair value less costs to sell.",
+     "Government grants: unconditional when receivable, conditional when the conditions are met."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — herd movement bridge"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Opening balance (1 January)",
+      "420,000"
+     ],
+     [
+      "Purchases in the year",
+      "60,000"
+     ],
+     [
+      "Sales at selling price",
+      "(30,000)"
+     ],
+     [
+      "Closing balance (31 December)",
+      "490,000"
+     ],
+     [
+      "Change in fair value (balancing figure)",
+      "40,000"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Closing balance = 100 head with a fair value of 500,000 less costs to sell of 10,000 = 490,000. The 40,000 fair value gain goes to profit or loss, not equity."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — harvest: wheat with a fair value of 80,000 and costs to sell of 2,000 → inventory at 78,000 (its cost under IAS 2 from then on). Sold later for 85,000, the 7,000 margin appears in the sale, not in fair value."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — a grant of 100,000 conditional on not selling the herd for three years is income when the condition is met, and any deferred income is released at that point."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Treating palms and fruit trees as fair-valued biological assets instead of IAS 16 bearer plants.",
+     "Forgetting to deduct costs to sell from fair value.",
+     "Putting the fair value change in other comprehensive income instead of profit or loss.",
+     "Continuing to measure harvested produce at fair value after harvest.",
+     "Omitting disclosure of the methods and assumptions used for fair value."
+    ]
+   }
+  ]
+ }
+}

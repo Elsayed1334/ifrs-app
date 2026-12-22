@@ -1,0 +1,311 @@
+{
+ "id": "IFRS S1",
+ "slug": "ifrs-s1",
+ "ar_title": "متطلبات الإفصاح العام للاستدامة",
+ "en_title": "General Requirements for Sustainability-related Disclosures",
+ "ar_sub": "الإطار اللي بيحكم كل إفصاح استدامة: جوهر مالي، أربع ركائز، وربط بالقوائم",
+ "en_sub": "the frame around every sustainability disclosure: financial materiality, four pillars, connection to the statements",
+ "ar_full": "IFRS S1 — متطلبات الإفصاح العام",
+ "en_full": "IFRS S1 — General Requirements for Sustainability-related Disclosures",
+ "ar_desc": "شرح مفصل لمعيار IFRS S1: نطاق الإفصاح عن مخاطر وفرص الاستدامة الجوهرية، الركائز الأربع (الحوكمة والاستراتيجية وإدارة المخاطر والمقاييس)، الترابط مع القوائم المالية، والحكم والتوقيت.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IFRS S1 هو الإطار العام لإفصاحات الاستدامة: بيحدد إزاي تُفصح المنشأة عن **مخاطر وفرص الاستدامة الجوهرية** اللي ممكن تأثر في التدفقات النقدية والوصول للتمويل وتكلفته — على المدى القصير والمتوسط والطويل. المعيار مبني على **الجوهر المالي**: ما يهم المستثمر، مش كل قضية بيئية أو اجتماعية."
+   },
+   {
+    "t": "p",
+    "x": "الركائز الأربع اللي بُنيت عليها الإفصاحات (وهي نفس بناء IFRS S2): **الحوكمة** (مين بيراقب)، **الاستراتيجية** (إيه الأثر على الأعمال والمرونة)، **إدارة المخاطر** (إزاي تُحدد وتُدار)، **المقاييس والأهداف** (أرقام وتقدّم)."
+   },
+   {
+    "t": "p",
+    "x": "شرط مهم: **الترابط** (connected information). الإفصاحات لازم تكون متسقة مع القوائم المالية ومترابطة مع بعضها — نفس الفروض والحدود ونفس الفترة. لو فيه تعارض بين رقم في الإفصاح ورقم في القوائم، لازم يتوضح."
+   },
+   {
+    "t": "note",
+    "x": "لو مفيش معيار IFRS محدد لموضوع معين، تختار المنشأة مصدرًا (متطلبات SASB القطاعية، أو معايير CDSB، أو أفضل الممارسات) وتفصح عن المصدر. ولو مفيش طريقة معقولة للقياس، تفصح عن ذلك بوضوح."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "IFRS S1",
+      "c": [
+       {
+        "t": "النطاق",
+        "c": [
+         {
+          "t": "مخاطر وفرص الاستدامة الجوهرية"
+         },
+         {
+          "t": "على المدى القصير والمتوسط والطويل"
+         },
+         {
+          "t": "مبني على الجوهر المالي"
+         }
+        ]
+       },
+       {
+        "t": "الركائز الأربع",
+        "c": [
+         {
+          "t": "الحوكمة"
+         },
+         {
+          "t": "الاستراتيجية"
+         },
+         {
+          "t": "إدارة المخاطر"
+         },
+         {
+          "t": "المقاييس والأهداف"
+         }
+        ]
+       },
+       {
+        "t": "الجودة",
+        "c": [
+         {
+          "t": "الترابط مع القوائم"
+         },
+         {
+          "t": "الحياد"
+         },
+         {
+          "t": "القابلية للمقارنة"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "الركيزة",
+     "السؤال",
+     "مثال إفصاح"
+    ],
+    "rows": [
+     [
+      "الحوكمة",
+      "مين المسؤول عن الإشراف؟",
+      "لجنة استدامة تابعة للمجلس تجتمع ربع سنويًا"
+     ],
+     [
+      "الاستراتيجية",
+      "إيه الأثر والمرونة؟",
+      "٢٥٪ من الإيراد من منتجات عالية الانبعاثات"
+     ],
+     [
+      "إدارة المخاطر",
+      "إزاي تُحدد وتُدار؟",
+      "سجل مخاطر مناخية يراجعه المجلس سنويًا"
+     ],
+     [
+      "المقاييس",
+      "إيه الأرقام والتقدّم؟",
+      "انبعاثات ونسبة تخفيض مستهدفة"
+     ],
+     [
+      "الترابط",
+      "هل الأرقام متسقة مع القوائم؟",
+      "نفس حدود التجميع ونفس الفترة"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "حدد الموضوعات الجوهرية: إيه اللي ممكن يأثر في التدفقات النقدية أو تكلفة رأس المال؟",
+     "أفصح لكل موضوع بالركائز الأربع.",
+     "اربط الأرقام بالقوائم المالية (نفس الفترة ونفس حدود التجميع).",
+     "اذكر الفروض والتقديرات وعدم التأكد.",
+     "أفصح عن المصدر المستخدم لما مفيش معيار IFRS محدد للموضوع."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — تحديد الجوهرية: شركة تصنيع أغذية، أهم موضوعين عندها: ندرة المياه في مناطق الإنتاج، ومتطلبات المستوردين بشأن الانبعاثات. موضوع «تنوع الموظفين» أقل جوهرية ماليًا هنا — فيُفصح عنه بقدر ما يؤثر."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — الترابط: لو الإفصاح بيقول إن استثمارات كفاءة الطاقة ١٢ مليون، فلازم يظهر أثرها في القوائم (أصول ثابتة +١٢ مليون، ووفورات تشغيل في المصروفات) بنفس الفترة."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٣ — غياب معيار: موضوع «تغيّر سلوك المستهلك» مفيش له معيار IFRS محدد → تستخدم متطلبات SASB القطاعية وتفصح إنها المصدر، وتوضح حدود البيانات."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "الاكتفاء بكلام عام بدون أرقام وأهداف.",
+     "الإفصاح عن كل شيء بدل الموضوعات الجوهرية ماليًا.",
+     "عدم ربط الأرقام بالقوائم المالية (فترات أو حدود تجميع مختلفة).",
+     "نسيان الحوكمة والاستراتيجية والتركيز على المقاييس فقط.",
+     "عدم الإفصاح عن المصدر المستخدم أو عن عدم التأكد في التقديرات."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IFRS S1 is the general framework for sustainability disclosures: it sets out how an entity discloses **material sustainability-related risks and opportunities** that could affect its cash flows, access to finance and cost of capital over the short, medium and long term. It rests on **financial materiality** — what matters to investors, not every environmental or social issue."
+   },
+   {
+    "t": "p",
+    "x": "Four pillars structure the disclosures (the same architecture as IFRS S2): **governance** (who oversees), **strategy** (the effect on the business and its resilience), **risk management** (how risks are identified and managed), and **metrics and targets** (numbers and progress)."
+   },
+   {
+    "t": "p",
+    "x": "A crucial requirement is **connected information**: disclosures must be consistent with the financial statements and with each other — same assumptions, same reporting boundary, same period. Where a figure conflicts with the statements, that must be explained."
+   },
+   {
+    "t": "note",
+    "x": "Where no IFRS standard covers a topic, the entity selects a source (SASB industry requirements, CDSB guidance, or leading practice) and discloses which. Where no reasonable measurement is possible, it says so plainly."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "IFRS S1",
+      "c": [
+       {
+        "t": "Scope",
+        "c": [
+         {
+          "t": "Material sustainability risks and opportunities"
+         },
+         {
+          "t": "Short, medium and long term"
+         },
+         {
+          "t": "Financially material"
+         }
+        ]
+       },
+       {
+        "t": "Four pillars",
+        "c": [
+         {
+          "t": "Governance"
+         },
+         {
+          "t": "Strategy"
+         },
+         {
+          "t": "Risk management"
+         },
+         {
+          "t": "Metrics and targets"
+         }
+        ]
+       },
+       {
+        "t": "Quality",
+        "c": [
+         {
+          "t": "Connection to the statements"
+         },
+         {
+          "t": "Neutrality"
+         },
+         {
+          "t": "Comparability"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "Pillar",
+     "Question",
+     "Example disclosure"
+    ],
+    "rows": [
+     [
+      "Governance",
+      "Who oversees it?",
+      "A board sustainability committee meeting quarterly"
+     ],
+     [
+      "Strategy",
+      "What is the effect and the resilience?",
+      "25% of revenue from high-emission products"
+     ],
+     [
+      "Risk management",
+      "How is it identified and managed?",
+      "A climate risk register reviewed annually by the board"
+     ],
+     [
+      "Metrics",
+      "What are the numbers and progress?",
+      "Emissions and a reduction target"
+     ],
+     [
+      "Connection",
+      "Are the numbers consistent with the statements?",
+      "Same consolidation boundary and period"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "Identify material topics: what could affect cash flows or the cost of capital?",
+     "Disclose each topic across the four pillars.",
+     "Connect the numbers to the financial statements (same period, same boundary).",
+     "State the assumptions, estimates and uncertainty.",
+     "Disclose the source used where no IFRS standard covers the topic."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — materiality: a food manufacturer's two key topics are water scarcity in production regions and importer requirements on emissions. 'Workforce diversity' is less financially material here — disclosed only to the extent it affects the business."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — connection: if the disclosure says 12m was invested in energy efficiency, the statements must show the effect (12m of PPE and operating savings) in the same period."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — no standard: 'changing consumer behaviour' has no specific IFRS requirement, so the entity applies the SASB industry requirements, discloses that source, and states the data limitations."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "General narrative with no numbers or targets.",
+     "Disclosing everything instead of the financially material topics.",
+     "Not connecting the figures to the financial statements (different periods or boundaries).",
+     "Covering only metrics and skipping governance and strategy.",
+     "Not disclosing the source used, or the uncertainty in estimates."
+    ]
+   }
+  ]
+ }
+}

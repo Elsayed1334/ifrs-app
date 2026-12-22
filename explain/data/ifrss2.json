@@ -1,0 +1,357 @@
+{
+ "id": "IFRS S2",
+ "slug": "ifrs-s2",
+ "ar_title": "الإفصاحات المتعلقة بالمناخ",
+ "en_title": "Climate-related Disclosures",
+ "ar_sub": "انبعاثات ونطاقاتها، خطة التحول، ومرونة الأعمال في سيناريوهات المناخ",
+ "en_sub": "emissions and their scopes, the transition plan, and resilience under climate scenarios",
+ "ar_full": "IFRS S2 — الإفصاحات المتعلقة بالمناخ",
+ "en_full": "IFRS S2 — Climate-related Disclosures",
+ "ar_desc": "شرح مفصل لمعيار IFRS S2: انبعاثات الغازات الدفيئة بالنطاقات الثلاثة، خطة التحول والأهداف، تحليل السيناريوهات والمرونة المناخية، الأثر المالي، وأمثلة محلولة بالأرقام.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IFRS S2 هو معيار المناخ: بيبني على ركائز IFRS S1 الأربع ويضيف متطلبات خاصة بالمناخ — أهمها **الانبعاثات بالنطاقات الثلاثة**، وخطة التحول، وتحليل السيناريوهات لقياس المرونة."
+   },
+   {
+    "t": "p",
+    "x": "النطاقات: **النطاق ١** انبعاثات مباشرة من مصادر تملكها المنشأة أو تتحكم فيها؛ **النطاق ٢** انبعاثات غير مباشرة من الطاقة المشتراة (كهرباء، بخار)؛ **النطاق ٣** كل الانبعاثات غير المباشرة الأخرى في سلسلة القيمة (موردين، نقل، استخدام المنتج)."
+   },
+   {
+    "t": "p",
+    "x": "المطلوب كمان: الأهداف المناخية وكيف تُقاس، خطة التحول (الأنشطة والاستثمارات والتمويل)، **المرونة المناخية** عبر سيناريوهات مختلفة، والأثر المالي المتوقع للمخاطر المادية والفرص — مع ترابط مع القوائم المالية."
+   },
+   {
+    "t": "note",
+    "x": "البيانات المناخية غالبًا غير مؤكدة: المعيار بيطلب الإفصاح عن مصادر عدم التأكد، ونطاق البيانات، والمقارنة مع فترات سابقة — بدون تلميع."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "IFRS S2",
+      "c": [
+       {
+        "t": "الحوكمة والاستراتيجية",
+        "c": [
+         {
+          "t": "إشراف المجلس"
+         },
+         {
+          "t": "خطة التحول"
+         },
+         {
+          "t": "تحليل السيناريوهات"
+         }
+        ]
+       },
+       {
+        "t": "إدارة المخاطر",
+        "c": [
+         {
+          "t": "تحديد المخاطر المناخية"
+         },
+         {
+          "t": "دمجها في إدارة المخاطر"
+         }
+        ]
+       },
+       {
+        "t": "المقاييس",
+        "c": [
+         {
+          "t": "النطاق ١"
+         },
+         {
+          "t": "النطاق ٢"
+         },
+         {
+          "t": "النطاق ٣"
+         },
+         {
+          "t": "الأهداف والتقدّم"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "المطلوب",
+     "السؤال",
+     "مثال"
+    ],
+    "rows": [
+     [
+      "النطاق ١",
+      "انبعاثات مباشرة",
+      "غلايات المصنع ١٢٫٠٠٠ طن"
+     ],
+     [
+      "النطاق ٢",
+      "كهرباء مشتراة",
+      "٨٫٠٠٠ طن (على أساس الموقع)"
+     ],
+     [
+      "النطاق ٣",
+      "سلسلة القيمة",
+      "٤٠٫٠٠٠ طن من الموردين واستخدام المنتج"
+     ],
+     [
+      "خطة التحول",
+      "إيه اللي هتعمله ومتى؟",
+      "تحويل ٣ خطوط إنتاج للغاز بحلول ٢٠٣٠"
+     ],
+     [
+      "السيناريوهات",
+      "هل الأعمال مرنة؟",
+      "سيناريو ٢ درجة مئوية مقابل ٤ درجات"
+     ],
+     [
+      "الأثر المالي",
+      "كام؟",
+      "٢٥ مليون استثمار + ٦ مليون تكلفة كربون سنويًا"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "اجمع الانبعاثات بالنطاقات الثلاثة (وحدد الأساس: الموقع أو السوق للنطاق ٢).",
+     "حدد الأهداف وخطة التحول والاستثمارات المطلوبة.",
+     "اعمل تحليل سيناريوهات لقياس المرونة، واشرح الفروض.",
+     "اربط الأثر المالي بالقوائم (أصول، التزامات، تكاليف).",
+     "أفصح عن مصادر عدم التأكد وحدود البيانات."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — جدول الانبعاثات"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "النطاق ١",
+      "١٢٫٠٠٠ طن"
+     ],
+     [
+      "النطاق ٢ (على أساس الموقع)",
+      "٨٫٠٠٠ طن"
+     ],
+     [
+      "النطاق ٣",
+      "٤٠٫٠٠٠ طن"
+     ],
+     [
+      "الإجمالي",
+      "٦٠٫٠٠٠ طن"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — الأثر المالي: تحويل ٣ خطوط إنتاج يكلّف ٢٥ مليون، ويخفض الانبعاثات ٣٠٪، ويوفّر ٤ مليون سنويًا في الطاقة، مع تكلفة كربون متوقعة ٦ مليون سنويًا من ٢٠٣٠ لو سعر الطن ١٥٠ ريالًا على ٤٠٫٠٠٠ طن."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٣ — السيناريوهات: في سيناريو ٢ درجة مئوية تزيد تكاليف الالتزام وتنخفض إيرادات المنتجات عالية الكربون ١٠٪؛ في سيناريو ٤ درجات تزيد مخاطر الفيضانات على مصنع واحد. الإفصاح يوضح الفرق في المرونة والاستثمارات اللازمة."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "الإبلاغ عن النطاق ٣ برقم تقديري واحد بدون منهجية أو حدود.",
+     "الخلط بين أساس الموقع وأساس السوق في النطاق ٢ بدون توضيح.",
+     "خطة تحول بدون أرقام استثمار أو جدول زمني.",
+     "تحليل سيناريوهات شكلي بدون فروض معلنة.",
+     "عدم ربط الأثر المالي المناخي بالقوائم المالية."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IFRS S2 is the climate standard: it builds on IFRS S1's four pillars and adds climate-specific requirements — most importantly **emissions by the three scopes**, a transition plan, and scenario analysis for resilience."
+   },
+   {
+    "t": "p",
+    "x": "The scopes: **Scope 1** covers direct emissions from sources the entity owns or controls; **Scope 2** covers indirect emissions from purchased energy (electricity, steam); **Scope 3** covers all other indirect emissions across the value chain (suppliers, transport, use of products)."
+   },
+   {
+    "t": "p",
+    "x": "Also required: climate targets and how they are measured, the transition plan (activities, investments, financing), **climate resilience** across different scenarios, and the expected financial effects of material risks and opportunities — connected to the financial statements."
+   },
+   {
+    "t": "note",
+    "x": "Climate data is often uncertain: the standard requires disclosure of the sources of uncertainty, the data boundary, and comparatives — without polishing."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "IFRS S2",
+      "c": [
+       {
+        "t": "Governance and strategy",
+        "c": [
+         {
+          "t": "Board oversight"
+         },
+         {
+          "t": "Transition plan"
+         },
+         {
+          "t": "Scenario analysis"
+         }
+        ]
+       },
+       {
+        "t": "Risk management",
+        "c": [
+         {
+          "t": "Identifying climate risks"
+         },
+         {
+          "t": "Embedding them in risk management"
+         }
+        ]
+       },
+       {
+        "t": "Metrics",
+        "c": [
+         {
+          "t": "Scope 1"
+         },
+         {
+          "t": "Scope 2"
+         },
+         {
+          "t": "Scope 3"
+         },
+         {
+          "t": "Targets and progress"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "Requirement",
+     "Question",
+     "Example"
+    ],
+    "rows": [
+     [
+      "Scope 1",
+      "Direct emissions",
+      "12,000 tonnes from plant boilers"
+     ],
+     [
+      "Scope 2",
+      "Purchased electricity",
+      "8,000 tonnes (location-based)"
+     ],
+     [
+      "Scope 3",
+      "Value chain",
+      "40,000 tonnes from suppliers and product use"
+     ],
+     [
+      "Transition plan",
+      "What will you do, and when?",
+      "Convert three production lines to gas by 2030"
+     ],
+     [
+      "Scenarios",
+      "Is the business resilient?",
+      "2°C scenario versus 4°C"
+     ],
+     [
+      "Financial effect",
+      "How much?",
+      "25m investment plus 6m annual carbon cost"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "Collect emissions across the three scopes (stating whether Scope 2 is location- or market-based).",
+     "Set targets, a transition plan and the required investments.",
+     "Run scenario analysis for resilience and explain the assumptions.",
+     "Connect the financial effects to the statements (assets, liabilities, costs).",
+     "Disclose sources of uncertainty and data boundaries."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — the emissions table"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Scope 1",
+      "12,000 t"
+     ],
+     [
+      "Scope 2 (location-based)",
+      "8,000 t"
+     ],
+     [
+      "Scope 3",
+      "40,000 t"
+     ],
+     [
+      "Total",
+      "60,000 t"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — financial effect: converting three lines costs 25m, cuts emissions by 30% and saves 4m a year in energy, against an expected carbon cost of 6m a year from 2030 if the price is 150 per tonne on 40,000 tonnes."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — scenarios: under a 2°C pathway compliance costs rise and revenue from high-carbon products falls 10%; under 4°C flood risk increases at one plant. The disclosure shows the difference in resilience and the investment each path needs."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Reporting Scope 3 as a single estimated number with no methodology or boundary.",
+     "Mixing location-based and market-based Scope 2 without saying so.",
+     "A transition plan with no investment figures or timetable.",
+     "A token scenario analysis with no stated assumptions.",
+     "Not connecting the climate financial effects to the financial statements."
+    ]
+   }
+  ]
+ }
+}

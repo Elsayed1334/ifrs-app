@@ -1,0 +1,367 @@
+{
+ "id": "IAS 29",
+ "slug": "ias-29",
+ "ar_title": "التقارير المالية في الاقتصادات شديدة التضخم",
+ "en_title": "Financial Reporting in Hyperinflationary Economies",
+ "ar_sub": "لما العملة تفقد قيمتها بسرعة، الأرقام التاريخية بتبقى بلا معنى",
+ "en_sub": "when the currency loses value fast, historical numbers stop meaning anything",
+ "ar_full": "IAS 29 — التقارير المالية في الاقتصادات شديدة التضخم",
+ "en_full": "IAS 29 — Financial Reporting in Hyperinflationary Economies",
+ "ar_desc": "شرح مفصل لمعيار IAS 29: مؤشرات الاقتصاد شديد التضخم، إعادة القياس بمؤشر الأسعار، معالجة البنود النقدية وغير النقدية، الأرقام المقارنة، وأمثلة محلولة بالأرقام.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IAS 29 بيتعامل مع حالة بتفقد فيها العملة وظيفتها كوحدة قياس. لو التضخم شديد، فمقارنة رقم دُفع السنة اللي فاتت برقم السنة دي بتبقى مقارنة بين وحدتين مختلفتين — فالمعيار بيطلب إعادة قياس كل الأرقام بوحدة قياس واحدة (قوة شرائية في تاريخ التقرير)."
+   },
+   {
+    "t": "p",
+    "x": "مؤشرات التضخم الشديد (ليست قائمة حصرية): معدل تضخم تراكمي يتجاوز ١٠٠٪ على ٣ سنوات، تفضيل الاحتفاظ بأصول غير نقدية أو بعملة أجنبية مستقرة، بيع الآجل بأسعار تعوّض الفقد المتوقع في القوة الشرائية، وأسعار الفايدة والأجور المرتبطة بمؤشر الأسعار."
+   },
+   {
+    "t": "p",
+    "x": "القاعدة الحسابية: البنود **النقدية** لا تُعاد قياسها (الرقم ثابت لكن قوته الشرائية بتتآكل — فالخسارة/الربح في القوة الشرائية تُعترف في قائمة الدخل). البنود **غير النقدية** تُعاد قياسها بمؤشر الأسعار من تاريخ الاقتناء لتاريخ التقرير."
+   },
+   {
+    "t": "note",
+    "x": "القوائم المقارنة تُعاد قياسها برضه بنفس الوحدة، وكل الأرقام تُعرض بعملة تاريخ التقرير — عشان المقارنة تبقى بين أرقام من نفس «السنة»."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "اقتصاد شديد التضخم",
+      "c": [
+       {
+        "t": "المؤشرات",
+        "c": [
+         {
+          "t": "تضخم تراكمي > ١٠٠٪ في ٣ سنوات"
+         },
+         {
+          "t": "التعامل بعملة مستقرة"
+         },
+         {
+          "t": "ربط الأسعار بمؤشر"
+         }
+        ]
+       },
+       {
+        "t": "إعادة القياس",
+        "c": [
+         {
+          "t": "بنود نقدية: لا تُعاد"
+         },
+         {
+          "t": "بنود غير نقدية: بمؤشر الأسعار"
+         },
+         {
+          "t": "الفرق: خسارة/ربح قوة شرائية"
+         }
+        ]
+       },
+       {
+        "t": "العرض",
+        "c": [
+         {
+          "t": "كل الأرقام بعملة تاريخ التقرير"
+         },
+         {
+          "t": "المقارنات تُعاد قياسها"
+         },
+         {
+          "t": "الإفصاح عن الأساس"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "البند",
+     "نقدي؟",
+     "المعالجة"
+    ],
+    "rows": [
+     [
+      "نقد وبنوك",
+      "نعم",
+      "لا يعاد قياسه — خسارة قوة شرائية"
+     ],
+     [
+      "ذمم مدينة ودائنة",
+      "نعم",
+      "لا تعاد"
+     ],
+     [
+      "قرض بفايدة ثابتة",
+      "نعم",
+      "لا يعاد"
+     ],
+     [
+      "مخزون",
+      "لا",
+      "يعاد بمؤشر الأسعار من تاريخ الشراء"
+     ],
+     [
+      "أصول ثابتة",
+      "لا",
+      "يعاد من تاريخ الاقتناء"
+     ],
+     [
+      "حقوق ملكية",
+      "لا",
+      "يعاد من تاريخ الإصدار"
+     ],
+     [
+      "إيرادات ومصروفات",
+      "لا",
+      "تعاد من تاريخ حدوثها"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "حدد إن الاقتصاد شديد التضخم (مؤشرات + حكم).",
+     "أعد قياس البنود غير النقدية بمؤشر الأسعار من تاريخ الاقتناء/الحدوث.",
+     "احسب خسارة أو ربح القوة الشرائية على صافي البنود النقدية.",
+     "أعد قياس أرقام الفترات المقارنة بنفس الوحدة.",
+     "أفصح عن حقيقة إعادة القياس وأساسها والمؤشر المستخدم."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — أصل ثابت"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "تكلفة أصل اشتُري في يناير ٢٠٢٤",
+      "١٠٠٫٠٠٠"
+     ],
+     [
+      "مؤشر الأسعار يناير ٢٠٢٤",
+      "١٢٠"
+     ],
+     [
+      "مؤشر الأسعار ديسمبر ٢٠٢٦",
+      "٣٠٠"
+     ],
+     [
+      "القيمة المعاد قياسها = ١٠٠٫٠٠٠ × ٣٠٠/١٢٠",
+      "٢٥٠٫٠٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — صافي المركز النقدي: نقد ٢٠٠٫٠٠٠ وذمم دائنة ٣٠٠٫٠٠٠ → صافي التزام نقدي ١٠٠٫٠٠٠. لو التضخم خلال السنة ٤٠٪، فربح القوة الشرائية على الالتزام النقدي ≈ ١٠٠٫٠٠٠ × ٤٠٪ × (متوسط الفترة) — تقدير يعتمد على توقيت الحركة، ويُعترف في قائمة الدخل."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٣ — المقارنة: أرباح ٢٠٢٥ كانت ٥٠٠٫٠٠٠ بعملة ذلك الوقت؛ تُعاد قياسها بمؤشر ٢٠٢٦ (٣٠٠/٢٠٠) → ٧٥٠٫٠٠٠، عشان تتحط جنب أرباح ٢٠٢٦ بنفس الوحدة."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "إعادة قياس البنود النقدية (وهي لا تُعاد).",
+     "نسيان خسارة القوة الشرائية على صافي البنود النقدية.",
+     "استخدام مؤشر غير موثوق أو غير معلن.",
+     "عرض المقارنات بأرقام تاريخية بدون إعادة قياس.",
+     "تطبيق المعيار على اقتصاد تضخمه مرتفع لكنه مش «شديد»."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IAS 29 addresses the case where the currency stops working as a unit of measurement. Under severe inflation, comparing last year's number with this year's compares two different units — so the standard requires restating everything into one unit: purchasing power at the reporting date."
+   },
+   {
+    "t": "p",
+    "x": "Indicators of hyperinflation (not an exhaustive list): cumulative inflation above 100% over three years, a preference to hold non-monetary assets or a stable foreign currency, sales on credit at prices that compensate for expected loss of purchasing power, and interest rates and wages linked to a price index."
+   },
+   {
+    "t": "p",
+    "x": "The arithmetic: **monetary** items are not restated (the number stays, its purchasing power erodes — the gain or loss goes to profit or loss). **Non-monetary** items are restated using a price index from acquisition to the reporting date."
+   },
+   {
+    "t": "note",
+    "x": "Comparatives are restated into the same unit, and all amounts are presented in the currency at the reporting date — so the comparison is between numbers from the same 'year'."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "Hyperinflationary economy",
+      "c": [
+       {
+        "t": "Indicators",
+        "c": [
+         {
+          "t": "Cumulative inflation > 100% in three years"
+         },
+         {
+          "t": "Use of a stable currency"
+         },
+         {
+          "t": "Prices linked to an index"
+         }
+        ]
+       },
+       {
+        "t": "Restatement",
+        "c": [
+         {
+          "t": "Monetary items: not restated"
+         },
+         {
+          "t": "Non-monetary: price index"
+         },
+         {
+          "t": "Difference: purchasing power gain or loss"
+         }
+        ]
+       },
+       {
+        "t": "Presentation",
+        "c": [
+         {
+          "t": "All amounts in the reporting-date currency"
+         },
+         {
+          "t": "Comparatives restated"
+         },
+         {
+          "t": "Disclose the basis"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "Monetary?",
+     "Treatment"
+    ],
+    "rows": [
+     [
+      "Cash and bank",
+      "Yes",
+      "Not restated — purchasing power loss"
+     ],
+     [
+      "Receivables and payables",
+      "Yes",
+      "Not restated"
+     ],
+     [
+      "Fixed-rate loan",
+      "Yes",
+      "Not restated"
+     ],
+     [
+      "Inventory",
+      "No",
+      "Restated by index from purchase"
+     ],
+     [
+      "Property, plant and equipment",
+      "No",
+      "Restated from acquisition"
+     ],
+     [
+      "Equity",
+      "No",
+      "Restated from the date of issue"
+     ],
+     [
+      "Revenue and expenses",
+      "No",
+      "Restated from the date they arose"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "Determine that the economy is hyperinflationary (indicators plus judgement).",
+     "Restate non-monetary items using the price index from acquisition or occurrence.",
+     "Compute the purchasing power gain or loss on the net monetary position.",
+     "Restate the comparatives into the same unit.",
+     "Disclose the fact of restatement, its basis and the index used."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — property, plant and equipment"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Cost of an asset bought in January 2024",
+      "100,000"
+     ],
+     [
+      "Price index January 2024",
+      "120"
+     ],
+     [
+      "Price index December 2026",
+      "300"
+     ],
+     [
+      "Restated amount = 100,000 × 300/120",
+      "250,000"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — net monetary position: cash 200,000 and payables 300,000 give a net monetary liability of 100,000. With 40% inflation over the year, the purchasing power gain on that liability is roughly 40,000 (a time-weighted estimate), recognised in profit or loss."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — comparatives: 2025 profit of 500,000 in that year's currency, restated by the 300/200 index, becomes 750,000 so it sits beside 2026 profit in the same unit."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Restating monetary items, which are not restated.",
+     "Omitting the purchasing power gain or loss on the net monetary position.",
+     "Using an unreliable or undisclosed index.",
+     "Presenting comparatives at historical amounts without restatement.",
+     "Applying the standard to an economy with high but not severe inflation."
+    ]
+   }
+  ]
+ }
+}

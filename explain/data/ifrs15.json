@@ -1,0 +1,187 @@
+{
+  "id": "IFRS 15",
+  "slug": "ifrs-15",
+  "ar_title": "الإيراد من العقود مع العملاء",
+  "en_title": "Revenue from Contracts with Customers",
+  "ar_sub": "متى تعترف بالإيراد، وبكام، وإمتى تحوّله لالتزام",
+  "en_sub": "when to recognise revenue, how much, and when it becomes a liability",
+  "ar_full": "IFRS 15 — الإيراد من العقود مع العملاء",
+  "en_full": "IFRS 15 — Revenue from Contracts with Customers",
+  "ar_desc": "شرح مفصل لمعيار IFRS 15: الفكرة، شجرة المفاهيم، الخطوات الخمس، أمثلة محلولة بالأرقام، وأخطاء الامتحان.",
+  "ar": {
+    "idea": [
+      {"t": "p", "x": "قبل IFRS 15 كان في معيارين: IAS 18 للسلع والخدمات وIAS 11 لعقود الإنشاء. النتيجة كانت شركتين بتبيعوا نفس الحاجة بيظهروا أرقام إيراد مختلفة، ومفيش مبدأ واحد يحكم السؤال الحقيقي: إمتى الشغل اللي عملته فعلًا يستحق إنه يظهر كإيراد؟"},
+      {"t": "p", "x": "المبدأ الحاكم في المعيار سطر واحد: اعترف بالإيراد لما تنقل السيطرة على السلعة أو الخدمة للعميل، بمقدار المقابل اللي تتوقع استحقاقه مقابل هذا النقل. كل باقي المعيار تفاصيل بتخدم السطر ده."},
+      {"t": "p", "x": "«السيطرة» مش «المخاطر والمنافع» (دي لغة المعيار القديم). السيطرة معناها: العميل يقدر يوجّه استخدام الأصل وياخد كل منافعه تقريبًا. عشان كده البيع بشرط إعادة الشراء، أو البيع مع حق إرجاع واسع، مش نقل سيطرة كامل."},
+      {"t": "note", "x": "قاعدة ذهنية: الإيراد مرتبط بتحويل السيطرة، والالتزام مرتبط بالالتزامات اللي لسه ما اتنفذتش. الاتنين وشين لعملة واحدة."}
+    ],
+    "tree": [
+      {"t": "tree", "x": [
+        {"t": "عقد مع عميل (يستوفي ٥ شروط)", "c": [
+          {"t": "موافقة الأطراف + حقوق والتزامات واضحة"},
+          {"t": "سداد متوقع (احتمال معقول)"},
+          {"t": "الجوهر تجاري (التدفقات هتتغير)"},
+          {"t": "مقابل محدد + تحصيله محتمل"},
+          {"t": "مفيش عقد؟ الإيراد يتأجل لحد ما الشروط تتحقق"}
+        ]},
+        {"t": "التزامات الأداء (Performance obligations)", "c": [
+          {"t": "سلعة/خدمة مميزة (distinct) = التزام منفصل"},
+          {"t": "مش مميزة = تتجمع مع غيرها في التزام واحد"},
+          {"t": "ضمان: تأكيد (assurance) → التزام منفصل؛ خدمة (service) → التزام منفصل"}
+        ]},
+        {"t": "سعر المعاملة", "c": [
+          {"t": "مقابل متغير (خصومات، حوافز، جزاءات) → قيمة متوقعة أو الأكثر احتمالًا"},
+          {"t": "مكوّن تمويلي مهم (أكثر من سنة) → فك خصم"},
+          {"t": "مقابل غير نقدي → بالقيمة العادلة"},
+          {"t": "مقابل مستحق للعميل → خصم من الإيراد إلا لو مقابل سلعة مميزة"}
+        ]},
+        {"t": "توزيع السعر على الالتزامات", "c": [
+          {"t": "سعر البيع المستقل (SSP) لكل التزام"},
+          {"t": "لو مش متاح → سعر متوقع + هامش + طريقة متبقية"},
+          {"t": "الخصم يوزّع نسبيًا إلا لو مرتبط بالتزام واحد"}
+        ]},
+        {"t": "الاعتراف", "c": [
+          {"t": "في نقطة زمنية (سلع غالبًا)"},
+          {"t": "على مدى الوقت (خدمات/إنشاء) لو: العميل بياخد المنفعة أثناء التنفيذ، أو التنفيذ بيخلق أصل يسيطر عليه العميل، أو مفيش استخدام بديل + حق في السداد"}
+        ]},
+        {"t": "قياس التقدم", "c": [
+          {"t": "مدخلات: تكلفة متكبدة / ساعات / مواد"},
+          {"t": "مخرجات: وحدات مسلّمة / مراحل منجزة"},
+          {"t": "لو التقدير مش موثوق → طريقة التكلفة المُستردة (صفر ربح)"}
+        ]}
+      ]}
+    ],
+    "steps": [
+      {"t": "p", "x": "المعالجة بتتمشي على ٥ خطوات بالترتيب. أي سؤال امتحان في IFRS 15 تقريبًا بيتحل بإنك تحدد إنت في أي خطوة."},
+      {"t": "table", "head": ["الخطوة", "السؤال العملي", "مخرجاتها"],
+       "rows": [
+         ["١) تحديد العقد", "هل في اتفاق بحقوق والتزامات قابلة للتنفيذ ومقابل محتمل التحصيل؟", "بداية نافذة الاعتراف + تحديد مدة العقد (وتمديدات)"],
+         ["٢) تحديد التزامات الأداء", "إيه اللي العميل بيشتريه فعلًا، وكام حاجة مميزة؟", "قائمة الالتزامات (سلع/خدمات/ضمانات/تراخيص)"],
+         ["٣) تحديد سعر المعاملة", "كام هقبض في المجمل، بعد المتغير والتمويل والمقابل غير النقدي؟", "سعر معاملة واحد قبل التوزيع"],
+         ["٤) التوزيع", "كل التزام بياخد كام من السعر؟", "سعر مستقل لكل التزام"],
+         ["٥) الاعتراف", "السيطرة انتقلت إمتى؟", "إيراد في نقطة أو على مدى الوقت + قيد اليومية"]
+       ]},
+      {"t": "table", "head": ["البند", "الاعتراف", "القياس الابتدائي", "القياس اللاحق", "الإفصاح"],
+       "rows": [
+         ["إيراد", "لما تنقل السيطرة (نقطة أو مدى)", "السعر الموزّع على الالتزام المنجز", "تعديلات على المقابل المتغير كقيود على الإيراد", "تفصيل الإيراد، الالتزامات المتبقية، أحكام مهمة"],
+         ["التزام عقد (Contract liability)", "لما تقبض قبل التنفيذ", "المبلغ المحصّل", "يتحوّل لإيراد مع التنفيذ", "أرصدة الالتزامات وحركتها"],
+         ["أصل عقد (Contract asset)", "لما تنفّذ قبل ما يحق لك الفاتورة", "التكلفة + الربح المستحق", "يقل بتحويله لمدينين مع الفاتورة", "تقسيم: أصل عقد / مدينون"],
+         ["تكلفة الحصول على العقد", "لو متوقعة الاسترداد", "تُرسمل (زي عمولة بيع)", "إطفاء على مدة العقد", "سياسة الرسملة والإطفاء"]
+       ]},
+      {"t": "p", "x": "تفصيل مهم: الفرق بين «أصل عقد» و«مدينون» مش شكلي. المدينون حق غير مشروط (الفاتورة صدرت)، وأصل العقد حق مشروط بحاجة تانية (زي قبول العميل). الامتحان بيحب النقطة دي."},
+      {"t": "p", "x": "المقابل المتغير: خصم حجم، حافز أداء، جزاء تأخير، مرتجع. تقيسه بالقيمة المتوقعة (لو في عدد كبير من النتائج المتشابهة) أو بالمبلغ الأكثر احتمالًا (لو نتيجتين). ومتقيسه إلا بقدر ما يكون «عالي الاحتمال» إن مفيش ردّ عكسي مهم لما الحقيقة تظهر (constraint)."}
+    ],
+    "examples": [
+      {"t": "p", "x": "مثال ١ — بيع بضاعة مع خصم حجم متوقع"},
+      {"t": "p", "x": "شركة باعت ١٠٠ وحدة بسعر قائمة ١٠٠٠ جنيه للوحدة، واتفقت إن العميل ياخد خصم ٥٪ لو اشترى أكتر من ٨٠٠ وحدة في السنة. الشركة متوقعة إن العميل هيوصل للحد ده، والسيطرة انتقلت."},
+      {"t": "calc", "x": [["سعر القائمة", "١٠٠٠٠٠"], ["خصم متوقع ٥٪ (مقيّد بالاحتمال)", "(٥٠٠٠)"], ["الإيراد المعترف به", "٩٥٠٠٠"]]},
+      {"t": "je", "x": [["مدينون / نقدية", "٩٥٠٠٠", ""], ["إيراد", "", "٩٥٠٠٠"]]},
+      {"t": "p", "x": "لو الخصم اتقرر بعدين إنه مش هيحصل، بتزوّد الإيراد بـ٥٠٠٠ (تعديل وليس قيد تصحيح)."},
+      {"t": "p", "x": "مثال ٢ — عقد إنشاء على مدى الوقت"},
+      {"t": "p", "x": "عقد بـ١٢٠٠٠٠٠، التكلفة المتوقعة ٨٠٠٠٠٠. في السنة الأولى اتكبدت تكلفة ٢٠٠٠٠٠ (٢٥٪ من التكلفة الكلية)."},
+      {"t": "calc", "x": [["نسبة الإنجاز (تكلفة)", "٢٥٪"], ["الإيراد المستحق ١٢٠٠٠٠٠ × ٢٥٪", "٣٠٠٠٠٠"], ["التكلفة المتكبدة", "(٢٠٠٠٠٠)"], ["الربح في السنة", "١٠٠٠٠٠"]]},
+      {"t": "je", "x": [["أصل عقد / مدينون", "٣٠٠٠٠٠", ""], ["إيراد", "", "٣٠٠٠٠٠"], ["تكلفة عقد", "٢٠٠٠٠٠", ""], ["نقدية/دائنين", "", "٢٠٠٠٠٠"]]},
+      {"t": "p", "x": "مثال ٣ — التزام منفصل مقابل تكلفة (ضمان)"},
+      {"t": "p", "x": "باعت آلة بـ١٠٠٠٠ مع ضمان قانوني سنتين (تأكيد) + ضمان خدمة ممتد ٣ سنين بـ١٢٠٠. الضمان القانوني مش التزام منفصل (تكلفة مخصص)، والخدمة الممتدة التزام منفصل بيتأجل إيراده ويتوزّع على ٣ سنين."},
+      {"t": "je", "x": [["نقدية", "١١٢٠٠", ""], ["إيراد الآلة", "", "١٠٠٠٠"], ["التزام عقد (ضمان ممتد)", "", "١٢٠٠"]]}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "الخلط بين «المخاطر والمنافع» و«السيطرة»: المعيار الجديد سيطرة، وإجابة الامتحان بكلمة سيطرة.",
+        "توزيع الخصم نسبيًا على كل الالتزامات مع إنه مرتبط بواحد بس — الخصم في الحالة دي يروح للالتزام المرتبط.",
+        "نسيان مكوّن التمويل: لو الدفع بعد سنة والفرق جوهري، لازم تفك خصم وتفصل فائدة.",
+        "اعتبار المقابل المتغير كله إيراد من غير اختبار التقييد (constraint) — الامتحان بيحط رقم كبير ويستنى منك تقلل.",
+        "احتساب ضمان التأكيد كإلتزام منفصل — ده مخصص تكلفة، مش إيراد مؤجل.",
+        "الخلط بين أصل العقد والمدينون في القيود والعرض في قائمة المركز المالي."
+      ]}
+    ]
+  },
+  "en": {
+    "idea": [
+      {"t": "p", "x": "Before IFRS 15 there were two standards: IAS 18 for goods and services and IAS 11 for construction contracts. Two companies selling the same thing could report different revenue, and no single principle answered the real question: when does work done actually deserve to appear as revenue?"},
+      {"t": "p", "x": "The standard is built on one sentence: recognise revenue when control of the good or service transfers to the customer, measured at the consideration you expect to be entitled to in exchange. Everything else serves that sentence."},
+      {"t": "p", "x": "Control is not the old 'risks and rewards' language. Control means the customer can direct the use of the asset and obtain substantially all its benefits. That is why a sale with a wide return right, or a repurchase arrangement, is not a full transfer."},
+      {"t": "note", "x": "Mental rule: revenue follows transfer of control; a contract liability follows obligations not yet performed. Two sides of the same coin."}
+    ],
+    "tree": [
+      {"t": "tree", "x": [
+        {"t": "Contract with a customer (five conditions)", "c": [
+          {"t": "Parties approved it and are committed"},
+          {"t": "Rights and payment terms are identifiable"},
+          {"t": "It has commercial substance"},
+          {"t": "Consideration is probable of collection"},
+          {"t": "No contract yet: defer revenue until conditions are met"}
+        ]},
+        {"t": "Performance obligations", "c": [
+          {"t": "Distinct good or service = separate obligation"},
+          {"t": "Not distinct = combine into one obligation"},
+          {"t": "Warranties: assurance-type is a cost provision; service-type is a separate obligation"}
+        ]},
+        {"t": "Transaction price", "c": [
+          {"t": "Variable consideration: expected value or most likely amount, subject to constraint"},
+          {"t": "Significant financing component: discount if over a year"},
+          {"t": "Non-cash consideration at fair value"},
+          {"t": "Consideration payable to the customer: reduce revenue unless for a distinct good"}
+        ]},
+        {"t": "Allocate the price", "c": [
+          {"t": "Standalone selling price for each obligation"},
+          {"t": "If not observable: expected cost plus margin, or residual approach"},
+          {"t": "Discounts allocated proportionately unless linked to one obligation"}
+        ]},
+        {"t": "Recognise", "c": [
+          {"t": "At a point in time (usually goods)"},
+          {"t": "Over time if: customer receives benefit as you perform, you create an asset the customer controls, or no alternative use plus right to payment"}
+        ]},
+        {"t": "Measure progress", "c": [
+          {"t": "Inputs: costs, hours, materials"},
+          {"t": "Outputs: units delivered, milestones"},
+          {"t": "If progress cannot be measured reliably: cost-recovery method (zero margin)"}
+        ]}
+      ]}
+    ],
+    "steps": [
+      {"t": "p", "x": "Work the five steps in order. Almost every exam question on IFRS 15 is answered by deciding which step you are in."},
+      {"t": "table", "head": ["Step", "The practical question", "What it gives you"],
+       "rows": [
+         ["1. Identify the contract", "Is there an enforceable agreement with a collectible price?", "Start of revenue recognition and contract term"],
+         ["2. Identify obligations", "What is the customer actually buying, and how many distinct things?", "List of obligations (goods, services, warranties, licences)"],
+         ["3. Determine the price", "How much will I collect in total, after variable consideration, financing and non-cash items?", "One transaction price before allocation"],
+         ["4. Allocate", "How much does each obligation get?", "Standalone selling price per obligation"],
+         ["5. Recognise", "When did control transfer?", "Revenue at a point or over time, plus the journal"]
+       ]},
+      {"t": "table", "head": ["Item", "Recognition", "Initial measurement", "Subsequent measurement", "Disclosure"],
+       "rows": [
+         ["Revenue", "When control transfers (point or over time)", "Allocated price of the satisfied obligation", "Adjustments for variable consideration as revenue changes", "Revenue split, remaining obligations, key judgements"],
+         ["Contract liability", "When cash is received before performance", "Amount received", "Released to revenue as performance happens", "Balances and movements"],
+         ["Contract asset", "When you perform before you can bill", "Cost plus earned margin", "Reclassified to receivables when billed", "Separate contract asset from receivables"],
+         ["Cost to obtain a contract", "If recoverable", "Capitalise (e.g. sales commission)", "Amortise over the contract term", "Capitalisation and amortisation policy"]
+       ]},
+      {"t": "p", "x": "A detail examiners love: a contract asset is not a receivable. A receivable is an unconditional right (you have invoiced); a contract asset is a right conditional on something else, such as customer acceptance."},
+      {"t": "p", "x": "Variable consideration: volume discounts, performance bonuses, late penalties, returns. Measure it using the expected value method when there are many similar outcomes, or the most likely amount when there are only two. Include it only to the extent it is highly probable that no significant reversal will occur when the uncertainty resolves."}
+    ],
+    "examples": [
+      {"t": "p", "x": "Example 1 — sale with an expected volume discount"},
+      {"t": "p", "x": "A company sells 100 units at a list price of 1,000 each and agrees a 5% discount if the customer buys more than 800 units in the year. The company expects the threshold to be met. Control has transferred."},
+      {"t": "calc", "x": [["List price", "100,000"], ["Expected discount 5% (constrained amount)", "(5,000)"], ["Revenue recognised", "95,000"]]},
+      {"t": "je", "x": [["Receivable / cash", "95,000", ""], ["Revenue", "", "95,000"]]},
+      {"t": "p", "x": "If the discount later lapses, revenue increases by 5,000 as a change in estimate, not as a prior-period correction."},
+      {"t": "p", "x": "Example 2 — construction contract recognised over time"},
+      {"t": "p", "x": "Contract price 1,200,000; expected total cost 800,000. In year one, cost incurred is 200,000 (25% of total cost)."},
+      {"t": "calc", "x": [["Progress (cost basis)", "25%"], ["Revenue 1,200,000 × 25%", "300,000"], ["Cost incurred", "(200,000)"], ["Profit in year one", "100,000"]]},
+      {"t": "je", "x": [["Contract asset / receivable", "300,000", ""], ["Revenue", "", "300,000"], ["Contract cost", "200,000", ""], ["Cash / payables", "", "200,000"]]},
+      {"t": "p", "x": "Example 3 — a warranty that is, and is not, a separate obligation"},
+      {"t": "p", "x": "A machine is sold for 10,000 with a two-year statutory warranty (assurance) plus a three-year extended service warranty for 1,200. The statutory warranty is a cost provision, not a separate obligation. The extended warranty is a separate obligation whose revenue is deferred and released over three years."},
+      {"t": "je", "x": [["Cash", "11,200", ""], ["Revenue — machine", "", "10,000"], ["Contract liability — extended warranty", "", "1,200"]]}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "Answering with 'risks and rewards' instead of control. The current standard is about control.",
+        "Allocating a discount proportionately when it relates to only one obligation — it belongs to that obligation.",
+        "Ignoring the financing component when payment is more than a year away.",
+        "Treating all variable consideration as revenue without applying the constraint test.",
+        "Treating an assurance-type warranty as a separate performance obligation.",
+        "Mixing up contract assets and receivables in journals and in the statement of financial position."
+      ]}
+    ]
+  }
+}

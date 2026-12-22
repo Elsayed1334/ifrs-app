@@ -1,7 +1,7 @@
 window.IMGS=["IAS 7", "IAS 8", "IAS 10", "IAS 16", "IFRS 15", "IFRS 16", "IAS 37", "IAS 1", "IAS 2", "IAS 12", "IAS 19", "IAS 21", "IAS 36", "IAS 38", "IFRS 9", "IAS 32", "IFRS 13", "IFRS 3", "IFRS 5", "IFRS 2", "IAS 33", "IAS 24", "IAS 40", "IAS 41", "IAS 28", "IFRS 10", "CF", "IFRS 7", "IAS 20", "IAS 23", "IAS 27", "IAS 34", "IFRS 1", "IFRS 11", "IFRS 12", "IFRS 17", "IAS 29", "GRP", "IFRS 18", "IFRS 8", "IFRS S1", "IFRS S2", "IFRS 19"];
 window.AUDIO=["IAS 1", "IAS 2", "IAS 7", "IAS 8", "IAS 10", "IAS 12", "IAS 16", "IAS 19", "IAS 21", "IAS 36", "IAS 32", "IAS 37", "IAS 38", "IFRS 2", "IFRS 3", "IFRS 5", "IFRS 9", "IFRS 13", "IFRS 15", "IFRS 16", "IAS 40", "IAS 41", "CF", "IAS 20", "IAS 23", "IAS 34", "IFRS 1", "IFRS 17", "IAS 29", "IFRS 8", "IAS 24", "IFRS 12", "IAS 33", "IAS 27", "IFRS 10", "IAS 28", "IFRS 11", "IFRS 18", "IFRS S1", "IFRS S2", "IFRS 19", "GRP", "IFRS 7"];
 (function(){
-const XP={'IFRS 15':'explain/ifrs-15.html','IAS 16':'explain/ias-16.html','IAS 1':'explain/ias-1.html','IAS 2':'explain/ias-2.html','IAS 7':'explain/ias-7.html','IAS 12':'explain/ias-12.html'};
+const XP={'IFRS 15':'explain/ifrs-15.html','IAS 16':'explain/ias-16.html','IAS 1':'explain/ias-1.html','IAS 2':'explain/ias-2.html','IAS 7':'explain/ias-7.html','IAS 12':'explain/ias-12.html','IAS 8':'explain/ias-8.html','IAS 10':'explain/ias-10.html'};
 const KEY='itqan-ifrs-v1',STDS=window.STD||[];(window.DEEP||[]).forEach(d=>{const s=STDS.find(x=>x.id===d.id);if(!s)return;s.les=(s.les||[]).concat(d.les||[]);if(d.rep)s.rep=d.rep;s.ex=s.ex.concat(d.ex||[]);s.q=s.q.concat(d.q||[])});
 let S;try{S=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){S=null}
 S=Object.assign({lang:'ar',pts:0,streak:0,best:0,days:0,dlast:'',ddone:'',st:{},q:{},lq:{},sound:true},S||{});

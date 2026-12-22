@@ -1,0 +1,131 @@
+{
+  "id": "IAS 10",
+  "slug": "ias-10",
+  "ar_title": "الأحداث بعد فترة التقرير",
+  "en_title": "Events after the Reporting Period",
+  "ar_sub": "أحداث بعد نهاية السنة: تعدّل الأرقام ولا تفصح عنها بس؟",
+  "en_sub": "after year end: do they adjust the numbers or just get disclosed?",
+  "ar_full": "IAS 10 — الأحداث بعد فترة التقرير",
+  "en_full": "IAS 10 — Events after the Reporting Period",
+  "ar_desc": "شرح مفصل لمعيار IAS 10: الأحداث المعدّلة وغير المعدّلة، الاستمرارية، أمثلة محلولة، وأخطاء الامتحان.",
+  "ar": {
+    "idea": [
+      {"t": "p", "x": "بين تاريخ الميزانية وتاريخ اعتماد القوائم للصدور، بتحصل أحداث كتير. السؤال: أي حدث بيغيّر الحقيقة اللي كانت موجودة في تاريخ الميزانية، وأي حدث بيحكي حاجة جديدة حصلت بعديه؟"},
+      {"t": "p", "x": "لو الحدث بيوضّح ظروفًا **كانت موجودة** في تاريخ الميزانية → حدث معدّل، والأرقام بتتعدّل. لو الحدث بيوضّح ظروفًا **نشأت بعد** التاريخ → حدث غير معدّل، بيتفصح عنه بس لو مهم."},
+      {"t": "p", "x": "المعيار بيعمل استثناء مهم: لو الإدارة قررت بعد تاريخ الميزانية إنها هتصفي الشركة أو توقف نشاطها، القوائم لازم تتجهز على أساس غير أساس الاستمرارية."},
+      {"t": "note", "x": "القاعدة الذهنية: اسأل نفسك «هل الحالة كانت موجودة في ٣١ ديسمبر؟» لو أيوه → عدّل. لو لأ → افصح."}
+    ],
+    "tree": [
+      {"t": "tree", "x": [
+        {"t": "أحداث معدّلة (تعديل الأرقام)", "c": [
+          {"t": "تسوية قضية كانت قائمة في تاريخ الميزانية"},
+          {"t": "إثبات تكلفة مخزون اتباع بعد السنة (دليل سعر البيع)"},
+          {"t": "إفلاس عميل كان مدين في تاريخ الميزانية"},
+          {"t": "اكتشاف خطأ/غش يوضّح عدم دقة القوائم"},
+          {"t": "بيع مخزون بعد السنة بسعر أقل من التكلفة"}
+        ]},
+        {"t": "أحداث غير معدّلة (إفصاح)", "c": [
+          {"t": "انخفاض القيمة السوقية للاستثمارات بعد السنة"},
+          {"t": "إفلاس عميل أصبح مدينًا بعد تاريخ الميزانية"},
+          {"t": "توزيعات أرباح معلنة بعد السنة"},
+          {"t": "حرائق/كوارث بعد تاريخ الميزانية"},
+          {"t": "شراء أو بيع كبير لأصول/شركات"}
+        ]},
+        {"t": "الاستمرارية", "c": [
+          {"t": "قرار التصفية بعد التاريخ → القوائم على أساس غير الاستمرارية"},
+          {"t": "إفصاح عن الشكوك الجوهرية لو استمرارية غير مؤكدة"}
+        ]}
+      ]}
+    ],
+    "steps": [
+      {"t": "table", "head": ["الحالة", "المعالجة", "مثال"],
+       "rows": [
+         ["ظروف موجودة في التاريخ", "تعديل الأرقام", "حكم قضية صدر بعد السنة"],
+         ["ظروف نشأت بعد التاريخ", "إفصاح فقط لو مهم", "حريق في مصنع"],
+         ["توزيعات معلنة بعد التاريخ", "لا تُعترف كالتزام، إفصاح", "توزيعات مقترحة"],
+         ["قرار التصفية", "تغيير أساس الإعداد", "قوائم على أساس غير الاستمرارية"],
+         ["معلومات عن أسعار", "تستخدم لو بتخص مخزونًا موجودًا", "سعر بيع بعد السنة"]
+       ]},
+      {"t": "p", "x": "الأحداث غير المعدّلة لو مؤثرة بشكل جوهري لازم تفصح عن طبيعتها وتقدير أثرها المالي — الإفصاح مش اختياري في الحالة دي."}
+    ],
+    "examples": [
+      {"t": "p", "x": "مثال ١ — حكم قضية"},
+      {"t": "p", "x": "قضية تعويض قائمة في ٣١ ديسمبر، والحكم صدر في فبراير بـ٢٠٠٠٠٠. مفيش مخصص سابق."},
+      {"t": "calc", "x": [["مخصص في ٣١ ديسمبر", "٢٠٠٠٠٠"], ["الأثر على الربح", "(٢٠٠٠٠٠)"]]},
+      {"t": "je", "x": [["مصروف/خسارة قضية", "٢٠٠٠٠٠", ""], ["مخصص", "", "٢٠٠٠٠٠"]]},
+      {"t": "p", "x": "مثال ٢ — عميل أفلس"},
+      {"t": "p", "x": "مدين بـ٥٠٠٠٠ كان متعثرًا في ٣١ ديسمبر وأعلن إفلاسه في يناير. لو الإفلاس بيأكد حالة التعثر اللي كانت موجودة → شطب المدين. لو العميل كان سليمًا في ٣١ ديسمبر وأفلس بسبب حدث جديد → إفصاح فقط."},
+      {"t": "p", "x": "مثال ٣ — توزيعات"},
+      {"t": "p", "x": "توزيعات اقترحت في يناير ٣٠٠٠٠٠. مش التزام في ٣١ ديسمبر (مفيش التزام حالي في التاريخ) — تُفصح في الإيضاحات."}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "اعتبار كل حدث بعد السنة «غير معدّل» — الفيصل هو توقيت الظرف لا توقيت الإعلان.",
+        "الاعتراف بالتوزيعات المقترحة كالتزام في تاريخ الميزانية.",
+        "إغفال أثر قرار التصفية على أساس إعداد القوائم.",
+        "الاكتفاء بالإفصاح عن حدث جوهري بدون تقدير أثره المالي.",
+        "استخدام معلومات بعد السنة لتعديل تقديرات كانت معقولة في التاريخ."
+      ]}
+    ]
+  },
+  "en": {
+    "idea": [
+      {"t": "p", "x": "Between the reporting date and the date the statements are authorised for issue, many things happen. The question is: which events reveal a condition that already existed at the reporting date, and which describe something new?"},
+      {"t": "p", "x": "If the event clarifies a condition that existed at the reporting date, it is adjusting and the numbers change. If it clarifies a condition that arose afterwards, it is non-adjusting and only gets disclosed if material."},
+      {"t": "p", "x": "There is one decisive exception: if management decides after the reporting date to liquidate or cease trading, the statements are prepared on a basis other than going concern."},
+      {"t": "note", "x": "Ask one question: did the condition exist at the year-end date? Yes means adjust. No means disclose."}
+    ],
+    "tree": [
+      {"t": "tree", "x": [
+        {"t": "Adjusting events", "c": [
+          {"t": "Settlement of a court case that existed at the reporting date"},
+          {"t": "Evidence of inventory net realisable value after year end"},
+          {"t": "Customer bankruptcy confirming a receivable was impaired"},
+          {"t": "Discovery of fraud or error showing the statements were wrong"},
+          {"t": "Sale of inventory below cost after year end"}
+        ]},
+        {"t": "Non-adjusting events", "c": [
+          {"t": "Market decline in investments after year end"},
+          {"t": "Customer who became insolvent after the reporting date"},
+          {"t": "Dividends declared after the reporting date"},
+          {"t": "Fire or natural disaster after year end"},
+          {"t": "Major business combination or asset purchase"}
+        ]},
+        {"t": "Going concern", "c": [
+          {"t": "Liquidation decided after year end changes the basis of preparation"},
+          {"t": "Material uncertainties are disclosed"}
+        ]}
+      ]}
+    ],
+    "steps": [
+      {"t": "table", "head": ["Situation", "Treatment", "Example"],
+       "rows": [
+         ["Condition existed at year end", "Adjust the numbers", "Court judgement after year end"],
+         ["Condition arose after year end", "Disclose if material", "Factory fire"],
+         ["Dividends declared after year end", "No liability; disclose", "Proposed dividend"],
+         ["Decision to liquidate", "Change the basis of preparation", "Non-going-concern statements"],
+         ["Price information", "Use it if it relates to inventory held", "Post-year-end selling price"]
+       ]},
+      {"t": "p", "x": "Material non-adjusting events must be disclosed with their nature and an estimate of their financial effect. Disclosure is not optional."}
+    ],
+    "examples": [
+      {"t": "p", "x": "Example 1 — court case"},
+      {"t": "p", "x": "A claim existed at 31 December; judgement in February awards 200,000 against the company. No provision had been made."},
+      {"t": "calc", "x": [["Provision at 31 December", "200,000"], ["Effect on profit", "(200,000)"]]},
+      {"t": "je", "x": [["Legal claim expense", "200,000", ""], ["Provision", "", "200,000"]]},
+      {"t": "p", "x": "Example 2 — a customer's bankruptcy"},
+      {"t": "p", "x": "A receivable of 50,000 was already doubtful at 31 December and the customer was declared bankrupt in January. That confirms the condition, so write it off. If the customer was healthy at year end and failed because of a later event, it is disclosure only."},
+      {"t": "p", "x": "Example 3 — dividends"},
+      {"t": "p", "x": "A dividend proposed in January of 300,000 is not a liability at 31 December and is disclosed in the notes."}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "Treating every post-year-end event as non-adjusting; what matters is when the condition arose, not when it was announced.",
+        "Recognising proposed dividends as a liability at the reporting date.",
+        "Ignoring the effect of a liquidation decision on the basis of preparation.",
+        "Disclosing a material event without estimating its financial effect.",
+        "Using hindsight to change estimates that were reasonable at the time."
+      ]}
+    ]
+  }
+}

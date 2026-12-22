@@ -28,6 +28,8 @@ def render_blocks(blocks):
             out.append('<ul>%s</ul>' % ''.join('<li>%s</li>' % esc(i) for i in b['x']))
         elif t == 'ol':
             out.append('<ol>%s</ol>' % ''.join('<li>%s</li>' % esc(i) for i in b['x']))
+        elif t == 'h3':
+            out.append('<h3>%s</h3>' % esc(b['x']))
         elif t == 'note':
             out.append('<div class="note">%s</div>' % esc(b['x']))
         elif t == 'tree':
@@ -57,6 +59,7 @@ def render_tree(nodes):
 SECTIONS = [
     ('idea',     'الفكرة من الأساس', 'The idea from first principles'),
     ('tree',     'شجرة المفاهيم', 'Concept map'),
+    ('clauses',  'كل بنود المعيار بند بند', 'Every clause of the standard, one by one'),
     ('steps',    'المعالجة خطوة بخطوة', 'Working through it, step by step'),
     ('examples', 'أمثلة محلولة بالأرقام', 'Worked examples with numbers'),
     ('mistakes', 'أخطاء الامتحان المتكررة', 'Exam mistakes that repeat'),

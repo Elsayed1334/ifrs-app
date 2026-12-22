@@ -1,0 +1,447 @@
+{
+ "id": "IAS 32",
+ "slug": "ias-32",
+ "ar_title": "الأدوات المالية: العرض",
+ "en_title": "Financial Instruments: Presentation",
+ "ar_sub": "إمتى الأداة تبقى التزام وإمتى تبقى حق ملكية — والفرق اللي بيغيّر الأرقام كلها",
+ "en_sub": "when an instrument is a liability and when it is equity — and why that choice changes every number",
+ "ar_full": "IAS 32 — الأدوات المالية: العرض",
+ "en_full": "IAS 32 — Financial Instruments: Presentation",
+ "ar_desc": "شرح مفصل لمعيار IAS 32: تصنيف الأدوات المالية بين التزام وحق ملكية، اختبار المبلغ الثابت مقابل عدد الأسهم الثابت، الأدوات المركّبة، أسهم الخزينة، والمقاصة، بأمثلة محلولة وأخطاء الامتحان.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IAS 32 مش معيار قياس — هو معيار تصنيف وعرض. السؤال الوحيد اللي بيحكمه: الأداة دي التزام مالي ولا حق ملكية؟ والفرق مش شكلي: لو التزام، فايدتها مصروف في قائمة الدخل والرصيد بيتقاس بالتكلفة المطفأة؛ ولو حق ملكية، فتوزيعاتها مش مصروف والرصيد ما بيعادش قياسه."
+   },
+   {
+    "t": "p",
+    "x": "القاعدة الحاكمة إن التصنيف بيتحدد من **جوهر الترتيب** مش من الاسم. سهم اسمه «سهم» وفيه التزام على المُصدر يشتريه بمبلغ نقدي محدد في تاريخ محدد → التزام مالي مش حق ملكية. سند اسمه «سند» لكنه بيسلّم عدد ثابت من الأسهم مقابل مبلغ ثابت → حق ملكية."
+   },
+   {
+    "t": "p",
+    "x": "التعريفات: **أصل مالي** = نقد، أو حق تعاقدي في استلام نقد/أصل مالي آخر/تبادل أصول أو التزامات بشروط مواتية، أو أداة حق ملكية في منشأة أخرى. **التزام مالي** = التزام تعاقدي بتسليم نقد أو أصل مالي، أو تبادل أصول أو التزامات بشروط غير مواتية. **أداة حق ملكية** = أي عقد يثبت حقًا متبقيًا في أصول المنشأة بعد خصم التزاماتها."
+   },
+   {
+    "t": "p",
+    "x": "اختبار العملي (fixed-for-fixed): أداة بتبقى حق ملكية لو — وفقط لو — المُصدر ملزم بتسليم **عدد ثابت** من أسهمه مقابل **مبلغ نقدي ثابت** (بأي عملة). أي عنصر متغير في المعادلة (عدد الأسهم، أو المبلغ، أو آلية تعديل تربط الاتنين بسعر السوق) بيرجّعها لتصنيف التزام."
+   },
+   {
+    "t": "note",
+    "x": "اختبار سريع: اسأل «هل ممكن الأداة تتحول لنقد بمبلغ متغير؟» لو الإجابة أيوه، فهي التزام — حتى لو السداد هيتم بأسهم المُصدر نفسها."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "أداة مالية",
+      "c": [
+       {
+        "t": "التزام مالي",
+        "c": [
+         {
+          "t": "التزام تعاقدي بنقد أو أصل مالي"
+         },
+         {
+          "t": "أو تبادل بشروط غير مواتية"
+         },
+         {
+          "t": "مثال: قرض، سند، أسهم ممتازة قابلة للإلزام"
+         }
+        ]
+       },
+       {
+        "t": "حق ملكية",
+        "c": [
+         {
+          "t": "مبلغ ثابت مقابل عدد أسهم ثابت"
+         },
+         {
+          "t": "لا يوجد التزام بتسليم نقد"
+         },
+         {
+          "t": "مثال: سهم عادي، خيار بيع بالأسهم fixed-for-fixed"
+         }
+        ]
+       },
+       {
+        "t": "أداة مركّبة",
+        "c": [
+         {
+          "t": "تُفصل لالتزام + حق ملكية"
+         },
+         {
+          "t": "مثال: سند قابل للتحويل"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "الحالة",
+     "التصنيف",
+     "القياس الأولي",
+     "بعد كده"
+    ],
+    "rows": [
+     [
+      "قرض بفايدة ٧٪",
+      "التزام مالي",
+      "القيمة العادلة ناقص تكاليف المعاملة",
+      "التكلفة المطفأة بمعدل الفايدة الفعلي"
+     ],
+     [
+      "سهم عادي نقدي",
+      "حق ملكية",
+      "مبلغ الاستلام ناقص تكاليف الإصدار",
+      "لا يعاد قياسه — التوزيعات تخصم من حقوق الملكية"
+     ],
+     [
+      "سند قابل للتحويل",
+      "مركّب: التزام + حق ملكية",
+      "افصل الالتزام أولًا ثم الباقي حق ملكية",
+      "الالتزام بالتكلفة المطفأة، والحق ثابت"
+     ],
+     [
+      "أسهم ممتازة قابلة للإلزام (Redeemable)",
+      "التزام مالي",
+      "القيمة العادلة",
+      "توزيعاتها مصروف فايدة"
+     ],
+     [
+      "أسهم الخزينة (إعادة شراء أسهم)",
+      "تخفيض حقوق الملكية",
+      "تكلفة الشراء",
+      "لا ربح ولا خسارة عند البيع — الفرق في حقوق الملكية"
+     ],
+     [
+      "عقد بيع أصل مع إعادة شراء (Repo)",
+      "التزام مالي مضمون",
+      "مبلغ الاستلام",
+      "الأصل يفضل في الميزانية"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "حدد الطرف الملزم: هل المُصدر ملزم بتسليم نقد أو أصل مالي؟ لو أيوه → التزام.",
+     "لو السداد بأسهم: هل العدد ثابت والمبلغ ثابت؟ لو فيه تغيّر → التزام.",
+     "لو مركّب: احسب القيمة الحالية لتدفقات الالتزام بسعر فايدة السوق المشابه، واطلع الباقي حق ملكية.",
+     "صنّف التوزيعات: على التزام = مصروف؛ على حق ملكية = توزيع على المالكين.",
+     "اعرض كل فئة في الميزانية منفصلة، ولا تقاصص أصل مالي مع التزام مالي إلا بحق قانوني قابل للتنفيذ ونية التسوية الصافية."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — سند قابل للتحويل (أداة مركّبة)"
+   },
+   {
+    "t": "p",
+    "x": "شركة أصدرت ١٫٠٠٠ سند بقيمة اسمية ١٫٠٠٠ ريال للسند = ١٫٠٠٠٫٠٠٠ ريال. السند بيدفع فايدة ٥٪ سنويًا لمدة ٥ سنوات ثم يُسدّد بالقيمة الاسمية، أو يتحول لأسهم. سعر الفايدة السوقي لأداة مشابهة بدون خيار التحويل ٨٪."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "القيمة الحالية للفايدة: ٥٠٫٠٠٠ × معامل القيمة الحالية (٨٪، ٥ سنوات = ٣٫٩٩٢٧)",
+      "١٩٩٫٦٣٦"
+     ],
+     [
+      "القيمة الحالية للسداد: ١٫٠٠٠٫٠٠٠ ÷ ١٫٤٦٩٣",
+      "٦٨٠٫٥٨٣"
+     ],
+     [
+      "الالتزام المالي (المجموع)",
+      "٨٨٠٫٢١٩"
+     ],
+     [
+      "حق الملكية = المتحصلات ناقص الالتزام",
+      "١١٩٫٧٨١"
+     ]
+    ]
+   },
+   {
+    "t": "je",
+    "x": [
+     [
+      "إصدار السند — استلام النقد",
+      "١٫٠٠٠٫٠٠٠",
+      ""
+     ],
+     [
+      "الالتزام المالي",
+      "",
+      "٨٨٠٫٢١٩"
+     ],
+     [
+      "حق الملكية — خيار التحويل",
+      "",
+      "١١٩٫٧٨١"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "بعد سنة: فايدة فعلية = ٨٨٠٫٢١٩ × ٨٪ = ٧٠٫٤١٨. المدفوع نقدًا ٥٠٫٠٠٠، فالفرق ٢٠٫٤١٨ يُضاف للالتزام (إطفاء الخصم). حقوق الملكية ما بتتغيرش مع الوقت."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — أسهم ممتازة قابلة للإلزام"
+   },
+   {
+    "t": "p",
+    "x": "شركة أصدرت أسهمًا ممتازة بـ ١٠٠٫٠٠٠ ريال، وعليها التزام تعاقدي بإعادة شرائها في ٣١ ديسمبر ٢٠٢٧ مقابل ١١٠٫٠٠٠ ريال. التصنيف: **التزام مالي** رغم إن اسمها «أسهم». التوزيعات المدفوعة عليها (٨٫٠٠٠ ريال) = مصروف فايدة في قائمة الدخل، مش توزيع على المالكين، والرصيد يظهر في الالتزامات."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٣ — أسهم الخزينة"
+   },
+   {
+    "t": "p",
+    "x": "شركة اشترت ١٠٠٫٠٠٠ سهم من أسهمها بـ ١٢ ريال (١٫٢٠٠٫٠٠٠ ريال). بعدين باعت ٤٠٫٠٠٠ سهم بـ ١٠ ريال (٤٠٠٫٠٠٠). الخسارة ٨٠٫٠٠٠ ريال **مش خسارة في قائمة الدخل** — بتخصم من بند «أسهم الخزينة» و/أو من علاوة الإصدار داخل حقوق الملكية."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "التصنيف بالاسم: «سهم» يعني ملكية و«سند» يعني التزام — المعيار بيحكم بالجوهر.",
+     "نسيان فصل السند القابل للتحويل، فيتحسب كله التزام (وتقل الفايدة) أو كله ملكية (وتختفي الفايدة).",
+     "معالجة تكاليف إصدار الأسهم كمصروف في قائمة الدخل بدل خصم من حقوق الملكية.",
+     "تسجيل فرق بيع أسهم الخزينة كربح في قائمة الدخل.",
+     "اعتبار التوزيعات على أداة مصنّفة التزام «توزيعات مالكين» فتبقى بره قائمة الدخل.",
+     "المقاصة بين حساب بنكي وأصل مالي والتزام مالي بدون حق قانوني قابل للتنفيذ."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IAS 32 is not a measurement standard — it decides presentation. The only question it governs is: is this instrument a financial liability or equity? The consequence is real: a liability carries interest as an expense and sits at amortised cost; equity carries distributions that are not an expense and is never remeasured."
+   },
+   {
+    "t": "p",
+    "x": "Classification follows **substance over legal form**. A share that the issuer is obliged to redeem for a fixed amount of cash is a liability. A bond that will be settled by delivering a fixed number of the issuer's own shares for a fixed amount is equity."
+   },
+   {
+    "t": "p",
+    "x": "Definitions: a **financial asset** is cash, a contractual right to receive cash or another financial asset, or to exchange instruments on favourable terms, or an equity instrument of another entity. A **financial liability** is a contractual obligation to deliver cash or another financial asset, or to exchange on unfavourable terms. **Equity** is any contract evidencing a residual interest in the assets after deducting liabilities."
+   },
+   {
+    "t": "p",
+    "x": "The practical test is fixed-for-fixed: the instrument is equity only if the issuer must deliver a **fixed number** of its own shares for a **fixed amount** of cash. Anything variable in that equation (the number of shares, the amount, or a formula that keeps them in step with the market price) makes it a liability."
+   },
+   {
+    "t": "note",
+    "x": "Quick test: can the instrument turn into cash for a variable amount? If yes, it is a liability — even when settlement happens in the issuer's own shares."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "Financial instrument",
+      "c": [
+       {
+        "t": "Financial liability",
+        "c": [
+         {
+          "t": "Contractual obligation to deliver cash or a financial asset"
+         },
+         {
+          "t": "or an unfavourable exchange"
+         },
+         {
+          "t": "e.g. loan, bond, redeemable preference shares"
+         }
+        ]
+       },
+       {
+        "t": "Equity",
+        "c": [
+         {
+          "t": "Fixed amount for a fixed number of shares"
+         },
+         {
+          "t": "No obligation to deliver cash"
+         },
+         {
+          "t": "e.g. ordinary share, fixed-for-fixed share option"
+         }
+        ]
+       },
+       {
+        "t": "Compound instrument",
+        "c": [
+         {
+          "t": "Split into liability and equity"
+         },
+         {
+          "t": "e.g. convertible bond"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "Case",
+     "Classification",
+     "Initial measurement",
+     "Afterwards"
+    ],
+    "rows": [
+     [
+      "7% bank loan",
+      "Financial liability",
+      "Fair value less transaction costs",
+      "Amortised cost at the effective rate"
+     ],
+     [
+      "Ordinary shares for cash",
+      "Equity",
+      "Proceeds less issue costs",
+      "Not remeasured — distributions reduce equity"
+     ],
+     [
+      "Convertible bond",
+      "Compound: liability + equity",
+      "Split the liability first, residue is equity",
+      "Liability at amortised cost, equity fixed"
+     ],
+     [
+      "Redeemable preference shares",
+      "Financial liability",
+      "Fair value",
+      "Distributions are interest expense"
+     ],
+     [
+      "Treasury shares (buy-back)",
+      "Reduction of equity",
+      "Cost of purchase",
+      "No gain or loss on resale — difference in equity"
+     ],
+     [
+      "Sale and repurchase (repo)",
+      "Secured financial liability",
+      "Proceeds received",
+      "The asset stays on the balance sheet"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "Identify the obligated party: is the issuer obliged to deliver cash or a financial asset? If yes → liability.",
+     "If settled in shares: are both the number and the amount fixed? Any variability → liability.",
+     "For a compound instrument: discount the liability cash flows at the market rate for a similar instrument without the option; the residue is equity.",
+     "Classify the distributions: on a liability they are an expense; on equity they are distributions to owners.",
+     "Present the classes separately; offset only where there is a legally enforceable right and an intention to settle net."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — convertible bond (compound instrument)"
+   },
+   {
+    "t": "p",
+    "x": "An entity issues 1,000 bonds with a nominal value of 1,000 each = 1,000,000. The bond pays 5% cash interest for five years and then redeems at par, or converts into shares. The market rate for a similar instrument without the conversion option is 8%."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Present value of interest: 50,000 × annuity factor (8%, 5 years = 3.9927)",
+      "199,636"
+     ],
+     [
+      "Present value of redemption: 1,000,000 ÷ 1.4693",
+      "680,583"
+     ],
+     [
+      "Financial liability (total)",
+      "880,219"
+     ],
+     [
+      "Equity = proceeds less liability",
+      "119,781"
+     ]
+    ]
+   },
+   {
+    "t": "je",
+    "x": [
+     [
+      "Issue of the bond — cash received",
+      "1,000,000",
+      ""
+     ],
+     [
+      "Financial liability",
+      "",
+      "880,219"
+     ],
+     [
+      "Equity — conversion option",
+      "",
+      "119,781"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "One year later: effective interest = 880,219 × 8% = 70,418. Cash paid is 50,000, so 20,418 is added to the liability (unwinding the discount). Equity does not move."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — redeemable preference shares"
+   },
+   {
+    "t": "p",
+    "x": "Preference shares of 100,000 must be redeemed on 31 December 2027 for 110,000. Despite the name, this is a **financial liability**. The 8,000 distribution is interest expense in profit or loss, not a distribution to owners, and the balance is presented within liabilities."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — treasury shares"
+   },
+   {
+    "t": "p",
+    "x": "An entity buys back 100,000 of its own shares at 12 (1,200,000), then sells 40,000 at 10 (400,000). The 80,000 difference is **not** a loss in profit or loss — it is deducted within equity (treasury shares and/or share premium)."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Classifying by name — share means equity, bond means liability — instead of by substance.",
+     "Forgetting to split a convertible bond, so the whole amount becomes a liability (over-stating interest) or equity (losing the interest entirely).",
+     "Expensing share issue costs instead of deducting them from equity.",
+     "Recording the difference on resale of treasury shares as a gain in profit or loss.",
+     "Treating distributions on an instrument classified as a liability as distributions to owners.",
+     "Offsetting a bank balance against a financial liability without an enforceable legal right."
+    ]
+   }
+  ]
+ }
+}

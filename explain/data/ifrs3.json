@@ -1,0 +1,144 @@
+{
+  "id": "IFRS 3",
+  "slug": "ifrs-3",
+  "ar_title": "اندماج الأعمال",
+  "en_title": "Business Combinations",
+  "ar_sub": "الشهرة بتيجي من فين، وإزاي توزّع سعر الشراء",
+  "en_sub": "where goodwill comes from and how the purchase price is allocated",
+  "ar_full": "IFRS 3 — اندماج الأعمال",
+  "en_full": "IFRS 3 — Business Combinations",
+  "ar_desc": "شرح مفصل لمعيار IFRS 3: طريقة الاستحواذ، تحديد المشتري، الشهرة، المنافع غير الملموسة، أمثلة محلولة، وأخطاء الامتحان.",
+  "ar": {
+    "idea": [
+      {"t": "p", "x": "لما شركة تشتري شركة، المحاسبة بتتعامل مع المعاملة كأن المشتري اشترى أصولًا والتزم بالتزامات — مش كأنه اشترى «سهم». عشان كده بيظهر بند جديد اسمه الشهرة."},
+      {"t": "p", "x": "المعيار بيستخدم **طريقة الاستحواذ**: حدد المشتري، حدد تاريخ الاستحواذ، اعترف وقِس الأصول المكتسبة والالتزامات المفترضة بالقيمة العادلة، ثم اعترف بالشهرة أو بالربح من صفقة منخفضة السعر."},
+      {"t": "p", "x": "الشهرة = المقابل المحوّل + أي حصة أقلية + القيمة العادلة لأي حصة سابقة − صافي الأصول المحددة بالقيمة العادلة. الشهرة مش أصل بتُستهلك، بتُختبر هبوط سنويًا."},
+      {"t": "note", "x": "لو الناتج سالب (شراء رخيص)، الربح يُعترف فورًا في قائمة الدخل بعد مراجعة القياسات — مفيش «شهرة سالبة» تُؤجل."}
+    ],
+    "tree": [
+      {"t": "tree", "x": [
+        {"t": "خطوات الاستحواذ", "c": [
+          {"t": "تحديد المشتري (السيطرة)"},
+          {"t": "تحديد تاريخ الاستحواذ"},
+          {"t": "الاعتراف بالأصول والالتزامات بالقيمة العادلة"},
+          {"t": "قياس الشهرة أو ربح الشراء الرخيص"}
+        ]},
+        {"t": "ما يُعترف منفصلًا", "c": [
+          {"t": "أصول غير ملموسة (علامة، عملاء، تقنية)"},
+          {"t": "التزامات محتملة (بس مش كلها)"},
+          {"t": "تعويضات مشروطة (مقابل متغير)"}
+        ]},
+        {"t": "استثناءات من مبدأ القيمة العادلة", "c": [
+          {"t": "ضريبة مؤجلة — IAS 12"},
+          {"t": "منافع الموظفين — IAS 19"},
+          {"t": "عقود إيجار — IFRS 16"},
+          {"t": "أصول محتفظ بها للبيع — IFRS 5"}
+        ]},
+        {"t": "بعد الاستحواذ", "c": [
+          {"t": "تكاليف المعاملة تُصرف (مش جزء من المقابل)"},
+          {"t": "المقابل المشروط يُعاد قياسه بالقيمة العادلة"},
+          {"t": "الشهرة تُختبر هبوطًا سنويًا"}
+        ]}
+      ]}
+    ],
+    "steps": [
+      {"t": "table", "head": ["الخطوة", "القاعدة", "ملاحظة"],
+       "rows": [
+         ["المشتري", "الطرف اللي بيحصل على السيطرة", "مش بالضرورة الأكبر"],
+         ["المقابل", "قيمة عادلة في تاريخ الاستحواذ", "تشمل الأسهم المصدرة"],
+         ["حصة الأقلية", "قيمة عادلة أو نسبة من صافي الأصول", "اختيار لكل معاملة"],
+         ["الأصول المحددة", "قيمة عادلة كاملة (100%)", "حتى لو ملكيتك ٨٠٪"],
+         ["الشهرة", "المقابل − صافي الأصول", "لو سالب → ربح"],
+         ["الإفصاح", "سبب الاستحواذ وأثره", "تفصيل المقابل والشهرة"]
+       ]},
+      {"t": "p", "x": "الحصة غير المسيطرة: لو اخترت القيمة العادلة الكاملة (full goodwill) بتعترف بالشهرة كاملة، ولو اخترت نسبة من صافي الأصول (partial goodwill) بتعترف بحصتك فقط — والفرق يظهر في حصة الأقلية."}
+    ],
+    "examples": [
+      {"t": "p", "x": "مثال ١ — حساب الشهرة"},
+      {"t": "p", "x": "دفعت ٩٠٠٠٠٠ مقابل ١٠٠٪ من شركة. صافي الأصول بالقيمة العادلة ٧٠٠٠٠٠ (منها أصل غير ملموس ١٠٠٠٠٠ غير مسجل)."},
+      {"t": "calc", "x": [["المقابل", "٩٠٠٠٠٠"], ["صافي الأصول بالقيمة العادلة", "(٧٠٠٠٠٠)"], ["الشهرة", "٢٠٠٠٠٠"]]},
+      {"t": "je", "x": [["صافي الأصول", "٧٠٠٠٠٠", ""], ["شهرة", "٢٠٠٠٠٠", ""], ["نقدية", "", "٩٠٠٠٠٠"]]},
+      {"t": "p", "x": "مثال ٢ — استحواذ جزئي"},
+      {"t": "p", "x": "دفعت ٧٠٠٠٠٠ مقابل ٨٠٪. صافي الأصول ٨٠٠٠٠٠. اخترت قياس حصة الأقلية بنسبة ٢٠٪ من صافي الأصول."},
+      {"t": "calc", "x": [["المقابل", "٧٠٠٠٠٠"], ["حصة الأقلية ٢٠٪ × ٨٠٠٠٠٠", "١٦٠٠٠٠"], ["صافي الأصول", "(٨٠٠٠٠٠)"], ["الشهرة", "٦٠٠٠٠"]]},
+      {"t": "p", "x": "مثال ٣ — شراء رخيص"},
+      {"t": "p", "x": "دفعت ٦٠٠٠٠٠ وصافي الأصول ٧٠٠٠٠٠."},
+      {"t": "calc", "x": [["المقابل", "٦٠٠٠٠٠"], ["صافي الأصول", "(٧٠٠٠٠٠)"], ["ربح من صفقة منخفضة السعر", "(١٠٠٠٠٠)"]]}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "إدراج تكاليف المعاملة (أتعاب مستشارين) في تكلفة الاستحواذ بدل صرفها.",
+        "إغفال الأصول غير الملموسة غير المسجلة (علامة تجارية، قاعدة عملاء).",
+        "احتساب الشهرة على نسبة الحصة فقط في حالة الاستحواذ الكامل.",
+        "معالجة المقابل المشروط كتسوية للشهرة بدل إعادة قياس بالقيمة العادلة.",
+        "الاعتراف بشهرة سالبة تُطفأ على سنوات بدل الاعتراف بالربح فورًا."
+      ]}
+    ]
+  },
+  "en": {
+    "idea": [
+      {"t": "p", "x": "When one company buys another, the accounting treats it as buying assets and assuming liabilities, not as buying a share certificate. That is where goodwill comes from."},
+      {"t": "p", "x": "IFRS 3 uses the acquisition method: identify the acquirer, identify the acquisition date, recognise and measure the identifiable assets acquired and liabilities assumed at fair value, then recognise goodwill or a bargain gain."},
+      {"t": "p", "x": "Goodwill equals consideration transferred plus any non-controlling interest plus the fair value of any previous holding, less the fair value of net identifiable assets. Goodwill is not amortised; it is tested for impairment annually."},
+      {"t": "note", "x": "If the arithmetic gives a negative number, a gain is recognised immediately in profit or loss after reassessing the measurements."}
+    ],
+    "tree": [
+      {"t": "tree", "x": [
+        {"t": "The acquisition steps", "c": [
+          {"t": "Identify the acquirer through control"},
+          {"t": "Identify the acquisition date"},
+          {"t": "Recognise assets and liabilities at fair value"},
+          {"t": "Measure goodwill or a bargain gain"}
+        ]},
+        {"t": "Recognised separately", "c": [
+          {"t": "Intangibles such as brands, customer lists, technology"},
+          {"t": "Some contingent liabilities"},
+          {"t": "Contingent consideration as part of the price"}
+        ]},
+        {"t": "Exceptions to fair value", "c": [
+          {"t": "Deferred tax under IAS 12"},
+          {"t": "Employee benefits under IAS 19"},
+          {"t": "Leases under IFRS 16"},
+          {"t": "Assets held for sale under IFRS 5"}
+        ]},
+        {"t": "After acquisition", "c": [
+          {"t": "Transaction costs are expensed"},
+          {"t": "Contingent consideration is remeasured at fair value"},
+          {"t": "Goodwill is tested annually"}
+        ]}
+      ]}
+    ],
+    "steps": [
+      {"t": "table", "head": ["Step", "Rule", "Note"],
+       "rows": [
+         ["Acquirer", "The party obtaining control", "Not necessarily the larger one"],
+         ["Consideration", "Fair value at the acquisition date", "Includes shares issued"],
+         ["Non-controlling interest", "Fair value or proportionate share", "A choice per transaction"],
+         ["Identifiable assets", "Full fair value, 100%", "Even if you own 80%"],
+         ["Goodwill", "Consideration less net assets", "Negative means a gain"],
+         ["Disclosure", "Why and what effect", "Consideration and goodwill detail"]
+       ]},
+      {"t": "p", "x": "With full goodwill, NCI is measured at fair value and all goodwill is recognised. With the proportionate method, only your share of goodwill is recognised and NCI is smaller."}
+    ],
+    "examples": [
+      {"t": "p", "x": "Example 1 — goodwill"},
+      {"t": "p", "x": "Paid 900,000 for 100% of a company whose net assets at fair value are 700,000, including an unrecorded intangible of 100,000."},
+      {"t": "calc", "x": [["Consideration", "900,000"], ["Net assets at fair value", "(700,000)"], ["Goodwill", "200,000"]]},
+      {"t": "je", "x": [["Net assets acquired", "700,000", ""], ["Goodwill", "200,000", ""], ["Cash", "", "900,000"]]},
+      {"t": "p", "x": "Example 2 — partial acquisition"},
+      {"t": "p", "x": "Paid 700,000 for 80%. Net assets 800,000. NCI measured at its 20% share."},
+      {"t": "calc", "x": [["Consideration", "700,000"], ["NCI 20% x 800,000", "160,000"], ["Net assets", "(800,000)"], ["Goodwill", "60,000"]]},
+      {"t": "p", "x": "Example 3 — bargain purchase"},
+      {"t": "p", "x": "Paid 600,000 for net assets of 700,000, producing a gain of 100,000 recognised in profit or loss."}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "Capitalising transaction costs such as adviser fees instead of expensing them.",
+        "Missing unrecorded intangibles such as brands and customer lists.",
+        "Calculating goodwill on your share only in a full acquisition.",
+        "Treating contingent consideration as a goodwill adjustment rather than a remeasured liability.",
+        "Amortising negative goodwill instead of recognising the gain."
+      ]}
+    ]
+  }
+}

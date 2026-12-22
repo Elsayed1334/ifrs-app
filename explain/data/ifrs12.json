@@ -1,0 +1,383 @@
+{
+ "id": "IFRS 12",
+ "slug": "ifrs-12",
+ "ar_title": "الإفصاح عن المصالح في المنشآت الأخرى",
+ "en_title": "Disclosure of Interests in Other Entities",
+ "ar_sub": "المجموعة كلها في صفحة واحدة: مين تحت السيطرة، ومين مشترك، وإيه المخاطر",
+ "en_sub": "the whole group on one page: what you control, what is shared, and the risks",
+ "ar_full": "IFRS 12 — الإفصاح عن المصالح في المنشآت الأخرى",
+ "en_full": "IFRS 12 — Disclosure of Interests in Other Entities",
+ "ar_desc": "شرح مفصل لمعيار IFRS 12: الأحكام الجوهرية في السيطرة والتأثير، الإفصاحات عن التابعة وحقوق غير المسيطرة، المشروعات المشتركة والشقيقة، والمنشآت المهيكلة غير المجمعة، بأمثلة محلولة.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IFRS 12 هو معيار الإفصاح اللي بيكمل IFRS 10 و11 وIAS 28. هدفه إن القارئ يشوف: إيه المنشآت اللي عندي فيها مصلحة، إيه طبيعتها ومخاطرها، وإيه الأثر المالي — خصوصًا لما تكون خارج الميزانية أو محتاجة حكم."
+   },
+   {
+    "t": "p",
+    "x": "أهم إفصاح في المعيار هو **الأحكام الجوهرية**: ليه اعتبرت منشأة تابعة (سيطرة)، أو مشروع مشترك (سيطرة مشتركة)، أو شقيقة (تأثير جوهري) — خصوصًا الحالات اللي فيها ملكية أقل من ٥٠٪ مع سيطرة، أو أكتر من ٥٠٪ بدون سيطرة."
+   },
+   {
+    "t": "p",
+    "x": "عن التابعة: مكونات المجموعة، حقوق غير المسيطرة (النسبة، الربح المخصص، التوزيعات)، القيود على التوزيعات أو رأس المال، والملخص المالي للمنشآت الجوهرية. وعن المشروعات المشتركة والشقيقة: الاسم والطبيعة والنسبة وطريقة القياس والملخص المالي والالتزامات المحتملة."
+   },
+   {
+    "t": "note",
+    "x": "المنشآت المهيكلة غير المجمعة (structured entities) ليها إفصاح خاص: طبيعتها وحجمها وكيف تموّلت، القيمة الدفترية، **أقصى تعرض للخسارة**، وأي دعم قدمته بدون التزام تعاقدي."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "إفصاحات IFRS 12",
+      "c": [
+       {
+        "t": "أحكام جوهرية",
+        "c": [
+         {
+          "t": "أساس السيطرة"
+         },
+         {
+          "t": "أساس السيطرة المشتركة"
+         },
+         {
+          "t": "أساس التأثير الجوهري"
+         }
+        ]
+       },
+       {
+        "t": "مصالح في تابعة",
+        "c": [
+         {
+          "t": "حقوق غير مسيطرة"
+         },
+         {
+          "t": "قيود على التوزيعات"
+         },
+         {
+          "t": "ملخص مالي"
+         }
+        ]
+       },
+       {
+        "t": "مصالح في مشروع مشترك/شقيقة",
+        "c": [
+         {
+          "t": "اسم وطبيعة ونسبة"
+         },
+         {
+          "t": "ملخص مالي"
+         },
+         {
+          "t": "التزامات محتملة"
+         }
+        ]
+       },
+       {
+        "t": "منشآت مهيكلة غير مجمعة",
+        "c": [
+         {
+          "t": "طبيعة وحجم"
+         },
+         {
+          "t": "أقصى تعرض"
+         },
+         {
+          "t": "دعم مقدم"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "المصلحة",
+     "أقل إفصاح",
+     "مثال"
+    ],
+    "rows": [
+     [
+      "تابعة بملكية ٨٠٪",
+      "نسبة حقوق غير المسيطرة + الربح المخصص + قيود التوزيعات",
+      "NCI ٢٠٪ · ربح مخصص ٦٠٫٠٠٠ · قيود تحويل نقد"
+     ],
+     [
+      "سيطرة بملكية ٤٥٪",
+      "الحكم والأدلة",
+      "مجلس مُنتخب بأغلبية الحاضرين"
+     ],
+     [
+      "مشروع مشترك",
+      "اسم ونسبة وطريقة القياس وملخص مالي",
+      "٤٠٪ · حقوق الملكية · أصول ١ مليون"
+     ],
+     [
+      "شقيقة",
+      "اسم ونسبة وقيمة عادلة لو متاحة",
+      "٣٠٪ · قيمة دفترية ٥٨٠٫٠٠٠"
+     ],
+     [
+      "منشأة مهيكلة غير مجمعة",
+      "أقصى تعرض للخسارة",
+      "ضمان ٢٠٠٫٠٠٠ لصندوق توريق"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "ابدأ بالأحكام الجوهرية وأسبابها.",
+     "أفصح عن مكونات المجموعة وحقوق غير المسيطرة والقيود.",
+     "اعرض ملخصًا ماليًا للمنشآت الجوهرية (أصول، التزامات، إيراد، ربح).",
+     "أفصح عن أقصى تعرض للمخاطر في المنشآت المهيكلة غير المجمعة.",
+     "أفصح عن أي دعم قدمته لمنشأة مهيكلة بدون التزام تعاقدي."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — حقوق غير المسيطرة"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "ربح التابعة",
+      "٣٠٠٫٠٠٠"
+     ],
+     [
+      "نسبة حقوق غير المسيطرة ٢٠٪",
+      "٦٠٫٠٠٠"
+     ],
+     [
+      "توزيعات مدفوعة لحقوق غير المسيطرة",
+      "٢٥٫٠٠٠"
+     ],
+     [
+      "أصول التابعة / التزاماتها",
+      "٢٫٥٠٠٫٠٠٠ / ١٫١٠٠٫٠٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح: اسم التابعة ومكانها، نسبة حقوق غير المسيطرة، الربح المخصص لها ٦٠٫٠٠٠، التوزيعات ٢٥٫٠٠٠، والقيود (مثل منع تحويل نقد لأكثر من ٤٠٠٫٠٠٠ سنويًا)."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — سيطرة بـ ٤٥٪: الإفصاح لازم يوضح الحكم: باقي الأسهم مبعترة على ٢٠٠٠ مساهم، وإجماع الحاضرين في الجمعية العمومية بيحدد مجلس الإدارة، فالسيطرة عملية مش قانونية."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٣ — منشأة مهيكلة غير مجمعة: صندوق توريق بأصول ٥٠ مليون، الشركة قدمت ضمانًا بحد أقصى ٢٠٠٫٠٠٠ وقيمة دفترية للمصلحة ٥٠٫٠٠٠ → الإفصاح: طبيعة العلاقة، حجم الصندوق، أقصى تعرض ٢٠٠٫٠٠٠، وأي دعم دُفع فعلًا."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "الإفصاح عن الأرقام بدون أساس الحكم (ليه سيطرة أو تأثير).",
+     "إغفال القيود على توزيعات التابعة — وهي جوهرية للمستخدم.",
+     "الاكتفاء باسم الشقيقة بدون ملخص مالي أو نسبة.",
+     "نسيان المنشآت المهيكلة غير المجمعة وأقصى تعرض للخسارة.",
+     "عدم ذكر الدعم المقدم بدون التزام تعاقدي."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IFRS 12 is the disclosure standard that completes IFRS 10, IFRS 11 and IAS 28. It lets the reader see what interests the entity holds, their nature and risks, and their financial effect — especially where exposure sits off balance sheet or depends on judgement."
+   },
+   {
+    "t": "p",
+    "x": "The most important disclosure is the **significant judgements**: why an entity was treated as a subsidiary (control), a joint venture (joint control) or an associate (significant influence) — particularly where less than 50% gives control, or more than 50% does not."
+   },
+   {
+    "t": "p",
+    "x": "For subsidiaries: the composition of the group, non-controlling interests (percentage, profit allocated, dividends), restrictions on distributions or capital, and summarised financial information for material subsidiaries. For joint ventures and associates: name, nature, ownership, measurement basis, summarised financials and contingent liabilities."
+   },
+   {
+    "t": "note",
+    "x": "Unconsolidated structured entities get their own disclosure: nature and size, how they are financed, carrying amounts, **maximum exposure to loss**, and any support provided without a contractual obligation."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "IFRS 12 disclosures",
+      "c": [
+       {
+        "t": "Significant judgements",
+        "c": [
+         {
+          "t": "Basis for control"
+         },
+         {
+          "t": "Basis for joint control"
+         },
+         {
+          "t": "Basis for significant influence"
+         }
+        ]
+       },
+       {
+        "t": "Interests in subsidiaries",
+        "c": [
+         {
+          "t": "Non-controlling interests"
+         },
+         {
+          "t": "Restrictions on distributions"
+         },
+         {
+          "t": "Summarised financials"
+         }
+        ]
+       },
+       {
+        "t": "Interests in JVs and associates",
+        "c": [
+         {
+          "t": "Name, nature, ownership"
+         },
+         {
+          "t": "Summarised financials"
+         },
+         {
+          "t": "Contingent liabilities"
+         }
+        ]
+       },
+       {
+        "t": "Unconsolidated structured entities",
+        "c": [
+         {
+          "t": "Nature and size"
+         },
+         {
+          "t": "Maximum exposure"
+         },
+         {
+          "t": "Support provided"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "Interest",
+     "Minimum disclosure",
+     "Example"
+    ],
+    "rows": [
+     [
+      "Subsidiary at 80%",
+      "NCI percentage + profit allocated + distribution restrictions",
+      "NCI 20% · profit allocated 60,000 · cash transfer limits"
+     ],
+     [
+      "Control at 45%",
+      "The judgement and the evidence",
+      "Board elected by a majority of those attending"
+     ],
+     [
+      "Joint venture",
+      "Name, ownership, measurement basis, summary financials",
+      "40% · equity method · assets 1m"
+     ],
+     [
+      "Associate",
+      "Name, ownership, fair value where available",
+      "30% · carrying amount 580,000"
+     ],
+     [
+      "Unconsolidated structured entity",
+      "Maximum exposure to loss",
+      "200,000 guarantee to a securitisation vehicle"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "Start with the significant judgements and their reasons.",
+     "Disclose the composition of the group, NCI and restrictions.",
+     "Present summarised financial information for material interests (assets, liabilities, revenue, profit).",
+     "Disclose maximum exposure to loss in unconsolidated structured entities.",
+     "Disclose any support provided to a structured entity with no contractual obligation."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — non-controlling interests"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Subsidiary profit",
+      "300,000"
+     ],
+     [
+      "NCI share at 20%",
+      "60,000"
+     ],
+     [
+      "Dividends paid to NCI",
+      "25,000"
+     ],
+     [
+      "Subsidiary assets / liabilities",
+      "2,500,000 / 1,100,000"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Disclosure: the subsidiary's name and location, the NCI percentage, the 60,000 profit allocated to NCI, 25,000 of dividends, and the restrictions (for example a cap of 400,000 a year on cash transfers)."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — control at 45%: the disclosure must show the judgement — the remaining shares are dispersed across 2,000 holders and the general meeting's majority elects the board, so control is practical rather than legal."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — unconsolidated structured entity: a securitisation vehicle with 50m of assets where the entity has given a guarantee capped at 200,000 and holds an interest carried at 50,000. Disclose the relationship, the vehicle's size, the 200,000 maximum exposure and any support actually paid."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Disclosing numbers without the basis for the judgement (why control or influence exists).",
+     "Omitting restrictions on a subsidiary's distributions — often material to the reader.",
+     "Naming an associate without its ownership percentage or summarised financials.",
+     "Forgetting unconsolidated structured entities and the maximum exposure to loss.",
+     "Not disclosing support provided without a contractual obligation."
+    ]
+   }
+  ]
+ }
+}

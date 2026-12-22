@@ -1,0 +1,351 @@
+{
+ "id": "IAS 34",
+ "slug": "ias-34",
+ "ar_title": "التقارير المالية المرحلية",
+ "en_title": "Interim Financial Reporting",
+ "ar_sub": "نفس السياسات، تقدير سنوي للضريبة، وموسمية مش تعاد توزيعها",
+ "en_sub": "same policies, an annual tax estimate, and seasonality that is not smoothed away",
+ "ar_full": "IAS 34 — التقارير المالية المرحلية",
+ "en_full": "IAS 34 — Interim Financial Reporting",
+ "ar_desc": "شرح مفصل لمعيار IAS 34: الحد الأدنى لمحتوى التقرير المرحلي، سياسات الاعتراف والقياس، تقدير ضريبة الدخل السنوي، الموسمية والهبوط، ومعلومات المقارنة، بأمثلة محلولة.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "التقرير المرحلي مش نسخة مصغّرة من السنوي ولا «حساب سريع» — هو نفس السياسات المحاسبية بنفس المنطق، بس لفترة أقصر. القاعدة الحاكمة: **الاعتراف والقياس زي ما هتعمله في نهاية السنة**، مش زي ما تحبّ تعمله دلوقتي."
+   },
+   {
+    "t": "p",
+    "x": "الاستثناءات الأساسية: (١) ضريبة الدخل تُحسب بأفضل تقدير لمتوسط المعدل السنوي الفعلي وتُطبّق على ربح الفترة. (٢) البنود الموسمية **مش تُعاد توزيعها** على الفترات — الإيراد يُعترف لما يتحقق. (٣) التكاليف اللي بتتراكم على مدار السنة تُقدَّر وتُخصم بانتظام."
+   },
+   {
+    "t": "p",
+    "x": "الحد الأدنى للمحتوى: قائمة مركز مالي مجمّعة، قائمة دخل شامل (للفترة وللفترة التراكمية من أول السنة)، قائمة تغيرات حقوق الملكية، قائمة تدفقات نقدية، وإيضاحات مختارة. المقارنة مع نفس الفترة من السنة السابقة إلزامية."
+   },
+   {
+    "t": "note",
+    "x": "الأهمية النسبية تُقاس بالنسبة للفترة المرحلية نفسها — رقم صغير سنويًا ممكن يكون جوهريًا في الربع."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "تقرير مرحلي",
+      "c": [
+       {
+        "t": "المحتوى الأدنى",
+        "c": [
+         {
+          "t": "قوائم مالية مجمّعة"
+         },
+         {
+          "t": "إيضاحات مختارة"
+         },
+         {
+          "t": "مقارنات الفترة السابقة"
+         }
+        ]
+       },
+       {
+        "t": "القياس",
+        "c": [
+         {
+          "t": "نفس السياسات السنوية"
+         },
+         {
+          "t": "ضريبة بمعدل سنوي مقدّر"
+         },
+         {
+          "t": "موسمية بدون إعادة توزيع"
+         }
+        ]
+       },
+       {
+        "t": "الهبوط",
+        "c": [
+         {
+          "t": "اختبار عند وجود مؤشر"
+         },
+         {
+          "t": "الشهرة تُختبر سنويًا"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "البند",
+     "المعالجة المرحلية",
+     "ملاحظة"
+    ],
+    "rows": [
+     [
+      "الإيراد",
+      "يُعترف لما يتحقق",
+      "لا تُقدَّم إيرادات الربع الرابع للربع الأول"
+     ],
+     [
+      "الضريبة",
+      "معدل سنوي مقدّر × ربح الفترة",
+      "يُعدّل لو تغيّر التقدير"
+     ],
+     [
+      "تكاليف تراكمية",
+      "تُقدَّر وتُخصم بانتظام",
+      "زي تأمين سنوي"
+     ],
+     [
+      "المخزون",
+      "نفس قواعد IAS 2",
+      "تكلفة صافي القيمة القابلة للتحقق في تاريخ التقرير"
+     ],
+     [
+      "الشهرة",
+      "ما تُختبرش كل ربع إلا لو فيه مؤشر",
+      "الاختبار السنوي إلزامي"
+     ],
+     [
+      "المنح/الحوافز",
+      "تُوزّع على الفترات المستفيدة",
+      "مش تُسجّل كلها في الربع الأول"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "استخدم نفس السياسات المحاسبية المستخدمة في القوائم السنوية.",
+     "احسب الضريبة بأفضل تقدير للمعدل السنوي الفعلي.",
+     "اعترف بالبنود الموسمية لما تتحقق، بدون تسوية على الفترات.",
+     "قدّر التكاليف التراكمية وخصّصها على الفترات.",
+     "اعرض مقارنات الفترة المماثلة من السنة السابقة."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — الضريبة"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "ربح الربع الأول قبل الضريبة",
+      "٤٠٠٫٠٠٠"
+     ],
+     [
+      "المعدل السنوي الفعلي المقدّر (٢٥٪)",
+      "٢٥٪"
+     ],
+     [
+      "مصروف الضريبة للربع",
+      "١٠٠٫٠٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "لو ربح الربع التاني ٣٠٠٫٠٠٠ والمعدل المقدّر اتغيّر لـ ٢٦٪، فالضريبة للربع التاني ٧٨٫٠٠٠، وممكن يبقى فيه تعديل على الربع الأول لو التقدير الأول كان مبنيًا على معلومة غلط."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — الموسمية: شركة بتبيع ٦٠٪ من إيرادها في الربع الرابع. مينفعش تعترف بـ ١٥٪ إيراد كل ربع — تعترف بالإيراد الفعلي لما يتحقق، فالربع الرابع هيبان أقوى، وده طبيعي."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٣ — تكلفة سنوية: تأمين سنوي ١٢٠٫٠٠٠ يُخصم ٣٠٫٠٠٠ كل ربع، مش ١٢٠٫٠٠٠ في الربع الأول."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "استخدام سياسات مختلفة عن السنوي «مؤقتًا».",
+     "حساب الضريبة على أساس ربح الربع فقط بدون تقدير سنوي.",
+     "إعادة توزيع الإيراد الموسمي بالتساوي على الأرباع.",
+     "تحميل تكلفة سنوية كاملة على الربع الأول.",
+     "اختبار الشهرة كل ربع وإثقال الإفصاح، أو إهمال مؤشر هبوط واضح."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "An interim report is not a scaled-down annual report or a quick calculation — it applies the same accounting policies with the same logic to a shorter period. The governing rule: **recognise and measure as you would at the year end**, not as convenient now."
+   },
+   {
+    "t": "p",
+    "x": "The key exceptions: (1) income tax is based on the best estimate of the weighted average annual effective rate applied to the period's profit; (2) seasonal items are **not** smoothed across periods — revenue is recognised when it arises; (3) costs that accrue over the year are estimated and charged evenly."
+   },
+   {
+    "t": "p",
+    "x": "Minimum content: a condensed statement of financial position, a statement of comprehensive income (for the period and cumulatively year to date), a statement of changes in equity, a statement of cash flows, and selected notes. Comparatives for the same period last year are required."
+   },
+   {
+    "t": "note",
+    "x": "Materiality is judged against the interim period itself — an amount that is small annually can be material in a quarter."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "Interim report",
+      "c": [
+       {
+        "t": "Minimum content",
+        "c": [
+         {
+          "t": "Condensed statements"
+         },
+         {
+          "t": "Selected notes"
+         },
+         {
+          "t": "Prior period comparatives"
+         }
+        ]
+       },
+       {
+        "t": "Measurement",
+        "c": [
+         {
+          "t": "Same annual policies"
+         },
+         {
+          "t": "Tax at an estimated annual rate"
+         },
+         {
+          "t": "Seasonality, no smoothing"
+         }
+        ]
+       },
+       {
+        "t": "Impairment",
+        "c": [
+         {
+          "t": "Test when an indicator exists"
+         },
+         {
+          "t": "Goodwill tested annually"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "Interim treatment",
+     "Note"
+    ],
+    "rows": [
+     [
+      "Revenue",
+      "Recognised when earned",
+      "No moving Q4 revenue into Q1"
+     ],
+     [
+      "Tax",
+      "Estimated annual rate × period profit",
+      "Adjusted if the estimate changes"
+     ],
+     [
+      "Accruing costs",
+      "Estimated and charged evenly",
+      "e.g. annual insurance"
+     ],
+     [
+      "Inventory",
+      "Same IAS 2 rules",
+      "NRV tested at the reporting date"
+     ],
+     [
+      "Goodwill",
+      "No quarterly test unless an indicator",
+      "The annual test is mandatory"
+     ],
+     [
+      "Bonuses and grants",
+      "Spread over the benefiting periods",
+      "Not all in Q1"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "Apply the same accounting policies used in the annual statements.",
+     "Compute tax using the best estimate of the annual effective rate.",
+     "Recognise seasonal items when they arise, without allocating across periods.",
+     "Estimate costs that accrue over the year and allocate them to periods.",
+     "Present comparatives for the equivalent period last year."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — tax"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Q1 profit before tax",
+      "400,000"
+     ],
+     [
+      "Estimated annual effective rate",
+      "25%"
+     ],
+     [
+      "Tax expense for the quarter",
+      "100,000"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "If Q2 profit is 300,000 and the estimate moves to 26%, Q2 tax is 78,000, and a catch-up adjustment may be needed for Q1 if the earlier estimate was based on wrong information."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — seasonality: an entity earns 60% of its revenue in Q4. It cannot recognise 15% of revenue each quarter; it recognises revenue when earned, so Q4 legitimately looks stronger."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — annual cost: 120,000 of annual insurance is charged 30,000 each quarter, not 120,000 in Q1."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Using different policies from the annual statements 'just for now'.",
+     "Computing tax on the quarter's profit alone with no annual estimate.",
+     "Spreading seasonal revenue evenly across quarters.",
+     "Charging a full annual cost to the first quarter.",
+     "Testing goodwill every quarter and bloating disclosures, or ignoring a clear impairment indicator."
+    ]
+   }
+  ]
+ }
+}

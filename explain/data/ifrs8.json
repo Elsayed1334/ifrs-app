@@ -1,0 +1,377 @@
+{
+ "id": "IFRS 8",
+ "slug": "ifrs-8",
+ "ar_title": "قطاعات التشغيل",
+ "en_title": "Operating Segments",
+ "ar_sub": "القطاعات بتتحدد من التقارير الداخلية اللي بيقراها صاحب القرار — مش من شكل القوائم",
+ "en_sub": "segments follow the internal reports the chief decision maker actually reads — not the legal structure",
+ "ar_full": "IFRS 8 — قطاعات التشغيل",
+ "en_full": "IFRS 8 — Operating Segments",
+ "ar_desc": "شرح مفصل لمعيار IFRS 8: أسلوب الإدارة في تحديد القطاعات، صاحب القرار التشغيلي، الحدود الكمية ١٠٪ وقاعدة ٧٥٪، الإفصاحات المطلوبة والمطابقات، وإفصاحات على مستوى المنشأة، بأمثلة محلولة.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IFRS 8 بيسأل سؤالًا واحدًا: إزاي الإدارة بتبص للمنشأة من جوه؟ القطاعات هي نفسها اللي بيقراها **صاحب القرار التشغيلي** (CODM) في تقاريره الداخلية — مش تقسيم قانوني ولا تقسيم على مزاج معدّ القوائم."
+   },
+   {
+    "t": "p",
+    "x": "الحدود الكمية: القطاع اللي إيراده (خارجي أو داخلي) أو نتيجته أو أصوله **١٠٪ أو أكتر** من الإجمالي بيتعرض منفصل. وكمان لازم القطاعات المعروضة تغطي **٧٥٪ على الأقل من الإيراد الخارجي**، وإلا نضيف قطاعات لحد ما نوصل."
+   },
+   {
+    "t": "p",
+    "x": "المطلوب: العوامل المستخدمة في تحديد القطاعات، أنواع المنتجات والخدمات، مقياس الربح أو الخسارة والأصول والالتزامات المستخدم داخليًا، **ومطابقة** هذه الأرقام مع القوائم المالية — من غير مطابقة، الأرقام معلّقة في الهوا."
+   },
+   {
+    "t": "note",
+    "x": "إفصاحات على مستوى المنشأة إلزامية حتى لو فيه قطاع واحد: الإيراد حسب المنتج، وحسب الدولة، والعملاء الكبار (١٠٪ أو أكتر من الإيراد)."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "قطاعات التشغيل",
+      "c": [
+       {
+        "t": "التحديد",
+        "c": [
+         {
+          "t": "تقارير داخلية لصاحب القرار التشغيلي"
+         },
+         {
+          "t": "أسلوب الإدارة"
+         },
+         {
+          "t": "قد تكون مختلفة عن الهيكل القانوني"
+         }
+        ]
+       },
+       {
+        "t": "الحدود الكمية",
+        "c": [
+         {
+          "t": "١٠٪ من الإيراد/النتيجة/الأصول"
+         },
+         {
+          "t": "تغطية ٧٥٪ من الإيراد الخارجي"
+         }
+        ]
+       },
+       {
+        "t": "الإفصاح",
+        "c": [
+         {
+          "t": "مقياس الربح والأصول"
+         },
+         {
+          "t": "مطابقة مع القوائم"
+         },
+         {
+          "t": "إفصاحات المنشأة: منتج/دولة/عميل"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "الخطوة",
+     "السؤال",
+     "النتيجة"
+    ],
+    "rows": [
+     [
+      "١",
+      "مين صاحب القرار التشغيلي؟",
+      "مدير عام / مجلس إدارة / لجنة"
+     ],
+     [
+      "٢",
+      "إيه التقارير اللي بيراجعها؟",
+      "تقسيم حسب النشاط أو المنطقة"
+     ],
+     [
+      "٣",
+      "هل القطاع ≥ ١٠٪؟",
+      "يُعرض منفصل"
+     ],
+     [
+      "٤",
+      "هل التغطية ≥ ٧٥٪ من الإيراد الخارجي؟",
+      "لو لأ: أضف قطاعات"
+     ],
+     [
+      "٥",
+      "هل فيه مطابقة مع القوائم؟",
+      "إلزامية"
+     ],
+     [
+      "٦",
+      "عملاء ≥ ١٠٪ من الإيراد؟",
+      "إفصاح إلزامي"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "حدد صاحب القرار التشغيلي والتقارير اللي بيستخدمها.",
+     "اختبر الحدود الكمية ١٠٪ لكل قطاع.",
+     "تأكد إن القطاعات المعروضة تغطي ٧٥٪ من الإيراد الخارجي.",
+     "اعرض مقياس الربح والأصول والالتزامات المستخدم داخليًا (مش بالضرورة مقياس IFRS).",
+     "اعمل مطابقة بين مجموع القطاعات والقوائم المالية.",
+     "أفصح عن الإيراد حسب المنتج والدولة والعملاء الكبار."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — اختبار ١٠٪"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "إجمالي إيراد المجموعة",
+      "١٠٫٠٠٠٫٠٠٠"
+     ],
+     [
+      "حد ١٠٪",
+      "١٫٠٠٠٫٠٠٠"
+     ],
+     [
+      "قطاع التجزئة",
+      "٣٫٢٠٠٫٠٠٠ → يُعرض"
+     ],
+     [
+      "قطاع الجملة",
+      "٨٠٠٫٠٠٠ → أقل من الحد"
+     ],
+     [
+      "قطاع الخدمات",
+      "٢٫٦٠٠٫٠٠٠ → يُعرض"
+     ],
+     [
+      "قطاع التصنيع",
+      "٣٫٤٠٠٫٠٠٠ → يُعرض"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "القطاعات المعروضة تغطي ٩٫٢٠٠٫٠٠٠ = ٩٢٪ من الإيراد، أعلى من ٧٥٪، فالقطاع الصغير (٨٠٠٫٠٠٠) يفضل في بند «أخرى» مع مطابقته."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — المطابقة: مجموع أصول القطاعات ٧٫٥٠٠٫٠٠٠ + أصول مركزية ٥٠٠٫٠٠٠ = إجمالي أصول الميزانية ٨٫٠٠٠٫٠٠٠. من غير سطر المطابقة ده، القارئ مش هيقدر يربط."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٣ — عميل كبير: عميل واحد بيمثل ١٫٨٠٠٫٠٠٠ من إيراد ١٠٫٠٠٠٫٠٠٠ (١٨٪) → إفصاح إلزامي عن حجم الإيراد منه والقطاع اللي بيتبعه، بدون ذكر اسمه."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "تقسيم القطاعات حسب الشكل القانوني للشركات بدل التقارير الداخلية.",
+     "نسيان قاعدة ٧٥٪ والاكتفاء بحد ١٠٪.",
+     "عرض أرقام القطاعات بدون مطابقة مع القوائم المالية.",
+     "إغفال إفصاح العملاء الكبار (١٠٪ أو أكتر).",
+     "استخدام مقياس ربح مختلف عن اللي بيستخدمه صاحب القرار الداخلي بدون توضيح."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IFRS 8 asks one question: how does management see the business from the inside? Operating segments are the ones the **chief operating decision maker (CODM)** reviews in internal reports — not a legal split, and not the preparer's preference."
+   },
+   {
+    "t": "p",
+    "x": "Quantitative thresholds: a segment whose revenue (external or internal), result or assets is **10% or more** of the total is reported separately. The reported segments must also cover **at least 75% of external revenue**, adding segments until they do."
+   },
+   {
+    "t": "p",
+    "x": "Required: the factors used to identify segments, the types of products and services, the measure of profit or loss, assets and liabilities used internally, and a **reconciliation** of those figures to the financial statements. Without the reconciliation the numbers hang in the air."
+   },
+   {
+    "t": "note",
+    "x": "Entity-wide disclosures are mandatory even with a single segment: revenue by product, by country, and major customers (10% or more of revenue)."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "Operating segments",
+      "c": [
+       {
+        "t": "Identification",
+        "c": [
+         {
+          "t": "Internal reports to the CODM"
+         },
+         {
+          "t": "Management approach"
+         },
+         {
+          "t": "May differ from the legal structure"
+         }
+        ]
+       },
+       {
+        "t": "Quantitative thresholds",
+        "c": [
+         {
+          "t": "10% of revenue / result / assets"
+         },
+         {
+          "t": "75% of external revenue coverage"
+         }
+        ]
+       },
+       {
+        "t": "Disclosure",
+        "c": [
+         {
+          "t": "Profit and asset measures"
+         },
+         {
+          "t": "Reconciliation to the statements"
+         },
+         {
+          "t": "Entity-wide: product, country, customer"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "Step",
+     "Question",
+     "Outcome"
+    ],
+    "rows": [
+     [
+      "1",
+      "Who is the CODM?",
+      "CEO / board / committee"
+     ],
+     [
+      "2",
+      "Which reports does it review?",
+      "Split by activity or geography"
+     ],
+     [
+      "3",
+      "Is the segment ≥ 10%?",
+      "Report separately"
+     ],
+     [
+      "4",
+      "Do the segments cover ≥ 75% of external revenue?",
+      "If not, add segments"
+     ],
+     [
+      "5",
+      "Is there a reconciliation to the statements?",
+      "Mandatory"
+     ],
+     [
+      "6",
+      "Any customer ≥ 10% of revenue?",
+      "Disclose"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "Identify the CODM and the reports it uses.",
+     "Apply the 10% thresholds to each segment.",
+     "Confirm the reported segments cover 75% of external revenue.",
+     "Present the profit, asset and liability measures used internally (not necessarily IFRS measures).",
+     "Reconcile the segment totals to the financial statements.",
+     "Disclose revenue by product, by country and by major customer."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — the 10% test"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Total group revenue",
+      "10,000,000"
+     ],
+     [
+      "10% threshold",
+      "1,000,000"
+     ],
+     [
+      "Retail segment",
+      "3,200,000 → reported"
+     ],
+     [
+      "Wholesale segment",
+      "800,000 → below the threshold"
+     ],
+     [
+      "Services segment",
+      "2,600,000 → reported"
+     ],
+     [
+      "Manufacturing segment",
+      "3,400,000 → reported"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "The reported segments cover 9,200,000 = 92% of revenue, above 75%, so the small segment stays in an 'other' line with its reconciliation."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — reconciliation: segment assets 7,500,000 plus 500,000 of central assets equals total assets of 8,000,000. Without that line the reader cannot connect the segments to the balance sheet."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — major customer: one customer accounts for 1,800,000 of 10,000,000 revenue (18%), so the amount and the segment it relates to are disclosed without naming the customer."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Splitting segments by legal entity instead of the internal reports.",
+     "Forgetting the 75% test and stopping at 10%.",
+     "Presenting segment figures with no reconciliation to the financial statements.",
+     "Omitting disclosure of major customers (10% or more).",
+     "Using a profit measure different from the CODM's without explanation."
+    ]
+   }
+  ]
+ }
+}

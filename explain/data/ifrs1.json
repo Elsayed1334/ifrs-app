@@ -1,0 +1,359 @@
+{
+ "id": "IFRS 1",
+ "slug": "ifrs-1",
+ "ar_title": "التطبيق لأول مرة",
+ "en_title": "First-time Adoption of IFRS",
+ "ar_sub": "أول قوائم بمعايير IFRS: ارجع للماضي، بس فيه استثناءات وإعفاءات",
+ "en_sub": "your first IFRS statements: go back in time, with exceptions and exemptions",
+ "ar_full": "IFRS 1 — التطبيق لأول مرة",
+ "en_full": "IFRS 1 — First-time Adoption of IFRS",
+ "ar_desc": "شرح مفصل لمعيار IFRS 1: قائمة المركز المالي الافتتاحية، التطبيق الأثري، الاستثناءات الإلزامية، الإعفاءات الاختيارية مثل التكلفة المستبدلة والمنشآت الشقيقة، والمطابقات المطلوبة، بأمثلة محلولة.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IFRS 1 بيحكم أول قوائم مالية بتُعدّ وفق IFRS. المبدأ: **التطبيق الأثري** — تعامل كأن IFRS كانت مطبقة دائمًا، فتبدأ بقائمة مركز مالي افتتاحية في «تاريخ التحول» وتعيد حساب كل شيء من هناك."
+   },
+   {
+    "t": "p",
+    "x": "تاريخ التحول = بداية أول فترة مقارنة معروضة. لو بتعرض ٢٠٢٦ و٢٠٢٥، فتاريخ التحول ١ يناير ٢٠٢٥، والقوائم الافتتاحية بتُعدّ في التاريخ ده."
+   },
+   {
+    "t": "p",
+    "x": "المعيار بيوازن بين المثالية والتكلفة: فيه **استثناءات إلزامية** (ممنوع ترجع فيها للماضي) زي التقديرات، وإلغاء الاعتراف بالأدوات المالية، والمحاسبة التحوطية، وحقوق غير المسيطرة. وفيه **إعفاءات اختيارية** زي التكلفة المستبدلة للأصول الثابتة، وعدم إعادة معالجة اندماجات سابقة، وتراكم فروق الترجمة."
+   },
+   {
+    "t": "note",
+    "x": "مطلوب صراحةً: **مطابقتين** — مطابقة حقوق الملكية بمعايير IFRS مع ما كان معروضًا قبلها في تاريخ التحول وفي نهاية آخر فترة معروضة، ومطابقة الربح للفترة الأخيرة. من غيرهم التحول مش موثق."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "التحول لأول مرة",
+      "c": [
+       {
+        "t": "قائمة افتتاحية",
+        "c": [
+         {
+          "t": "في تاريخ التحول"
+         },
+         {
+          "t": "تعترف بكل الأصول والالتزامات المطلوبة"
+         },
+         {
+          "t": "تشيل ما لا يسمح به IFRS"
+         }
+        ]
+       },
+       {
+        "t": "استثناءات إلزامية",
+        "c": [
+         {
+          "t": "التقديرات"
+         },
+         {
+          "t": "إلغاء الاعتراف السابق"
+         },
+         {
+          "t": "المحاسبة التحوطية"
+         }
+        ]
+       },
+       {
+        "t": "إعفاءات اختيارية",
+        "c": [
+         {
+          "t": "التكلفة المستبدلة"
+         },
+         {
+          "t": "اندماجات سابقة"
+         },
+         {
+          "t": "فروق الترجمة المتراكمة"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "الخطوة",
+     "المطلوب",
+     "مثال"
+    ],
+    "rows": [
+     [
+      "١",
+      "حدد تاريخ التحول",
+      "بداية أول فترة مقارنة"
+     ],
+     [
+      "٢",
+      "أعد الاعتراف بكل الأصول والالتزامات وفق IFRS",
+      "شهرة، مخصصات، أدوات مالية"
+     ],
+     [
+      "٣",
+      "استبعد ما لا يعترف به IFRS",
+      "مصروفات تأسيس مرسملة"
+     ],
+     [
+      "٤",
+      "طبّق الاستثناءات الإلزامية",
+      "التقديرات السابقة تُثبت"
+     ],
+     [
+      "٥",
+      "اختر الإعفاءات الاختيارية",
+      "تكلفة مستبدلة للأصول"
+     ],
+     [
+      "٦",
+      "أعدّ المطابقتين",
+      "حقوق الملكية والربح"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "حدد تاريخ التحول والفترات المعروضة.",
+     "اعترف بكل أصل والتزام مطلوب بـ IFRS، وشيل ما لا يسمح به.",
+     "طبّق الاستثناءات الإلزامية (خصوصًا التقديرات — لا تعيد تقدير ما قدّرته سابقًا بمعلومة كانت متاحة).",
+     "اختر إعفاءاتك بحكمة ووثّقها (التكلفة المستبدلة للأصول الثابتة شائع).",
+     "أعدّ مطابقة حقوق الملكية في تاريخ التحول ونهاية آخر فترة، ومطابقة الربح.",
+     "أفصح عن أثر التحول بندًا بندًا."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — التكلفة المستبدلة"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "قيمة أصل ثابت بالمعايير القديمة",
+      "١٫٢٠٠٫٠٠٠"
+     ],
+     [
+      "القيمة العادلة في تاريخ التحول",
+      "١٫٥٠٠٫٠٠٠"
+     ],
+     [
+      "استخدام القيمة العادلة كتكلفة مستبدلة",
+      "١٫٥٠٠٫٠٠٠"
+     ],
+     [
+      "الفرق الذي يعدّل حقوق الملكية الافتتاحية",
+      "+٣٠٠٫٠٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — مخصص لم يكن معترفًا به: شركة كانت لا تعترف بمخصص ضمان. في تاريخ التحول يجب الاعتراف به ٢٠٠٫٠٠٠ (قيمة حالية)، فينخفض حقوق الملكية الافتتاحي ٢٠٠٫٠٠٠، ويُفصح عن السبب."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٣ — المطابقة: حقوق ملكية بمعايير سابقة ٥٫٠٠٠٫٠٠٠ → تعديل مخصص الضمان (٢٠٠٫٠٠٠) → تعديل التكلفة المستبدلة +٣٠٠٫٠٠٠ → حقوق ملكية IFRS ٥٫١٠٠٫٠٠٠. الجدول ده هو جوهر الإفصاح."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "استخدام تقديرات جديدة بمعلومة لم تكن متاحة في تاريخ التحول.",
+     "تطبيق IFRS على الفترة الحالية فقط بدون إعادة عرض المقارنات.",
+     "نسيان المطابقتين المطلوبتين.",
+     "استخدام إعفاء اختياري بدون الإفصاح عنه.",
+     "الاعتقاد إن كل الإعفاءات متاحة — بعضها إلزامي بالاستبعاد."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IFRS 1 governs an entity's first IFRS financial statements. The principle is **retrospective application** — act as if IFRS had always applied, starting from an opening statement of financial position at the 'date of transition'."
+   },
+   {
+    "t": "p",
+    "x": "The date of transition is the beginning of the earliest comparative period presented. Presenting 2026 and 2025 makes 1 January 2025 the transition date, with the opening statement prepared at that date."
+   },
+   {
+    "t": "p",
+    "x": "The standard balances purity with cost: **mandatory exceptions** forbid going back (estimates, derecognition of financial assets and liabilities, hedge accounting, non-controlling interests), while **optional exemptions** allow shortcuts (deemed cost for PPE, no restatement of past business combinations, cumulative translation differences)."
+   },
+   {
+    "t": "note",
+    "x": "Two reconciliations are required: equity under IFRS against previous GAAP at the transition date and at the end of the last period presented, and profit for the last period presented. Without them the transition is undocumented."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "First-time adoption",
+      "c": [
+       {
+        "t": "Opening statement",
+        "c": [
+         {
+          "t": "At the date of transition"
+         },
+         {
+          "t": "Recognise all required assets and liabilities"
+         },
+         {
+          "t": "Remove what IFRS does not permit"
+         }
+        ]
+       },
+       {
+        "t": "Mandatory exceptions",
+        "c": [
+         {
+          "t": "Estimates"
+         },
+         {
+          "t": "Prior derecognition"
+         },
+         {
+          "t": "Hedge accounting"
+         }
+        ]
+       },
+       {
+        "t": "Optional exemptions",
+        "c": [
+         {
+          "t": "Deemed cost"
+         },
+         {
+          "t": "Past business combinations"
+         },
+         {
+          "t": "Cumulative translation differences"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "Step",
+     "Requirement",
+     "Example"
+    ],
+    "rows": [
+     [
+      "1",
+      "Set the date of transition",
+      "Beginning of the earliest comparative period"
+     ],
+     [
+      "2",
+      "Recognise all assets and liabilities under IFRS",
+      "Goodwill, provisions, financial instruments"
+     ],
+     [
+      "3",
+      "Derecognise what IFRS does not allow",
+      "Capitalised start-up costs"
+     ],
+     [
+      "4",
+      "Apply the mandatory exceptions",
+      "Previous estimates stand"
+     ],
+     [
+      "5",
+      "Choose your optional exemptions",
+      "Deemed cost for PPE"
+     ],
+     [
+      "6",
+      "Prepare the two reconciliations",
+      "Equity and profit"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "Set the date of transition and the periods presented.",
+     "Recognise every asset and liability IFRS requires and remove what it forbids.",
+     "Apply the mandatory exceptions — notably estimates, where you cannot use hindsight that was unavailable at the time.",
+     "Choose and document your optional exemptions (deemed cost for PPE is the common one).",
+     "Prepare the equity reconciliation at transition and at the end of the last period, plus the profit reconciliation.",
+     "Disclose the effect of the transition line by line."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — deemed cost"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "PPE carrying amount under previous GAAP",
+      "1,200,000"
+     ],
+     [
+      "Fair value at the date of transition",
+      "1,500,000"
+     ],
+     [
+      "Use fair value as deemed cost",
+      "1,500,000"
+     ],
+     [
+      "Adjustment to opening equity",
+      "+300,000"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — an unrecognised provision: an entity never recognised warranty provisions. At transition a 200,000 provision (present value) is required, reducing opening equity by 200,000, with the reason disclosed."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — the reconciliation: equity under previous GAAP 5,000,000, less the warranty provision (200,000), plus the deemed cost adjustment 300,000 gives IFRS equity of 5,100,000. That table is the heart of the disclosure."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Using new estimates based on information not available at the transition date.",
+     "Applying IFRS only to the current period without restating comparatives.",
+     "Omitting the two required reconciliations.",
+     "Using an optional exemption without disclosing it.",
+     "Assuming every exemption is available — some exceptions are mandatory."
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,331 @@
+{
+ "id": "IAS 27",
+ "slug": "ias-27",
+ "ar_title": "القوائم المالية المنفصلة",
+ "en_title": "Separate Financial Statements",
+ "ar_sub": "قوائم الشركة الأم لوحدها: تكلفة أو قيمة عادلة — وبشرط الثبات",
+ "en_sub": "the parent's own statements: cost or fair value — and it must be consistent",
+ "ar_full": "IAS 27 — القوائم المالية المنفصلة",
+ "en_full": "IAS 27 — Separate Financial Statements",
+ "ar_desc": "شرح مفصل لمعيار IAS 27: القوائم المنفصلة، اختيار القياس بين التكلفة وIFRS 9 وطريقة حقوق الملكية، معالجة التوزيعات، والإفصاحات المطلوبة، بأمثلة محلولة.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "القوائم المنفصلة هي قوائم الشركة الأم لوحدها، بتحط فيها استثماراتها في التابعة والشقيقة والمشروع المشترك كأصل واحد، بدل ما تجمع أو تطبق حقوق الملكية. الهدف: المستخدم يشوف الشركة الأم ككيان قانوني مستقل."
+   },
+   {
+    "t": "p",
+    "x": "اختيار القياس: **التكلفة**، أو وفق **IFRS 9** (قيمة عادلة)، أو **طريقة حقوق الملكية** كما في IAS 28. والشرط المهم: نفس الاختيار لكل فئة من الاستثمارات — ما ينفعش تختار التكلفة لتابعة والقيمة العادلة لأخرى من نفس الفئة."
+   },
+   {
+    "t": "p",
+    "x": "التوزيعات: تُعترف إيرادًا في القوائم المنفصلة لما يحق للشركة استلامها — بغض النظر عن مصدرها (من أرباح سابقة أو حالية للتابعة)، إلا لو فيه دليل على استرداد جزء من الاستثمار."
+   },
+   {
+    "t": "note",
+    "x": "لو الشركة مش مطالبة بإعداد قوائم مجمعة (لأنها تابعة أو تحت إعفاء)، فالقوائم المنفصلة قد تكون قوائمها الرئيسية — والمعيار بيحدد ما يُفصح عنه في الحالة دي."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "قوائم منفصلة",
+      "c": [
+       {
+        "t": "ما تُدرج",
+        "c": [
+         {
+          "t": "استثمارات في تابعة"
+         },
+         {
+          "t": "شقيقة"
+         },
+         {
+          "t": "مشروع مشترك"
+         }
+        ]
+       },
+       {
+        "t": "خيارات القياس",
+        "c": [
+         {
+          "t": "التكلفة"
+         },
+         {
+          "t": "IFRS 9 — قيمة عادلة"
+         },
+         {
+          "t": "طريقة حقوق الملكية"
+         }
+        ]
+       },
+       {
+        "t": "التوزيعات",
+        "c": [
+         {
+          "t": "إيراد عند استحقاق الاستلام"
+         },
+         {
+          "t": "إلا لو استرداد للاستثمار"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "الخيار",
+     "القيمة الدفترية",
+     "الربح في القوائم المنفصلة"
+    ],
+    "rows": [
+     [
+      "التكلفة",
+      "التكلفة ناقص الهبوط",
+      "التوزيعات إيراد"
+     ],
+     [
+      "IFRS 9",
+      "القيمة العادلة",
+      "تغيرات القيمة العادلة في قائمة الدخل"
+     ],
+     [
+      "حقوق الملكية",
+      "حصة صافي الأصول",
+      "حصة الربح (مش التوزيعات)"
+     ],
+     [
+      "هبوط في التكلفة",
+      "اختبار IAS 36",
+      "خسارة هبوط"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "اختر سياسة القياس لكل فئة وأفصح عنها.",
+     "طبّق نفس السياسة على كل الاستثمارات في نفس الفئة.",
+     "اعترف بالتوزيعات إيرادًا عند استحقاق الاستلام.",
+     "اختبر الهبوط لو اخترت التكلفة.",
+     "أفصح عن قائمة الاستثمارات المهمة وطريقة القياس."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — التكلفة"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "تكلفة الاستثمار في التابعة ٨٠٪",
+      "٨٠٠٫٠٠٠"
+     ],
+     [
+      "توزيعات مستلمة من التابعة",
+      "٦٠٫٠٠٠"
+     ],
+     [
+      "الإيراد في القوائم المنفصلة",
+      "٦٠٫٠٠٠"
+     ],
+     [
+      "القيمة الدفترية للاستثمار (بدون هبوط)",
+      "٨٠٠٫٠٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — القيمة العادلة (IFRS 9): نفس الاستثمار قيمته العادلة ١٫١٠٠٫٠٠٠ → ربح ٣٠٠٫٠٠٠ في قائمة الدخل المنفصلة، والتوزيعات ٦٠٫٠٠٠ مش إيراد منفصل (جزء من القيمة العادلة)."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٣ — استرداد جزء من الاستثمار: لو التابعة وزّعت ٩٠٠٫٠٠٠ وهي أكبر من حصتها في الأرباح المتراكمة، الجزء الزائد يُعامل كاسترداد للاستثمار (تخفيض القيمة الدفترية) مش إيراد."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "الخلط بين طرق القياس لنفس الفئة من الاستثمارات.",
+     "الاعتماد على القوائم المجمعة عند إعداد المنفصلة أو العكس.",
+     "تسجيل كل توزيع إيرادًا بدون اختبار كونه استردادًا للاستثمار.",
+     "نسيان اختبار الهبوط عند اختيار التكلفة.",
+     "عدم الإفصاح عن قائمة الاستثمارات وطريقة قياسها."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "Separate financial statements are the parent's own statements, where investments in subsidiaries, associates and joint ventures appear as single assets rather than being consolidated or equity-accounted. The purpose is to show the parent as a stand-alone legal entity."
+   },
+   {
+    "t": "p",
+    "x": "Measurement choice: **cost**, or **IFRS 9** (fair value), or the **equity method** as in IAS 28. The constraint: the same choice for each category of investment — cost for one subsidiary and fair value for another in the same category is not allowed."
+   },
+   {
+    "t": "p",
+    "x": "Dividends are recognised as income in the separate statements when the right to receive them arises, regardless of whether they come from pre- or post-acquisition profits — unless there is evidence that part of the dividend is a recovery of the investment."
+   },
+   {
+    "t": "note",
+    "x": "Where an entity is not required to prepare consolidated statements (it is itself a subsidiary, or an exemption applies), the separate statements may be its primary statements — and the standard sets what must then be disclosed."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "Separate statements",
+      "c": [
+       {
+        "t": "What is included",
+        "c": [
+         {
+          "t": "Investments in subsidiaries"
+         },
+         {
+          "t": "Associates"
+         },
+         {
+          "t": "Joint ventures"
+         }
+        ]
+       },
+       {
+        "t": "Measurement options",
+        "c": [
+         {
+          "t": "Cost"
+         },
+         {
+          "t": "IFRS 9 — fair value"
+         },
+         {
+          "t": "Equity method"
+         }
+        ]
+       },
+       {
+        "t": "Dividends",
+        "c": [
+         {
+          "t": "Income when the right arises"
+         },
+         {
+          "t": "Unless a recovery of the investment"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "Option",
+     "Carrying amount",
+     "Profit in the separate statements"
+    ],
+    "rows": [
+     [
+      "Cost",
+      "Cost less impairment",
+      "Dividends as income"
+     ],
+     [
+      "IFRS 9",
+      "Fair value",
+      "Fair value movements in profit or loss"
+     ],
+     [
+      "Equity method",
+      "Share of net assets",
+      "Share of profit (not dividends)"
+     ],
+     [
+      "Impairment under cost",
+      "IAS 36 test",
+      "Impairment loss"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "Choose a measurement policy for each category and disclose it.",
+     "Apply the same policy to every investment in that category.",
+     "Recognise dividends as income when the right to receive arises.",
+     "Test for impairment where cost is used.",
+     "Disclose the list of significant investments and the measurement basis."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — cost"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Cost of the 80% subsidiary",
+      "800,000"
+     ],
+     [
+      "Dividends received from the subsidiary",
+      "60,000"
+     ],
+     [
+      "Income in the separate statements",
+      "60,000"
+     ],
+     [
+      "Carrying amount (absent impairment)",
+      "800,000"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — fair value (IFRS 9): the same investment at a fair value of 1,100,000 gives a 300,000 gain in the separate profit or loss, and the 60,000 dividend is not separate income (it is inside fair value)."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — recovery of investment: if the subsidiary distributes 900,000, more than the parent's share of accumulated profits, the excess is treated as a recovery of the investment (reducing the carrying amount) rather than income."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Mixing measurement methods within the same category of investments.",
+     "Using the consolidated statements as if they were the separate ones, or the reverse.",
+     "Recording every dividend as income without testing whether it is a recovery of investment.",
+     "Forgetting the impairment test where cost is used.",
+     "Not disclosing the list of investments and their measurement basis."
+    ]
+   }
+  ]
+ }
+}

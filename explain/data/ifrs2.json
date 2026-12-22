@@ -1,0 +1,367 @@
+{
+ "id": "IFRS 2",
+ "slug": "ifrs-2",
+ "ar_title": "المدفوعات على أساس الأسهم",
+ "en_title": "Share-based Payment",
+ "ar_sub": "بتدفع بأسهم أو بحقوق — القيمة تُقاس يوم المنح مش يوم الصرف",
+ "en_sub": "paying in shares or options — measured at grant date, not at exercise",
+ "ar_full": "IFRS 2 — المدفوعات على أساس الأسهم",
+ "en_full": "IFRS 2 — Share-based Payment",
+ "ar_desc": "شرح مفصل لمعيار IFRS 2: التسوية بالأسهم مقابل التسوية النقدية، تاريخ المنح والقيمة العادلة، شروط الاستحقاق السوقية وغير السوقية، التعديلات والإلغاء، وأمثلة محلولة بالأرقام.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IFRS 2 بيحكم أي معاملة بتدفع بيها مقابل سلع أو خدمات بأسهم أو خيارات على أسهم. الفكرة إن الدفع بالأسهم **مصروف** زي المرتب، مش هدية من المالكين — والشركة بتدفع قيمة حقيقية بس بشكل غير نقدي."
+   },
+   {
+    "t": "p",
+    "x": "القاعدة الأساسية للمعاملات **المسوّاة بالأسهم**: تُقاس بالقيمة العادلة **يوم المنح** (grant date)، وتُعترف على فترة الاستحقاق، وما بتُعادش قياسها بعد كده — التغير في سعر السهم بعد المنح مش بيغيّر المصروف."
+   },
+   {
+    "t": "p",
+    "x": "المعاملات **المسوّاة نقدًا** (SARs) العكس: تُقاس بالقيمة العادلة **كل تاريخ تقرير** وتُعاد قياسها لحد السداد، وتُعترف كالتزام. وفي حالة الاختيار بين التسويتين، تُفصل المكونات."
+   },
+   {
+    "t": "note",
+    "x": "شروط الاستحقاق: شروط الخدمة وشروط الأداء غير السوقية تُؤخذ في الاعتبار في **عدد الأدوات** المتوقع استحقاقها؛ شروط السوق (سعر السهم المستهدف) تُدمج في **القيمة العادلة** يوم المنح ولا تُعدّل بعدها."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "مدفوعات الأسهم",
+      "c": [
+       {
+        "t": "تسوية بالأسهم",
+        "c": [
+         {
+          "t": "قيمة عادلة يوم المنح"
+         },
+         {
+          "t": "لا إعادة قياس"
+         },
+         {
+          "t": "حق ملكية مقابل الخدمة"
+         }
+        ]
+       },
+       {
+        "t": "تسوية نقدية",
+        "c": [
+         {
+          "t": "قيمة عادلة كل تاريخ"
+         },
+         {
+          "t": "إعادة قياس"
+         },
+         {
+          "t": "التزام"
+         }
+        ]
+       },
+       {
+        "t": "اختيار التسوية",
+        "c": [
+         {
+          "t": "فصل مكوّن التزام ومكوّن ملكية"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "الحالة",
+     "القياس",
+     "الإعادة",
+     "المقابل"
+    ],
+    "rows": [
+     [
+      "خيارات للموظفين",
+      "قيمة عادلة يوم المنح",
+      "لا",
+      "حق ملكية"
+     ],
+     [
+      "أسهم مجانية",
+      "قيمة عادلة يوم المنح",
+      "لا",
+      "حق ملكية"
+     ],
+     [
+      "حقوق appreciation نقدية",
+      "قيمة عادلة كل تاريخ",
+      "نعم",
+      "التزام"
+     ],
+     [
+      "شراء بضاعة بأسهم",
+      "قيمة عادلة البضاعة/الخدمة",
+      "لا",
+      "حق ملكية"
+     ],
+     [
+      "تعديل يزيد القيمة",
+      "قيمة إضافية يوم التعديل",
+      "لا للقيمة الأصلية",
+      "حق ملكية"
+     ],
+     [
+      "إلغاء",
+      "تعجيل الاعتراف بالمتبقي",
+      "—",
+      "حق ملكية/مصروف"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "حدد نوع التسوية: أسهم أم نقد.",
+     "حدد تاريخ المنح (الاتفاق المتبادل على الشروط) والقيمة العادلة عنده.",
+     "قدّر عدد الأدوات المتوقع استحقاقها بحسب شروط الخدمة والأداء غير السوقية.",
+     "اعترف المصروف على فترة الاستحقاق (عادة قسط ثابت).",
+     "اعرض المبلغ في حقوق الملكية (تسوية بالأسهم) أو كالتزام (تسوية نقدية)."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — خيارات مسوّاة بالأسهم"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "عدد الخيارات الممنوحة",
+      "١٠٠٫٠٠٠"
+     ],
+     [
+      "القيمة العادلة للخيار يوم المنح",
+      "٤٫٠٠"
+     ],
+     [
+      "إجمالي المصروف",
+      "٤٠٠٫٠٠٠"
+     ],
+     [
+      "فترة الاستحقاق ٤ سنوات → مصروف سنوي",
+      "١٠٠٫٠٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "لو الشركة توقعت إن ١٠٪ من الموظفين هيسيبوا، فالمصروف السنوي يتحسب على ٩٠٫٠٠٠ خيار = ٣٦٠٫٠٠٠ ÷ ٤ = ٩٠٫٠٠٠، ويُعدّل التقدير في الفترات التالية لو تغيّر."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — حقوق مسوّاة نقدًا: ١٠٠٫٠٠٠ وحدة قيمة عادتها ٤٫٠٠ في ٢٠٢٦ → التزام ٤٠٠٫٠٠٠ يُعترف على ٤ سنوات؛ في ٢٠٢٧ القيمة العادلة بقت ٥٫٠٠ → يُعاد قياس الالتزام على أساس ٥٫٠٠، فالفرق يظهر كمصروف/دخل إضافي."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٣ — شرط سوقي: خيارات تُستحق فقط لو وصل سعر السهم ٢٠ ريال. الشرط ده بيتحسب في نموذج التقييم يوم المنح، وما يُعدّلش بعد كده حتى لو السهم ما وصلش."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "إعادة قياس الخيارات المسوّاة بالأسهم بعد المنح.",
+     "معالجة المصروف كأنه توزيع مالكين بدون قائمة الدخل.",
+     "إغفال تقدير عدد الأدوات المتوقع استحقاقها (معدل ترك الخدمة).",
+     "الخلط بين شرط السوق وشرط الأداء غير السوقي.",
+     "تجاهل التعديلات والإلغاءات وعدم تعجيل المصروف المتبقي."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IFRS 2 governs transactions in which goods or services are paid for in shares or share options. Paying in shares is **expense**, like salary, not a gift from owners — the entity gives up real value, just not in cash."
+   },
+   {
+    "t": "p",
+    "x": "For **equity-settled** transactions the rule is: measure at the fair value of the instruments **at grant date**, recognise over the vesting period, and never remeasure — later share price moves do not change the expense."
+   },
+   {
+    "t": "p",
+    "x": "**Cash-settled** transactions are the reverse: measured at fair value **at each reporting date** and remeasured until settlement, recognised as a liability. Where the counterparty has a choice of settlement, the components are split."
+   },
+   {
+    "t": "note",
+    "x": "Vesting conditions: service and non-market performance conditions affect the **number** of instruments expected to vest; market conditions (a target share price) are built into the **grant-date fair value** and are never adjusted afterwards."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "Share-based payment",
+      "c": [
+       {
+        "t": "Equity-settled",
+        "c": [
+         {
+          "t": "Grant-date fair value"
+         },
+         {
+          "t": "No remeasurement"
+         },
+         {
+          "t": "Equity credit for the service"
+         }
+        ]
+       },
+       {
+        "t": "Cash-settled",
+        "c": [
+         {
+          "t": "Fair value at each date"
+         },
+         {
+          "t": "Remeasured"
+         },
+         {
+          "t": "Liability"
+         }
+        ]
+       },
+       {
+        "t": "Choice of settlement",
+        "c": [
+         {
+          "t": "Split liability and equity components"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "Case",
+     "Measurement",
+     "Remeasure?",
+     "Counterpart"
+    ],
+    "rows": [
+     [
+      "Employee options",
+      "Grant-date fair value",
+      "No",
+      "Equity"
+     ],
+     [
+      "Free shares",
+      "Grant-date fair value",
+      "No",
+      "Equity"
+     ],
+     [
+      "Cash-settled SARs",
+      "Fair value at each date",
+      "Yes",
+      "Liability"
+     ],
+     [
+      "Goods bought with shares",
+      "Fair value of the goods",
+      "No",
+      "Equity"
+     ],
+     [
+      "Modification increasing value",
+      "Additional value at modification date",
+      "Original value fixed",
+      "Equity"
+     ],
+     [
+      "Cancellation",
+      "Accelerate the unvested expense",
+      "—",
+      "Equity / expense"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "Identify the settlement type: equity or cash.",
+     "Establish the grant date (mutual agreement on the terms) and the fair value at that date.",
+     "Estimate the number of instruments expected to vest, reflecting service and non-market performance conditions.",
+     "Recognise the expense over the vesting period, usually on a straight-line basis.",
+     "Present the credit in equity (equity-settled) or as a liability (cash-settled)."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — equity-settled options"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Options granted",
+      "100,000"
+     ],
+     [
+      "Grant-date fair value per option",
+      "4.00"
+     ],
+     [
+      "Total expense",
+      "400,000"
+     ],
+     [
+      "Vesting period 4 years → annual expense",
+      "100,000"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "If 10% of employees are expected to leave, the expense is based on 90,000 options: 360,000 ÷ 4 = 90,000 a year, with the estimate revised in later periods if the expectation changes."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — cash-settled: 100,000 units with a fair value of 4.00 at the 2026 grant → a 400,000 liability recognised over four years. If the fair value is 5.00 in 2027, the liability is remeasured at 5.00 and the difference is additional expense."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — a market condition: options vest only if the share price reaches 20. That condition is built into the valuation at grant date and is not adjusted later, even if the target is missed."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Remeasuring equity-settled options after the grant date.",
+     "Treating the expense as a distribution to owners and keeping it out of profit or loss.",
+     "Ignoring the expected number of instruments that will vest (staff turnover).",
+     "Confusing a market condition with a non-market performance condition.",
+     "Ignoring modifications and cancellations, and failing to accelerate the remaining expense."
+    ]
+   }
+  ]
+ }
+}

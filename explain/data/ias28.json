@@ -1,0 +1,351 @@
+{
+ "id": "IAS 28",
+ "slug": "ias-28",
+ "ar_title": "الاستثمارات في الشركات الشقيقة والمشروعات المشتركة",
+ "en_title": "Investments in Associates and Joint Ventures",
+ "ar_sub": "تأثير جوهري من غير سيطرة — والربح بيتحسب بحصة الملكية مش بالتوزيعات",
+ "en_sub": "significant influence without control — and profit follows ownership, not dividends",
+ "ar_full": "IAS 28 — الاستثمارات في الشركات الشقيقة",
+ "en_full": "IAS 28 — Investments in Associates and Joint Ventures",
+ "ar_desc": "شرح مفصل لمعيار IAS 28: التأثير الجوهري وقرينة ٢٠٪، طريقة حقوق الملكية خطوة بخطوة، الشهرة والخسائر والحد الأقصى، معاملات المنبع والمصب، وأمثلة محلولة بالأرقام.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IAS 28 بيحكم الاستثمار اللي فيه **تأثير جوهري** (عادة ٢٠٪ أو أكتر من حقوق التصويت) من غير سيطرة. التأثير الجوهري مش رقم ميكانيكي: تمثيل في مجلس الإدارة، مشاركة في رسم السياسات، معاملات جوهرية، تبادل مديرين، أو توفير معلومات فنية كلها أدلة عليه — والقرينة ٢٠٪ قابلة للدحض في الاتجاهين."
+   },
+   {
+    "t": "p",
+    "x": "طريقة حقوق الملكية (equity method): الاستثمار يُسجّل بالتكلفة أول مرة، وبعد كده بيزيد بحصة المستثمر في ربح الشقيقة وبيقل بحصة التوزيعات وبحصة الخسائر. يعني الربح بيتحقق مع الشقيقة **لما تحققه هي**، مش لما توزّع."
+   },
+   {
+    "t": "p",
+    "x": "الشهرة الناتجة عن الشراء مش بند منفصل — بتتحسب جوه القيمة الدفترية للاستثمار، والاستثمار كله (بما فيه الشهرة) بيتعرض لاختبار الهبوط كوحدة واحدة تحت IAS 36."
+   },
+   {
+    "t": "note",
+    "x": "قاعدة الحد الأقصى: الخسائر توقف عند وصول القيمة الدفترية للصفر، إلا لو المستثمر عليه التزامات أو دفعات نيابة عن الشقيقة — ساعتها يعترف بمخصص."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "استثمار في شقيقة",
+      "c": [
+       {
+        "t": "إثبات التأثير الجوهري",
+        "c": [
+         {
+          "t": "قرينة ٢٠٪ من حقوق التصويت"
+         },
+         {
+          "t": "تمثيل مجلس إدارة"
+         },
+         {
+          "t": "مشاركة في السياسات"
+         }
+        ]
+       },
+       {
+        "t": "طريقة حقوق الملكية",
+        "c": [
+         {
+          "t": "+ حصة الربح"
+         },
+         {
+          "t": "− حصة التوزيعات"
+         },
+         {
+          "t": "− حصة الخسائر (بحد أقصى الصفر)"
+         }
+        ]
+       },
+       {
+        "t": "استثناءات",
+        "c": [
+         {
+          "t": "مشروطة بأن يكون المستثمر منشأة استثمارية → القيمة العادلة"
+         },
+         {
+          "t": "مُصنّف كـ«مُحتفظ به للبيع» → IFRS 5"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "الحدث",
+     "الأثر على القيمة الدفترية",
+     "ملاحظة"
+    ],
+    "rows": [
+     [
+      "شراء ٣٠٪ بـ ٥٠٠٫٠٠٠",
+      "٥٠٠٫٠٠٠",
+      "تكلفة + أي شهرة جوه الرقم"
+     ],
+     [
+      "حصة الربح ١٢٠٫٠٠٠",
+      "+١٢٠٫٠٠٠",
+      "في قائمة الدخل"
+     ],
+     [
+      "توزيعات ٤٠٫٠٠٠",
+      "−٤٠٫٠٠٠",
+      "مش إيراد"
+     ],
+     [
+      "حصة خسائر أكبر من الرصيد",
+      "توقف عند الصفر",
+      "إلا لو فيه التزام"
+     ],
+     [
+      "بيع جزء مع بقاء تأثير جوهري",
+      "تخفيض نسبي",
+      "الربح/الخسارة في قائمة الدخل"
+     ],
+     [
+      "فقدان التأثير الجوهري",
+      "إعادة قياس بالقيمة العادلة",
+      "الفرق في قائمة الدخل"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "أثبت التأثير الجوهري (قرينة ٢٠٪ + أدلة نوعية).",
+     "احسب حصة الربح بعد تعديلات: توحيد السياسات، إزالة أرباح المعاملات غير المحققة بحصة المستثمر، وتعديل القيمة العادلة للأصول وقت الشراء.",
+     "اضبط القيمة الدفترية: + الحصة في الربح − التوزيعات − الخسائر.",
+     "اختبر الهبوط للاستثمار كوحدة واحدة (بما فيه الشهرة).",
+     "أفصح عن الاسم والنشاط ومكان العمل ونسبة الملكية وطريقة القياس."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — الحركة السنوية"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "تكلفة الاستثمار (٣٠٪)",
+      "٥٠٠٫٠٠٠"
+     ],
+     [
+      "+ حصة الربح ١٢٠٫٠٠٠",
+      "٦٢٠٫٠٠٠"
+     ],
+     [
+      "− توزيعات ٤٠٫٠٠٠",
+      "٥٨٠٫٠٠٠"
+     ],
+     [
+      "القيمة الدفترية آخر السنة",
+      "٥٨٠٫٠٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — معاملة منبع (upstream): الشقيقة باعت للمستثمر بضاعة بربح غير محقق ٢٠٫٠٠٠. بحصة ٣٠٪ تُستبعد ٦٫٠٠٠ من حصة الربح (تُخصم من الاستثمار ومن المخزون). في المعاملة المصب (downstream) نفس المبدأ بحصة المستثمر."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٣ — الخسائر: لو حصة الخسائر ٧٠٠٫٠٠٠ والقيمة الدفترية ٥٨٠٫٠٠٠ → يُعترف بـ ٥٨٠٫٠٠٠ وتتوقف، إلا لو المستثمر التزم تعاقديًا بدعم الشقيقة فحينها يعترف بمخصص للفرق."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "اعتبار ٢٠٪ حدًا آليًا بدون النظر لأدلة التأثير الفعلي.",
+     "تسجيل التوزيعات إيرادًا في قائمة الدخل بدل خصمها من الاستثمار.",
+     "فصل الشهرة كأصل مستقل واختبارها وحدها.",
+     "الاستمرار في الاعتراف بالخسائر بعد وصول الرصيد للصفر بدون التزام.",
+     "إغفال إزالة أرباح المعاملات غير المحققة مع الشقيقة."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IAS 28 governs investments with **significant influence** (normally 20% or more of the voting rights) but without control. Influence is judged, not counted: board representation, participation in policy-making, material transactions, interchange of managers or provision of technical information all evidence it — the 20% presumption can be rebutted either way."
+   },
+   {
+    "t": "p",
+    "x": "Under the equity method the investment starts at cost, then increases by the investor's share of the associate's profit and decreases by its share of dividends and losses. Profit is therefore recognised when the associate earns it, not when it distributes."
+   },
+   {
+    "t": "p",
+    "x": "Goodwill on acquisition is not a separate line — it sits inside the carrying amount of the investment, and the whole investment (goodwill included) is tested for impairment as a single unit under IAS 36."
+   },
+   {
+    "t": "note",
+    "x": "Floor rule: losses stop when the carrying amount reaches zero, unless the investor has obligations or has made payments on the associate's behalf — then a provision is recognised."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "Investment in an associate",
+      "c": [
+       {
+        "t": "Evidence of significant influence",
+        "c": [
+         {
+          "t": "20% of voting rights presumption"
+         },
+         {
+          "t": "Board representation"
+         },
+         {
+          "t": "Participation in policy-making"
+         }
+        ]
+       },
+       {
+        "t": "Equity method",
+        "c": [
+         {
+          "t": "+ share of profit"
+         },
+         {
+          "t": "− share of dividends"
+         },
+         {
+          "t": "− share of losses (floor at zero)"
+         }
+        ]
+       },
+       {
+        "t": "Exemptions",
+        "c": [
+         {
+          "t": "Investment entity → fair value"
+         },
+         {
+          "t": "Held for sale → IFRS 5"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "Event",
+     "Effect on carrying amount",
+     "Note"
+    ],
+    "rows": [
+     [
+      "Buy 30% for 500,000",
+      "500,000",
+      "Cost including any goodwill"
+     ],
+     [
+      "Share of profit 120,000",
+      "+120,000",
+      "In profit or loss"
+     ],
+     [
+      "Dividends 40,000",
+      "−40,000",
+      "Not income"
+     ],
+     [
+      "Losses exceed the balance",
+      "Stop at zero",
+      "Unless an obligation exists"
+     ],
+     [
+      "Partial disposal, influence retained",
+      "Proportionate reduction",
+      "Gain or loss in profit or loss"
+     ],
+     [
+      "Loss of significant influence",
+      "Remeasure at fair value",
+      "Difference in profit or loss"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "Establish significant influence (the 20% presumption plus qualitative evidence).",
+     "Compute the share of profit after adjustments: align accounting policies, eliminate unrealised profits to the extent of the investor's interest, and adjust for fair values at acquisition.",
+     "Roll the carrying amount: + share of profit − dividends − losses.",
+     "Test the investment for impairment as a single unit, goodwill included.",
+     "Disclose the name, nature of activities, place of business, ownership interest and measurement basis."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — the annual roll-forward"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Cost of the 30% investment",
+      "500,000"
+     ],
+     [
+      "+ share of profit 120,000",
+      "620,000"
+     ],
+     [
+      "− dividends 40,000",
+      "580,000"
+     ],
+     [
+      "Carrying amount at year end",
+      "580,000"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — upstream transaction: the associate sold goods to the investor at an unrealised profit of 20,000. At 30%, 6,000 is eliminated from the share of profit (and from inventory). Downstream transactions follow the same principle at the investor's interest."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — losses: if the share of losses is 700,000 and the carrying amount is 580,000, recognise 580,000 and stop, unless the investor is contractually obliged to support the associate, in which case a provision is recognised for the excess."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Treating 20% as an automatic threshold without looking at the evidence of influence.",
+     "Recording dividends as income instead of reducing the investment.",
+     "Separating goodwill as a standalone asset and testing it alone.",
+     "Continuing to recognise losses after the carrying amount hits zero with no obligation.",
+     "Failing to eliminate unrealised profits on transactions with the associate."
+    ]
+   }
+  ]
+ }
+}

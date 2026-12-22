@@ -1,0 +1,345 @@
+{
+ "id": "IFRS 10",
+ "slug": "ifrs-10",
+ "ar_title": "القوائم المالية المجمعة",
+ "en_title": "Consolidated Financial Statements",
+ "ar_sub": "السيطرة مش «أكتر من ٥٠٪» — هي قوة + عائد متغير + استخدام القوة",
+ "en_sub": "control is not 'more than 50%' — it is power, variable returns, and using the power",
+ "ar_full": "IFRS 10 — القوائم المالية المجمعة",
+ "en_full": "IFRS 10 — Consolidated Financial Statements",
+ "ar_desc": "شرح مفصل لمعيار IFRS 10: تعريف السيطرة بعناصره الثلاثة، السيطرة الفعلية وحقوق التصويت المحتملة، إجراءات التجميع والشهرة وحقوق غير المسيطرة، فقدان السيطرة، واستثناء منشأة الاستثمار.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IFRS 10 غيّر سؤال التجميع من «مين يملك أكتر من نصف الأسهم؟» لسؤال أعمق: مين بيقدر يوجّه الأنشطة المهمة اللي بتولّد العائد، ومعرّض لعائد متغير، ويقدر يستخدم قوته عشان يأثر في العائد؟ التلاتة لازم يتوافروا مع بعض."
+   },
+   {
+    "t": "p",
+    "x": "يعني ممكن شركة تملك ٤٥٪ وتجمّع شركة تانية لأن باقي الأسهم مبعترة، وممكن شركة تملك ٦٠٪ ومتجمّعش لو القرارات المهمة محتاجة موافقة طرف تالت (وكيل أو حق نقض)."
+   },
+   {
+    "t": "p",
+    "x": "التجميع مش جمع أرقام: إلغاء الأرصدة والمعاملات الداخلية بالكامل، توحيد السياسات المحاسبية، فصل حقوق غير المسيطرة، وحساب الشهرة وقت الاستحواذ (شهرة كاملة أو نسبية)."
+   },
+   {
+    "t": "note",
+    "x": "عند فقدان السيطرة: تُلغى أصول والتزامات التابعة، ويُعاد قياس أي حصة متبقية بالقيمة العادلة، والفرق (بما فيه إعادة القياس) ربح أو خسارة في قائمة الدخل."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "السيطرة (ثلاثة عناصر)",
+      "c": [
+       {
+        "t": "قوة على الأنشطة المهمة",
+        "c": [
+         {
+          "t": "حقوق تصويت أغلبية"
+         },
+         {
+          "t": "حقوق تصويت محتملة"
+         },
+         {
+          "t": "ترتيبات تعاقدية"
+         }
+        ]
+       },
+       {
+        "t": "تعرض لعائد متغير",
+        "c": [
+         {
+          "t": "توزيعات وأرباح"
+         },
+         {
+          "t": "قيمة الاستثمار"
+         }
+        ]
+       },
+       {
+        "t": "القدرة على استخدام القوة",
+        "c": [
+         {
+          "t": "توجيه القرارات لصالح المستثمر"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "الحالة",
+     "الاستنتاج",
+     "المعالجة"
+    ],
+    "rows": [
+     [
+      "٨٠٪ ملكية وتصويت عادي",
+      "سيطرة",
+      "تجميع كامل + حقوق غير مسيطرة"
+     ],
+     [
+      "٤٥٪ والباقي مبعتر",
+      "سيطرة فعلية محتملة",
+      "تجميع لو الأدلة تدعم"
+     ],
+     [
+      "٥١٪ لكن القرارات المهمة تحتاج موافقة الشريك",
+      "سيطرة مشتركة",
+      "IFRS 11 مش تجميع"
+     ],
+     [
+      "وكيل بيدير باسم المستثمر",
+      "المستثمر مسيطر",
+      "تجميع عند المستثمر مش الوكيل"
+     ],
+     [
+      "منشأة استثمارية",
+      "استثناء",
+      "القيمة العادلة من خلال الأرباح والخسائر"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "حدد الأنشطة المهمة للطرف الآخر: إيه القرارات اللي بتأثر في عائده؟",
+     "حدد مين عنده القوة على هذه الأنشطة (تصويت، عقود، حقوق محتملة).",
+     "اختبر التعرض للعائد المتغير والقدرة على استخدام القوة.",
+     "عند التجميع: اجمع بند بند، ألغِ الداخلي، وحّد السياسات، افصل حقوق غير المسيطرة.",
+     "احسب الشهرة: مقابل + قيمة حقوق غير مسيطرة + القيمة العادلة لأي حصة سابقة − صافي أصول بالقيمة العادلة."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — الشهرة وحقوق غير المسيطرة"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "المقابل المدفوع للـ ٨٠٪",
+      "٨٠٠٫٠٠٠"
+     ],
+     [
+      "صافي أصول التابعة بالقيمة العادلة",
+      "٩٠٠٫٠٠٠"
+     ],
+     [
+      "حصة المجموعة (٨٠٪ × ٩٠٠٫٠٠٠)",
+      "٧٢٠٫٠٠٠"
+     ],
+     [
+      "الشهرة (طريقة الحصة النسبية)",
+      "٨٠٫٠٠٠"
+     ],
+     [
+      "حقوق غير مسيطرة (٢٠٪ × ٩٠٠٫٠٠٠)",
+      "١٨٠٫٠٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "لو اخترنا طريقة الشهرة الكاملة وكانت القيمة العادلة لحقوق غير المسيطرة ٢٠٠٫٠٠٠ فالشهرة تبقى ٨٠٠٫٠٠٠ + ٢٠٠٫٠٠٠ − ٩٠٠٫٠٠٠ = ١٠٠٫٠٠٠. الاختيار بند سياسة محاسبية لكل استحواذ."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — فقدان السيطرة: بيع ٦٠٪ من أصل ٨٠٪ يخلي الحصة ٢٠٪ (تأثير جوهري). تُلغى أصول والتزامات التابعة، والحصة المتبقية تُعاد قياسها بالقيمة العادلة، والفرق مع القيمة الدفترية للأصول الصافية المحولة يُعترف به ربحًا أو خسارة."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٣ — سيطرة فعلية: مستثمر يملك ٤٠٪ والباقي ٦٠٪ موزع على ٢٠٠٠ مساهم صغير، ومجلس الإدارة مُنتخب بأغلبية الحاضرين. عمليًا المستثمر بيوجّه القرارات → سيطرة، فيُجمّع."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "الاعتماد على نسبة الملكية وحدها وتجاهل العناصر الثلاثة للسيطرة.",
+     "تجميع شركة تحت سيطرة مشتركة بنفس أسلوب السيطرة الكاملة.",
+     "ترك أرباح المعاملات الداخلية في المخزون أو الأصول.",
+     "نسيان تحديث القيمة العادلة للأصول وقت الاستحواذ.",
+     "معالجة فقدان السيطرة كبيع عادي بدون إعادة قياس الحصة المتبقية."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IFRS 10 moved consolidation from 'who owns more than half the shares?' to a deeper question: who can direct the activities that significantly affect returns, is exposed to variable returns, and can use that power to affect those returns? All three must be present."
+   },
+   {
+    "t": "p",
+    "x": "So an investor with 45% may consolidate where the rest is widely dispersed, and an investor with 60% may not where key decisions need a third party's consent (an agent or a veto right)."
+   },
+   {
+    "t": "p",
+    "x": "Consolidation is not adding numbers: intragroup balances and transactions are eliminated in full, accounting policies are aligned, non-controlling interests are presented separately, and goodwill is computed at acquisition (full or proportionate)."
+   },
+   {
+    "t": "note",
+    "x": "On loss of control: derecognise the subsidiary's assets and liabilities, remeasure any retained interest at fair value, and take the difference (including the remeasurement) to profit or loss."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "Control (three elements)",
+      "c": [
+       {
+        "t": "Power over relevant activities",
+        "c": [
+         {
+          "t": "Majority voting rights"
+         },
+         {
+          "t": "Potential voting rights"
+         },
+         {
+          "t": "Contractual arrangements"
+         }
+        ]
+       },
+       {
+        "t": "Exposure to variable returns",
+        "c": [
+         {
+          "t": "Dividends and profits"
+         },
+         {
+          "t": "Value of the investment"
+         }
+        ]
+       },
+       {
+        "t": "Ability to use the power",
+        "c": [
+         {
+          "t": "Directing decisions to affect returns"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "Situation",
+     "Conclusion",
+     "Treatment"
+    ],
+    "rows": [
+     [
+      "80% ownership, ordinary voting",
+      "Control",
+      "Full consolidation + NCI"
+     ],
+     [
+      "45% with the rest dispersed",
+      "Possible de facto control",
+      "Consolidate if the evidence supports it"
+     ],
+     [
+      "51% but key decisions need the partner's consent",
+      "Joint control",
+      "IFRS 11, not consolidation"
+     ],
+     [
+      "Agent managing on the investor's behalf",
+      "Investor controls",
+      "Consolidate at the investor, not the agent"
+     ],
+     [
+      "Investment entity",
+      "Exemption",
+      "Fair value through profit or loss"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "Identify the other entity's relevant activities: which decisions drive its returns?",
+     "Identify who holds power over those activities (votes, contracts, potential rights).",
+     "Test exposure to variable returns and the ability to use the power.",
+     "On consolidation: add line by line, eliminate intragroup, align policies, present NCI separately.",
+     "Compute goodwill: consideration + NCI + fair value of any previous holding − net assets at fair value."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — goodwill and NCI"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Consideration paid for 80%",
+      "800,000"
+     ],
+     [
+      "Subsidiary net assets at fair value",
+      "900,000"
+     ],
+     [
+      "Group share (80% × 900,000)",
+      "720,000"
+     ],
+     [
+      "Goodwill (proportionate method)",
+      "80,000"
+     ],
+     [
+      "Non-controlling interest (20% × 900,000)",
+      "180,000"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Under the full goodwill method with NCI at fair value of 200,000, goodwill is 800,000 + 200,000 − 900,000 = 100,000. The choice is an accounting policy applied to each acquisition."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — loss of control: selling 60% of an 80% holding leaves 20% (significant influence). Derecognise the subsidiary's assets and liabilities, remeasure the retained 20% at fair value, and recognise the difference as a gain or loss."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — de facto control: 40% held while 60% is spread across 2,000 small shareholders and the board is elected by a majority of those attending. In practice the investor directs decisions → control, so it consolidates."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Relying on the ownership percentage alone and ignoring the three control elements.",
+     "Consolidating an entity under joint control as if it were controlled.",
+     "Leaving unrealised intragroup profit in inventory or assets.",
+     "Forgetting to remeasure the acquiree's assets at fair value at acquisition.",
+     "Treating loss of control as an ordinary disposal without remeasuring the retained interest."
+    ]
+   }
+  ]
+ }
+}

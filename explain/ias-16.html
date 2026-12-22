@@ -11,11 +11,13 @@
  <a class="l" href="index.html"><span class="ar">كل الشروح</span><span class="en">All deep dives</span></a>
  <a class="l" href="../"><span class="ar">التطبيق</span><span class="en">App</span></a>
  <button class="lang" id="lg">English</button>
+ <button class="lang pb" id="pb" type="button"><span class="ar">تحميل PDF</span><span class="en">Save as PDF</span></button>
 </div></header>
 <main>
  <div class="crumb"><span class="ar">شرح مفصل</span><span class="en">Deep dive</span> · IAS 16</div>
  <h1><span class="ar">الممتلكات والآلات والمعدات</span><span class="en">Property, Plant and Equipment</span></h1>
  <p class="sub"><b>IAS 16</b> — <span class="ar">إمتى تبقى أصل، وبكام تتقاس، وإزاي تتحسب تكلفة الاستهلاك</span><span class="en">when it is an asset, what it is measured at, and how depreciation really works</span></p>
+ <p class="pdfhint"><span class="ar">للطباعة أو الحفظ PDF: اضغط «تحميل PDF» واختار «حفظ كـ PDF» — التنسيق مضبوط على ورق A4 بدون قوائم وأزرار.</span><span class="en">To print or save as PDF: press "Save as PDF" and choose "Save as PDF" — the layout is set for A4 with no menus or buttons.</span></p>
  <nav class="chips"><a class="chip" href="#idea"><span class="ar">الفكرة من الأساس</span><span class="en">The idea from first principles</span></a><a class="chip" href="#tree"><span class="ar">شجرة المفاهيم</span><span class="en">Concept map</span></a><a class="chip" href="#steps"><span class="ar">المعالجة خطوة بخطوة</span><span class="en">Working through it, step by step</span></a><a class="chip" href="#examples"><span class="ar">أمثلة محلولة بالأرقام</span><span class="en">Worked examples with numbers</span></a><a class="chip" href="#mistakes"><span class="ar">أخطاء الامتحان المتكررة</span><span class="en">Exam mistakes that repeat</span></a></nav>
  
 <section class="sec" id="idea">
@@ -88,6 +90,7 @@
 </main>
 <footer><div class="in"><span class="ar">إتقان IFRS — مجاني دائماً.</span><span class="en">Itqan IFRS — free, always.</span></div></footer>
 <script>
+document.getElementById('pb').onclick=function(){window.print();};
 (function(){
  var K='itqan_explain_lang';
  function set(l){document.documentElement.lang=l;document.documentElement.dir=(l==='ar'?'rtl':'ltr');

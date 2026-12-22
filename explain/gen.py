@@ -93,11 +93,13 @@ def page(d):
  <a class="l" href="index.html"><span class="ar">كل الشروح</span><span class="en">All deep dives</span></a>
  <a class="l" href="../"><span class="ar">التطبيق</span><span class="en">App</span></a>
  <button class="lang" id="lg">English</button>
+ <button class="lang pb" id="pb" type="button"><span class="ar">تحميل PDF</span><span class="en">Save as PDF</span></button>
 </div></header>
 <main>
  <div class="crumb"><span class="ar">شرح مفصل</span><span class="en">Deep dive</span> · %(id)s</div>
  <h1><span class="ar">%(ar_title)s</span><span class="en">%(en_title)s</span></h1>
  <p class="sub"><b>%(id)s</b> — <span class="ar">%(ar_sub)s</span><span class="en">%(en_sub)s</span></p>
+ <p class="pdfhint"><span class="ar">للطباعة أو الحفظ PDF: اضغط «تحميل PDF» واختار «حفظ كـ PDF» — التنسيق مضبوط على ورق A4 بدون قوائم وأزرار.</span><span class="en">To print or save as PDF: press "Save as PDF" and choose "Save as PDF" — the layout is set for A4 with no menus or buttons.</span></p>
  <nav class="chips">%(chips)s</nav>
  %(body)s
  <div class="cta"><span class="ar">عايز تختبر نفسك في المعيار ده؟ افتح التطبيق وابدأ أسئلة %(id)s.</span><span class="en">Want to test yourself on this standard? Open the app and start the %(id)s questions.</span> <a class="btn" href="../"><span class="ar">افتح التطبيق</span><span class="en">Open the app</span></a></div>
@@ -105,6 +107,7 @@ def page(d):
 </main>
 <footer><div class="in"><span class="ar">إتقان IFRS — مجاني دائماً.</span><span class="en">Itqan IFRS — free, always.</span></div></footer>
 <script>
+document.getElementById('pb').onclick=function(){window.print();};
 (function(){
  var K='itqan_explain_lang';
  function set(l){document.documentElement.lang=l;document.documentElement.dir=(l==='ar'?'rtl':'ltr');
@@ -121,6 +124,25 @@ def page(d):
            id=d['id'], ar_title=d['ar_title'], en_title=d['en_title'], ar_sub=d['ar_sub'], en_sub=d['en_sub'],
            chips=chips, body=body)
 
+def all_page(items):
+    parts = []
+    for n, d in enumerate(items):
+        body = ''.join(section_html(k, d) for k, _, _ in SECTIONS)
+        parts.append('<section class="std%s"><h1><b>%s</b> — <span class="ar">%s</span><span class="en">%s</span></h1>%s</section>' % (
+            '' if n == 0 else ' brk', d['id'], d['ar_title'], d['en_title'], body))
+    return """<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كل الشروح المفصلة — ملف واحد | إتقان IFRS</title>
+<link rel="icon" href="../icon-192.png"><link rel="stylesheet" href="explain.css"></head><body class="allpage">
+<header class="top"><div class="nav"><a class="brand" href="index.html"><img src="../icon-192.png" alt=""><span class="ar">إتقان IFRS</span><span class="en">Itqan IFRS</span></a><span class="sp"></span><a class="l" href="index.html"><span class="ar">كل الشروح</span><span class="en">All deep dives</span></a><button class="lang" id="lg">English</button><button class="lang pb" id="pb" type="button"><span class="ar">تحميل PDF</span><span class="en">Save as PDF</span></button></div></header>
+<main>
+ <p class="pdfhint"><span class="ar">ده ملف واحد فيه كل الشروح (%d معيار). اضغط «تحميل PDF» واختار «حفظ كـ PDF» — كل معيار يبدأ في صفحة جديدة على ورق A4.</span><span class="en">One file with every deep dive (%d standards). Press "Save as PDF" and choose "Save as PDF" — each standard starts on a new A4 page.</span></p>
+ %s
+</main>
+<footer><div class="in"><span class="ar">إتقان IFRS — مجاني دائماً.</span><span class="en">Itqan IFRS — free, always.</span></div></footer>
+<script>document.getElementById('pb').onclick=function(){window.print();};(function(){var K='itqan_explain_lang';function set(l){document.documentElement.lang=l;document.documentElement.dir=(l==='ar'?'rtl':'ltr');var b=document.getElementById('lg');if(b)b.textContent=(l==='ar'?'English':'العربية');try{localStorage.setItem(K,l);}catch(e){}}document.getElementById('lg').onclick=function(){set(document.documentElement.lang==='ar'?'en':'ar');};var s='ar';try{s=localStorage.getItem(K)||'ar';}catch(e){}set(s);})();</script>
+</body></html>""" % (len(items), len(items), ''.join(parts))
+
 def index_page(items):
     cards = ''.join("""<a class="card" href="%(slug)s.html"><b>%(id)s</b><span class="ar">%(ar)s</span><span class="en">%(en)s</span><em class="ar">%(arn)d أقسام</em><em class="en">%(enn)d sections</em></a>""" % dict(
         slug=i['slug'], id=i['id'], ar=i['ar_title'], en=i['en_title'],
@@ -134,11 +156,12 @@ def index_page(items):
 <main>
  <h1><span class="ar">الشرح المفصل للمعايير</span><span class="en">Deep dives on the standards</span></h1>
  <p class="sub"><span class="ar">لكل معيار: الفكرة من الأساس، شجرة مفاهيم، المعالجة خطوة بخطوة (اعتراف، قياس، إفصاح)، أمثلة محلولة بالأرقام، وأخطاء الامتحان المتكررة.</span><span class="en">For every standard: the idea from first principles, a concept map, step-by-step treatment (recognition, measurement, disclosure), worked examples with numbers, and the exam mistakes that repeat.</span></p>
+ <p class="pdfall"><a class="btnpdf" href="all.html"><span class="ar">تحميل كل الشروح في ملف PDF واحد (%d معيار)</span><span class="en">Download every deep dive as one PDF (%d standards)</span></a></p>
  <div class="grid">%s</div>
 </main>
 <footer><div class="in"><span class="ar">إتقان IFRS — مجاني دائماً.</span><span class="en">Itqan IFRS — free, always.</span></div></footer>
 <script>(function(){var K='itqan_explain_lang';function set(l){document.documentElement.lang=l;document.documentElement.dir=(l==='ar'?'rtl':'ltr');var b=document.getElementById('lg');if(b)b.textContent=(l==='ar'?'English':'العربية');try{localStorage.setItem(K,l);}catch(e){}}document.getElementById('lg').onclick=function(){set(document.documentElement.lang==='ar'?'en':'ar');};var s='ar';try{s=localStorage.getItem(K)||'ar';}catch(e){}set(s);})();</script>
-</body></html>""" % cards
+</body></html>""" % (len(items), len(items), cards)
 
 def validate_all():
     """يتأكد إن كل ملفات JSON سليمة قبل ما نكتب أي صفحة — ملف مكسور يوقف التوليد كله"""
@@ -169,6 +192,8 @@ def main():
         print('built', out)
     if not want:
         open(os.path.join(HERE, 'index.html'), 'w', encoding='utf-8').write(index_page(items))
+        open(os.path.join(HERE, 'all.html'), 'w', encoding='utf-8').write(all_page(items))
+        print('built all.html with', len(items), 'standards')
         print('built index.html with', len(items), 'standards')
 
 if __name__ == '__main__':

@@ -1,0 +1,315 @@
+{
+ "id": "IFRS 19",
+ "slug": "ifrs-19",
+ "ar_title": "الشركات التابعة بدون مساءلة عامة",
+ "en_title": "Subsidiaries without Public Accountability: Disclosures",
+ "ar_sub": "معايير IFRS كاملة بمتطلبات إفصاح مخفّفة — بشروط",
+ "en_sub": "full IFRS measurement with reduced disclosures — under conditions",
+ "ar_full": "IFRS 19 — الشركات التابعة بدون مساءلة عامة",
+ "en_full": "IFRS 19 — Subsidiaries without Public Accountability: Disclosures",
+ "ar_desc": "شرح مفصل لمعيار IFRS 19: شروط الأهلية، العلاقة مع باقي المعايير، ما الذي يخفّفه المعيار وما لا يخفّفه، الاختيار والتطبيق المستمر، وأمثلة محلولة.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IFRS 19 معيار **إفصاح** فقط: بيسمح لشركة تابعة مؤهلة إنها تطبق كل متطلبات **الاعتراف والقياس** في معايير IFRS زي ما هي، لكن تطبق **متطلبات الإفصاح** المخفّفة في IFRS 19 بدل الإفصاحات الكاملة. يعني الأرقام هي هي، الورق أقل."
+   },
+   {
+    "t": "p",
+    "x": "شروط الأهلية (كلها مطلوبة): (١) تكون **تابعة**، (٢) **مفيش مساءلة عامة** (مش شركة مساهمة عامة ولا جهة مالية كبيرة)، (٣) الشركة الأم (المباشرة أو النهائية) بتعدّ **قوائم مجمعة متاحة للعموم** وفق IFRS."
+   },
+   {
+    "t": "p",
+    "x": "النافذ من ١ يناير ٢٠٢٧ مع السماح بالتطبيق المبكر. الاختيار **سياسة محاسبية** لازم تتطبق باستمرار وتُفصح عنها — والشركة الأم لازم تفصح إن التابعة استخدمت IFRS 19."
+   },
+   {
+    "t": "note",
+    "x": "مهم: IFRS 19 مش بيخفف الاعتراف والقياس ولا العرض الأساسي — التخفيف في الإفصاحات فقط. فالأرقام في القوائم تفضل قابلة للمقارنة مع الشركات اللي بتطبق IFRS كاملة."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "IFRS 19",
+      "c": [
+       {
+        "t": "الأهلية",
+        "c": [
+         {
+          "t": "شركة تابعة"
+         },
+         {
+          "t": "بدون مساءلة عامة"
+         },
+         {
+          "t": "أم تعدّ قوائم مجمعة متاحة للعموم وفق IFRS"
+         }
+        ]
+       },
+       {
+        "t": "التطبيق",
+        "c": [
+         {
+          "t": "سياسة محاسبية"
+         },
+         {
+          "t": "تُطبق باستمرار"
+         },
+         {
+          "t": "إفصاح عن الاختيار"
+         }
+        ]
+       },
+       {
+        "t": "النطاق",
+        "c": [
+         {
+          "t": "إفصاحات مخفّفة"
+         },
+         {
+          "t": "القياس زي IFRS كاملة"
+         },
+         {
+          "t": "مرجعية لمعايير أخرى"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "السؤال",
+     "الإجابة",
+     "ملاحظة"
+    ],
+    "rows": [
+     [
+      "هل الشركة تابعة؟",
+      "شرط أساسي",
+      "ملكية أغلبية أو سيطرة"
+     ],
+     [
+      "هل عندها مساءلة عامة؟",
+      "لو أيوه: غير مؤهلة",
+      "أدوات مالية متداولة أو ودائع جمهور"
+     ],
+     [
+      "هل الأم تعدّ قوائم مجمعة متاحة؟",
+      "شرط أساسي",
+      "وفق IFRS"
+     ],
+     [
+      "هل التطبيق إلزامي؟",
+      "لا — اختياري",
+      "سياسة محاسبية"
+     ],
+     [
+      "هل يُخفف القياس؟",
+      "لا",
+      "الاعتراف والقياس زي IFRS"
+     ],
+     [
+      "هل يُفصح عنه؟",
+      "نعم",
+      "في القوائم المنفصلة وقوائم الأم"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "اختبر الأهلية الثلاثة قبل أي شيء.",
+     "اختر التطبيق كسياسة محاسبية وأفصح عنها.",
+     "طبّق متطلبات القياس من المعايير كاملة.",
+     "طبّق متطلبات الإفصاح من IFRS 19 بدل الإفصاحات الكاملة.",
+     "تأكد إن الشركة الأم أفصحت عن استخدام التابعة للمعيار."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — شركة مؤهلة: تابعة ١٠٠٪ لشركة مدرجة تعدّ قوائم مجمعة منشورة، ومفيش أدوات مالية متداولة للتابعة → مؤهلة لتطبيق IFRS 19."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — غير مؤهلة: تابعة عندها سندات متداولة في السوق → عندها مساءلة عامة، فمينفعش تطبق IFRS 19 وترجع للإفصاحات الكاملة."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٣ — الأثر: التابعة المؤهلة تفضل تقيس الأدوات المالية والإيراد والالتزامات بنفس المعايير، لكن إفصاحاتها عن المخاطر والأحكام تبقى أقل تفصيلًا — فالأرقام متوافقة والمقارنة ممكنة."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "الاعتقاد إن IFRS 19 بيخفف القياس (هو إفصاح فقط).",
+     "تطبيقه على شركة عندها مساءلة عامة.",
+     "تطبيقه بدون قوائم مجمعة متاحة للعموم من الأم.",
+     "تغيير الاختيار بدون معالجة كتغيير في سياسة محاسبية.",
+     "عدم إفصاح الشركة الأم عن استخدام التابعة للمعيار."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IFRS 19 is a **disclosure** standard only: it lets an eligible subsidiary apply all the **recognition and measurement** requirements of IFRS exactly as they are, while applying the **reduced disclosure** requirements of IFRS 19 instead of the full ones. Same numbers, less paper."
+   },
+   {
+    "t": "p",
+    "x": "Eligibility (all required): (1) it is a **subsidiary**, (2) it has **no public accountability** (not a listed entity, not a large financial institution), (3) its parent (direct or ultimate) prepares **consolidated financial statements available for public use** under IFRS."
+   },
+   {
+    "t": "p",
+    "x": "Effective for periods beginning on or after 1 January 2027, with earlier application permitted. Electing it is an **accounting policy** applied consistently and disclosed — and the parent must disclose that the subsidiary used IFRS 19."
+   },
+   {
+    "t": "note",
+    "x": "Important: IFRS 19 does not relax recognition, measurement or core presentation — only disclosures. The numbers stay comparable with entities applying full IFRS."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "IFRS 19",
+      "c": [
+       {
+        "t": "Eligibility",
+        "c": [
+         {
+          "t": "A subsidiary"
+         },
+         {
+          "t": "No public accountability"
+         },
+         {
+          "t": "Parent prepares public consolidated IFRS statements"
+         }
+        ]
+       },
+       {
+        "t": "Application",
+        "c": [
+         {
+          "t": "Accounting policy"
+         },
+         {
+          "t": "Applied consistently"
+         },
+         {
+          "t": "Disclose the election"
+         }
+        ]
+       },
+       {
+        "t": "Scope",
+        "c": [
+         {
+          "t": "Reduced disclosures"
+         },
+         {
+          "t": "Measurement unchanged"
+         },
+         {
+          "t": "References to other standards"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "Question",
+     "Answer",
+     "Note"
+    ],
+    "rows": [
+     [
+      "Is it a subsidiary?",
+      "A prerequisite",
+      "Majority ownership or control"
+     ],
+     [
+      "Does it have public accountability?",
+      "If yes: not eligible",
+      "Traded instruments or public deposits"
+     ],
+     [
+      "Does the parent publish consolidated statements?",
+      "A prerequisite",
+      "Under IFRS"
+     ],
+     [
+      "Is application mandatory?",
+      "No — optional",
+      "An accounting policy"
+     ],
+     [
+      "Does it relax measurement?",
+      "No",
+      "Recognition and measurement stay"
+     ],
+     [
+      "Is it disclosed?",
+      "Yes",
+      "In the subsidiary's and the parent's statements"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "Test the three eligibility conditions first.",
+     "Elect application as an accounting policy and disclose it.",
+     "Apply the measurement requirements of the standards in full.",
+     "Apply IFRS 19's disclosure requirements instead of the full ones.",
+     "Ensure the parent discloses the subsidiary's use of the standard."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — eligible: a wholly owned subsidiary of a listed group that publishes consolidated statements, with no traded instruments of its own → eligible for IFRS 19."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — not eligible: a subsidiary with bonds traded in the market has public accountability, so IFRS 19 is unavailable and full disclosures apply."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — the effect: the eligible subsidiary still measures financial instruments, revenue and liabilities under the same standards, but its risk and judgement disclosures are lighter — so the numbers remain comparable."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Thinking IFRS 19 relaxes measurement (it is disclosure only).",
+     "Applying it to an entity with public accountability.",
+     "Applying it where the parent does not publish consolidated statements.",
+     "Changing the election without accounting for it as a change in policy.",
+     "The parent failing to disclose the subsidiary's use of the standard."
+    ]
+   }
+  ]
+ }
+}

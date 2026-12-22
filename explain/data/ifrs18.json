@@ -1,0 +1,355 @@
+{
+ "id": "IFRS 18",
+ "slug": "ifrs-18",
+ "ar_title": "العرض والإفصاح في القوائم المالية",
+ "en_title": "Presentation and Disclosure in Financial Statements",
+ "ar_sub": "خمس فئات في قائمة الدخل، مجموعان محددان، وإفصاح عن مقاييس الإدارة",
+ "en_sub": "five categories in profit or loss, two defined subtotals, and disclosure of management's own measures",
+ "ar_full": "IFRS 18 — العرض والإفصاح في القوائم المالية",
+ "en_full": "IFRS 18 — Presentation and Disclosure in Financial Statements",
+ "ar_desc": "شرح مفصل لمعيار IFRS 18: فئات قائمة الدخل الخمس، المجموعان المحددان (ربح التشغيل والربح قبل التمويل والضرائب)، مقاييس الأداء المعرّفة من الإدارة، ومبادئ التجميع والتفصيل، مع أمثلة محلولة.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IFRS 18 هيحل محل IAS 1 من الفترات اللي بتبدأ في ١ يناير ٢٠٢٧ (مع السماح بالتطبيق المبكر). المعيار مش بيغيّر الربح الإجمالي — بيغيّر **طريقة عرضه** عشان المقارنة بين الشركات تبقى ممكنة."
+   },
+   {
+    "t": "p",
+    "x": "الجديد الأساسي: قائمة الدخل بتتقسم لخمس فئات — **التشغيل**، **الاستثمار**، **التمويل**، **الضرائب**، **العمليات المتوقفة** — ومجموعين محددين إلزاميين: **ربح التشغيل** (Operating profit) و**الربح قبل التمويل والضرائب** (Profit before financing and income taxes)."
+   },
+   {
+    "t": "p",
+    "x": "الجديد التاني: **مقاييس الأداء المعرّفة من الإدارة (MPMs)** — أي مجموع فرعي تستخدمه الشركة في تواصلها العام ومش محدد في المعايير، لازم يتفصح عنه مع مطابقته بأقرب مجموع في القوائم، وتوضيح ليه هو مفيد."
+   },
+   {
+    "t": "note",
+    "x": "مبدأ التجميع والتفصيل: البنود المتشابهة تُجمع، والمختلفة تُفصل — والمقياس الحاكم هو «هل البند الجوهري ده يستاهل سطر لوحده؟» مش الشكل المتوارث."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "IFRS 18",
+      "c": [
+       {
+        "t": "فئات قائمة الدخل",
+        "c": [
+         {
+          "t": "التشغيل"
+         },
+         {
+          "t": "الاستثمار"
+         },
+         {
+          "t": "التمويل"
+         },
+         {
+          "t": "الضرائب"
+         },
+         {
+          "t": "العمليات المتوقفة"
+         }
+        ]
+       },
+       {
+        "t": "المجاميع المحددة",
+        "c": [
+         {
+          "t": "ربح التشغيل"
+         },
+         {
+          "t": "الربح قبل التمويل والضرائب"
+         }
+        ]
+       },
+       {
+        "t": "إفصاحات جديدة",
+        "c": [
+         {
+          "t": "مقاييس الأداء المعرّفة من الإدارة"
+         },
+         {
+          "t": "مبادئ التجميع والتفصيل"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "الفئة",
+     "إيه اللي فيها",
+     "مثال"
+    ],
+    "rows": [
+     [
+      "التشغيل",
+      "الإيراد والمصروفات الأساسية",
+      "إيراد بيع، تكلفة بيع، مصاريف إدارية"
+     ],
+     [
+      "الاستثمار",
+      "عوائد استثمارات وأرباح بيع أصول",
+      "أرباح أسهم في شركة غير تابعة"
+     ],
+     [
+      "التمويل",
+      "تكلفة التمويل والعوائد على الالتزامات",
+      "فايدة قروض"
+     ],
+     [
+      "الضرائب",
+      "ضريبة الدخل",
+      "مصروف الضريبة"
+     ],
+     [
+      "العمليات المتوقفة",
+      "نتيجة النشاط المتوقف",
+      "بيع قطاع كامل"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "صنّف كل بند إيراد ومصروف في فئة من الخمس.",
+     "اعرض مجموع «ربح التشغيل» ثم «الربح قبل التمويل والضرائب».",
+     "اجمع البنود المتشابهة وافصل الجوهرية فقط — بدون تفصيل مبالغ فيه.",
+     "أفصح عن أي مقياس أداء من إدارتك مع مطابقته وسبب استخدامه.",
+     "طبّق على الفترات المقارنة أيضًا (إعادة عرض)."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — بناء قائمة الدخل"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "إيراد ١٫٠٠٠٫٠٠٠ − تكلفة بيع ٦٠٠٫٠٠٠ − مصاريف إدارية ٢٠٠٫٠٠٠",
+      "٢٠٠٫٠٠٠"
+     ],
+     [
+      "= ربح التشغيل",
+      "٢٠٠٫٠٠٠"
+     ],
+     [
+      "+ دخل استثمارات ٣٠٫٠٠٠ − مصاريف تمويل ٥٠٫٠٠٠",
+      "(٢٠٫٠٠٠)"
+     ],
+     [
+      "= الربح قبل التمويل والضرائب",
+      "٢٣٠٫٠٠٠"
+     ],
+     [
+      "− ضريبة ٥٧٫٥٠٠",
+      "١٧٢٫٥٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — مقياس من الإدارة: شركة بتعلن «ربح تشغيلي معدّل ٢٤٠٫٠٠٠» بعد استبعاد ٤٠٫٠٠٠ مصاريف إعادة هيكلة. لازم تفصح: المقياس، مطابقته بربح التشغيل (٢٠٠٫٠٠٠ + ٤٠٫٠٠٠)، وسبب استخدامه — بدون تلميع."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٣ — التجميع: شركة عندها ١٢ بند مصاريف صغيرة غير جوهرية؛ تجمعها في «مصاريف تشغيل أخرى» بسطر واحد مع توضيح في الإيضاحات بدل ١٢ سطر في القائمة."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "الاعتقاد إن IFRS 18 بيغيّر صافي الربح (هو بيغيّر العرض).",
+     "تصنيف بند في «الاستثمار» وهو في الأصل تشغيلي (زي عوائد نقد التشغيل).",
+     "إعلان مقاييس إدارة بدون مطابقة أو بدون سبب.",
+     "تفصيل مبالغ فيه أو تجميع يخفي بندًا جوهريًا.",
+     "نسيان إعادة عرض الفترات المقارنة."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IFRS 18 replaces IAS 1 for periods beginning on or after 1 January 2027 (earlier application permitted). It does not change total profit — it changes **how profit is presented**, so that entities become comparable."
+   },
+   {
+    "t": "p",
+    "x": "The core change: profit or loss is split into five categories — **operating**, **investing**, **financing**, **income taxes** and **discontinued operations** — with two new mandatory subtotals: **operating profit** and **profit before financing and income taxes**."
+   },
+   {
+    "t": "p",
+    "x": "The second change: **management-defined performance measures (MPMs)** — any subtotal an entity uses in public communications that is not specified by IFRS must be disclosed, reconciled to the nearest IFRS subtotal, with an explanation of why it is useful."
+   },
+   {
+    "t": "note",
+    "x": "Aggregation and disaggregation: similar items are grouped, dissimilar items are separated — the test is whether the item is material enough to need its own line, not inherited formatting."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "IFRS 18",
+      "c": [
+       {
+        "t": "Profit or loss categories",
+        "c": [
+         {
+          "t": "Operating"
+         },
+         {
+          "t": "Investing"
+         },
+         {
+          "t": "Financing"
+         },
+         {
+          "t": "Income taxes"
+         },
+         {
+          "t": "Discontinued operations"
+         }
+        ]
+       },
+       {
+        "t": "Defined subtotals",
+        "c": [
+         {
+          "t": "Operating profit"
+         },
+         {
+          "t": "Profit before financing and income taxes"
+         }
+        ]
+       },
+       {
+        "t": "New disclosures",
+        "c": [
+         {
+          "t": "Management-defined performance measures"
+         },
+         {
+          "t": "Aggregation and disaggregation principles"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "Category",
+     "What goes in",
+     "Example"
+    ],
+    "rows": [
+     [
+      "Operating",
+      "Core revenue and expenses",
+      "Sales, cost of sales, admin costs"
+     ],
+     [
+      "Investing",
+      "Returns on investments and disposals",
+      "Share of profit from a non-subsidiary"
+     ],
+     [
+      "Financing",
+      "Cost of finance and returns on liabilities",
+      "Loan interest"
+     ],
+     [
+      "Income taxes",
+      "Tax expense",
+      "Tax expense"
+     ],
+     [
+      "Discontinued operations",
+      "Result of a discontinued line",
+      "Disposal of a whole segment"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "Classify each income and expense item into one of the five categories.",
+     "Present operating profit, then profit before financing and income taxes.",
+     "Group similar items and separate only material ones — no excessive detail.",
+     "Disclose any management-defined measure with its reconciliation and rationale.",
+     "Apply the same presentation to the comparatives (restate)."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — building profit or loss"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Revenue 1,000,000 − cost of sales 600,000 − admin 200,000",
+      "200,000"
+     ],
+     [
+      "= Operating profit",
+      "200,000"
+     ],
+     [
+      "+ investment income 30,000 − finance costs 50,000",
+      "(20,000)"
+     ],
+     [
+      "= Profit before financing and income taxes",
+      "230,000"
+     ],
+     [
+      "− tax 57,500",
+      "172,500"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — a management measure: an entity announces 'adjusted operating profit of 240,000' after excluding 40,000 of restructuring. It must disclose the measure, reconcile it to operating profit (200,000 + 40,000) and explain why it is used — without spin."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — aggregation: twelve small, immaterial expense items are grouped into one 'other operating expenses' line with a note, instead of twelve lines on the face."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Believing IFRS 18 changes net profit (it changes presentation).",
+     "Classifying an operating item as investing (for example returns on operating cash).",
+     "Announcing management measures with no reconciliation or rationale.",
+     "Over-detailing, or aggregating in a way that hides a material item.",
+     "Forgetting to restate the comparatives."
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,381 @@
+{
+ "id": "IFRS 17",
+ "slug": "ifrs-17",
+ "ar_title": "عقود التأمين",
+ "en_title": "Insurance Contracts",
+ "ar_sub": "الربح بيتوزّع على مدى التغطية — مش كله يوم توقيع العقد",
+ "en_sub": "profit is released over the coverage period — not all on day one",
+ "ar_full": "IFRS 17 — عقود التأمين",
+ "en_full": "IFRS 17 — Insurance Contracts",
+ "ar_desc": "شرح مفصل لمعيار IFRS 17: نموذج القياس العام بمكوناته (التدفقات المتوقعة، الخصم، هامش المخاطر، هامش الخدمة التعاقدية)، نموذج تخصيص القسط، المجموعات والتحميل، وأمثلة محلولة بالأرقام.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IFRS 17 غيّر طريقة عرض أرقام التأمين: بدل «أقساط» و«مطالبات» كأرقام إجمالية، بقى فيه **إيراد خدمة تأمين** و**مصروف خدمة تأمين** و**نتيجة خدمة التأمين** — والربح مش بيتحقق كله يوم التعاقد، لكن بيتوزّع على مدة التغطية."
+   },
+   {
+    "t": "p",
+    "x": "نموذج القياس العام (GMM) مبني على أربعة مكونات: (١) تقديرات التدفقات النقدية المستقبلية، (٢) خصمها للقيمة الحالية، (٣) **هامش مخاطر** لعدم التأكد غير المالي، (٤) **هامش الخدمة التعاقدية (CSM)** — وده الربح غير المكتسب اللي بيتحرر على مدى التغطية."
+   },
+   {
+    "t": "p",
+    "x": "فيه نموذجين بديلين: **نموذج تخصيص القسط (PAA)** للعقود قصيرة التغطية (سنة أو أقل) — تبسيط كبير، و**نهج الأتعاب المتغيرة (VFA)** للعقود المشاركة المباشرة اللي بيتشارك فيها حامل الوثيقة في عوائد الأصول."
+   },
+   {
+    "t": "note",
+    "x": "التجميع إلزامي: العقود بتتقسم لمحافظ ثم لمجموعات، والعقود **الخاسرة** بتتجمع لوحدها من أول يوم — ممنوع تقاصّ مجموعة خاسرة مع مجموعة رابحة."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "IFRS 17",
+      "c": [
+       {
+        "t": "نموذج القياس العام",
+        "c": [
+         {
+          "t": "تدفقات نقدية مستقبلية"
+         },
+         {
+          "t": "خصم"
+         },
+         {
+          "t": "هامش مخاطر"
+         },
+         {
+          "t": "هامش خدمة تعاقدية"
+         }
+        ]
+       },
+       {
+        "t": "النماذج المبسطة",
+        "c": [
+         {
+          "t": "PAA — تغطية ≤ سنة"
+         },
+         {
+          "t": "VFA — مشاركة مباشرة"
+         }
+        ]
+       },
+       {
+        "t": "العرض",
+        "c": [
+         {
+          "t": "إيراد خدمة التأمين"
+         },
+         {
+          "t": "مصروف خدمة التأمين"
+         },
+         {
+          "t": "نتيجة خدمة التأمين"
+         },
+         {
+          "t": "مالية التأمين"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "المكوّن",
+     "إيه هو؟",
+     "بيتحرك إزاي؟"
+    ],
+    "rows": [
+     [
+      "تدفقات نقدية متوقعة",
+      "مطالبات ومصروفات ومعالجة",
+      "تُعاد تقديرها كل فترة"
+     ],
+     [
+      "خصم",
+      "القيمة الحالية",
+      "يتغير مع أسعار الفايدة"
+     ],
+     [
+      "هامش مخاطر",
+      "تعويض عدم التأكد غير المالي",
+      "يُحرَّر على مدى التغطية"
+     ],
+     [
+      "هامش خدمة تعاقدية",
+      "الربح غير المكتسب",
+      "يُعترف إيرادًا على مدى التغطية"
+     ],
+     [
+      "عقود خاسرة",
+      "مكوّن خسارة",
+      "تُعترف فورًا في قائمة الدخل"
+     ],
+     [
+      "PAA",
+      "تبسيط للعقود القصيرة",
+      "اختبار كفاية سنويًا"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "قسّم العقود لمحافظ ثم مجموعات (على الأقل: خاسرة من البداية، لا احتمال خسارة كبير، الباقي).",
+     "احسب التدفقات المتوقعة وخصمها وأضف هامش المخاطر.",
+     "اطرح من القسط: اللي يفضل = هامش الخدمة التعاقدية (ربح مؤجل).",
+     "حرّر الهامش على مدى التغطية كإيراد خدمة تأمين.",
+     "اعترف بمكوّن الخسارة فورًا لو العقد خاسر.",
+     "افصل مالية التأمين واعرضها منفصلة."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — قياس عقد لأول مرة (GMM)"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "القسط المستلم",
+      "١٠٠٫٠٠٠"
+     ],
+     [
+      "القيمة الحالية للمطالبات والمصروفات المتوقعة",
+      "٧٠٫٠٠٠"
+     ],
+     [
+      "هامش المخاطر",
+      "٨٫٠٠٠"
+     ],
+     [
+      "هامش الخدمة التعاقدية = ١٠٠٫٠٠٠ − ٧٠٫٠٠٠ − ٨٫٠٠٠",
+      "٢٢٫٠٠٠"
+     ],
+     [
+      "تحرير سنوي على ٤ سنوات تغطية",
+      "٥٫٥٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "الهامش ٢٢٫٠٠٠ مش ربح النهاردة — هو التزام. كل سنة بيتحرر منه ٥٫٥٠٠ كإيراد خدمة تأمين، وباقي الالتزام يفضل في الميزانية."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — عقد خاسر: القسط ٥٠٫٠٠٠، والتكلفة المتوقعة ٥٨٫٠٠٠ + هامش مخاطر ٤٫٠٠٠ = ٦٢٫٠٠٠. مكوّن الخسارة ١٢٫٠٠٠ يُعترف **فورًا** في قائمة الدخل، وما فيش هامش خدمة تعاقدية."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٣ — PAA: عقد سنة ببريميوم ١٢٠٫٠٠٠؛ يُعترف إيرادًا شهريًا ١٠٫٠٠٠ مع مصروف متوقع مطابق، ويُختبر كفاية الالتزام سنويًا — لو ظهر نقص، يُعترف بالفرق فورًا."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "الاعتراف بكامل الربح يوم التعاقد.",
+     "تقاصّ مجموعات خاسرة مع رابحة في نفس المحفظة.",
+     "استخدام PAA لعقود مدتها أكثر من سنة بدون استيفاء الشروط.",
+     "خلط مالية التأمين بنتيجة خدمة التأمين.",
+     "نسيان إعادة تقدير التدفقات كل فترة وتحديث الهامش."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IFRS 17 changed the shape of insurance numbers: instead of gross premiums and claims, there is **insurance revenue**, **insurance service expense** and an **insurance service result** — and profit is not taken on the contract date but released over the coverage period."
+   },
+   {
+    "t": "p",
+    "x": "The general measurement model (GMM) has four building blocks: (1) estimates of future cash flows, (2) discounting to present value, (3) a **risk adjustment** for non-financial uncertainty, and (4) the **contractual service margin (CSM)** — the unearned profit released over coverage."
+   },
+   {
+    "t": "p",
+    "x": "Two alternatives exist: the **premium allocation approach (PAA)** for coverage of a year or less, a genuine simplification, and the **variable fee approach (VFA)** for direct participating contracts where the policyholder shares in asset returns."
+   },
+   {
+    "t": "note",
+    "x": "Aggregation is mandatory: contracts are grouped into portfolios and then groups, and **onerous** contracts are grouped separately from day one — offsetting an onerous group against a profitable one is prohibited."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "IFRS 17",
+      "c": [
+       {
+        "t": "General measurement model",
+        "c": [
+         {
+          "t": "Future cash flows"
+         },
+         {
+          "t": "Discounting"
+         },
+         {
+          "t": "Risk adjustment"
+         },
+         {
+          "t": "Contractual service margin"
+         }
+        ]
+       },
+       {
+        "t": "Simplified models",
+        "c": [
+         {
+          "t": "PAA — coverage of a year or less"
+         },
+         {
+          "t": "VFA — direct participating"
+         }
+        ]
+       },
+       {
+        "t": "Presentation",
+        "c": [
+         {
+          "t": "Insurance revenue"
+         },
+         {
+          "t": "Insurance service expense"
+         },
+         {
+          "t": "Insurance service result"
+         },
+         {
+          "t": "Insurance finance"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "Building block",
+     "What it is",
+     "How it moves"
+    ],
+    "rows": [
+     [
+      "Future cash flows",
+      "Claims, expenses, handling",
+      "Re-estimated each period"
+     ],
+     [
+      "Discounting",
+      "Present value",
+      "Moves with interest rates"
+     ],
+     [
+      "Risk adjustment",
+      "Compensation for non-financial uncertainty",
+      "Released over coverage"
+     ],
+     [
+      "Contractual service margin",
+      "Unearned profit",
+      "Recognised as revenue over coverage"
+     ],
+     [
+      "Onerous contracts",
+      "Loss component",
+      "Recognised immediately in profit or loss"
+     ],
+     [
+      "PAA",
+      "Simplification for short contracts",
+      "Annual liability adequacy test"
+     ]
+    ]
+   },
+   {
+    "t": "ol",
+    "x": [
+     "Group contracts into portfolios and then groups (at minimum: onerous at inception, no significant chance of loss, the rest).",
+     "Estimate future cash flows, discount them and add the risk adjustment.",
+     "Deduct from the premium: what remains is the CSM, the deferred profit.",
+     "Release the CSM over coverage as insurance revenue.",
+     "Recognise a loss component immediately where the contract is onerous.",
+     "Separate insurance finance income or expense and present it separately."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — initial measurement under the GMM"
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Premium received",
+      "100,000"
+     ],
+     [
+      "Present value of expected claims and expenses",
+      "70,000"
+     ],
+     [
+      "Risk adjustment",
+      "8,000"
+     ],
+     [
+      "CSM = 100,000 − 70,000 − 8,000",
+      "22,000"
+     ],
+     [
+      "Annual release over four years of coverage",
+      "5,500"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "The 22,000 is not today's profit — it is a liability. Each year 5,500 is released as insurance revenue and the remaining liability stays on the balance sheet."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — an onerous contract: premium 50,000 against expected cost of 58,000 plus a 4,000 risk adjustment = 62,000. The 12,000 loss component is recognised **immediately** in profit or loss and there is no CSM."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — PAA: a one-year contract with a 120,000 premium recognises 10,000 of revenue a month with a matching expected expense, and the liability is tested for adequacy annually — any shortfall is expensed at once."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Recognising the whole profit on the contract date.",
+     "Offsetting onerous and profitable groups within the same portfolio.",
+     "Using the PAA for contracts longer than a year without meeting the conditions.",
+     "Mixing insurance finance income with the insurance service result.",
+     "Failing to re-estimate cash flows each period and update the margin."
+    ]
+   }
+  ]
+ }
+}

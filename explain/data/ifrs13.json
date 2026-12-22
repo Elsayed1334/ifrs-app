@@ -1,0 +1,137 @@
+{
+  "id": "IFRS 13",
+  "slug": "ifrs-13",
+  "ar_title": "قياس القيمة العادلة",
+  "en_title": "Fair Value Measurement",
+  "ar_sub": "القيمة العادلة مش سعر ما دفعته — هي سعر السوق في تاريخ القياس",
+  "en_sub": "fair value is not what you paid: it is the market price at the measurement date",
+  "ar_full": "IFRS 13 — قياس القيمة العادلة",
+  "en_full": "IFRS 13 — Fair Value Measurement",
+  "ar_desc": "شرح مفصل لمعيار IFRS 13: تعريف القيمة العادلة، الهرم الثلاثي، أساليب التقييم، أمثلة محلولة، وأخطاء الامتحان.",
+  "ar": {
+    "idea": [
+      {"t": "p", "x": "IFRS 13 مش معيار «إمتى تقيس بالقيمة العادلة» — ده بيجي من المعيار اللي بيطلب القياس. IFRS 13 بيقول لك **إزاي** تقيسها، وبنفس الطريقة في كل المعايير."},
+      {"t": "p", "x": "التعريف: السعر اللي هيتم استلامه لبيع أصل أو دفعه لتحويل التزام في معاملة منظمة بين مشاركين في السوق في تاريخ القياس. يعني سعر الخروج، مش سعر الدخول، ومش سعر خاص بك."},
+      {"t": "p", "x": "ثلاث ركائز: الأصل/الالتزام المحدد، السوق الرئيسي (أو الأكثر فائدة)، والمشاركون في السوق (مش إنت). مفيش خصم للصعوبة أو للعمولة الخاصة."},
+      {"t": "note", "x": "لو الأصل مقيد الاستخدام (restricted)، القيد بيأثر على القيمة العادلة فقط لو المشاركين في السوق كانوا هيخصموه."}
+    ],
+    "tree": [
+      {"t": "tree", "x": [
+        {"t": "الهرم الثلاثي", "c": [
+          {"t": "المستوى ١: أسعار معلنة في أسواق نشطة لنفس الأصل"},
+          {"t": "المستوى ٢: مدخلات قابلة للملاحظة غير أسعار المستوى ١"},
+          {"t": "المستوى ٣: مدخلات غير قابلة للملاحظة"}
+        ]},
+        {"t": "أساليب التقييم", "c": [
+          {"t": "أسلوب السوق (أسعار مشابهة)"},
+          {"t": "أسلوب الدخل (التدفقات المخصومة)"},
+          {"t": "أسلوب التكلفة (تكلفة الاستبدال)"}
+        ]},
+        {"t": "تطبيقات خاصة", "c": [
+          {"t": "الأصول غير المالية: أفضل استخدام وأعلى قيمة"},
+          {"t": "الالتزامات: سعر تحويلها لطرف آخر"},
+          {"t": "المخاطر غير الأدائية تُقاس بقيمتها العادلة"},
+          {"t": "المركز الصافي (net position) لو عندك مخاطر مقابلة"}
+        ]},
+        {"t": "الإفصاح", "c": [
+          {"t": "مستوى الهرم لكل فئة"},
+          {"t": "التحويلات بين المستويات"},
+          {"t": "أساليب التقييم والمدخلات غير القابلة للملاحظة"}
+        ]}
+      ]}
+    ],
+    "steps": [
+      {"t": "table", "head": ["الخطوة", "السؤال", "ملاحظة"],
+       "rows": [
+         ["حدد الأصل", "أصل مستقل أم مع التزام؟", "وحدة الحساب"],
+         ["حدد السوق", "السوق الرئيسي؟", "لو مش موجود، الأكثر فائدة"],
+         ["حدد المشاركين", "مين المشتري الافتراضي؟", "مش إنت"],
+         ["اختار الأسلوب", "سوق/دخل/تكلفة", "استخدم أكثر من أسلوب لو مناسب"],
+         ["حدد المستوى", "مدخلات مستوى ١، ٢، أم ٣؟", "الأقل مستوى هو المسيطر"],
+         ["أفصح", "الأساليب والمدخلات", "تفصيل للمستوى ٣"]
+       ]},
+      {"t": "p", "x": "لو تغيّر مستوى الأصل بسبب تغير قابلية الملاحظة، ده تحويل بين المستويات لازم يُفصح عنه في تاريخه."}
+    ],
+    "examples": [
+      {"t": "p", "x": "مثال ١ — تحديد المستوى"},
+      {"t": "p", "x": "سهم مدرج في بورصة نشطة = مستوى ١. سند غير مدرج بسعر مشتق من منحنى فائدة ملحوظ = مستوى ٢. حصة في شركة خاصة مقيمة بنموذج تدفقات = مستوى ٣."},
+      {"t": "p", "x": "مثال ٢ — أفضل استخدام"},
+      {"t": "p", "x": "أرض مساحتها ١٠٠٠ م²، مسموح بالبناء ٤ أدوار. أعلى قيمة هي التطوير السكني: قيمة ٢٠٠٠٠٠٠ ناقص تكاليف التطوير ٦٠٠٠٠٠ = ١٤٠٠٠٠٠. القيمة العادلة = ١٤٠٠٠٠٠ (مش ٢٠٠٠٠٠٠)."},
+      {"t": "calc", "x": [["قيمة الاستخدام الأمثل", "٢٠٠٠٠٠٠"], ["تكاليف التطوير", "(٦٠٠٠٠٠)"], ["القيمة العادلة", "١٤٠٠٠٠٠"]]},
+      {"t": "p", "x": "مثال ٣ — التزام مقيّد"},
+      {"t": "p", "x": "قرض بفائدة ٤٪ والشركة تعتقد إن قيمتها العادلة ٩٠٪ من القيمة الاسمية. القيمة العادلة = سعر تحويله لطرف آخر، مش القيمة الحالية باستخدام معدل الشركة نفسه."}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "استخدام سعر الدخول (ما دفعته) بدل سعر الخروج.",
+        "إضافة خصم «لعدم السيولة» خاص بالشركة مش مستخدم من المشاركين في السوق.",
+        "تحديد المستوى بناءً على الأسلوب المستخدم لا على قابلية ملاحظة المدخلات.",
+        "إغفال أفضل استخدام للأصل غير المالي.",
+        "عدم الإفصاح عن التحويلات بين المستويات."
+      ]}
+    ]
+  },
+  "en": {
+    "idea": [
+      {"t": "p", "x": "IFRS 13 does not tell you when to use fair value; the standard requiring it does. IFRS 13 tells you how to measure it, in the same way across every standard."},
+      {"t": "p", "x": "Fair value is the price received to sell an asset or paid to transfer a liability in an orderly transaction between market participants at the measurement date. It is an exit price, and it is not your own specific price."},
+      {"t": "p", "x": "Three anchors: the specific asset or liability, the principal (or most advantageous) market, and market participants. There is no discount for your own inconvenience or specific costs."},
+      {"t": "note", "x": "A restriction on an asset affects fair value only if market participants would price it."}
+    ],
+    "tree": [
+      {"t": "tree", "x": [
+        {"t": "The hierarchy", "c": [
+          {"t": "Level 1: quoted prices in active markets for identical assets"},
+          {"t": "Level 2: observable inputs other than level 1 prices"},
+          {"t": "Level 3: unobservable inputs"}
+        ]},
+        {"t": "Valuation techniques", "c": [
+          {"t": "Market approach"},
+          {"t": "Income approach (discounted cash flows)"},
+          {"t": "Cost approach (replacement cost)"}
+        ]},
+        {"t": "Special cases", "c": [
+          {"t": "Non-financial assets: highest and best use"},
+          {"t": "Liabilities: the price to transfer them"},
+          {"t": "Non-performance risk is priced"},
+          {"t": "Net position where risks offset"}
+        ]},
+        {"t": "Disclosure", "c": [
+          {"t": "Level for each class"},
+          {"t": "Transfers between levels"},
+          {"t": "Techniques and unobservable inputs"}
+        ]}
+      ]}
+    ],
+    "steps": [
+      {"t": "table", "head": ["Step", "Question", "Note"],
+       "rows": [
+         ["Identify the asset", "Standalone or with a liability?", "Unit of account"],
+         ["Identify the market", "Principal market?", "Otherwise the most advantageous"],
+         ["Identify participants", "Who is the hypothetical buyer?", "Not you"],
+         ["Choose a technique", "Market, income or cost", "Use more than one where helpful"],
+         ["Assign a level", "Level 1, 2 or 3 inputs?", "The lowest significant input wins"],
+         ["Disclose", "Techniques and inputs", "Detailed for level 3"]
+       ]},
+      {"t": "p", "x": "If the level changes because inputs became more or less observable, that is a transfer to disclose at its date."}
+    ],
+    "examples": [
+      {"t": "p", "x": "Example 1 — levels"},
+      {"t": "p", "x": "A listed share in an active market is level 1. An unlisted bond priced off an observable yield curve is level 2. A private company stake valued on a cash flow model is level 3."},
+      {"t": "p", "x": "Example 2 — highest and best use"},
+      {"t": "p", "x": "Land of 1,000 m2 permits four floors. Residential development gives 2,000,000 less 600,000 development cost, so fair value is 1,400,000."},
+      {"t": "calc", "x": [["Value in highest and best use", "2,000,000"], ["Development costs", "(600,000)"], ["Fair value", "1,400,000"]]},
+      {"t": "p", "x": "Example 3 — a liability"},
+      {"t": "p", "x": "A 4% loan the entity thinks is worth 90% of face value. Fair value is the price another party would take it at, not the present value at the entity's own borrowing rate."}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "Using entry price instead of exit price.",
+        "Adding an entity-specific illiquidity discount market participants would not apply.",
+        "Assigning a level from the technique rather than from input observability.",
+        "Ignoring highest and best use for non-financial assets.",
+        "Failing to disclose transfers between levels."
+      ]}
+    ]
+  }
+}

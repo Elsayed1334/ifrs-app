@@ -1,0 +1,153 @@
+{
+  "id": "IAS 2",
+  "slug": "ias-2",
+  "ar_title": "المخزون",
+  "en_title": "Inventories",
+  "ar_sub": "تكلفة المخزون إزاي بتتحسب، وإمتى تنزل لقيمة الاسترداد",
+  "en_sub": "how inventory cost is built, and when it falls to net realisable value",
+  "ar_full": "IAS 2 — المخزون",
+  "en_full": "IAS 2 — Inventories",
+  "ar_desc": "شرح مفصل لمعيار IAS 2: تكلفة المخزون، صافي القيمة القابلة للتحقق، طرق التكلفة، أمثلة محلولة، وأخطاء الامتحان.",
+  "ar": {
+    "idea": [
+      {"t": "p", "x": "المخزون أصل مش بيتحول لنقدية إلا لما يتباع. فالسؤال المحاسبي الحقيقي: أي تكلفة «تتنسب» للوحدة اللي اتباعت، وأي تكلفة تفصل في الشهر ده؟"},
+      {"t": "p", "x": "القاعدة: المخزون يُقاس **بالتكلفة أو صافي القيمة القابلة للتحقق، الأقل**. التكلفة بتقول لك انت صرفت كام، وصافي القيمة بتقول لك السوق هيديك كام. والفرق لو السوق أقل هو خسارة لازم تظهر فورًا، مش تنتظر البيع."},
+      {"t": "p", "x": "المبدأ اللي بيحكم التكلفة: تكلفة الشراء + تكاليف التحويل + أي تكلفة لازمة لوضع المخزون في مكانه وحالته الحالية. أي حاجة بعد كده (تخزين مبالغ فيه، فاقد غير طبيعي، مصاريف بيع) تبقى مصروف."},
+      {"t": "note", "x": "قاعدة ذهنية: تكلفة المخزون بتتوقف عند «جاهز للبيع»، وأي حاجة بعد الجاهزية تروح مصروف."}
+    ],
+    "tree": [
+      {"t": "tree", "x": [
+        {"t": "تكلفة الشراء", "c": [
+          {"t": "سعر الشراء بعد الخصومات"},
+          {"t": "رسوم جمركية ونقل داخلي"},
+          {"t": "ضرائب غير مستردة"}
+        ]},
+        {"t": "تكاليف التحويل", "c": [
+          {"t": "عمالة مباشرة"},
+          {"t": "تكاليف صناعية غير مباشرة متغيرة (كهرباء، مواد مساعدة)"},
+          {"t": "تكاليف صناعية ثابتة تُحمّل على أساس الطاقة الطبيعية"}
+        ]},
+        {"t": "تُستبعد", "c": [
+          {"t": "فاقد غير طبيعي"},
+          {"t": "تكاليف تخزين (إلا اللازمة لمرحلة إنتاج)"},
+          {"t": "مصاريف إدارية عامة"},
+          {"t": "مصاريف بيع"},
+          {"t": "فوائد (إلا في حالات محدودة جدًا)"}
+        ]},
+        {"t": "صافي القيمة القابلة للتحقق (NRV)", "c": [
+          {"t": "سعر البيع المتوقع − تكاليف إتمام − تكاليف بيع"},
+          {"t": "الخسارة تُعترف فورًا"},
+          {"t": "أي ردّ لاحق للقيمة محدود بالتكلفة الأصلية"}
+        ]},
+        {"t": "طرق التكلفة", "c": [
+          {"t": "FIFO / المتوسط المرجح"},
+          {"t": "LIFO ممنوع"},
+          {"t": "التكلفة المعيارية مسموحة لو تعكس النتائج الفعلية"}
+        ]}
+      ]}
+    ],
+    "steps": [
+      {"t": "table", "head": ["الخطوة", "القاعدة", "ملاحظة"],
+       "rows": [
+         ["تحديد التكلفة", "شراء + تحويل + تكاليف لازمة", "التخزين والبيع والإداري مش جزء من التكلفة"],
+         ["تحميل التكاليف الثابتة", "على أساس الطاقة الطبيعية", "لو الإنتاج قل، الزيادة في التحميل تروح مصروف"],
+         ["اختيار الطريقة", "FIFO أو متوسط مرجح", "لازم نفس الطريقة للأصناف المتشابهة"],
+         ["اختبار NRV", "مقارنة بند بند أو مجموعة متشابهة", "التخفيض فردي، ومش على إجمالي المخزون"],
+         ["الإفصاح", "سياسة، قيمة دفترية، مبالغ مصروف", "والقيمة العادلة ناقص تكاليف بيع لو متاحة"]
+       ]},
+      {"t": "p", "x": "نقطة الامتحان: لو الإنتاج أقل من الطاقة الطبيعية، التكلفة الثابتة المحمّلة على الوحدة تتحسب على الطاقة الطبيعية مش على الإنتاج الفعلي، والفرق يروح مصروف. ده بيمنع تضخيم تكلفة المخزون في فترات الركود."}
+    ],
+    "examples": [
+      {"t": "p", "x": "مثال ١ — بناء التكلفة"},
+      {"t": "p", "x": "شحنة: سعر ١٠٠٠٠٠، خصم ٥٠٠٠، شحن ٦٠٠٠، جمارك ٨٠٠٠، تكاليف تخزين ٣٠٠٠، مصاريف بيع ٤٠٠٠."},
+      {"t": "calc", "x": [["السعر بعد الخصم", "٩٥٠٠٠"], ["شحن + جمارك", "١٤٠٠٠"], ["تكلفة المخزون", "١٠٩٠٠٠"], ["تخزين + بيع (مصروف)", "٧٠٠٠"]]},
+      {"t": "p", "x": "مثال ٢ — تحميل التكاليف الثابتة"},
+      {"t": "p", "x": "تكلفة ثابتة شهرية ٦٠٠٠٠، الطاقة الطبيعية ١٠٠٠٠ وحدة، الإنتاج الفعلي ٨٠٠٠ وحدة."},
+      {"t": "calc", "x": [["معدل التحميل (٦٠٠٠٠ ÷ ١٠٠٠٠)", "٦ لكل وحدة"], ["المحمّل على المخزون ٨٠٠٠ × ٦", "٤٨٠٠٠"], ["غير المحمّل (مصروف)", "١٢٠٠٠"]]},
+      {"t": "p", "x": "مثال ٣ — NRV"},
+      {"t": "p", "x": "تكلفة ٥٠٠ وحدة × ٤٠ = ٢٠٠٠٠. سعر البيع المتوقع ٣٨، وتكاليف إتمام وبيع ٤ للوحدة."},
+      {"t": "calc", "x": [["التكلفة", "٢٠٠٠٠"], ["NRV للوحدة ٣٨ − ٤", "٣٤"], ["قيمة NRV", "١٧٠٠٠"], ["خسارة تخفيض", "٣٠٠٠"]]},
+      {"t": "je", "x": [["خسارة تخفيض مخزون", "٣٠٠٠", ""], ["مخزون", "", "٣٠٠٠"]]}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "تحميل التكاليف الثابتة على الإنتاج الفعلي بدل الطاقة الطبيعية في فترات الركود.",
+        "إدخال مصاريف التخزين والبيع في تكلفة المخزون.",
+        "تطبيق NRV على إجمالي المخزون بدل بند بند، فيتخفيض بند يغطي خسارة بند آخر.",
+        "رفع قيمة المخزون فوق التكلفة الأصلية عند تحسن السعر لاحقًا.",
+        "استخدام LIFO أو تغيير الطريقة بدون مبرر وإفصاح."
+      ]}
+    ]
+  },
+  "en": {
+    "idea": [
+      {"t": "p", "x": "Inventory becomes cash only when it is sold, so the real question is: which costs attach to the unit sold, and which costs belong to this period's expense?"},
+      {"t": "p", "x": "Inventory is measured at the lower of cost and net realisable value. Cost tells you what you spent; NRV tells you what the market will give you. If NRV is lower, the loss appears now, not at the point of sale."},
+      {"t": "p", "x": "Cost means purchase cost, conversion cost and whatever else is needed to bring inventory to its present location and condition. Anything after that (excess storage, abnormal waste, selling costs) is an expense."},
+      {"t": "note", "x": "Rule of thumb: cost stops at 'ready for sale'. Everything after that is an expense."}
+    ],
+    "tree": [
+      {"t": "tree", "x": [
+        {"t": "Purchase cost", "c": [
+          {"t": "Purchase price net of discounts"},
+          {"t": "Duties and inbound freight"},
+          {"t": "Non-refundable taxes"}
+        ]},
+        {"t": "Conversion cost", "c": [
+          {"t": "Direct labour"},
+          {"t": "Variable production overhead"},
+          {"t": "Fixed production overhead on normal capacity"}
+        ]},
+        {"t": "Excluded", "c": [
+          {"t": "Abnormal waste"},
+          {"t": "Storage costs (unless needed in production)"},
+          {"t": "General administration"},
+          {"t": "Selling costs"},
+          {"t": "Interest (with narrow exceptions)"}
+        ]},
+        {"t": "Net realisable value", "c": [
+          {"t": "Expected selling price less costs to complete and sell"},
+          {"t": "Write-down recognised immediately"},
+          {"t": "Any reversal is capped at original cost"}
+        ]},
+        {"t": "Cost formulas", "c": [
+          {"t": "FIFO or weighted average"},
+          {"t": "LIFO is prohibited"},
+          {"t": "Standard cost allowed if it approximates actual"}
+        ]}
+      ]}
+    ],
+    "steps": [
+      {"t": "table", "head": ["Step", "Rule", "Note"],
+       "rows": [
+         ["Build the cost", "Purchase plus conversion plus necessary costs", "Storage, selling and admin are excluded"],
+         ["Absorb overheads", "On normal capacity", "Unabsorbed overhead is expensed"],
+         ["Choose a formula", "FIFO or weighted average", "Same formula for similar items"],
+         ["Test NRV", "Item by item or by similar group", "Never on the total inventory"],
+         ["Disclose", "Policy, carrying amount, amounts expensed", "Fair value less costs to sell if available"]
+       ]},
+      {"t": "p", "x": "Exam point: when output is below normal capacity, fixed overhead per unit is based on normal capacity, and the unabsorbed amount is expensed. That stops inventory cost being inflated in a slow period."}
+    ],
+    "examples": [
+      {"t": "p", "x": "Example 1 — building cost"},
+      {"t": "p", "x": "A consignment: price 100,000, discount 5,000, freight 6,000, duty 8,000, storage 3,000, selling 4,000."},
+      {"t": "calc", "x": [["Price after discount", "95,000"], ["Freight and duty", "14,000"], ["Inventory cost", "109,000"], ["Storage and selling (expense)", "7,000"]]},
+      {"t": "p", "x": "Example 2 — absorbing fixed overhead"},
+      {"t": "p", "x": "Fixed overhead 60,000 a month, normal capacity 10,000 units, actual output 8,000 units."},
+      {"t": "calc", "x": [["Absorption rate (60,000 / 10,000)", "6 per unit"], ["Absorbed into inventory 8,000 x 6", "48,000"], ["Unabsorbed (expense)", "12,000"]]},
+      {"t": "p", "x": "Example 3 — NRV write-down"},
+      {"t": "p", "x": "Cost of 500 units at 40 = 20,000. Expected selling price 38, costs to complete and sell 4 per unit."},
+      {"t": "calc", "x": [["Cost", "20,000"], ["NRV per unit (38 - 4)", "34"], ["NRV", "17,000"], ["Write-down", "3,000"]]},
+      {"t": "je", "x": [["Inventory write-down expense", "3,000", ""], ["Inventory", "", "3,000"]]}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "Absorbing fixed overhead on actual output instead of normal capacity.",
+        "Including storage and selling costs in inventory.",
+        "Applying NRV to the whole inventory, letting one line's write-down hide another's gain.",
+        "Writing inventory back above original cost after prices recover.",
+        "Using LIFO, or changing formula without justification and disclosure."
+      ]}
+    ]
+  }
+}

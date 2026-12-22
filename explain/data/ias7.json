@@ -1,0 +1,142 @@
+{
+  "id": "IAS 7",
+  "slug": "ias-7",
+  "ar_title": "قائمة التدفقات النقدية",
+  "en_title": "Statement of Cash Flows",
+  "ar_sub": "النقد الحقيقي: من فين جه، وفين راح، وإزاي تصنّفه",
+  "en_sub": "real cash: where it came from, where it went, and how to classify it",
+  "ar_full": "IAS 7 — قائمة التدفقات النقدية",
+  "en_full": "IAS 7 — Statement of Cash Flows",
+  "ar_desc": "شرح مفصل لمعيار IAS 7: التصنيف، الطريقة المباشرة وغير المباشرة، التسوية، أمثلة محلولة، وأخطاء الامتحان.",
+  "ar": {
+    "idea": [
+      {"t": "p", "x": "قائمة الدخل بتقول لك الربح، لكن الربح مش نقدية. شركة ممكن تعلن ربح كبير وتفلس لأن فلوسها محبوسة في مخزون ومدينين. IAS 7 بيجاوب سؤال واحد: النقد اتحرك إزاي خلال الفترة؟"},
+      {"t": "p", "x": "القائمة بتقسم الحركة النقدية لثلاث أنشطة: تشغيلية (البيع والشراء اليومي)، استثمارية (شراء وبيع أصول طويلة الأجل)، تمويلية (قروض وتوزيعات وأسهم). التقسيم هو اللي بيبيّن جودة الأرباح."},
+      {"t": "p", "x": "قاعدة التصنيف بسيطة: التدفق يتصنف حسب طبيعة النشاط اللي ولّده، مش حسب شكل البند. فائدة القرض تمويلية، وفوائد مقبوضة على استثمار استثماري، وتوزيعات مدفوعة تمويلية (مع سماح بتصنيف الفوائد وال distributions كتشغيلية بسياسة ثابتة)."},
+      {"t": "note", "x": "النقد = نقدية + ما يعادلها (استثمارات قصيرة عالية السيولة، أقل من ٣ شهور، مخاطر تغير قيمتها ضئيلة)."}
+    ],
+    "tree": [
+      {"t": "tree", "x": [
+        {"t": "تشغيلي", "c": [
+          {"t": "تحصيلات من العملاء"},
+          {"t": "مدفوعات للموردين والعاملين"},
+          {"t": "ضريبة الدخل المدفوعة"},
+          {"t": "فوائد مدفوعة (سياسة)"}
+        ]},
+        {"t": "استثماري", "c": [
+          {"t": "شراء/بيع ممتلكات وآلات"},
+          {"t": "شراء/بيع استثمارات"},
+          {"t": "فوائد وأرباح مقبوضة على الاستثمارات"}
+        ]},
+        {"t": "تمويلي", "c": [
+          {"t": "حصيلة إصدار أسهم"},
+          {"t": "قروض جديدة وسداد قروض"},
+          {"t": "توزيعات مدفوعة"},
+          {"t": "مدفوعات إيجار (الجزء الأصلي) — IFRS 16"}
+        ]},
+        {"t": "الطريقتان", "c": [
+          {"t": "مباشر: تحصيلات ومدفوعات إجمالية"},
+          {"t": "غير مباشر: ربح معدّل (يبدأ من الربح قبل الضريبة)"},
+          {"t": "التسوية إلزامية في الطريقة غير المباشرة"}
+        ]}
+      ]}
+    ],
+    "steps": [
+      {"t": "table", "head": ["الخطوة", "الطريقة غير المباشرة", "ملاحظة"],
+       "rows": [
+         ["ابدأ من الربح", "الربح قبل الضريبة", "مش الربح بعد الضريبة — الضريبة تُعرض منفصلة"],
+         ["أضف البنود غير النقدية", "استهلاك، هبوط، مخصصات، خسائر/أرباح إعادة تقييم", "تُضاف لأنها خصمت من الربح بدون نقد"],
+         ["اعكس بنود الاستثمار والتمويل", "أرباح بيع أصول تُخصم", "لأن نقدها ظاهر في الاستثمارية"],
+         ["عدّل رأس المال العامل", "زيادة مدينين/مخزون تُخصم، زيادة دائنين تُضاف", "الحركة في الأرصدة مش في القائمة"],
+         ["الضريبة", "مدفوعة فعلًا خلال الفترة", "من حساب الضريبة مش من قائمة الدخل"],
+         ["التسوية", "رصيد نقد أول + صافي الحركة = رصيد نقد آخر", "لازم تطابق المركز المالي"]
+       ]},
+      {"t": "p", "x": "لو في أثر عملات أجنبية على النقد، يُعرض منفصلًا كبند «أثر تغير أسعار الصرف على النقد» عشان التسوية تظبط."}
+    ],
+    "examples": [
+      {"t": "p", "x": "مثال ١ — من الربح إلى النقد التشغيلي"},
+      {"t": "p", "x": "ربح قبل الضريبة ٤٠٠٠٠٠، استهلاك ٩٠٠٠٠، ربح بيع آلة ٢٠٠٠٠، زيادة مدينين ٦٠٠٠٠، نقص مخزون ٣٠٠٠٠، زيادة دائنين ٢٥٠٠٠."},
+      {"t": "calc", "x": [["ربح قبل الضريبة", "٤٠٠٠٠٠"], ["+ استهلاك", "٩٠٠٠٠"], ["− ربح بيع آلة", "(٢٠٠٠٠)"], ["− زيادة مدينين", "(٦٠٠٠٠)"], ["+ نقص مخزون", "٣٠٠٠٠"], ["+ زيادة دائنين", "٢٥٠٠٠"], ["النقد من التشغيل", "٤٦٥٠٠٠"]]},
+      {"t": "p", "x": "مثال ٢ — تصنيف الفوائد والتوزيعات"},
+      {"t": "p", "x": "فوائد مدفوعة على قرض ٤٠٠٠٠، فوائد مقبوضة على استثمار ٨٠٠٠، توزيعات مدفوعة ١٢٠٠٠٠."},
+      {"t": "p", "x": "السياسة: الفوائد المدفوعة تمويلية، الفوائد المقبوضة استثمارية، التوزيعات تمويلية. لو الشركة اختارت التشغيلية للفوائد، لازم تفصح وتطبّقها بثبات."},
+      {"t": "p", "x": "مثال ٣ — التسوية"},
+      {"t": "p", "x": "نقد أول الفترة ١٥٠٠٠٠، صافي التدفقات: تشغيلي ٤٦٥٠٠٠، استثماري (٢٨٠٠٠٠)، تمويلي (١٤٠٠٠٠)، أثر صرف (٥٠٠٠)."},
+      {"t": "calc", "x": [["نقد أول", "١٥٠٠٠٠"], ["صافي الحركة", "٤٠٠٠٠"], ["أثر الصرف", "٥٠٠٠"], ["نقد آخر", "١٩٥٠٠٠"]]}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "البدء من الربح بعد الضريبة ثم إضافة الضريبة مرة تانية.",
+        "نسيان عكس ربح بيع الأصل (النقد بتاعه في الاستثمارية).",
+        "تصنيف شراء أصل بالتقسيط كأنه مش تدفق — الجزء المدفوع نقدًا يُعرض.",
+        "الخلط بين حركة المخصص (غير نقدية) والمبلغ المدفوع فعليًا.",
+        "عدم مطابقة رصيد النقد آخر القائمة مع المركز المالي."
+      ]}
+    ]
+  },
+  "en": {
+    "idea": [
+      {"t": "p", "x": "Profit is not cash. A company can report a large profit and still run out of money because the profit is tied up in inventory and receivables. IAS 7 answers one question: how did cash actually move?"},
+      {"t": "p", "x": "The statement splits cash flow into operating, investing and financing. That split is what shows the quality of earnings."},
+      {"t": "p", "x": "Classify by the nature of the activity that generated the flow, not by the shape of the item. Interest paid on a loan is financing; interest received on an investment is investing; dividends paid are financing (with a permitted, consistent policy for interest)."},
+      {"t": "note", "x": "Cash means cash plus cash equivalents: short-term, highly liquid investments with original maturities of three months or less."}
+    ],
+    "tree": [
+      {"t": "tree", "x": [
+        {"t": "Operating", "c": [
+          {"t": "Cash received from customers"},
+          {"t": "Payments to suppliers and employees"},
+          {"t": "Income tax paid"},
+          {"t": "Interest paid (policy)"}
+        ]},
+        {"t": "Investing", "c": [
+          {"t": "Purchase or sale of PPE"},
+          {"t": "Purchase or sale of investments"},
+          {"t": "Interest and dividends received on investments"}
+        ]},
+        {"t": "Financing", "c": [
+          {"t": "Proceeds from shares"},
+          {"t": "New loans and repayments"},
+          {"t": "Dividends paid"},
+          {"t": "Lease principal payments under IFRS 16"}
+        ]},
+        {"t": "Two methods", "c": [
+          {"t": "Direct: gross receipts and payments"},
+          {"t": "Indirect: profit adjusted"},
+          {"t": "A reconciliation is required under the indirect method"}
+        ]}
+      ]}
+    ],
+    "steps": [
+      {"t": "table", "head": ["Step", "Indirect method", "Note"],
+       "rows": [
+         ["Start from profit", "Profit before tax", "Tax is presented separately"],
+         ["Add back non-cash items", "Depreciation, impairment, provisions", "They reduced profit without cash"],
+         ["Reverse investing and financing gains", "Deduct gain on disposal", "Its cash sits in investing"],
+         ["Adjust working capital", "Increase in receivables or inventory deducts; increase in payables adds", "Movement in balances, not the balance itself"],
+         ["Tax", "Tax actually paid in the period", "From the tax account, not the income statement"],
+         ["Reconcile", "Opening cash plus net movement equals closing cash", "Must agree to the statement of financial position"]
+       ]},
+      {"t": "p", "x": "Foreign exchange effects on cash are shown as a separate line so the reconciliation works."}
+    ],
+    "examples": [
+      {"t": "p", "x": "Example 1 — from profit to operating cash"},
+      {"t": "p", "x": "Profit before tax 400,000; depreciation 90,000; gain on disposal 20,000; increase in receivables 60,000; decrease in inventory 30,000; increase in payables 25,000."},
+      {"t": "calc", "x": [["Profit before tax", "400,000"], ["+ Depreciation", "90,000"], ["- Gain on disposal", "(20,000)"], ["- Increase in receivables", "(60,000)"], ["+ Decrease in inventory", "30,000"], ["+ Increase in payables", "25,000"], ["Cash from operations", "465,000"]]},
+      {"t": "p", "x": "Example 2 — classifying interest and dividends"},
+      {"t": "p", "x": "Interest paid 40,000; interest received 8,000; dividends paid 120,000. Policy: interest paid is financing, interest received is investing, dividends are financing, applied consistently."},
+      {"t": "p", "x": "Example 3 — the reconciliation"},
+      {"t": "p", "x": "Opening cash 150,000; operating 465,000; investing (280,000); financing (140,000); exchange effect 5,000."},
+      {"t": "calc", "x": [["Opening cash", "150,000"], ["Net movement", "40,000"], ["Exchange effect", "5,000"], ["Closing cash", "195,000"]]}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "Starting from profit after tax and then adding tax again.",
+        "Forgetting to reverse the gain on disposal.",
+        "Ignoring the cash paid for an asset bought in instalments.",
+        "Confusing a non-cash provision movement with the amount actually paid.",
+        "Closing cash that does not agree to the statement of financial position."
+      ]}
+    ]
+  }
+}

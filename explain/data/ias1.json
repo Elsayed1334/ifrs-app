@@ -1,0 +1,148 @@
+{
+  "id": "IAS 1",
+  "slug": "ias-1",
+  "ar_title": "عرض القوائم المالية",
+  "en_title": "Presentation of Financial Statements",
+  "ar_sub": "إيه القوائم الخمسة، وترتيبها، والحد الأدنى اللي لازم يظهر",
+  "en_sub": "the five statements, their order, and the minimum that must appear",
+  "ar_full": "IAS 1 — عرض القوائم المالية",
+  "en_full": "IAS 1 — Presentation of Financial Statements",
+  "ar_desc": "شرح مفصل لمعيار IAS 1: الفكرة، شجرة المفاهيم، القوائم الخمسة خطوة بخطوة، أمثلة محلولة، وأخطاء الامتحان.",
+  "ar": {
+    "idea": [
+      {"t": "p", "x": "IAS 1 مش معيار قياس — هو معيار عرض. مابيقولش لك تعترف بإيه، لكن بيقول لك إزاي تعرض اللي اعترفت بيه بشكل مقارن ومفهوم، وبأي حد أدنى من البنود، عشان قارئ خارجي يقدر يقارن شركتين ويقارن سنة بسنة."},
+      {"t": "p", "x": "الفكرة الحاكمة: مجموعة كاملة من القوائم المالية = ٥ قوائم + إيضاحات. أي حاجة ناقصة معناها إن المجموعة مش كاملة، وده بيمنع المدقق من إبداء رأي بدون تحفظ."},
+      {"t": "p", "x": "المعيار بيركز على ثلاث كلمات: المقارنة (سنة سابقة)، الأهمية النسبية (تجميع وفصل)، والاستمرارية في العرض (نفس الترتيب كل سنة إلا لو في مبرر)."},
+      {"t": "note", "x": "مبدأ أساسي: ممنوع المقاصة بين أصل والتزام أو إيراد ومصروف إلا لو معيار تاني يسمح بها صراحة."}
+    ],
+    "tree": [
+      {"t": "tree", "x": [
+        {"t": "مجموعة كاملة", "c": [
+          {"t": "قائمة المركز المالي (أصول، التزامات، حقوق ملكية)"},
+          {"t": "قائمة الربح أو الخسارة والدخل الشامل الآخر (قائمة أو قائمتين)"},
+          {"t": "قائمة التغيرات في حقوق الملكية"},
+          {"t": "قائمة التدفقات النقدية (IAS 7)"},
+          {"t": "الإيضاحات + السياسات المحاسبية المهمة + معلومات مقارنة"}
+        ]},
+        {"t": "المبادئ", "c": [
+          {"t": "العرض العادل والامتثال للمعايير"},
+          {"t": "الاستمرارية (going concern)"},
+          {"t": "أساس الاستحقاق"},
+          {"t": "الأهمية النسبية والتجميع"},
+          {"t": "عدم المقاصة"},
+          {"t": "تكرار العرض سنة بسنة"}
+        ]},
+        {"t": "البنود الإلزامية", "c": [
+          {"t": "المركز المالي: ممتلكات وآلات، أصول غير ملموسة، استثمارات، مخزون، مدينون، نقدية، التزامات مالية، مخصصات، حقوق ملكية"},
+          {"t": "الأرباح: إيراد، تكلفة تمويل، حصة من شركات زميلة، مصروف ضريبة، إجمالي الدخل الشامل"},
+          {"t": "الدخل الشامل الآخر: بنود لا تُعاد تصنيفها وبنود قد تُعاد"}
+        ]},
+        {"t": "التبويب", "c": [
+          {"t": "متداول/غير متداول (أو حسب السيولة)"},
+          {"t": "قصير الأجل: يُسدد خلال ١٢ شهرًا أو ضمن دورة التشغيل"}
+        ]}
+      ]}
+    ],
+    "steps": [
+      {"t": "table", "head": ["القائمة", "الاعتراف/المحتوى", "القياس", "الإفصاح"],
+       "rows": [
+         ["المركز المالي", "أرصدة في تاريخ محدد", "صافي القيمة الدفترية لكل بند", "تفصيل البنود حسب الطبيعة أو الوظيفة"],
+         ["الربح أو الخسارة", "كل إيراد ومصروف الفترة", "بالاستحقاق", "بنود غير عادية تُفصح منفصلة"],
+         ["الدخل الشامل الآخر", "بنود لم تُحقّق بعد", "صافي بعد الضريبة", "فصل ما يمكن إعادة تصنيفه"],
+         ["التغيرات في حقوق الملكية", "كل حركة في حقوق الملكية", "رصيد أول + حركات = رصيد آخر", "كل بند منفصل (أسهم، فائض، أرباح مدورة)"],
+         ["التدفقات النقدية", "حركة النقد الفعلية", "IAS 7", "تشغيل/استثمار/تمويل"]
+       ]},
+      {"t": "p", "x": "الحد الأدنى على وجه قائمة المركز المالي: الممتلكات والآلات، الاستثمارات العقارية، الأصول غير الملموسة، الأصول المالية، الاستثمارات في شركات زميلة، المخزون، المدينون، النقدية، المخصصات، الالتزامات المالية، الالتزامات الضريبية، حقوق الملكية المصنفة."},
+      {"t": "p", "x": "الاستمرارية: لو الإدارة عندها نية لتصفية الشركة أو إيقاف النشاط، لازم تفصح. ولو في شكوك جوهرية على الاستمرارية، لازم تفصح عن الشكوك — والامتحان بيحب السؤال ده."}
+    ],
+    "examples": [
+      {"t": "p", "x": "مثال ١ — تصنيف متداول/غير متداول"},
+      {"t": "p", "x": "قرض بنكي بـ٢٠٠٠٠٠ يُسدد كاملًا خلال ١٤ شهرًا، والشركة تخطط لإعادة تمويله طويل الأجل قبل تاريخ القوائم."},
+      {"t": "p", "x": "لو إعادة التمويل تمت فعلًا قبل تاريخ إصدار القوائم → يبقى غير متداول. لو مجرد نية → يبقى متداول. النية لوحدها مش كافية."},
+      {"t": "p", "x": "مثال ٢ — إعادة تصنيف بالرجعي"},
+      {"t": "p", "x": "شركة غيّرت عرض مصروف الاستهلاك من بند منفصل إلى داخل تكلفة المبيعات، لأن ده أوضح. التغيير عرض وليس سياسة محاسبية."},
+      {"t": "calc", "x": [["تكلفة المبيعات بعد إعادة التصنيف", "١٢٠٠٠٠٠"], ["مصروف الاستهلاك المنقول", "١٥٠٠٠٠"], ["الأثر على إجمالي الربح", "صفر"]]},
+      {"t": "p", "x": "تُطبَّق إعادة التصنيف على السنة السابقة أيضًا (بشكل رجعي) عشان المقارنة تبقى ممكنة."},
+      {"t": "p", "x": "مثال ٣ — الدخل الشامل الآخر"},
+      {"t": "p", "x": "أرباح الفترة ٥٠٠٠٠٠. إعادة تقييم ممتلكات بزيادة ٨٠٠٠٠ (بعد الضريبة)، وتغيرات في القيمة العادلة لاستثمارات مالية ٢٠٠٠٠ خسارة."},
+      {"t": "calc", "x": [["ربح الفترة", "٥٠٠٠٠٠"], ["دخل شامل آخر", "٦٠٠٠٠"], ["إجمالي الدخل الشامل", "٥٦٠٠٠٠"]]}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "الخلط بين تغيير السياسة المحاسبية (رجعي + تعديل افتتاحي) وتغيير العرض (إعادة تصنيف فقط).",
+        "تصنيف قرض متداول بالنية بدل التنفيذ الفعلي لإعادة التمويل.",
+        "إغفال قائمة التغيرات في حقوق الملكية والاكتفاء بالأرباح المدورة في المركز المالي.",
+        "عرض بنود الدخل الشامل الآخر صافي بدون الضريبة أو بدون فصل البنود القابلة لإعادة التصنيف.",
+        "المقاصة بين أصل والتزام في المركز المالي بدون حق قانوني وممارسة فعلية للمقاصة."
+      ]}
+    ]
+  },
+  "en": {
+    "idea": [
+      {"t": "p", "x": "IAS 1 is not a measurement standard. It tells you how to present what you have already recognised: comparable, understandable, with a minimum set of lines, so an outside reader can compare companies and compare one year with the next."},
+      {"t": "p", "x": "A complete set of financial statements is five statements plus notes. Miss one and the set is incomplete, which stops an auditor from giving a clean opinion."},
+      {"t": "p", "x": "Three ideas run through it: comparability (prior year), materiality (aggregate or separate), and consistency of presentation unless a change is justified."},
+      {"t": "note", "x": "Core rule: no offsetting of assets against liabilities, or income against expenses, unless another standard requires or permits it."}
+    ],
+    "tree": [
+      {"t": "tree", "x": [
+        {"t": "Complete set", "c": [
+          {"t": "Statement of financial position"},
+          {"t": "Statement of profit or loss and OCI (one statement or two)"},
+          {"t": "Statement of changes in equity"},
+          {"t": "Statement of cash flows (IAS 7)"},
+          {"t": "Notes, significant accounting policies and comparative information"}
+        ]},
+        {"t": "Principles", "c": [
+          {"t": "Fair presentation and compliance"},
+          {"t": "Going concern"},
+          {"t": "Accrual basis"},
+          {"t": "Materiality and aggregation"},
+          {"t": "No offsetting"},
+          {"t": "Consistency year to year"}
+        ]},
+        {"t": "Minimum lines", "c": [
+          {"t": "Position: PPE, intangibles, investments, inventory, receivables, cash, financial liabilities, provisions, equity"},
+          {"t": "Profit or loss: revenue, finance cost, share of associates, tax expense, total comprehensive income"},
+          {"t": "OCI: items never reclassified and items that may be reclassified"}
+        ]},
+        {"t": "Classification", "c": [
+          {"t": "Current and non-current, or liquidity order"},
+          {"t": "Current: settled within 12 months or within the operating cycle"}
+        ]}
+      ]}
+    ],
+    "steps": [
+      {"t": "table", "head": ["Statement", "Content", "Measurement", "Disclosure"],
+       "rows": [
+         ["Financial position", "Balances at a date", "Net carrying amount of each line", "Detail by nature or function"],
+         ["Profit or loss", "All income and expenses of the period", "Accrual basis", "Unusual items disclosed separately"],
+         ["Other comprehensive income", "Items not yet realised", "Net of tax", "Split reclassifiable and non-reclassifiable"],
+         ["Changes in equity", "Every movement in equity", "Opening plus movements equals closing", "Each component separately"],
+         ["Cash flows", "Actual cash movement", "IAS 7", "Operating, investing, financing"]
+       ]},
+      {"t": "p", "x": "Going concern matters here: if management intends to liquidate or cease trading, that must be disclosed. Material uncertainties about going concern must be disclosed too, and exams test this often."}
+    ],
+    "examples": [
+      {"t": "p", "x": "Example 1 — current or non-current"},
+      {"t": "p", "x": "A bank loan of 200,000 is repayable in 14 months and the company plans to refinance long term before the reporting date."},
+      {"t": "p", "x": "If the refinancing is actually completed before the statements are issued, the loan is non-current. If it is only an intention, it stays current. Intention alone is not enough."},
+      {"t": "p", "x": "Example 2 — reclassification"},
+      {"t": "p", "x": "A company moves depreciation expense from a separate line into cost of sales because it is clearer. This is a presentation change, not an accounting policy change."},
+      {"t": "calc", "x": [["Cost of sales after reclassification", "1,200,000"], ["Depreciation moved in", "150,000"], ["Effect on gross profit", "nil"]]},
+      {"t": "p", "x": "The prior year is restated for the reclassification so the comparison still works."},
+      {"t": "p", "x": "Example 3 — other comprehensive income"},
+      {"t": "p", "x": "Profit for the period 500,000; a revaluation gain of 80,000 after tax; a fair value loss on financial investments of 20,000."},
+      {"t": "calc", "x": [["Profit for the period", "500,000"], ["Other comprehensive income", "60,000"], ["Total comprehensive income", "560,000"]]}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "Confusing a change of accounting policy (retrospective, with an opening adjustment) with a presentation change (reclassification only).",
+        "Classifying a loan as non-current on intention rather than completed refinancing.",
+        "Omitting the statement of changes in equity.",
+        "Presenting OCI before tax, or without splitting items that may be reclassified.",
+        "Offsetting an asset against a liability without a legal right and an intention to settle net."
+      ]}
+    ]
+  }
+}

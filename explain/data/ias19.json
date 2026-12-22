@@ -1,0 +1,140 @@
+{
+  "id": "IAS 19",
+  "slug": "ias-19",
+  "ar_title": "منافع الموظفين",
+  "en_title": "Employee Benefits",
+  "ar_sub": "الرواتب والإجازات والمكافآت وصناديق التقاعد — كل واحد ليه معالجة مختلفة",
+  "en_sub": "salaries, leave, bonuses and pension plans each need different accounting",
+  "ar_full": "IAS 19 — منافع الموظفين",
+  "en_full": "IAS 19 — Employee Benefits",
+  "ar_desc": "شرح مفصل لمعيار IAS 19: المنافع قصيرة الأجل، ما بعد التقاعد، المكافأة المحددة مقابل المساهمة المحددة، أمثلة محلولة، وأخطاء الامتحان.",
+  "ar": {
+    "idea": [
+      {"t": "p", "x": "المعيار بيقسّم منافع الموظفين لأربع مجموعات: قصيرة الأجل (رواتب وإجازات)، ما بعد التقاعد (معاشات)، منافع أخرى طويلة الأجل، ومنافع نهاية الخدمة. كل مجموعة ليها توقيت اعتراف مختلف."},
+      {"t": "p", "x": "المبدأ الحاكم: المنفعة تُعترف كمصروف عندما يقدّم الموظف الخدمة، مش عندما تُدفع النقدية. فإجازة اتراكمت ومتحصلش = التزام."},
+      {"t": "p", "x": "أهم فرق في المعيار: خطط المساهمة المحددة (defined contribution) بسيطة — تدفع مبلغ وتخلص. وخطط المكافأة المحددة (defined benefit) معقدة — إنت اللي شايل المخاطر، فلازم تحسب التزامًا بالقيمة الحالية وتراجع كل سنة."},
+      {"t": "note", "x": "في المكافأة المحددة: صافي الالتزام = القيمة الحالية للالتزام − القيمة العادلة لأصول الخطة. لو سالب يبقى أصل بس بحد أقصى."}
+    ],
+    "tree": [
+      {"t": "tree", "x": [
+        {"t": "قصيرة الأجل", "c": [
+          {"t": "رواتب وأجور — مصروف مع الخدمة"},
+          {"t": "إجازات مدفوعة — تُستحق مع التراكم"},
+          {"t": "مكافآت — لو التزام حالي بسبب خدمة سابقة"}
+        ]},
+        {"t": "ما بعد التقاعد", "c": [
+          {"t": "مساهمة محددة: مصروف = المساهمة"},
+          {"t": "مكافأة محددة: التزام بالقيمة الحالية"},
+          {"t": "مخاطر إعادة القياس → الدخل الشامل الآخر"},
+          {"t": "صافي فائدة على صافي الالتزام → الأرباح"}
+        ]},
+        {"t": "طويلة الأجل أخرى", "c": [
+          {"t": "إجازة تفرغ، مكافأة خدمة طويلة"},
+          {"t": "تُخصم للقيمة الحالية"},
+          {"t": "إعادة القياس تُعترف فورًا في الأرباح"}
+        ]},
+        {"t": "نهاية الخدمة", "c": [
+          {"t": "مكافأة نهاية الخدمة"},
+          {"t": "تُعترف عند تقديم الخدمة"},
+          {"t": "لو مشروط بالاستمرار: تُوزّع على فترة الاستحقاق"}
+        ]}
+      ]}
+    ],
+    "steps": [
+      {"t": "table", "head": ["البند", "الاعتراف", "القياس", "أين يُعترف بالتغير؟"],
+       "rows": [
+         ["راتب", "مع الخدمة", "المبلغ المستحق", "الأرباح"],
+         ["إجازة متراكمة", "مع الخدمة", "المبلغ المتوقع دفعه", "الأرباح"],
+         ["مساهمة محددة", "مع الخدمة", "المساهمة المطلوبة", "الأرباح"],
+         ["مكافأة محددة: تكلفة خدمة", "مع الخدمة", "القيمة الحالية (طريقة الوحدة المتوقعة)", "الأرباح"],
+         ["مكافأة محددة: صافي فائدة", "على مدار السنة", "صافي الالتزام × معدل الخصم", "الأرباح"],
+         ["إعادة القياس", "عند حدوثها", "خبرة/فروض/عائد الأصول", "الدخل الشامل الآخر"]
+       ]},
+      {"t": "p", "x": "إعادة القياس (actuarial gains and losses) لا تُعاد للأرباح أبدًا — تتنقل داخل حقوق الملكية فقط. ده فرق مهم عن باقي المعايير."}
+    ],
+    "examples": [
+      {"t": "p", "x": "مثال ١ — إجازات متراكمة"},
+      {"t": "p", "x": "٥٠ موظف، متوسط راتب يومي ٣٠٠، كل واحد له ٤ أيام متراكمة غير مستخدمة."},
+      {"t": "calc", "x": [["أيام متراكمة ٥٠ × ٤", "٢٠٠"], ["التكلفة ٢٠٠ × ٣٠٠", "٦٠٠٠٠"], ["الالتزام", "٦٠٠٠٠"]]},
+      {"t": "je", "x": [["مصروف رواتب", "٦٠٠٠٠", ""], ["التزام إجازات", "", "٦٠٠٠٠"]]},
+      {"t": "p", "x": "مثال ٢ — مكافأة محددة"},
+      {"t": "p", "x": "القيمة الحالية للالتزام أول السنة ٥٠٠٠٠٠، القيمة العادلة للأصول ٤٢٠٠٠٠، تكلفة خدمة ٦٠٠٠٠، خصم ٥٪، خسارة إعادة قياس ٢٥٠٠٠."},
+      {"t": "calc", "x": [["صافي الالتزام أول السنة", "٨٠٠٠٠"], ["صافي الفائدة ٨٠٠٠٠×٥٪", "٤٠٠٠"], ["تكلفة الخدمة", "٦٠٠٠٠"], ["مصروف الأرباح", "٦٤٠٠٠"], ["خسارة إعادة قياس → OCI", "٢٥٠٠٠"]]},
+      {"t": "p", "x": "مثال ٣ — مساهمة محددة"},
+      {"t": "p", "x": "الشركة تدفع ٨٪ من راتب ١٠٠٠٠٠٠ في صندوق. المصروف ٨٠٠٠٠، ومفيش أي التزام إضافي بعد الدفع."}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "معالجة خطة المكافأة المحددة كمساهمة محددة (تجاهل الالتزام بالقيمة الحالية).",
+        "وضع إعادة القياس في الأرباح بدل الدخل الشامل الآخر.",
+        "الاعتراف بالإجازات فقط عند الدفع بدل التراكم.",
+        "احتساب صافي الفائدة على الالتزام الإجمالي بدل الصافي.",
+        "الاعتراف بأصل خطة مكافأة بدون حد أقصى أو بدون قابلية استرداد."
+      ]}
+    ]
+  },
+  "en": {
+    "idea": [
+      {"t": "p", "x": "IAS 19 groups employee benefits into four buckets: short-term (salaries, leave), post-employment (pensions), other long-term, and termination benefits. Each has its own recognition timing."},
+      {"t": "p", "x": "The governing principle: recognise the benefit as an expense when the employee provides the service, not when cash is paid. Accrued unused leave is therefore a liability."},
+      {"t": "p", "x": "The big distinction is between defined contribution plans, which are simple, and defined benefit plans, where the employer carries the risk and must measure a present value obligation every year."},
+      {"t": "note", "x": "Defined benefit: net liability equals the present value of the obligation less the fair value of plan assets, with a ceiling if that becomes an asset."}
+    ],
+    "tree": [
+      {"t": "tree", "x": [
+        {"t": "Short-term", "c": [
+          {"t": "Salaries expensed as service is given"},
+          {"t": "Paid leave accrues"},
+          {"t": "Bonuses where a present obligation exists"}
+        ]},
+        {"t": "Post-employment", "c": [
+          {"t": "Defined contribution: expense equals the contribution"},
+          {"t": "Defined benefit: present value obligation"},
+          {"t": "Remeasurements go to OCI"},
+          {"t": "Net interest on the net liability goes to profit or loss"}
+        ]},
+        {"t": "Other long-term", "c": [
+          {"t": "Sabbatical, long-service awards"},
+          {"t": "Discounted to present value"},
+          {"t": "Remeasurements go to profit or loss immediately"}
+        ]},
+        {"t": "Termination", "c": [
+          {"t": "Recognised when the obligation arises"},
+          {"t": "If conditional on future service, spread over the vesting period"}
+        ]}
+      ]}
+    ],
+    "steps": [
+      {"t": "table", "head": ["Item", "Recognition", "Measurement", "Where the change goes"],
+       "rows": [
+         ["Salary", "As service is provided", "Amount due", "Profit or loss"],
+         ["Accumulated leave", "As service is provided", "Expected amount payable", "Profit or loss"],
+         ["Defined contribution", "As service is provided", "Contribution required", "Profit or loss"],
+         ["Defined benefit service cost", "As service is provided", "Present value using the projected unit method", "Profit or loss"],
+         ["Defined benefit net interest", "Over the year", "Net liability times discount rate", "Profit or loss"],
+         ["Remeasurements", "When they occur", "Experience, assumptions, asset returns", "Other comprehensive income"]
+       ]},
+      {"t": "p", "x": "Remeasurements are never recycled to profit or loss; they move within equity. That is unusual across IFRS and examiners test it."}
+    ],
+    "examples": [
+      {"t": "p", "x": "Example 1 — accumulated leave"},
+      {"t": "p", "x": "50 employees, average daily wage 300, four unused days each."},
+      {"t": "calc", "x": [["Days 50 x 4", "200"], ["Cost 200 x 300", "60,000"], ["Liability", "60,000"]]},
+      {"t": "je", "x": [["Salaries expense", "60,000", ""], ["Leave liability", "", "60,000"]]},
+      {"t": "p", "x": "Example 2 — defined benefit"},
+      {"t": "p", "x": "Opening present value of obligation 500,000; plan assets 420,000; service cost 60,000; discount rate 5%; remeasurement loss 25,000."},
+      {"t": "calc", "x": [["Opening net liability", "80,000"], ["Net interest 80,000 x 5%", "4,000"], ["Service cost", "60,000"], ["Expense in profit or loss", "64,000"], ["Remeasurement loss to OCI", "25,000"]]},
+      {"t": "p", "x": "Example 3 — defined contribution"},
+      {"t": "p", "x": "The company pays 8% of a 1,000,000 payroll into a fund. The expense is 80,000 and there is no further obligation."}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "Treating a defined benefit plan as defined contribution.",
+        "Putting remeasurements through profit or loss instead of OCI.",
+        "Recognising leave only when paid rather than as it accrues.",
+        "Calculating net interest on the gross obligation rather than the net liability.",
+        "Recognising a plan asset without applying the asset ceiling."
+      ]}
+    ]
+  }
+}

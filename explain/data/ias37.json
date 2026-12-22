@@ -1,0 +1,153 @@
+{
+  "id": "IAS 37",
+  "slug": "ias-37",
+  "ar_title": "المخصصات والالتزامات المحتملة والأصول المحتملة",
+  "en_title": "Provisions, Contingent Liabilities and Contingent Assets",
+  "ar_sub": "إمتى تعمل مخصص، وإمتى تفصح بس، وإمتى متقولش حاجة",
+  "en_sub": "when to provide, when to disclose only, and when to say nothing",
+  "ar_full": "IAS 37 — المخصصات والالتزامات المحتملة والأصول المحتملة",
+  "en_full": "IAS 37 — Provisions, Contingent Liabilities and Contingent Assets",
+  "ar_desc": "شرح مفصل لمعيار IAS 37: شروط الاعتراف، القياس، الخصم، الالتزامات المحتملة، أمثلة محلولة، وأخطاء الامتحان.",
+  "ar": {
+    "idea": [
+      {"t": "p", "x": "المخصص مش «حجز احتياطي للأيام الصعبة». المخصص التزام حقيقي، بس مقداره أو توقيته مش مؤكد. المعيار بيفرّق بين ثلاث حالات: التزام مؤكد ومقاس (يُعترف)، التزام محتمل (يُفصح)، وحاجة ممكن تحدث (متقولش حاجة)."},
+      {"t": "p", "x": "شروط الاعتراف الثلاثة مع بعض: (١) التزام حالي ناتج عن حدث سابق، (٢) احتمال كبير (أكثر من ٥٠٪) لخروج منافع، (٣) مبلغ يمكن قياسه بشكل موثوق. لو أي شرط سقط، مفيش مخصص."},
+      {"t": "p", "x": "«احتمال كبير» في المعيار معناها probable — أكثر احتمالًا من غيرها. الفرق عن «محتمل ممكن» (possible) هو الفرق بين مخصص وإفصاح."},
+      {"t": "note", "x": "ممنوع تعمل مخصص لخسائر تشغيلية مستقبلية، أو لالتزام هينشأ مستقبلًا. المخصص لازم يكون لالتزام **حالي** بسبب حدث ماضي."}
+    ],
+    "tree": [
+      {"t": "tree", "x": [
+        {"t": "الاعتراف", "c": [
+          {"t": "التزام حالي (قانوني أو ضمني)"},
+          {"t": "حدث سابق إلزامي"},
+          {"t": "تدفق منافع محتمل بدرجة كبيرة"},
+          {"t": "قياس موثوق"}
+        ]},
+        {"t": "القياس", "c": [
+          {"t": "أفضل تقدير للتكلفة المطلوبة"},
+          {"t": "خصم للقيمة الزمنية لو الأثر جوهري"},
+          {"t": "مراعاة المخاطر وعدم اليقين"},
+          {"t": "مراجعة كل سنة وإطفاء الأثر الزمني كمصروف تمويل"}
+        ]},
+        {"t": "الالتزامات المحتملة", "c": [
+          {"t": "التزام ممكن لم يتأكد وجوده"},
+          {"t": "أو التزام حالي غير قادر على قياسه"},
+          {"t": "لا يُعترف — يُفصح إلا لو احتمال الخروج بعيد"}
+        ]},
+        {"t": "الأصول المحتملة", "c": [
+          {"t": "لا تُعترف أبدًا"},
+          {"t": "تُفصح لو محتملة"},
+          {"t": "تُعترف فقط لو تحققت فعليًا"}
+        ]},
+        {"t": "حالات خاصة", "c": [
+          {"t": "عقد خاسر (onerous) → مخصص"},
+          {"t": "إعادة هيكلة → مخصص فقط لو خطة تفصيلية والتزام معلن"},
+          {"t": "ضمانات → مخصص بحسب الخبرة"},
+          {"t": "قضايا قانونية → مخصص بحسب رأي الخبراء"}
+        ]}
+      ]}
+    ],
+    "steps": [
+      {"t": "table", "head": ["الحالة", "الاعتراف", "القياس", "الإفصاح"],
+       "rows": [
+         ["التزام حالي + احتمال كبير + قياس موثوق", "مخصص", "أفضل تقدير + خصم", "حركة المخصص وأسباب عدم التأكد"],
+         ["التزام محتمل", "لا", "—", "طبيعة الالتزام وتقدير الأثر"],
+         ["احتمال بعيد", "لا", "—", "لا شيء"],
+         ["أصل محتمل", "لا", "—", "لو محتمل، مع الإشارة لعدم اليقين"],
+         ["عقد خاسر", "مخصص", "أقل تكلفة للخروج", "طبيعة العقد"]
+       ]},
+      {"t": "p", "x": "لو المسؤولية مشتركة مع أطراف تانية، تقيّم الالتزام كامل ثم تعترف بالحصة المتوقعة من الأطراف التانية كأصل منفصل فقط لو الاسترداد مؤكد تقريبًا."}
+    ],
+    "examples": [
+      {"t": "p", "x": "مثال ١ — مخصص ضمان"},
+      {"t": "p", "x": "باعت ٥٠٠٠ وحدة بضمان. الخبرة: ٢٪ من الوحدات بترجع بتكلفة إصلاح ٤٠ للوحدة."},
+      {"t": "calc", "x": [["الوحدات المتوقعة ٥٠٠٠ × ٢٪", "١٠٠"], ["التكلفة ١٠٠ × ٤٠", "٤٠٠٠"], ["المخصص", "٤٠٠٠"]]},
+      {"t": "je", "x": [["مصروف ضمان", "٤٠٠٠", ""], ["مخصص ضمان", "", "٤٠٠٠"]]},
+      {"t": "p", "x": "مثال ٢ — خصم القيمة الزمنية"},
+      {"t": "p", "x": "التزام إزالة منشأة بعد ٥ سنين بتكلفة متوقعة ١٠٠٠٠٠، ومعدل الخصم ٨٪. القيمة الحالية ٦٨٠٥٨ تقريبًا."},
+      {"t": "calc", "x": [["التكلفة المستقبلية", "١٠٠٠٠٠"], ["القيمة الحالية اليوم", "٦٨٠٥٨"], ["مصروف تمويل السنة الأولى ٨٪", "٥٤٤٥"]]},
+      {"t": "p", "x": "مثال ٣ — التزام محتمل"},
+      {"t": "p", "x": "دعوى قضائية برقم كبير، ورأي المستشار القانوني إن الخسارة «ممكنة» مش «محتملة». مفيش مخصص، وإفصاح عن طبيعة الدعوى وتقدير الأثر."}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "عمل مخصص لخسائر تشغيلية مستقبلية أو لالتزام مستقبلي.",
+        "الخلط بين «محتمل بدرجة كبيرة» و«ممكن» فيتحول إفصاح لمخصص أو العكس.",
+        "نسيان خصم القيمة الزمنية في الالتزامات طويلة الأجل.",
+        "الاعتراف بأصل تعويض قبل تأكده تقريبًا.",
+        "الاعتراف بأصل محتمل (ربح دعوى) قبل الحكم النهائي."
+      ]}
+    ]
+  },
+  "en": {
+    "idea": [
+      {"t": "p", "x": "A provision is not a rainy-day reserve. It is a real liability where the amount or timing is uncertain. IAS 37 separates three outcomes: a present obligation that can be measured (recognise), a possible obligation (disclose), and a remote possibility (say nothing)."},
+      {"t": "p", "x": "Three conditions must all hold: a present obligation from a past event, a probable outflow of resources, and a reliable estimate. If any one fails, there is no provision."},
+      {"t": "p", "x": "'Probable' means more likely than not. The gap between probable and merely possible is the gap between a provision and a disclosure."},
+      {"t": "note", "x": "You cannot provide for future operating losses or a future obligation. The obligation must already exist because of a past event."}
+    ],
+    "tree": [
+      {"t": "tree", "x": [
+        {"t": "Recognition", "c": [
+          {"t": "Present obligation, legal or constructive"},
+          {"t": "Obligating past event"},
+          {"t": "Probable outflow"},
+          {"t": "Reliable estimate"}
+        ]},
+        {"t": "Measurement", "c": [
+          {"t": "Best estimate of the cost required"},
+          {"t": "Discount when the time value is material"},
+          {"t": "Consider risks and uncertainties"},
+          {"t": "Review each year and unwrap the discount as finance cost"}
+        ]},
+        {"t": "Contingent liabilities", "c": [
+          {"t": "Possible obligation not yet confirmed"},
+          {"t": "Or present obligation that cannot be measured"},
+          {"t": "Never recognised; disclosed unless the outflow is remote"}
+        ]},
+        {"t": "Contingent assets", "c": [
+          {"t": "Never recognised"},
+          {"t": "Disclosed when probable"},
+          {"t": "Recognised only when virtually certain"}
+        ]},
+        {"t": "Special cases", "c": [
+          {"t": "Onerous contracts: provide for the lower cost of exiting"},
+          {"t": "Restructuring: only with a detailed plan and a valid expectation"},
+          {"t": "Warranties: provision based on experience"},
+          {"t": "Legal claims: provision based on expert advice"}
+        ]}
+      ]}
+    ],
+    "steps": [
+      {"t": "table", "head": ["Situation", "Recognise", "Measure", "Disclose"],
+       "rows": [
+         ["Present obligation, probable, measurable", "Provision", "Best estimate plus discount", "Movements and uncertainties"],
+         ["Possible obligation", "No", "—", "Nature and estimated effect"],
+         ["Remote", "No", "—", "Nothing"],
+         ["Contingent asset", "No", "—", "If probable, with the uncertainty noted"],
+         ["Onerous contract", "Provision", "Lower cost of exiting", "Nature of the contract"]
+       ]},
+      {"t": "p", "x": "Where responsibility is shared, assess the whole obligation and recognise the expected reimbursement as a separate asset only when recovery is virtually certain."}
+    ],
+    "examples": [
+      {"t": "p", "x": "Example 1 — warranty provision"},
+      {"t": "p", "x": "5,000 units sold with a warranty. Experience: 2% return, average repair cost 40 per unit."},
+      {"t": "calc", "x": [["Expected units 5,000 x 2%", "100"], ["Cost 100 x 40", "4,000"], ["Provision", "4,000"]]},
+      {"t": "je", "x": [["Warranty expense", "4,000", ""], ["Warranty provision", "", "4,000"]]},
+      {"t": "p", "x": "Example 2 — discounting"},
+      {"t": "p", "x": "A decommissioning obligation payable in five years, expected cost 100,000, discount rate 8%. Present value about 68,058."},
+      {"t": "calc", "x": [["Future cost", "100,000"], ["Present value today", "68,058"], ["Year one unwinding at 8%", "5,445"]]},
+      {"t": "p", "x": "Example 3 — contingent liability"},
+      {"t": "p", "x": "A large legal claim where counsel says a loss is possible but not probable. No provision; disclose the nature and an estimate of the effect."}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "Providing for future operating losses or a future obligation.",
+        "Confusing probable with possible, turning a disclosure into a provision or the reverse.",
+        "Forgetting to discount long-term obligations.",
+        "Recognising a reimbursement asset before it is virtually certain.",
+        "Recognising a contingent gain before the judgement is final."
+      ]}
+    ]
+  }
+}

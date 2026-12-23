@@ -181,6 +181,160 @@
      "الخلط بين القيمة الدفترية والقيمة العادلة في الإفصاح، أو عدم ذكر أي منهما."
     ]
    }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) هدف IFRS 7"
+   },
+   {
+    "t": "p",
+    "x": "المعيار يطلب الإفصاح الذي يمكّن مستخدمي القوائم من تقييم أهمية الأدوات المالية للمركز المالي والنتيجة، وطبيعة وحجم المخاطر الناشئة عنها."
+   },
+   {
+    "t": "h3",
+    "x": "2) فئات الأدوات"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح عن القيمة الدفترية لكل فئة: أصول مالية بالقيمة العادلة عبر الأرباح، وأصول مالية بالقيمة العادلة عبر الدخل الشامل، وأصول بالتكلفة المطفأة، والتزامات مماثلة."
+   },
+   {
+    "t": "h3",
+    "x": "3) بنود الدخل والتوزيعات"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح عن صافي الربح أو الخسارة لكل فئة، وإجمالي دخل الفوائد والمصروف، ودخل الرسوم."
+   },
+   {
+    "t": "p",
+    "x": "يُفصح عن الفوائد المتراكمة على الأدوات المالية المتعثرة."
+   },
+   {
+    "t": "h3",
+    "x": "4) المحاسبة التحوطية"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح عن أنواع التحوط، والمبالغ المؤجلة في الدخل الشامل، والمبالغ المعاد تصنيفها للأرباح."
+   },
+   {
+    "t": "h3",
+    "x": "5) القيمة العادلة"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح عن القيمة العادلة لكل فئة، وطريقة تحديدها، ومستويات هرم القيمة العادلة."
+   },
+   {
+    "t": "h3",
+    "x": "6) المخاطر الرئيسية"
+   },
+   {
+    "t": "p",
+    "x": "مخاطر الائتمان، مخاطر السيولة، ومخاطر السوق (سعر الصرف، الفائدة، السعر)."
+   },
+   {
+    "t": "h3",
+    "x": "7) مخاطر الائتمان"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح عن أقصى تعرض للمخاطر، ووصف الضمانات، ومعلومات عن جودة الأصول المتأخرة أو المتعثرة."
+   },
+   {
+    "t": "h3",
+    "x": "8) مخاطر السيولة"
+   },
+   {
+    "t": "p",
+    "x": "تحليل آجال استحقاق الالتزامات المالية، وإدارة السيولة، ووصف كيفية تمويل الالتزامات."
+   },
+   {
+    "t": "h3",
+    "x": "9) مخاطر السوق — تحليل الحساسية"
+   },
+   {
+    "t": "p",
+    "x": "تحليل حساسية لكل نوع من مخاطر السوق، مع توضيح المنهجية والافتراضات المستخدمة."
+   },
+   {
+    "t": "h3",
+    "x": "10) تحويلات الأصول المالية"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح عن الأصول المحولة التي لا تُشطب، والالتزامات المرتبطة بها، والمخاطر المحتفظ بها."
+   },
+   {
+    "t": "h3",
+    "x": "11) المقاصة"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح عن الأدوات المالية المقاصة، وتأثير اتفاقيات المقاصة القابلة للتنفيذ."
+   },
+   {
+    "t": "h3",
+    "x": "12) مثال محلول 1 — فئات"
+   },
+   {
+    "t": "p",
+    "x": "قروض بالتكلفة المطفأة 4,000,000، استثمارات بالقيمة العادلة 1,500,000."
+   },
+   {
+    "t": "p",
+    "x": "تُفصح كل فئة بقيمتها الدفتراضية وأرباحها أو خسائرها."
+   },
+   {
+    "t": "h3",
+    "x": "13) مثال محلول 2 — آجال الاستحقاق"
+   },
+   {
+    "t": "p",
+    "x": "التزامات 1,200,000: 500,000 خلال سنة، 400,000 من سنة إلى 3 سنوات، 300,000 أكثر من 3 سنوات."
+   },
+   {
+    "t": "p",
+    "x": "يُعرض الجدول بالتدفقات التعاقدية غير المخصومة."
+   },
+   {
+    "t": "h3",
+    "x": "14) مثال محلول 3 — حساسية الفائدة"
+   },
+   {
+    "t": "p",
+    "x": "قرض بفائدة متغيرة 2,000,000، وتغير 100 نقطة أساس يغيّر الفائدة 20,000 سنويًا."
+   },
+   {
+    "t": "p",
+    "x": "يُفصح عن الأثر على الربح وحقوق الملكية."
+   },
+   {
+    "t": "h3",
+    "x": "15) أخطاء شائعة"
+   },
+   {
+    "t": "p",
+    "x": "الاكتفاء بالإفصاح الكمي دون وصف سياسات إدارة المخاطر."
+   },
+   {
+    "t": "p",
+    "x": "إغفال تحليل الحساسية لمخاطر السوق."
+   },
+   {
+    "t": "p",
+    "x": "عدم الإفصاح عن مستويات القيمة العادلة."
+   },
+   {
+    "t": "h3",
+    "x": "16) نقاط امتحان"
+   },
+   {
+    "t": "p",
+    "x": "السؤال النمطي: ما الإفصاح المطلوب لفئة أدوات أو لنوع مخاطر معين."
+   }
   ]
  },
  "en": {
@@ -355,6 +509,160 @@
      "Ignoring concentration risk when one customer is a large share of exposure.",
      "Confusing carrying amount with fair value in the disclosure, or giving neither."
     ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Objective of IFRS 7"
+   },
+   {
+    "t": "p",
+    "x": "The standard requires disclosures that enable users to evaluate the significance of financial instruments for financial position and performance, and the nature and extent of risks arising from them."
+   },
+   {
+    "t": "h3",
+    "x": "2) Classes of instruments"
+   },
+   {
+    "t": "p",
+    "x": "Disclose carrying amounts for each class: financial assets at fair value through profit or loss, at fair value through OCI, at amortised cost, and the matching liabilities."
+   },
+   {
+    "t": "h3",
+    "x": "3) Income and distributions"
+   },
+   {
+    "t": "p",
+    "x": "Disclose net gains or losses for each class, total interest income and expense, and fee income."
+   },
+   {
+    "t": "p",
+    "x": "Disclose interest accrued on impaired financial assets."
+   },
+   {
+    "t": "h3",
+    "x": "4) Hedge accounting"
+   },
+   {
+    "t": "p",
+    "x": "Disclose the types of hedge, amounts deferred in OCI, and amounts reclassified to profit or loss."
+   },
+   {
+    "t": "h3",
+    "x": "5) Fair value"
+   },
+   {
+    "t": "p",
+    "x": "Disclose fair value for each class, the method used, and the fair value hierarchy levels."
+   },
+   {
+    "t": "h3",
+    "x": "6) Main risks"
+   },
+   {
+    "t": "p",
+    "x": "Credit risk, liquidity risk, and market risk (currency, interest rate, price)."
+   },
+   {
+    "t": "h3",
+    "x": "7) Credit risk"
+   },
+   {
+    "t": "p",
+    "x": "Disclose maximum exposure, collateral held, and information about the credit quality of past-due or impaired assets."
+   },
+   {
+    "t": "h3",
+    "x": "8) Liquidity risk"
+   },
+   {
+    "t": "p",
+    "x": "Maturity analysis of financial liabilities, how liquidity is managed, and how liabilities are funded."
+   },
+   {
+    "t": "h3",
+    "x": "9) Market risk: sensitivity analysis"
+   },
+   {
+    "t": "p",
+    "x": "Sensitivity analysis for each type of market risk, explaining the method and assumptions used."
+   },
+   {
+    "t": "h3",
+    "x": "10) Transferred financial assets"
+   },
+   {
+    "t": "p",
+    "x": "Disclose transferred assets that are not derecognised, the related liabilities, and the risks retained."
+   },
+   {
+    "t": "h3",
+    "x": "11) Offsetting"
+   },
+   {
+    "t": "p",
+    "x": "Disclose financial instruments that are offset and the effect of enforceable master netting arrangements."
+   },
+   {
+    "t": "h3",
+    "x": "12) Worked example 1: classes"
+   },
+   {
+    "t": "p",
+    "x": "Loans at amortised cost of 4,000,000 and investments at fair value of 1,500,000."
+   },
+   {
+    "t": "p",
+    "x": "Disclose each class with its carrying amount and gains or losses."
+   },
+   {
+    "t": "h3",
+    "x": "13) Worked example 2: maturity"
+   },
+   {
+    "t": "p",
+    "x": "Liabilities of 1,200,000: 500,000 within one year, 400,000 in one to three years, 300,000 beyond three years."
+   },
+   {
+    "t": "p",
+    "x": "Present the table using undiscounted contractual cash flows."
+   },
+   {
+    "t": "h3",
+    "x": "14) Worked example 3: interest sensitivity"
+   },
+   {
+    "t": "p",
+    "x": "A floating rate loan of 2,000,000, where a 100 basis point change alters interest by 20,000 a year."
+   },
+   {
+    "t": "p",
+    "x": "Disclose the effect on profit and equity."
+   },
+   {
+    "t": "h3",
+    "x": "15) Common mistakes"
+   },
+   {
+    "t": "p",
+    "x": "Quantitative disclosure without describing risk management policies."
+   },
+   {
+    "t": "p",
+    "x": "Omitting market risk sensitivity analysis."
+   },
+   {
+    "t": "p",
+    "x": "Not disclosing fair value hierarchy levels."
+   },
+   {
+    "t": "h3",
+    "x": "16) Exam points"
+   },
+   {
+    "t": "p",
+    "x": "Typical question: what disclosures are required for a class of instruments or a type of risk."
    }
   ]
  }

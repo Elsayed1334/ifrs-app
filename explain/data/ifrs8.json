@@ -189,6 +189,148 @@
      "استخدام مقياس ربح مختلف عن اللي بيستخدمه صاحب القرار الداخلي بدون توضيح."
     ]
    }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) نطاق IFRS 8"
+   },
+   {
+    "t": "p",
+    "x": "المعيار يطلب الإفصاح عن المعلومات المتعلقة بالقطاعات التشغيلية، والمنتجات والخدمات، والمناطق الجغرافية، والعملاء الرئيسيين."
+   },
+   {
+    "t": "p",
+    "x": "يُطبق على الكيانات التي تُصدر أدوات مالية متداولة أو تُودع قوائمها لدى هيئة تنظيمية."
+   },
+   {
+    "t": "h3",
+    "x": "2) القطاع التشغيلي"
+   },
+   {
+    "t": "p",
+    "x": "مكوّن من الكيان يمارس أنشطة تجارية يمكن أن يحقق إيرادات ومصروفات، وتُراجع نتائجه بانتظام من صانع القرار التشغيلي، وتتوفر عنه معلومات مالية منفصلة."
+   },
+   {
+    "t": "h3",
+    "x": "3) صانع القرار التشغيلي"
+   },
+   {
+    "t": "p",
+    "x": "الشخص أو المجموعة التي تخصص الموارد وتقيّم الأداء. قد يكون مديرًا تنفيذيًا أو لجنة إدارة."
+   },
+   {
+    "t": "h3",
+    "x": "4) التجميع"
+   },
+   {
+    "t": "p",
+    "x": "يجوز تجميع قطاعات تشغيلية متشابهة في قطاع قابل للتقرير عند تماثل طبيعة المنتجات والعمليات والعملاء وطرق التوزيع والبيئة التنظيمية."
+   },
+   {
+    "t": "h3",
+    "x": "5) القطاعات القابلة للتقرير"
+   },
+   {
+    "t": "p",
+    "x": "القطاع الذي تتجاوز إيراداته أو أرباحه أو أصوله 10% من الإجمالي، أو يُختار يدويًا."
+   },
+   {
+    "t": "p",
+    "x": "يجب أن تمثل القطاعات القابلة للتقرير 75% على الأقل من إيرادات الكيان الخارجية."
+   },
+   {
+    "t": "h3",
+    "x": "6) القياس"
+   },
+   {
+    "t": "p",
+    "x": "تُقاس معلومات القطاع على نفس الأساس المستخدم داخليًا من صانع القرار التشغيلي، لا على أساس سياسات القوائم بالضرورة."
+   },
+   {
+    "t": "p",
+    "x": "يجب تقديم توفيق بين مجموع القطاعات وأرقام القوائم."
+   },
+   {
+    "t": "h3",
+    "x": "7) الإفصاح العام"
+   },
+   {
+    "t": "p",
+    "x": "العوامل المستخدمة لتحديد القطاعات، أنواع المنتجات والخدمات، وطريقة قياس الأرباح والأصول والالتزامات."
+   },
+   {
+    "t": "h3",
+    "x": "8) الإفصاح لكل قطاع"
+   },
+   {
+    "t": "p",
+    "x": "الأرباح أو الخسارة، الأصول والالتزامات، الإيرادات من العملاء الخارجيين، الإيرادات من قطاعات أخرى، الفوائد، الإهلاك، بنود غير نقدية جوهرية."
+   },
+   {
+    "t": "h3",
+    "x": "9) المعلومات الجغرافية"
+   },
+   {
+    "t": "p",
+    "x": "الإيرادات من العملاء الخارجيين حسب بلد المقر أو حسب مكان العميل، والأصول غير الجارية حسب الموقع."
+   },
+   {
+    "t": "h3",
+    "x": "10) العملاء الرئيسيون"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح عن درجة الاعتماد على العملاء الرئيسيين الذين تمثل معاملاتهم 10% أو أكثر من الإيرادات."
+   },
+   {
+    "t": "h3",
+    "x": "11) مثال محلول 1 — عتبة 10%"
+   },
+   {
+    "t": "p",
+    "x": "إيرادات الكيان 10,000,000، فالقطاع الذي تتجاوز إيراداته 1,000,000 قطاع قابل للتقرير."
+   },
+   {
+    "t": "h3",
+    "x": "12) مثال محلول 2 — 75%"
+   },
+   {
+    "t": "p",
+    "x": "القطاعات القابلة للتقرير تغطي 70% من الإيرادات الخارجية، فيجب إضافة قطاعات أخرى حتى تصل 75%."
+   },
+   {
+    "t": "h3",
+    "x": "13) مثال محلول 3 — توفيق"
+   },
+   {
+    "t": "p",
+    "x": "مجموع أصول القطاعات 8,000,000 وأصول الكيان 8,500,000، فالفارق 500,000 يُشرح (أصول مركزية)."
+   },
+   {
+    "t": "h3",
+    "x": "14) أخطاء شائعة"
+   },
+   {
+    "t": "p",
+    "x": "استخدام التقسيم القانوني للشركات بدل القطاعات التشغيلية."
+   },
+   {
+    "t": "p",
+    "x": "إغفال التوفيق بين معلومات القطاع والقوائم."
+   },
+   {
+    "t": "p",
+    "x": "عدم الإفصاح عن العملاء الرئيسيين."
+   },
+   {
+    "t": "h3",
+    "x": "15) نقاط امتحان"
+   },
+   {
+    "t": "p",
+    "x": "السؤال النمطي: حدد القطاعات القابلة للتقرير واختبر عتبتي 10% و 75%، ثم اذكر الإفصاح."
+   }
   ]
  },
  "en": {
@@ -371,6 +513,148 @@
      "Omitting disclosure of major customers (10% or more).",
      "Using a profit measure different from the CODM's without explanation."
     ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Scope of IFRS 8"
+   },
+   {
+    "t": "p",
+    "x": "The standard requires disclosure of information about operating segments, products and services, geographical areas and major customers."
+   },
+   {
+    "t": "p",
+    "x": "It applies to entities whose debt or equity instruments are traded or that file statements with a regulator."
+   },
+   {
+    "t": "h3",
+    "x": "2) Operating segment"
+   },
+   {
+    "t": "p",
+    "x": "A component of the entity that engages in business activities earning revenue and incurring expenses, whose results are regularly reviewed by the chief operating decision maker, and for which discrete financial information is available."
+   },
+   {
+    "t": "h3",
+    "x": "3) Chief operating decision maker"
+   },
+   {
+    "t": "p",
+    "x": "The person or group that allocates resources and assesses performance, such as a chief executive or a management committee."
+   },
+   {
+    "t": "h3",
+    "x": "4) Aggregation"
+   },
+   {
+    "t": "p",
+    "x": "Operating segments may be aggregated where they share similar products, processes, customers, distribution methods and regulatory environment."
+   },
+   {
+    "t": "h3",
+    "x": "5) Reportable segments"
+   },
+   {
+    "t": "p",
+    "x": "A segment whose revenue, profit or assets exceed 10% of the total, or that management chooses to report."
+   },
+   {
+    "t": "p",
+    "x": "Reportable segments must cover at least 75% of the entity's external revenue."
+   },
+   {
+    "t": "h3",
+    "x": "6) Measurement"
+   },
+   {
+    "t": "p",
+    "x": "Segment information is measured on the same basis used internally by the chief operating decision maker, not necessarily IFRS policies."
+   },
+   {
+    "t": "p",
+    "x": "A reconciliation between total segments and the statements is required."
+   },
+   {
+    "t": "h3",
+    "x": "7) General disclosures"
+   },
+   {
+    "t": "p",
+    "x": "The factors used to identify segments, the types of products and services, and how profit, assets and liabilities are measured."
+   },
+   {
+    "t": "h3",
+    "x": "8) Disclosures per segment"
+   },
+   {
+    "t": "p",
+    "x": "Profit or loss, assets and liabilities, revenue from external customers, inter-segment revenue, interest, depreciation and material non-cash items."
+   },
+   {
+    "t": "h3",
+    "x": "9) Geographical information"
+   },
+   {
+    "t": "p",
+    "x": "External revenue by country of domicile or by customer location, and non-current assets by location."
+   },
+   {
+    "t": "h3",
+    "x": "10) Major customers"
+   },
+   {
+    "t": "p",
+    "x": "Disclose dependence on customers representing 10% or more of revenue."
+   },
+   {
+    "t": "h3",
+    "x": "11) Worked example 1: 10% threshold"
+   },
+   {
+    "t": "p",
+    "x": "Entity revenue of 10,000,000, so a segment with revenue above 1,000,000 is reportable."
+   },
+   {
+    "t": "h3",
+    "x": "12) Worked example 2: 75%"
+   },
+   {
+    "t": "p",
+    "x": "Reportable segments cover 70% of external revenue, so additional segments must be added to reach 75%."
+   },
+   {
+    "t": "h3",
+    "x": "13) Worked example 3: reconciliation"
+   },
+   {
+    "t": "p",
+    "x": "Segment assets total 8,000,000 and entity assets are 8,500,000, so the 500,000 difference is explained as central assets."
+   },
+   {
+    "t": "h3",
+    "x": "14) Common mistakes"
+   },
+   {
+    "t": "p",
+    "x": "Using the legal structure instead of operating segments."
+   },
+   {
+    "t": "p",
+    "x": "Omitting the reconciliation to the statements."
+   },
+   {
+    "t": "p",
+    "x": "Not disclosing major customers."
+   },
+   {
+    "t": "h3",
+    "x": "15) Exam points"
+   },
+   {
+    "t": "p",
+    "x": "Typical question: identify reportable segments, test the 10% and 75% thresholds, then state the disclosures."
    }
   ]
  }

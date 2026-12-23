@@ -1,149 +1,901 @@
 {
-  "id": "IFRS 16",
-  "slug": "ifrs-16",
-  "ar_title": "الإيجار",
-  "en_title": "Leases",
-  "ar_sub": "المستأجر بيعترف بأصل والتزام — إزاي بيتقاسوا وإزاي يتغيروا",
-  "en_sub": "the lessee recognises an asset and a liability: how they are measured and remeasured",
-  "ar_full": "IFRS 16 — الإيجار",
-  "en_full": "IFRS 16 — Leases",
-  "ar_desc": "شرح مفصل لمعيار IFRS 16: تعريف الإيجار، قياس أصل حق الاستخدام والالتزام، الاستثناءات، إعادة القياس، أمثلة محلولة، وأخطاء الامتحان.",
-  "ar": {
-    "idea": [
-      {"t": "p", "x": "قبل IFRS 16 كان المستأجر بيفرّق بين إيجار تشغيلي (مصروف) وتمويلي (أصل والتزام). النتيجة إن شركتين بنفس الالتزامات الحقيقية بيظهروا بأرقام مختلفة، والديون كانت «خارج الميزانية»."},
-      {"t": "p", "x": "الحل: المستأجر بيعترف بكل إيجار (أكثر من ١٢ شهرًا وليس منخفض القيمة) كأصل «حق استخدام» والتزام إيجار. الإيجار القصير والأصول منخفضة القيمة فقط معفيين (اختيار سياسة)."},
-      {"t": "p", "x": "المنطق: الإيجار تمويل. إنت اشتريت حق استخدام أصل ودفعت تمنه على أقساط. فالقسط بيتقسم لفوائد (مصروف) وسداد أصل (تقليل الالتزام)، والأصل بيُستهلك."},
-      {"t": "note", "x": "عند المؤجر الحاجة زي الأول تقريبًا: إيجار تمويلي (بيع فعلي) أو تشغيلي (دخل إيجار)."}
-    ],
-    "tree": [
-      {"t": "tree", "x": [
-        {"t": "هل هو إيجار؟", "c": [
-          {"t": "أصل محدد + حق السيطرة على استخدامه"},
-          {"t": "مقابل مادي"},
-          {"t": "قرار الاستخدام لمين (منفعة الاستخدام)"}
-        ]},
-        {"t": "قياس الالتزام أول مرة", "c": [
-          {"t": "القيمة الحالية للدفعات"},
-          {"t": "معدل الإيجار الضمني أو معدل الاقتراض الإضافي"},
-          {"t": "يشمل: دفعات ثابتة، متغيرة مرتبطة بمؤشر، قيمة مضمونة، خيار شراء مؤكد"}
-        ]},
-        {"t": "قياس حق الاستخدام", "c": [
-          {"t": "الالتزام + دفعات مقدمة + تكاليف مباشرة أولية + تكاليف تفكيك"},
-          {"t": "يُستهلك على مدة الإيجار أو العمر (لو الملكية هتنتقل)"}
-        ]},
-        {"t": "إعادة القياس", "c": [
-          {"t": "تغيير في مدة الإيجار أو خيار الشراء"},
-          {"t": "تغيير في القيمة المضمونة"},
-          {"t": "تغيير في المؤشر/المعدل → يعاد قياس الالتزام ويعدّل الأصل"},
-          {"t": "تعديل نطاق الإيجار → مبلغ منفصل قد يمر بالأرباح"}
-        ]},
-        {"t": "استثناءات", "c": [
-          {"t": "إيجار ≤ ١٢ شهرًا (بدون خيار شراء)"},
-          {"t": "أصول منخفضة القيمة (مكتب، حاسوب)"},
-          {"t": "مصروف على أساس القسط الثابت"}
-        ]}
-      ]}
-    ],
-    "steps": [
-      {"t": "table", "head": ["المرحلة", "القاعدة", "ملاحظة"],
-       "rows": [
-         ["الاعتراف", "أصل حق استخدام + التزام إيجار", "يوم بدء الإيجار"],
-         ["القياس الابتدائي للالتزام", "القيمة الحالية للدفعات غير المدفوعة", "معدل الاقتراض الإضافي لو الضمني غير متاح"],
-         ["القياس الابتدائي للأصل", "الالتزام + مقدمة + تكاليف مباشرة", "تكاليف تفكيك تُضاف لو التزام موجود"],
-         ["لاحقًا", "الأصل يُستهلك، الالتزام يتراكم بالفائدة", "الإيجار قصير الأجل مصروف"],
-         ["العرض", "الالتزام مقسم متداول/غير متداول", "الأصل ضمن الممتلكات غير المتداولة"],
-         ["الإفصاح", "حركة الالتزام والنقد المدفوع", "الالتزامات المستقبلية غير المدرجة"]
-       ]},
-      {"t": "p", "x": "الاستهلاك بيبدأ من تاريخ جاهزية الأصل للاستخدام، والالتزام بيبدأ من تاريخ الإيجار — لو مختلفين لازم تفصل بينهم."}
-    ],
-    "examples": [
-      {"t": "p", "x": "مثال ١ — إيجار ٣ سنين"},
-      {"t": "p", "x": "إيجار ١٠٠٠٠ سنويًا مدفوع آخر السنة، ٣ سنين، معدل الاقتراض الإضافي ٥٪."},
-      {"t": "calc", "x": [["القيمة الحالية ١٠٠٠٠×2.7232", "٢٧٢٣٢"], ["التزام إيجار أول", "٢٧٢٣٢"], ["حق الاستخدام", "٢٧٢٣٢"]]},
-      {"t": "je", "x": [["حق استخدام أصل", "٢٧٢٣٢", ""], ["التزام إيجار", "", "٢٧٢٣٢"]]},
-      {"t": "p", "x": "السنة الأولى: فائدة ٢٧٢٣٢×٥٪ = ١٣٦٢، استهلاك ٢٧٢٣٢÷٣ = ٩٠٧٧، والقسط ١٠٠٠٠ يقلل الالتزام بـ٨٦٣٨."},
-      {"t": "p", "x": "مثال ٢ — إعادة قياس بسبب تغيير المدة"},
-      {"t": "p", "x": "بعد سنتين، الشركة قررت تجدد الإيجار سنتين إضافيتين بنفس القسط. الالتزام يُعاد قياسه بالقيمة الحالية للدفعات الإضافية (٢٠٠٠٠ على سنتين) بمعدل محدث، والفرق يعدّل حق الاستخدام."},
-      {"t": "p", "x": "مثال ٣ — تعديل نطاق"},
-      {"t": "p", "x": "تخفيض المساحة المستأجرة للنصف: لو التعديل لا يعطي التزامًا منفصلًا، يقلل حق الاستخدام والالتزام نسبيًا، وأي فرق يروح قائمة الدخل."}
-    ],
-    "mistakes": [
-      {"t": "ul", "x": [
-        "تجاهل الإيجار القصير والأصول منخفضة القيمة (لازم إفصاح عن سياسة الاستخدام).",
-        "استخدام معدل الخصم الغلط أو نسيان تحديثه عند إعادة القياس.",
-        "احتساب القسط كله مصروفًا (دي المعالجة القديمة للتشغيلي).",
-        "الاستهلاك على مدة الإيجار مع إن الملكية هتنتقل — في الحالة دي العمر الإنتاجي.",
-        "إغفال فصل الجزء المتداول من التزام الإيجار."
-      ]}
+ "id": "IFRS 16",
+ "slug": "ifrs-16",
+ "ar_title": "الإيجار",
+ "en_title": "Leases",
+ "ar_sub": "المستأجر بيعترف بأصل والتزام — إزاي بيتقاسوا وإزاي يتغيروا",
+ "en_sub": "the lessee recognises an asset and a liability: how they are measured and remeasured",
+ "ar_full": "IFRS 16 — الإيجار",
+ "en_full": "IFRS 16 — Leases",
+ "ar_desc": "شرح مفصل لمعيار IFRS 16: تعريف الإيجار، قياس أصل حق الاستخدام والالتزام، الاستثناءات، إعادة القياس، أمثلة محلولة، وأخطاء الامتحان.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "قبل IFRS 16 كان المستأجر بيفرّق بين إيجار تشغيلي (مصروف) وتمويلي (أصل والتزام). النتيجة إن شركتين بنفس الالتزامات الحقيقية بيظهروا بأرقام مختلفة، والديون كانت «خارج الميزانية»."
+   },
+   {
+    "t": "p",
+    "x": "الحل: المستأجر بيعترف بكل إيجار (أكثر من ١٢ شهرًا وليس منخفض القيمة) كأصل «حق استخدام» والتزام إيجار. الإيجار القصير والأصول منخفضة القيمة فقط معفيين (اختيار سياسة)."
+   },
+   {
+    "t": "p",
+    "x": "المنطق: الإيجار تمويل. إنت اشتريت حق استخدام أصل ودفعت تمنه على أقساط. فالقسط بيتقسم لفوائد (مصروف) وسداد أصل (تقليل الالتزام)، والأصل بيُستهلك."
+   },
+   {
+    "t": "note",
+    "x": "عند المؤجر الحاجة زي الأول تقريبًا: إيجار تمويلي (بيع فعلي) أو تشغيلي (دخل إيجار)."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "هل هو إيجار؟",
+      "c": [
+       {
+        "t": "أصل محدد + حق السيطرة على استخدامه"
+       },
+       {
+        "t": "مقابل مادي"
+       },
+       {
+        "t": "قرار الاستخدام لمين (منفعة الاستخدام)"
+       }
+      ]
+     },
+     {
+      "t": "قياس الالتزام أول مرة",
+      "c": [
+       {
+        "t": "القيمة الحالية للدفعات"
+       },
+       {
+        "t": "معدل الإيجار الضمني أو معدل الاقتراض الإضافي"
+       },
+       {
+        "t": "يشمل: دفعات ثابتة، متغيرة مرتبطة بمؤشر، قيمة مضمونة، خيار شراء مؤكد"
+       }
+      ]
+     },
+     {
+      "t": "قياس حق الاستخدام",
+      "c": [
+       {
+        "t": "الالتزام + دفعات مقدمة + تكاليف مباشرة أولية + تكاليف تفكيك"
+       },
+       {
+        "t": "يُستهلك على مدة الإيجار أو العمر (لو الملكية هتنتقل)"
+       }
+      ]
+     },
+     {
+      "t": "إعادة القياس",
+      "c": [
+       {
+        "t": "تغيير في مدة الإيجار أو خيار الشراء"
+       },
+       {
+        "t": "تغيير في القيمة المضمونة"
+       },
+       {
+        "t": "تغيير في المؤشر/المعدل → يعاد قياس الالتزام ويعدّل الأصل"
+       },
+       {
+        "t": "تعديل نطاق الإيجار → مبلغ منفصل قد يمر بالأرباح"
+       }
+      ]
+     },
+     {
+      "t": "استثناءات",
+      "c": [
+       {
+        "t": "إيجار ≤ ١٢ شهرًا (بدون خيار شراء)"
+       },
+       {
+        "t": "أصول منخفضة القيمة (مكتب، حاسوب)"
+       },
+       {
+        "t": "مصروف على أساس القسط الثابت"
+       }
+      ]
+     }
     ]
-  },
-  "en": {
-    "idea": [
-      {"t": "p", "x": "Before IFRS 16 a lessee split leases into operating (an expense) and finance (an asset and a liability). Two companies with the same real obligations could look completely different, and debt sat off balance sheet."},
-      {"t": "p", "x": "Under IFRS 16 almost every lease over twelve months, and not of low value, goes on balance sheet as a right-of-use asset and a lease liability. Short-term and low-value leases are the only exemptions, by policy."},
-      {"t": "p", "x": "The logic is that a lease is financing: you bought the right to use an asset and you are paying for it in instalments. Each instalment splits into interest (expense) and principal (reducing the liability), while the asset is depreciated."},
-      {"t": "note", "x": "Lessor accounting is largely unchanged: a finance lease is a sale, an operating lease is rental income."}
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "المرحلة",
+     "القاعدة",
+     "ملاحظة"
     ],
-    "tree": [
-      {"t": "tree", "x": [
-        {"t": "Is it a lease?", "c": [
-          {"t": "Identified asset plus the right to control its use"},
-          {"t": "Consideration paid"},
-          {"t": "Who decides how and for what purpose the asset is used"}
-        ]},
-        {"t": "Initial liability", "c": [
-          {"t": "Present value of the lease payments"},
-          {"t": "Rate implicit in the lease, or the incremental borrowing rate"},
-          {"t": "Includes fixed payments, index-linked amounts, guaranteed residual, purchase options expected to be exercised"}
-        ]},
-        {"t": "Initial right-of-use asset", "c": [
-          {"t": "Liability plus prepayments, initial direct costs and restoration costs"},
-          {"t": "Depreciated over the lease term or the useful life if ownership transfers"}
-        ]},
-        {"t": "Remeasurement", "c": [
-          {"t": "Change in lease term or purchase option"},
-          {"t": "Change in the residual guarantee"},
-          {"t": "Index or rate change adjusts the liability and the asset"},
-          {"t": "Scope modification may go to profit or loss"}
-        ]},
-        {"t": "Exemptions", "c": [
-          {"t": "Leases of 12 months or less, no purchase option"},
-          {"t": "Low-value assets"},
-          {"t": "Expensed on a straight-line basis"}
-        ]}
-      ]}
-    ],
-    "steps": [
-      {"t": "table", "head": ["Stage", "Rule", "Note"],
-       "rows": [
-         ["Recognition", "Right-of-use asset plus lease liability", "At the commencement date"],
-         ["Measure the liability", "Present value of unpaid payments", "Use the incremental borrowing rate if the implicit rate is unavailable"],
-         ["Measure the asset", "Liability plus prepayments and direct costs", "Add restoration costs where an obligation exists"],
-         ["Afterwards", "Depreciate the asset, accrete interest on the liability", "Short-term lease payments are an expense"],
-         ["Present", "Liability split current and non-current", "Asset sits in non-current assets"],
-         ["Disclose", "Liability movement and cash paid", "Future payments not yet recognised"]
-       ]},
-      {"t": "p", "x": "Depreciation starts when the asset is available for use, while the liability starts at the commencement date. If the dates differ, keep them separate."}
-    ],
-    "examples": [
-      {"t": "p", "x": "Example 1 — a three-year lease"},
-      {"t": "p", "x": "Lease payments of 10,000 a year in arrears for three years, incremental borrowing rate 5%."},
-      {"t": "calc", "x": [["Present value 10,000 x 2.7232", "27,232"], ["Opening lease liability", "27,232"], ["Right-of-use asset", "27,232"]]},
-      {"t": "je", "x": [["Right-of-use asset", "27,232", ""], ["Lease liability", "", "27,232"]]},
-      {"t": "p", "x": "Year one: interest 27,232 x 5% = 1,362; depreciation 27,232 / 3 = 9,077; the 10,000 payment reduces the liability by 8,638."},
-      {"t": "p", "x": "Example 2 — remeasurement for a term extension"},
-      {"t": "p", "x": "After two years the company extends by two years at the same rent. The liability is remeasured at the present value of the extra payments using an updated rate, and the difference adjusts the right-of-use asset."},
-      {"t": "p", "x": "Example 3 — scope modification"},
-      {"t": "p", "x": "Halving the leased space reduces both the asset and the liability proportionately, with any difference going to profit or loss."}
-    ],
-    "mistakes": [
-      {"t": "ul", "x": [
-        "Ignoring the short-term and low-value exemptions, or using them without disclosure.",
-        "Using the wrong discount rate, or failing to update it on remeasurement.",
-        "Expensing the whole payment, which is the old operating lease treatment.",
-        "Depreciating over the lease term when ownership transfers; use the useful life.",
-        "Forgetting to split the current portion of the lease liability."
-      ]}
+    "rows": [
+     [
+      "الاعتراف",
+      "أصل حق استخدام + التزام إيجار",
+      "يوم بدء الإيجار"
+     ],
+     [
+      "القياس الابتدائي للالتزام",
+      "القيمة الحالية للدفعات غير المدفوعة",
+      "معدل الاقتراض الإضافي لو الضمني غير متاح"
+     ],
+     [
+      "القياس الابتدائي للأصل",
+      "الالتزام + مقدمة + تكاليف مباشرة",
+      "تكاليف تفكيك تُضاف لو التزام موجود"
+     ],
+     [
+      "لاحقًا",
+      "الأصل يُستهلك، الالتزام يتراكم بالفائدة",
+      "الإيجار قصير الأجل مصروف"
+     ],
+     [
+      "العرض",
+      "الالتزام مقسم متداول/غير متداول",
+      "الأصل ضمن الممتلكات غير المتداولة"
+     ],
+     [
+      "الإفصاح",
+      "حركة الالتزام والنقد المدفوع",
+      "الالتزامات المستقبلية غير المدرجة"
+     ]
     ]
-  }
+   },
+   {
+    "t": "p",
+    "x": "الاستهلاك بيبدأ من تاريخ جاهزية الأصل للاستخدام، والالتزام بيبدأ من تاريخ الإيجار — لو مختلفين لازم تفصل بينهم."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — إيجار ٣ سنين"
+   },
+   {
+    "t": "p",
+    "x": "إيجار ١٠٠٠٠ سنويًا مدفوع آخر السنة، ٣ سنين، معدل الاقتراض الإضافي ٥٪."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "القيمة الحالية ١٠٠٠٠×2.7232",
+      "٢٧٢٣٢"
+     ],
+     [
+      "التزام إيجار أول",
+      "٢٧٢٣٢"
+     ],
+     [
+      "حق الاستخدام",
+      "٢٧٢٣٢"
+     ]
+    ]
+   },
+   {
+    "t": "je",
+    "x": [
+     [
+      "حق استخدام أصل",
+      "٢٧٢٣٢",
+      ""
+     ],
+     [
+      "التزام إيجار",
+      "",
+      "٢٧٢٣٢"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "السنة الأولى: فائدة ٢٧٢٣٢×٥٪ = ١٣٦٢، استهلاك ٢٧٢٣٢÷٣ = ٩٠٧٧، والقسط ١٠٠٠٠ يقلل الالتزام بـ٨٦٣٨."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — إعادة قياس بسبب تغيير المدة"
+   },
+   {
+    "t": "p",
+    "x": "بعد سنتين، الشركة قررت تجدد الإيجار سنتين إضافيتين بنفس القسط. الالتزام يُعاد قياسه بالقيمة الحالية للدفعات الإضافية (٢٠٠٠٠ على سنتين) بمعدل محدث، والفرق يعدّل حق الاستخدام."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٣ — تعديل نطاق"
+   },
+   {
+    "t": "p",
+    "x": "تخفيض المساحة المستأجرة للنصف: لو التعديل لا يعطي التزامًا منفصلًا، يقلل حق الاستخدام والالتزام نسبيًا، وأي فرق يروح قائمة الدخل."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "تجاهل الإيجار القصير والأصول منخفضة القيمة (لازم إفصاح عن سياسة الاستخدام).",
+     "استخدام معدل الخصم الغلط أو نسيان تحديثه عند إعادة القياس.",
+     "احتساب القسط كله مصروفًا (دي المعالجة القديمة للتشغيلي).",
+     "الاستهلاك على مدة الإيجار مع إن الملكية هتنتقل — في الحالة دي العمر الإنتاجي.",
+     "إغفال فصل الجزء المتداول من التزام الإيجار."
+    ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) نطاق المعيار ومتى تستثني العقد"
+   },
+   {
+    "t": "p",
+    "x": "IFRS 16 يطبَّق على كل عقد يُعطي حق استخدام أصل مُحدَّد لمدة مقابل مقابل مالي. لو العقد فيه بند إيجار وبنود خدمة، تُفصل مكونات الإيجار عن غيرها من المكونات غير الإيجارية."
+   },
+   {
+    "t": "p",
+    "x": "استثناءان اختياريان: الإيجارات قصيرة الأجل (≤ 12 شهرًا بدون حق شراء) والأصول منخفضة القيمة (مثل أجهزة الكمبيوتر المحمولة والأثاث، بمعيار القيمة عند المستأجر عندما تكون جديدة). المستأجر يقدر يستخدمهما كاستثناء بند بند، لكن ليس جزئيًا لنفس العقد."
+   },
+   {
+    "t": "p",
+    "x": "مثال: مصنع استأجر رافعة لمدة 8 أشهر — يقدر يعالجها مصروفًا على أساس القسط الثابت. لكن لو استأجر نفس الرافعة 24 شهرًا، لازم يعترف بأصل حق استخدام والتزام إيجار."
+   },
+   {
+    "t": "h3",
+    "x": "2) هل العقد إيجار؟ (تعريف حق استخدام أصل محدد)"
+   },
+   {
+    "t": "p",
+    "x": "ثلاثة شروط مجتمعة: (أ) وجود أصل محدد (يُحدَّد صراحة أو ضمنيًا، وليس له بديل جوهري)، (ب) الحق في الحصول على المنافع الاقتصادية من استخدام الأصل طوال مدة الاستخدام، (ج) الحق في توجيه استخدام الأصل (قرارات «كيف ومتى ولأي غرض»)."
+   },
+   {
+    "t": "p",
+    "x": "لو المورّد عنده حق استبدال الأصل جوهري وعملي، لا يوجد أصل محدد ⇒ لا يوجد إيجار. ولو قرارات الاستخدام محددة مسبقًا في العقد بالكامل، يُنظر لمن يتخذ القرارات ذات الصلة."
+   },
+   {
+    "t": "p",
+    "x": "مثال: عقد نقل بضائع على خط ثابت بمدة وسعة محددة — عادة خدمة وليس إيجارًا، لأن السفينة/الشاحنة غير محددة. عقد استئجار صهريج مع تحديد رقمه ومدة الاستخدام — إيجار."
+   },
+   {
+    "t": "h3",
+    "x": "3) مدة الإيجار: العقد + خيارات التمديد والإنهاء"
+   },
+   {
+    "t": "p",
+    "x": "مدة الإيجار = المدة غير القابلة للإلغاء + فترات التمديد التي «من المؤكد بشكل معقول» أن المستأجر سيمارسها + فترات الإنهاء التي «من المؤكد بشكل معقول» أنه لن يمارسها."
+   },
+   {
+    "t": "p",
+    "x": "المؤشرات: حوافز اقتصادية (غرامة إنهاء، تكاليف نقل، تعديلات على الأصل برأس مال كبير)، أهمية الأصل للعمليات، مدة العقد السابقة، تكلفة البديل."
+   },
+   {
+    "t": "p",
+    "x": "تعديلات لاحقة: أي حدث جوهري (تغيير في قرار المستأجر، أو تعديل غير تعاقدي) يعيد تقييم المدة وتُعالج كإعادة قياس."
+   },
+   {
+    "t": "p",
+    "x": "مثال: عقد 5 سنوات + خيار تمديد 5 سنوات بغرامة تمديد = 3% من الإيجار السنوي، والأصل جوهري للنشاط ⇒ المدة 10 سنوات."
+   },
+   {
+    "t": "h3",
+    "x": "4) دفعات الإيجار الداخلة في القياس"
+   },
+   {
+    "t": "p",
+    "x": "دفعات ثابتة (ناقص أي حوافز إيجار)، دفعات متغيرة تعتمد على مؤشر أو معدل (مثل CPI) وتُقاس بالقيمة الأولية، مبالغ مضمونة متبقية القيمة، سعر ممارسة خيار الشراء لو مرجح، وغرامات الإنهاء لو المدة تشمل خيار الإنهاء."
+   },
+   {
+    "t": "p",
+    "x": "لا تدخل: الدفعات المتغيرة على أساس الأداء أو الاستخدام (نسبة من المبيعات)، رسوم الخدمات غير الإيجارية، الضرائب المستردة، التأمينات، وتكاليف الصيانة."
+   },
+   {
+    "t": "p",
+    "x": "مثال: إيجار 100,000 سنويًا + 2% من المبيعات + تأمين 5,000 يدفعه المستأجر ⇒ الدفعات الداخلة 100,000 فقط، و2% مصروف عند تحققها."
+   },
+   {
+    "t": "h3",
+    "x": "5) معدل الخصم: المعدل الضمني أو المعدل الإضافي للاقتراض"
+   },
+   {
+    "t": "p",
+    "x": "الأصل: المعدل الضمني في العقد. لو تعذّر تحديده (وهذا الشائع عمليًا)، يُستخدم معدل الاقتراض الإضافي للمستأجر (IBR): معدل الفائدة الذي يدفعه المستأجر لاقتراض المبلغ اللازم لشراء أصل مشابه في بيئة اقتصادية مشابهة وبشروط وأجل مشابهين."
+   },
+   {
+    "t": "p",
+    "x": "المعدل يُحدَّد في تاريخ بدء العقد، وتُحدَّث التقييمات بإعادة القياس. مدة القرض تساوي مدة الإيجار، والعملة تساوي عملة الدفعات."
+   },
+   {
+    "t": "p",
+    "x": "مثال: شركة سعودية، مدة 5 سنوات، عملة الدفعات ريال، اقتراضها على 5 سنوات 6% ⇒ IBR = 6% سنويًا."
+   },
+   {
+    "t": "h3",
+    "x": "6) القياس الأولي: الالتزام وأصل حق الاستخدام"
+   },
+   {
+    "t": "p",
+    "x": "الالتزام = القيمة الحالية لدفعات الإيجار غير المدفوعة، مخصومة بمعدل الخصم."
+   },
+   {
+    "t": "p",
+    "x": "أصل حق الاستخدام = مبلغ الالتزام + الدفعات المسددة قبل/عند بدء العقد + التكاليف المباشرة الأولية + تقدير تكاليف التفكيك والترميم (IAS 37)، ناقصًا حوافز الإيجار المستلمة."
+   },
+   {
+    "t": "p",
+    "x": "تكاليف التفكيك تُضاف للالتزام فقط بالقيمة المخصومة للالتزام المستقبلي، والباقي للالتزام/المخصص."
+   },
+   {
+    "t": "p",
+    "x": "مثال: إيجار 5 سنوات × 100,000 تدفع آخر كل سنة، IBR 6% ⇒ الالتزام 421,236. دفعة مقدمة 100,000، تكاليف مباشرة 20,000، حوافز 0 ⇒ الأصل 541,236."
+   },
+   {
+    "t": "h3",
+    "x": "7) القياس اللاحق: إهلاك الأصل وفائدة الالتزام"
+   },
+   {
+    "t": "p",
+    "x": "الأصل يُستهلك على أساس القسط الثابت (أو المنهج الملائم للنمط) على مدة الإيجار، إلا لو العقد ينقل الملكية أو يوجد خيار شراء مؤكد ⇒ تُستهلك على العمر الإنتاجي."
+   },
+   {
+    "t": "p",
+    "x": "الالتزام يزيد بالفائدة (رصيد × المعدل) وينقص بالدفعات المسددة. الفائدة تُحسب على الرصيد المتبقي بالطريقة الفعلية."
+   },
+   {
+    "t": "p",
+    "x": "في قائمة المركز المالي: الأصل ضمن الممتلكات والآلات (أو سطر مستقل)، والالتزام ضمن الالتزامات المالية، مع فصل المتداول وغير المتداول."
+   },
+   {
+    "t": "p",
+    "x": "مثال (استمرارًا لما سبق): السنة 1 — الفائدة 25,274، الدفعة 100,000 ⇒ الرصيد 346,510. الإهلاك 541,236/5 = 108,247."
+   },
+   {
+    "t": "h3",
+    "x": "8) قيد اليومية عند بدء العقد"
+   },
+   {
+    "t": "p",
+    "x": "من ح/ أصل حق استخدام الأصل (541,236) — إلى ح/ التزام إيجار (421,236) + النقدية (120,000)."
+   },
+   {
+    "t": "p",
+    "x": "كل سنة: من ح/ فائدة (25,274 في السنة الأولى) + التزام الإيجار (74,726) — إلى ح/ النقدية 100,000."
+   },
+   {
+    "t": "p",
+    "x": "وقيد الإهلاك: من ح/ مصروف إهلاك 108,247 — إلى ح/ مجمع إهلاك حق الاستخدام 108,247."
+   },
+   {
+    "t": "p",
+    "x": "أي مدفوعات متغيرة على أساس الاستخدام تُسجَّل مصروفًا مباشرًا بلا قيد التزام."
+   },
+   {
+    "t": "h3",
+    "x": "9) إعادة القياس: متى يُعاد القياس وماذا يتغير"
+   },
+   {
+    "t": "p",
+    "x": "أربعة أسباب: (أ) تغير مدة الإيجار، (ب) تغير تقييم خيار الشراء، (ج) تغير المبالغ المضمونة متبقية القيمة، (د) تغير مؤشر/معدل يُستخدم في حساب الدفعات."
+   },
+   {
+    "t": "p",
+    "x": "الطريقة: يُعاد قياس الالتزام بمعدل خصم مُحدَّث (لأسباب أ، ب، ج) أو بالمعدل الأصلي (للسبب د). الفرق يُعدَّل في أصل حق الاستخدام، لا في الربح."
+   },
+   {
+    "t": "p",
+    "x": "لو انخفض الأصل للصفر، يُسجَّل الباقي في قائمة الدخل. وفي حالة تعديل نطاق العقد، تُعالج الحالة حسب طبيعتها (انظر البند التالي)."
+   },
+   {
+    "t": "p",
+    "x": "مثال: تعديل المؤشر رفع الدفعات 5%، القيمة الحالية للزيادة 18,000 ⇒ مدين أصل حق الاستخدام 18,000 ودائن الالتزام 18,000."
+   },
+   {
+    "t": "h3",
+    "x": "10) تعديل عقد الإيجار"
+   },
+   {
+    "t": "p",
+    "x": "الحالة (أ) تعديل يزيد النطاق بسعر منفصل مطابق للسوق ⇒ عقد منفصل جديد، لا إعادة قياس. الحالة (ب) زيادة النطاق بسعر غير مطابق للسوق أو تخفيض النطاق ⇒ إعادة قياس الالتزام بمعدل مُحدَّث، وتعديل الأصل، وأي ربح/خسارة في قائمة الدخل لو انخفض الأصل إلى الصفر."
+   },
+   {
+    "t": "p",
+    "x": "الحالة (ج) تغيير غير متعلق بالنطاق (سعر، مدة) ⇒ إعادة قياس كما في البند 9."
+   },
+   {
+    "t": "p",
+    "x": "مثال: استئجار طابق إضافي بسعر السوق ⇒ عقد منفصل. تقليل مساحة الطابق بنسبة 30% مع تعويض ⇒ ربح/خسارة على تخفيض النطاق + إعادة قياس الباقي."
+   },
+   {
+    "t": "h3",
+    "x": "11) الإيجار من الباطن (المؤجر الوسيط)"
+   },
+   {
+    "t": "p",
+    "x": "المستأجر الأصلي يظل مسؤولًا عن الإيجار الرئيسي، ويعالج الإيجار من الباطن حسب تصنيف الأصل المؤجَّر: إيجار تشغيلي أو تمويلي."
+   },
+   {
+    "t": "p",
+    "x": "لو الإيجار الرئيسي قصير الأجل أو منخفض القيمة، فالإيجار من الباطن يُعالج تشغيليًا."
+   },
+   {
+    "t": "p",
+    "x": "الأرباح والخسائر في الإيجار التمويلي تظهر في الربح، وفي التشغيلي تُوزع على مدة الإيجار من الباطن."
+   },
+   {
+    "t": "h3",
+    "x": "12) البيع وإعادة الاستئجار (Sale and Leaseback)"
+   },
+   {
+    "t": "p",
+    "x": "لو البيع يحقق شروط الإيراد في IFRS 15: يُعترف بحق الاستخدام بنسبة الحق المحتفظ به من القيمة الدفترية، ويُعترف بالربح على الجزء المحوَّل فقط."
+   },
+   {
+    "t": "p",
+    "x": "لو البيع لا يحقق شروط الإيراد: تُعالج كمصدر تمويل (قرض) بمبلغ العائدات، والدفعات تُوزع بين أصل ومساهمة."
+   },
+   {
+    "t": "p",
+    "x": "مثال: أصل قيمته الدفترية 1,000,000 بيع بـ1,200,000، واستؤجر جزء 40% منه فقط ⇒ الربح المعترف به = 200,000 × 60% = 120,000، والباقي يُخصص لحق الاستخدام."
+   },
+   {
+    "t": "h3",
+    "x": "13) العرض والإفصاح"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاحات: مصروف الإهلاك، مصروف الفائدة، المصروف المتعلق بالإيجارات قصيرة الأجل ومنخفضة القيمة، المتغيرات، التدفقات النقدية الخارجة، وتحليل مدة الالتزام."
+   },
+   {
+    "t": "p",
+    "x": "قائمة التدفقات النقدية: سداد أصل الالتزام في التمويل، الفوائد في التمويل أو التشغيل حسب السياسة المعلنة، والإيجارات قصيرة الأجل في التشغيل."
+   },
+   {
+    "t": "p",
+    "x": "ملاحظة امتحانية: أي إعادة قياس في قائمة الدخل؟ لا شيء — تُعدَّل في الأصل. إلا في حالات التخفيض والخسائر."
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "Before IFRS 16 a lessee split leases into operating (an expense) and finance (an asset and a liability). Two companies with the same real obligations could look completely different, and debt sat off balance sheet."
+   },
+   {
+    "t": "p",
+    "x": "Under IFRS 16 almost every lease over twelve months, and not of low value, goes on balance sheet as a right-of-use asset and a lease liability. Short-term and low-value leases are the only exemptions, by policy."
+   },
+   {
+    "t": "p",
+    "x": "The logic is that a lease is financing: you bought the right to use an asset and you are paying for it in instalments. Each instalment splits into interest (expense) and principal (reducing the liability), while the asset is depreciated."
+   },
+   {
+    "t": "note",
+    "x": "Lessor accounting is largely unchanged: a finance lease is a sale, an operating lease is rental income."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "Is it a lease?",
+      "c": [
+       {
+        "t": "Identified asset plus the right to control its use"
+       },
+       {
+        "t": "Consideration paid"
+       },
+       {
+        "t": "Who decides how and for what purpose the asset is used"
+       }
+      ]
+     },
+     {
+      "t": "Initial liability",
+      "c": [
+       {
+        "t": "Present value of the lease payments"
+       },
+       {
+        "t": "Rate implicit in the lease, or the incremental borrowing rate"
+       },
+       {
+        "t": "Includes fixed payments, index-linked amounts, guaranteed residual, purchase options expected to be exercised"
+       }
+      ]
+     },
+     {
+      "t": "Initial right-of-use asset",
+      "c": [
+       {
+        "t": "Liability plus prepayments, initial direct costs and restoration costs"
+       },
+       {
+        "t": "Depreciated over the lease term or the useful life if ownership transfers"
+       }
+      ]
+     },
+     {
+      "t": "Remeasurement",
+      "c": [
+       {
+        "t": "Change in lease term or purchase option"
+       },
+       {
+        "t": "Change in the residual guarantee"
+       },
+       {
+        "t": "Index or rate change adjusts the liability and the asset"
+       },
+       {
+        "t": "Scope modification may go to profit or loss"
+       }
+      ]
+     },
+     {
+      "t": "Exemptions",
+      "c": [
+       {
+        "t": "Leases of 12 months or less, no purchase option"
+       },
+       {
+        "t": "Low-value assets"
+       },
+       {
+        "t": "Expensed on a straight-line basis"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "Stage",
+     "Rule",
+     "Note"
+    ],
+    "rows": [
+     [
+      "Recognition",
+      "Right-of-use asset plus lease liability",
+      "At the commencement date"
+     ],
+     [
+      "Measure the liability",
+      "Present value of unpaid payments",
+      "Use the incremental borrowing rate if the implicit rate is unavailable"
+     ],
+     [
+      "Measure the asset",
+      "Liability plus prepayments and direct costs",
+      "Add restoration costs where an obligation exists"
+     ],
+     [
+      "Afterwards",
+      "Depreciate the asset, accrete interest on the liability",
+      "Short-term lease payments are an expense"
+     ],
+     [
+      "Present",
+      "Liability split current and non-current",
+      "Asset sits in non-current assets"
+     ],
+     [
+      "Disclose",
+      "Liability movement and cash paid",
+      "Future payments not yet recognised"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Depreciation starts when the asset is available for use, while the liability starts at the commencement date. If the dates differ, keep them separate."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — a three-year lease"
+   },
+   {
+    "t": "p",
+    "x": "Lease payments of 10,000 a year in arrears for three years, incremental borrowing rate 5%."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Present value 10,000 x 2.7232",
+      "27,232"
+     ],
+     [
+      "Opening lease liability",
+      "27,232"
+     ],
+     [
+      "Right-of-use asset",
+      "27,232"
+     ]
+    ]
+   },
+   {
+    "t": "je",
+    "x": [
+     [
+      "Right-of-use asset",
+      "27,232",
+      ""
+     ],
+     [
+      "Lease liability",
+      "",
+      "27,232"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Year one: interest 27,232 x 5% = 1,362; depreciation 27,232 / 3 = 9,077; the 10,000 payment reduces the liability by 8,638."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — remeasurement for a term extension"
+   },
+   {
+    "t": "p",
+    "x": "After two years the company extends by two years at the same rent. The liability is remeasured at the present value of the extra payments using an updated rate, and the difference adjusts the right-of-use asset."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — scope modification"
+   },
+   {
+    "t": "p",
+    "x": "Halving the leased space reduces both the asset and the liability proportionately, with any difference going to profit or loss."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Ignoring the short-term and low-value exemptions, or using them without disclosure.",
+     "Using the wrong discount rate, or failing to update it on remeasurement.",
+     "Expensing the whole payment, which is the old operating lease treatment.",
+     "Depreciating over the lease term when ownership transfers; use the useful life.",
+     "Forgetting to split the current portion of the lease liability."
+    ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Scope and when a contract is excluded"
+   },
+   {
+    "t": "p",
+    "x": "IFRS 16 applies to every contract that conveys the right to use an identified asset for a period in exchange for consideration. Where a contract bundles a lease with services, the lease components are separated from the non-lease components."
+   },
+   {
+    "t": "p",
+    "x": "Two optional exemptions for the lessee: short-term leases (12 months or less, no purchase option) and low-value assets (judged when new, e.g. laptops, small furniture). The election is made by class of underlying asset, not contract by contract."
+   },
+   {
+    "t": "p",
+    "x": "Example: a crane hired for 8 months can be expensed straight-line; the same crane for 24 months must be recognised as a right-of-use asset and a lease liability."
+   },
+   {
+    "t": "h3",
+    "x": "2) Is it a lease? The identified-asset test"
+   },
+   {
+    "t": "p",
+    "x": "Three conditions together: (a) an identified asset (explicit or implicit, with no substantive substitution right), (b) the right to obtain substantially all the economic benefits from use, (c) the right to direct the use (the 'how and when and for what purpose' decisions)."
+   },
+   {
+    "t": "p",
+    "x": "If the supplier has a substantive and practical substitution right, there is no identified asset and no lease. Where the use is largely predetermined, look at who takes the decisions that matter."
+   },
+   {
+    "t": "p",
+    "x": "Example: a fixed-route haulage contract with set capacity is usually a service, since no vessel or truck is identified; a named tanker hired for a defined period is a lease."
+   },
+   {
+    "t": "h3",
+    "x": "3) Lease term: non-cancellable period plus options"
+   },
+   {
+    "t": "p",
+    "x": "Lease term = non-cancellable period + extension periods the lessee is reasonably certain to exercise + termination periods it is reasonably certain not to exercise."
+   },
+   {
+    "t": "p",
+    "x": "Indicators: economic incentives (termination penalties, relocation cost, significant leasehold improvements), how essential the asset is, past practice, and the cost of alternatives."
+   },
+   {
+    "t": "p",
+    "x": "Later changes: a significant event or a change in the lessee's decision triggers reassessment and remeasurement."
+   },
+   {
+    "t": "p",
+    "x": "Example: 5 years plus a 5-year extension at a 3% uplift on a business-critical asset gives a 10-year term."
+   },
+   {
+    "t": "h3",
+    "x": "4) Lease payments included in measurement"
+   },
+   {
+    "t": "p",
+    "x": "Fixed payments less lease incentives, variable payments linked to an index or rate measured at the initial rate, residual value guarantees, the purchase option price where exercise is reasonably certain, and termination penalties where the term includes the option."
+   },
+   {
+    "t": "p",
+    "x": "Excluded: variable payments based on performance or usage (e.g. a share of sales), non-lease service charges, recoverable taxes, insurance and maintenance."
+   },
+   {
+    "t": "p",
+    "x": "Example: rent of 100,000 a year plus 2% of sales plus 5,000 insurance gives lease payments of 100,000; the 2% is expensed as incurred."
+   },
+   {
+    "t": "h3",
+    "x": "5) Discount rate: implicit rate or incremental borrowing rate"
+   },
+   {
+    "t": "p",
+    "x": "Default to the rate implicit in the lease. Where it cannot be readily determined (common in practice), use the lessee's incremental borrowing rate: the rate it would pay to borrow the funds to buy a similar asset in a similar economic environment on similar terms and duration."
+   },
+   {
+    "t": "p",
+    "x": "The rate is fixed at commencement and updated only on remeasurement. The borrowing term matches the lease term and the currency matches the payments."
+   },
+   {
+    "t": "p",
+    "x": "Example: a Saudi lessee with 5-year riyal borrowings at 6% uses 6% as its IBR."
+   },
+   {
+    "t": "h3",
+    "x": "6) Initial measurement: liability and right-of-use asset"
+   },
+   {
+    "t": "p",
+    "x": "Liability = present value of the lease payments not yet paid, discounted at the discount rate."
+   },
+   {
+    "t": "p",
+    "x": "Right-of-use asset = the liability + payments made at or before commencement + initial direct costs + an estimate of dismantling and restoration costs (IAS 37), less lease incentives received."
+   },
+   {
+    "t": "p",
+    "x": "Only the present value of the restoration obligation goes into the liability; the rest sits in the provision."
+   },
+   {
+    "t": "p",
+    "x": "Example: 5 annual payments of 100,000 in arrears at 6% gives a liability of 421,236; with a 100,000 prepayment and 20,000 direct costs the asset is 541,236."
+   },
+   {
+    "t": "h3",
+    "x": "7) Subsequent measurement: depreciation and interest"
+   },
+   {
+    "t": "p",
+    "x": "Depreciate the asset straight-line (or on the pattern of benefit) over the lease term, unless ownership transfers or a purchase option is reasonably certain, in which case use the useful life."
+   },
+   {
+    "t": "p",
+    "x": "The liability accretes interest (carrying amount x rate) and reduces by payments made, using the effective interest method."
+   },
+   {
+    "t": "p",
+    "x": "Presentation: the asset within property, plant and equipment or on its own line; the liability within financial liabilities, split current and non-current."
+   },
+   {
+    "t": "p",
+    "x": "Example (continued): year 1 interest 25,274 on a 100,000 payment leaves 346,510; depreciation 541,236 / 5 = 108,247."
+   },
+   {
+    "t": "h3",
+    "x": "8) The journal entries"
+   },
+   {
+    "t": "p",
+    "x": "At commencement: Dr right-of-use asset 541,236; Cr lease liability 421,236; Cr cash 120,000."
+   },
+   {
+    "t": "p",
+    "x": "Each year: Dr finance cost 25,274 and Dr lease liability 74,726; Cr cash 100,000."
+   },
+   {
+    "t": "p",
+    "x": "Depreciation: Dr depreciation expense 108,247; Cr accumulated depreciation 108,247."
+   },
+   {
+    "t": "p",
+    "x": "Variable usage-based payments are expensed as incurred, with no liability entry."
+   },
+   {
+    "t": "h3",
+    "x": "9) Remeasurement: when and what changes"
+   },
+   {
+    "t": "p",
+    "x": "Four triggers: (a) a change in the lease term, (b) a change in the purchase option assessment, (c) a change in the residual value guarantee, (d) a change in the index or rate used for the payments."
+   },
+   {
+    "t": "p",
+    "x": "Method: remeasure the liability at a revised discount rate for (a), (b) and (c), and at the original rate for (d). The difference adjusts the right-of-use asset, not profit."
+   },
+   {
+    "t": "p",
+    "x": "If the asset is already at nil, the remainder goes to profit or loss. Scope changes are handled under the modification rules below."
+   },
+   {
+    "t": "p",
+    "x": "Example: an index reset lifts payments by 5% with a present value of 18,000, so Dr asset 18,000 and Cr liability 18,000."
+   },
+   {
+    "t": "h3",
+    "x": "10) Lease modifications"
+   },
+   {
+    "t": "p",
+    "x": "(a) A modification that adds scope at a stand-alone market price is a separate new lease, with no remeasurement. (b) Added scope at a non-market price, or reduced scope, is a remeasurement at a revised discount rate with a profit or loss effect on any reduction in scope. (c) A change unrelated to scope (price, term) is remeasured as in clause 9."
+   },
+   {
+    "t": "p",
+    "x": "Example: renting an extra floor at market rent is a separate lease; giving back 30% of a floor for a compensation payment produces a gain or loss on the scope reduction plus a remeasurement of the remainder."
+   },
+   {
+    "t": "h3",
+    "x": "11) Subleases (intermediate lessor)"
+   },
+   {
+    "t": "p",
+    "x": "The head lessee keeps its obligation on the head lease and classifies the sublease as operating or finance based on the right-of-use asset."
+   },
+   {
+    "t": "p",
+    "x": "If the head lease qualifies for the short-term or low-value exemption, the sublease is treated as an operating lease."
+   },
+   {
+    "t": "p",
+    "x": "Finance sublease gains and losses hit profit at inception; operating sublease income is spread over the sublease term."
+   },
+   {
+    "t": "h3",
+    "x": "12) Sale and leaseback"
+   },
+   {
+    "t": "p",
+    "x": "Where the transfer meets the IFRS 15 revenue conditions, recognise a right-of-use asset at the proportion of the previous carrying amount retained, and recognise only the gain on the rights transferred."
+   },
+   {
+    "t": "p",
+    "x": "Where it does not meet those conditions, treat it as a financing arrangement, with the proceeds as a financial liability and the payments split between principal and interest."
+   },
+   {
+    "t": "p",
+    "x": "Example: an asset with a carrying amount of 1,000,000 sold for 1,200,000 and leased back for 40% of its use gives a recognised gain of 200,000 x 60% = 120,000."
+   },
+   {
+    "t": "h3",
+    "x": "13) Presentation and disclosure"
+   },
+   {
+    "t": "p",
+    "x": "Disclose depreciation, interest expense, short-term and low-value lease expense, variable lease payments, the cash outflows, and a maturity analysis of the liability."
+   },
+   {
+    "t": "p",
+    "x": "In the cash flow statement, principal repayments sit in financing, interest in financing or operating per the stated policy, and short-term lease payments in operating."
+   },
+   {
+    "t": "p",
+    "x": "Exam note: remeasurements do not touch profit or loss, except on scope reductions and on losses where the asset is already at nil."
+   }
+  ]
+ }
 }

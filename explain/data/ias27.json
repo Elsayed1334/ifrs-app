@@ -166,6 +166,168 @@
      "عدم الإفصاح عن قائمة الاستثمارات وطريقة قياسها."
     ]
    }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) نطاق IAS 27"
+   },
+   {
+    "t": "p",
+    "x": "المعيار يعالج القوائم المالية المنفصلة للشركة الأم أو المستثمر الذي يملك استثمارات في شركات تابعة ومشاريع مشتركة وزميلة."
+   },
+   {
+    "t": "p",
+    "x": "القوائم المالية الموحدة موضوعها IFRS 10، والمشاريع المشتركة IFRS 11، والزميلة IAS 28."
+   },
+   {
+    "t": "h3",
+    "x": "2) تعريف القوائم المنفصلة"
+   },
+   {
+    "t": "p",
+    "x": "قوائم تُعد بحيث تُحسب فيها الاستثمارات بالتكلفة أو وفق IFRS 9 أو بطريقة حقوق الملكية وفق IAS 28، بدل التوحيد."
+   },
+   {
+    "t": "h3",
+    "x": "3) الاختيار المحاسبي"
+   },
+   {
+    "t": "p",
+    "x": "في القوائم المنفصلة، تُحاسب الاستثمارات في التابعة والزميلة والمشروع المشترك إما بالتكلفة، أو وفق IFRS 9، أو بطريقة حقوق الملكية."
+   },
+   {
+    "t": "p",
+    "x": "يُطبق الاختيار على كل فئة من الاستثمارات بشكل متسق."
+   },
+   {
+    "t": "h3",
+    "x": "4) متى تُعد القوائم المنفصلة"
+   },
+   {
+    "t": "p",
+    "x": "يُعدها الكيان الذي لا يُلزم بإعداد قوائم موحدة، أو الذي يختار إعدادها إضافة إلى القوائم الموحدة."
+   },
+   {
+    "t": "p",
+    "x": "لا تُلزم المعايير الشركة الأم بإعداد قوائم منفصلة، لكنها تنظمها إن أُعدت."
+   },
+   {
+    "t": "h3",
+    "x": "5) التكلفة في القوائم المنفصلة"
+   },
+   {
+    "t": "p",
+    "x": "التكلفة تشمل سعر الشراء وأي تكاليف معاملات مباشرة."
+   },
+   {
+    "t": "p",
+    "x": "التوزيعات تُعترف كدخل عند تحقق حق الاستلام، ما لم تكن تمثل استردادًا لجزء من التكلفة."
+   },
+   {
+    "t": "h3",
+    "x": "6) طريقة حقوق الملكية"
+   },
+   {
+    "t": "p",
+    "x": "يُعترف بالاستثمار ابتداءً بالتكلفة، ثم يُعدل بحصة المستثمر من أرباح الكيان المستثمر، وتُخصم التوزيعات المستلمة."
+   },
+   {
+    "t": "p",
+    "x": "تُطبق نفس منهجية IAS 28 على التابعة في القوائم المنفصلة عند اختيار هذه الطريقة."
+   },
+   {
+    "t": "h3",
+    "x": "7) التوزيعات وتصنيفها"
+   },
+   {
+    "t": "p",
+    "x": "إذا تجاوز التوزيع المستلم حصة المستثمر من الأرباح التراكمية، يُعالج الفائض كاسترداد للاستثمار ويُخصم من التكلفة."
+   },
+   {
+    "t": "h3",
+    "x": "8) الإفصاحات"
+   },
+   {
+    "t": "p",
+    "x": "قائمة بالاستثمارات المهمة، وطريقة القياس المختارة لكل فئة."
+   },
+   {
+    "t": "p",
+    "x": "أسباب إعداد قوائم منفصلة إن اختار الكيان ذلك مع توفر إعفاء من التوحيد."
+   },
+   {
+    "t": "h3",
+    "x": "9) العلاقة مع IFRS 10"
+   },
+   {
+    "t": "p",
+    "x": "الإعفاء من التوحيد لشركة أم متوسطة الأهمية مشروط بشروط IFRS 10.4، وإلا وجب التوحيد."
+   },
+   {
+    "t": "p",
+    "x": "القوائم المنفصلة لا تعفي من التوحيد إن كان مطلوبًا."
+   },
+   {
+    "t": "h3",
+    "x": "10) مثال محلول 1 — تكلفة"
+   },
+   {
+    "t": "p",
+    "x": "اشترت الشركة 80% من تابعة بـ 5,000,000 وتكاليف معاملات 50,000."
+   },
+   {
+    "t": "p",
+    "x": "في القوائم المنفصلة: الاستثمار بالتكلفة 5,050,000."
+   },
+   {
+    "t": "h3",
+    "x": "11) مثال محلول 2 — توزيعات"
+   },
+   {
+    "t": "p",
+    "x": "استلمت توزيعات 300,000، وحصتها من أرباح التابعة التراكمية 250,000."
+   },
+   {
+    "t": "p",
+    "x": "يعترف بـ 250,000 دخلًا، و 50,000 استرداد للاستثمار يخفض التكلفة."
+   },
+   {
+    "t": "h3",
+    "x": "12) مثال محلول 3 — حقوق الملكية"
+   },
+   {
+    "t": "p",
+    "x": "استثمار تكلفته 2,000,000، حصة المستثمر من أرباح السنة 400,000، وتوزيعات مستلمة 100,000."
+   },
+   {
+    "t": "p",
+    "x": "الرصيد في نهاية السنة = 2,000,000 + 400,000 − 100,000 = 2,300,000."
+   },
+   {
+    "t": "h3",
+    "x": "13) أخطاء شائعة"
+   },
+   {
+    "t": "p",
+    "x": "استخدام طريقة حقوق الملكية والادعاء بأنها قوائم موحدة."
+   },
+   {
+    "t": "p",
+    "x": "الاعتراف بكل توزيع كدخل دون اختبار استرداد التكلفة."
+   },
+   {
+    "t": "p",
+    "x": "تجاهل شرط الإعفاء في IFRS 10 قبل الاستغناء عن التوحيد."
+   },
+   {
+    "t": "h3",
+    "x": "14) نقاط امتحان"
+   },
+   {
+    "t": "p",
+    "x": "السؤال النمطي: ما الطريقة المسموحة في القوائم المنفصلة، وما القيد للتوزيعات، وما الإفصاح."
+   }
   ]
  },
  "en": {
@@ -325,6 +487,168 @@
      "Forgetting the impairment test where cost is used.",
      "Not disclosing the list of investments and their measurement basis."
     ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Scope of IAS 27"
+   },
+   {
+    "t": "p",
+    "x": "The standard deals with separate financial statements of a parent or an investor with investments in subsidiaries, joint ventures and associates."
+   },
+   {
+    "t": "p",
+    "x": "Consolidated statements are governed by IFRS 10, joint arrangements by IFRS 11 and associates by IAS 28."
+   },
+   {
+    "t": "h3",
+    "x": "2) What separate statements are"
+   },
+   {
+    "t": "p",
+    "x": "Statements in which investments are accounted for at cost, in accordance with IFRS 9, or using the equity method under IAS 28, instead of being consolidated."
+   },
+   {
+    "t": "h3",
+    "x": "3) The accounting policy choice"
+   },
+   {
+    "t": "p",
+    "x": "In separate statements, investments in subsidiaries, associates and joint ventures are accounted for at cost, under IFRS 9, or using the equity method."
+   },
+   {
+    "t": "p",
+    "x": "The choice is applied consistently to each category of investment."
+   },
+   {
+    "t": "h3",
+    "x": "4) When they are prepared"
+   },
+   {
+    "t": "p",
+    "x": "Prepared by an entity not required to consolidate, or one that chooses to present them in addition to consolidated statements."
+   },
+   {
+    "t": "p",
+    "x": "Standards do not require separate statements, but they govern them when prepared."
+   },
+   {
+    "t": "h3",
+    "x": "5) Cost in separate statements"
+   },
+   {
+    "t": "p",
+    "x": "Cost includes the purchase price and directly attributable transaction costs."
+   },
+   {
+    "t": "p",
+    "x": "Dividends are recognised as income when the right to receive them is established, unless they represent a recovery of part of the cost."
+   },
+   {
+    "t": "h3",
+    "x": "6) The equity method"
+   },
+   {
+    "t": "p",
+    "x": "The investment is initially recognised at cost, then adjusted for the investor's share of the investee's profit, and reduced by dividends received."
+   },
+   {
+    "t": "p",
+    "x": "The same IAS 28 mechanics apply to a subsidiary in separate statements when this method is chosen."
+   },
+   {
+    "t": "h3",
+    "x": "7) Dividends and classification"
+   },
+   {
+    "t": "p",
+    "x": "Where a dividend received exceeds the investor's share of cumulative profits, the excess is treated as a recovery of the investment and deducted from cost."
+   },
+   {
+    "t": "h3",
+    "x": "8) Disclosures"
+   },
+   {
+    "t": "p",
+    "x": "A list of significant investments and the measurement method chosen for each category."
+   },
+   {
+    "t": "p",
+    "x": "The reason for preparing separate statements where the consolidation exemption is used."
+   },
+   {
+    "t": "h3",
+    "x": "9) Relation to IFRS 10"
+   },
+   {
+    "t": "p",
+    "x": "The intermediate parent exemption from consolidation is subject to the conditions in IFRS 10.4; otherwise consolidation is required."
+   },
+   {
+    "t": "p",
+    "x": "Separate statements do not remove a consolidation requirement."
+   },
+   {
+    "t": "h3",
+    "x": "10) Worked example 1: cost"
+   },
+   {
+    "t": "p",
+    "x": "An 80% subsidiary is acquired for 5,000,000 with transaction costs of 50,000."
+   },
+   {
+    "t": "p",
+    "x": "In separate statements the investment is carried at cost of 5,050,000."
+   },
+   {
+    "t": "h3",
+    "x": "11) Worked example 2: dividends"
+   },
+   {
+    "t": "p",
+    "x": "Dividends of 300,000 are received, and the share of cumulative profits is 250,000."
+   },
+   {
+    "t": "p",
+    "x": "Recognise 250,000 as income and 50,000 as a recovery of the investment, reducing cost."
+   },
+   {
+    "t": "h3",
+    "x": "12) Worked example 3: equity method"
+   },
+   {
+    "t": "p",
+    "x": "An investment costs 2,000,000, the share of profit for the year is 400,000 and dividends received are 100,000."
+   },
+   {
+    "t": "p",
+    "x": "Closing carrying amount = 2,000,000 + 400,000 - 100,000 = 2,300,000."
+   },
+   {
+    "t": "h3",
+    "x": "13) Common mistakes"
+   },
+   {
+    "t": "p",
+    "x": "Using the equity method and calling the result consolidated statements."
+   },
+   {
+    "t": "p",
+    "x": "Recognising every dividend as income without testing for recovery of cost."
+   },
+   {
+    "t": "p",
+    "x": "Ignoring the IFRS 10 exemption conditions before dropping consolidation."
+   },
+   {
+    "t": "h3",
+    "x": "14) Exam points"
+   },
+   {
+    "t": "p",
+    "x": "Typical question: which methods are allowed in separate statements, what is the dividend entry, and what must be disclosed."
    }
   ]
  }

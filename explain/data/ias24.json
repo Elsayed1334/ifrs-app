@@ -177,6 +177,200 @@
      "الاعتقاد إن المعاملة بسعر السوق مش محتاجة إفصاح — الإفصاح عن العلاقة والأرقام مطلوب."
     ]
    }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) هدف IAS 24"
+   },
+   {
+    "t": "p",
+    "x": "المعيار يضمن أن القوائم المالية تحتوي على الإفصاحات اللازمة لبيان احتمال أن يكون المركز المالي والنتيجة متأثرين بوجود أطراف ذات علاقة ونوع المعاملات معها."
+   },
+   {
+    "t": "h3",
+    "x": "2) من هو الطرف ذو العلاقة"
+   },
+   {
+    "t": "p",
+    "x": "الشركة التابعة والشركة الأم والشركات الشقيقة والزميلة والمشاريع المشتركة."
+   },
+   {
+    "t": "p",
+    "x": "الأفراد الذين يسيطرون أو يمارسون تأثيرًا نافذًا على الشركة، وأعضاء الإدارة الرئيسية وأقاربهم المقربون."
+   },
+   {
+    "t": "p",
+    "x": "خطط مزايا ما بعد التقاعد الخاصة بعاملي الشركة تعتبر أطرافًا ذات علاقة."
+   },
+   {
+    "t": "h3",
+    "x": "3) السيطرة والتأثير النافذ والسيطرة المشتركة"
+   },
+   {
+    "t": "p",
+    "x": "السيطرة: القدرة على توجيه الأنشطة المالية والتشغيلية للحصول على منافع."
+   },
+   {
+    "t": "p",
+    "x": "التأثير النافذ: القدرة على المشاركة في قرارات السياسات المالية والتشغيلية دون سيطرة."
+   },
+   {
+    "t": "p",
+    "x": "السيطرة المشتركة: تقاسم السيطرة بموجب اتفاق تعاقدي."
+   },
+   {
+    "t": "h3",
+    "x": "4) الأقارب المقربون"
+   },
+   {
+    "t": "p",
+    "x": "الأقارب المقربون هم من لهم تأثير متوقع على الشخص في تعاملاته مع الشركة، مثل الزوج والأبناء والوالدين والأخوة."
+   },
+   {
+    "t": "p",
+    "x": "يشمل ذلك من يعولهم الشخص أو يعولونه."
+   },
+   {
+    "t": "h3",
+    "x": "5) الإدارة الرئيسية"
+   },
+   {
+    "t": "p",
+    "x": "أعضاء الإدارة الرئيسية هم من لهم سلطة ومسؤولية التخطيط والتوجيه والسيطرة على أنشطة الشركة، بمن فيهم المديرون غير التنفيذيين."
+   },
+   {
+    "t": "h3",
+    "x": "6) جوهر المعاملة لا شكلها"
+   },
+   {
+    "t": "p",
+    "x": "لا يشترط IAS 24 إثبات وجود سعر مختلف عن سعر السوق؛ يكفي الإفصاح عن المعاملات والأرصدة مع الأطراف ذات العلاقة."
+   },
+   {
+    "t": "p",
+    "x": "المعاملات التي تُجرى بشروط السوق تُفصح أيضًا."
+   },
+   {
+    "t": "h3",
+    "x": "7) ماذا تُفصح عنه الشركة"
+   },
+   {
+    "t": "p",
+    "x": "علاقات الأطراف ذات العلاقة حتى لو لم تكن هناك معاملات."
+   },
+   {
+    "t": "p",
+    "x": "مبالغ المعاملات والأرصدة، بما فيها الالتزامات والالتزامات المحتملة."
+   },
+   {
+    "t": "p",
+    "x": "المصروف المعترف به خلال الفترة عن ديون معدومة مستحقة على أطراف ذات علاقة."
+   },
+   {
+    "t": "h3",
+    "x": "8) تفاصيل المعاملة المطلوبة"
+   },
+   {
+    "t": "p",
+    "x": "طبيعة العلاقة، ونوع المعاملة، والمبالغ، وأي شروط وأحكام جوهرية غير معتادة."
+   },
+   {
+    "t": "p",
+    "x": "شروط التسوية، وأي ضمانات مقدمة أو مستلمة، وطبيعة السعر."
+   },
+   {
+    "t": "h3",
+    "x": "9) تعويضات الإدارة الرئيسية"
+   },
+   {
+    "t": "p",
+    "x": "تُفصح الشركة عن إجمالي تعويضات الإدارة الرئيسية مقسمة إلى: مزايا قصيرة الأجل، مزايا ما بعد التقاعد، مزايا طويلة الأجل أخرى، ومكافآت إنهاء الخدمة، ومدفوعات على أساس الأسهم."
+   },
+   {
+    "t": "h3",
+    "x": "10) المعاملات المستثناة"
+   },
+   {
+    "t": "p",
+    "x": "لا تُفصح عن المعاملات مع طرف ذي علاقة إذا كانت ضمن المعاملات العادية للشركة وبشروط لا تختلف عن شروط السوق، في بعض الحالات المحددة في المعيار للكيانات الحكومية."
+   },
+   {
+    "t": "p",
+    "x": "الاستثناء خاص بالكيانات التي تسيطر عليها الحكومة، وليس للأفراد."
+   },
+   {
+    "t": "h3",
+    "x": "11) معاملات مع كيان حكومي"
+   },
+   {
+    "t": "p",
+    "x": "إذا كانت الشركة تسيطر عليها الحكومة، تُفصح عن المعاملات الجوهرية منفردة أو مجمعة حسب طبيعتها، وعن مدى تأثير الحكومة."
+   },
+   {
+    "t": "h3",
+    "x": "12) مثال محلول 1"
+   },
+   {
+    "t": "p",
+    "x": "باعت الشركة أرضًا لشركة تابعة بمبلغ 3,000,000 وقيمتها الدفترية 2,200,000."
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح: طبيعة العلاقة (تابعة)، نوع المعاملة (بيع أصل)، المبلغ 3,000,000، والربح الناتج 800,000 إن كان جوهريًا."
+   },
+   {
+    "t": "h3",
+    "x": "13) مثال محلول 2 — قرض من مدير"
+   },
+   {
+    "t": "p",
+    "x": "حصلت الشركة على قرض 500,000 من عضو مجلس إدارة بفائدة 4%."
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح عن المبلغ والفائدة والشروط، ويُصنف الرصيد ضمن الأطراف ذات العلاقة."
+   },
+   {
+    "t": "h3",
+    "x": "14) مثال محلول 3 — تعويضات الإدارة"
+   },
+   {
+    "t": "p",
+    "x": "إجمالي تعويضات الإدارة 1,200,000 موزعة: رواتب 800,000، مزايا ما بعد التقاعد 200,000، مدفوعات أسهم 200,000."
+   },
+   {
+    "t": "p",
+    "x": "تُفصح مجمعة بالتفصيل المطلوب، دون إلزام بذكر اسم كل مدير."
+   },
+   {
+    "t": "h3",
+    "x": "15) أخطاء شائعة"
+   },
+   {
+    "t": "p",
+    "x": "الاعتقاد بأن المعاملات بشروط السوق لا تُفصح."
+   },
+   {
+    "t": "p",
+    "x": "إغفال الإفصاح عن علاقات بلا معاملات."
+   },
+   {
+    "t": "p",
+    "x": "عدم الإفصاح عن تعويضات الإدارة الرئيسية."
+   },
+   {
+    "t": "p",
+    "x": "الخلط بين استثناء الكيانات الحكومية واستثناء الأفراد."
+   },
+   {
+    "t": "h3",
+    "x": "16) نقاط امتحان"
+   },
+   {
+    "t": "p",
+    "x": "السؤال النمطي: هل الطرف ذو علاقة؟ ثم ما الإفصاح المطلوب لهذه المعاملة تحديدًا."
+   }
   ]
  },
  "en": {
@@ -347,6 +541,200 @@
      "Lumping KMP compensation into one figure without the categories.",
      "Assuming a market-price transaction needs no disclosure — the relationship and amounts still do."
     ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Objective of IAS 24"
+   },
+   {
+    "t": "p",
+    "x": "The standard ensures financial statements contain the disclosures needed to draw attention to the possibility that the financial position and profit have been affected by the existence of related parties and by transactions with them."
+   },
+   {
+    "t": "h3",
+    "x": "2) Who is a related party"
+   },
+   {
+    "t": "p",
+    "x": "Subsidiaries, the parent, fellow subsidiaries, associates and joint ventures."
+   },
+   {
+    "t": "p",
+    "x": "Individuals who control or have significant influence over the entity, key management personnel and their close family members."
+   },
+   {
+    "t": "p",
+    "x": "Post-employment benefit plans for the entity's employees are related parties."
+   },
+   {
+    "t": "h3",
+    "x": "3) Control, significant influence and joint control"
+   },
+   {
+    "t": "p",
+    "x": "Control: the power to govern financial and operating policies to obtain benefits."
+   },
+   {
+    "t": "p",
+    "x": "Significant influence: participation in financial and operating policy decisions without control."
+   },
+   {
+    "t": "p",
+    "x": "Joint control: sharing of control under a contractual arrangement."
+   },
+   {
+    "t": "h3",
+    "x": "4) Close family members"
+   },
+   {
+    "t": "p",
+    "x": "Close family members are those expected to influence, or be influenced by, the person in their dealings with the entity, such as spouse, children, parents and siblings."
+   },
+   {
+    "t": "p",
+    "x": "It includes dependants of the person or of whom the person is a dependant."
+   },
+   {
+    "t": "h3",
+    "x": "5) Key management personnel"
+   },
+   {
+    "t": "p",
+    "x": "Key management personnel are those with authority and responsibility for planning, directing and controlling the entity's activities, including non-executive directors."
+   },
+   {
+    "t": "h3",
+    "x": "6) Substance over form"
+   },
+   {
+    "t": "p",
+    "x": "IAS 24 does not require evidence that a transaction was at a non-market price; disclosing the transactions and balances is what matters."
+   },
+   {
+    "t": "p",
+    "x": "Transactions at market terms are disclosed too."
+   },
+   {
+    "t": "h3",
+    "x": "7) What the entity discloses"
+   },
+   {
+    "t": "p",
+    "x": "Related party relationships even where there were no transactions."
+   },
+   {
+    "t": "p",
+    "x": "Amounts of transactions and outstanding balances, including commitments and contingencies."
+   },
+   {
+    "t": "p",
+    "x": "The expense recognised for bad or doubtful debts due from related parties."
+   },
+   {
+    "t": "h3",
+    "x": "8) Transaction detail required"
+   },
+   {
+    "t": "p",
+    "x": "Nature of the relationship, type of transaction, amounts, and any other terms that are material or unusual."
+   },
+   {
+    "t": "p",
+    "x": "Settlement terms, guarantees given or received, and pricing policy."
+   },
+   {
+    "t": "h3",
+    "x": "9) Key management compensation"
+   },
+   {
+    "t": "p",
+    "x": "Disclose total compensation split into short-term benefits, post-employment benefits, other long-term benefits, termination benefits and share-based payment."
+   },
+   {
+    "t": "h3",
+    "x": "10) Exemptions"
+   },
+   {
+    "t": "p",
+    "x": "Some government-related entity transactions need not be disclosed where they are in the ordinary course and on terms no different from market terms, under the standard's specific conditions."
+   },
+   {
+    "t": "p",
+    "x": "The exemption applies to government-controlled entities, not to individuals."
+   },
+   {
+    "t": "h3",
+    "x": "11) Transactions with a government entity"
+   },
+   {
+    "t": "p",
+    "x": "Where the entity is government controlled, disclose material transactions individually or in aggregate by nature, and the extent of government influence."
+   },
+   {
+    "t": "h3",
+    "x": "12) Worked example 1"
+   },
+   {
+    "t": "p",
+    "x": "The entity sells land to its subsidiary for 3,000,000 with a carrying amount of 2,200,000."
+   },
+   {
+    "t": "p",
+    "x": "Disclose the relationship (subsidiary), the type (sale of an asset), the amount 3,000,000 and the 800,000 gain if material."
+   },
+   {
+    "t": "h3",
+    "x": "13) Worked example 2: director loan"
+   },
+   {
+    "t": "p",
+    "x": "A 500,000 loan from a board member at 4% interest."
+   },
+   {
+    "t": "p",
+    "x": "Disclose the amount, interest and terms, and classify the balance as a related party balance."
+   },
+   {
+    "t": "h3",
+    "x": "14) Worked example 3: management compensation"
+   },
+   {
+    "t": "p",
+    "x": "Total key management compensation of 1,200,000: salaries 800,000, post-employment 200,000, share-based 200,000."
+   },
+   {
+    "t": "p",
+    "x": "Disclose in aggregate in the required categories without naming each director."
+   },
+   {
+    "t": "h3",
+    "x": "15) Common mistakes"
+   },
+   {
+    "t": "p",
+    "x": "Assuming market-terms transactions need no disclosure."
+   },
+   {
+    "t": "p",
+    "x": "Omitting relationships that had no transactions."
+   },
+   {
+    "t": "p",
+    "x": "Not disclosing key management compensation."
+   },
+   {
+    "t": "p",
+    "x": "Confusing the government entity exemption with a general exemption."
+   },
+   {
+    "t": "h3",
+    "x": "16) Exam points"
+   },
+   {
+    "t": "p",
+    "x": "Typical question: is the party related, then what disclosure is required for this specific transaction."
    }
   ]
  }

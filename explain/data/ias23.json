@@ -1,137 +1,813 @@
 {
-  "id": "IAS 23",
-  "slug": "ias-23",
-  "ar_title": "تكاليف الاقتراض",
-  "en_title": "Borrowing Costs",
-  "ar_sub": "الفوائد: مصروف، ولا تتحول لجزء من تكلفة الأصل؟",
-  "en_sub": "interest: an expense, or part of the cost of an asset?",
-  "ar_full": "IAS 23 — تكاليف الاقتراض",
-  "en_full": "IAS 23 — Borrowing Costs",
-  "ar_desc": "شرح مفصل لمعيار IAS 23: الأصول المؤهلة، الرسملة، معدل الرسملة، الإيقاف المؤقت، أمثلة محلولة، وأخطاء الامتحان.",
-  "ar": {
-    "idea": [
-      {"t": "p", "x": "الفوائد عادةً مصروف. لكن لو اقترضت فلوس عشان تبني أصل بياخد وقت طويل، الفوائد دي جزء من تكلفة الأصل — لأنها تكلفة لازمة عشان الأصل يبقى جاهز."},
-      {"t": "p", "x": "المعيار بيقول: **رسملة إلزامية** لتكاليف الاقتراض المرتبطة مباشرة بشراء أو إنشاء أو إنتاج **أصل مؤهل** (qualifying asset). مش اختيار."},
-      {"t": "p", "x": "الأصل المؤهل: أصل بياخد فترة كبيرة للتحضير للاستخدام أو البيع المقصود. مخزون بيدور بسرعة مش مؤهل. أصل جاهز للاستخدام فورًا مش مؤهل."},
-      {"t": "note", "x": "الرسملة تبدأ لما: في مصروفات على الأصل + في تكاليف اقتراض + الأنشطة اللازمة للتحضير بدأت. وتتوقف لما الأصل يبقى جاهز للاستخدام أو البيع."}
-    ],
-    "tree": [
-      {"t": "tree", "x": [
-        {"t": "ما يُرسمل", "c": [
-          {"t": "فوائد القروض المخصصة للأصل"},
-          {"t": "فرق الصرف على القروض بالعملة الأجنبية (بحدود)"},
-          {"t": "تكاليف تمويل أخرى مرتبطة"}
-        ]},
-        {"t": "ما لا يُرسمل", "c": [
-          {"t": "أصول جاهزة للاستخدام"},
-          {"t": "مخزون سريع الدوران"},
-          {"t": "أصول مقتناة بمنحة (بدون تكلفة اقتراض)"},
-          {"t": "تأخير متعمد في التنفيذ"}
-        ]},
-        {"t": "معدل الرسملة", "c": [
-          {"t": "قرض مخصص: المعدل الفعلي للقرض"},
-          {"t": "قروض عامة: متوسط مرجح لمعدل الاقتراض"},
-          {"t": "تطبق النسبة على المصروفات المتراكمة"}
-        ]},
-        {"t": "الإيقاف", "c": [
-          {"t": "توقف الأنشطة لفترة طويلة → إيقاف الرسملة"},
-          {"t": "تأخير عادي قصير → استمرار"},
-          {"t": "اكتمال الأصل → إيقاف نهائي"}
-        ]}
-      ]}
-    ],
-    "steps": [
-      {"t": "table", "head": ["الخطوة", "القاعدة", "ملاحظة"],
-       "rows": [
-         ["هل الأصل مؤهل؟", "فترة تحضير طويلة", "مصنع، جسر، سفينة؛ مش مخزون عادي"],
-         ["هل القرض مخصص؟", "نعم: رسملة الفائدة الفعلية", "بعد خصم أي دخل استثماري مؤقت"],
-         ["قروض عامة؟", "متوسط مرجح للمعدل", "تطبق على المصروفات"],
-         ["متى تبدأ؟", "مصروفات + تكاليف + أنشطة", "الثلاثة معًا"],
-         ["متى تتوقف؟", "اكتمال الأصل أو توقف طويل", "لا رسملة بعد الجاهزية"],
-         ["الإفصاح", "المبلغ المرسمل والمعدل", "سياسة محاسبية"]
-       ]},
-      {"t": "p", "x": "لو القرض المخصص أكبر من المصروفات على الأصل، الرسملة تكون على الجزء المستخدم فقط، والباقي فائدة مصروف (أو دخل استثماري مؤقت لو استثمر)."}
-    ],
-    "examples": [
-      {"t": "p", "x": "مثال ١ — قرض مخصص"},
-      {"t": "p", "x": "قرض ١٠٠٠٠٠٠ بفائدة ٨٪ لبناء مصنع. خلال السنة صرف ٦٠٠٠٠٠ على البناء."},
-      {"t": "calc", "x": [["فائدة القرض ١٠٠٠٠٠٠×٨٪", "٨٠٠٠٠"], ["المصروف على الأصل", "٦٠٠٠٠٠"], ["المرسمل (كامل الفائدة)", "٨٠٠٠٠"]]},
-      {"t": "p", "x": "مثال ٢ — قروض عامة"},
-      {"t": "p", "x": "قرض ٢٠٠٠٠٠٠ بـ٦٪ وقرض ١٠٠٠٠٠٠ بـ١٠٪. متوسط مرجح = (٢٠٠٠٠٠٠×٦٪ + ١٠٠٠٠٠٠×١٠٪) ÷ ٣٠٠٠٠٠٠ = ٧٫٣٣٪. المصروف المتراكم على الأصل ٩٠٠٠٠٠ → رسملة ٦٦٠٠٠."},
-      {"t": "calc", "x": [["المعدل المرجح", "٧٫٣٣٪"], ["المصروف المتراكم", "٩٠٠٠٠٠"], ["الفوائد المرسملة", "٦٦٠٠٠"]]},
-      {"t": "je", "x": [["الأصل تحت الإنشاء", "٦٦٠٠٠", ""], ["مصروف فائدة", "", "٦٦٠٠٠"]]}
-    ],
-    "mistakes": [
-      {"t": "ul", "x": [
-        "رسملة الفوائد على أصل غير مؤهل (زي مخزون عادي أو أصل جاهز).",
-        "الاستمرار في الرسملة بعد اكتمال الأصل.",
-        "استخدام معدل القرض المخصص على قروض عامة أو العكس.",
-        "نسيان خصم الدخل الاستثماري المؤقت من الفائدة المرسملة.",
-        "الرسملة أثناء توقف طويل للأنشطة."
-      ]}
+ "id": "IAS 23",
+ "slug": "ias-23",
+ "ar_title": "تكاليف الاقتراض",
+ "en_title": "Borrowing Costs",
+ "ar_sub": "الفوائد: مصروف، ولا تتحول لجزء من تكلفة الأصل؟",
+ "en_sub": "interest: an expense, or part of the cost of an asset?",
+ "ar_full": "IAS 23 — تكاليف الاقتراض",
+ "en_full": "IAS 23 — Borrowing Costs",
+ "ar_desc": "شرح مفصل لمعيار IAS 23: الأصول المؤهلة، الرسملة، معدل الرسملة، الإيقاف المؤقت، أمثلة محلولة، وأخطاء الامتحان.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "الفوائد عادةً مصروف. لكن لو اقترضت فلوس عشان تبني أصل بياخد وقت طويل، الفوائد دي جزء من تكلفة الأصل — لأنها تكلفة لازمة عشان الأصل يبقى جاهز."
+   },
+   {
+    "t": "p",
+    "x": "المعيار بيقول: **رسملة إلزامية** لتكاليف الاقتراض المرتبطة مباشرة بشراء أو إنشاء أو إنتاج **أصل مؤهل** (qualifying asset). مش اختيار."
+   },
+   {
+    "t": "p",
+    "x": "الأصل المؤهل: أصل بياخد فترة كبيرة للتحضير للاستخدام أو البيع المقصود. مخزون بيدور بسرعة مش مؤهل. أصل جاهز للاستخدام فورًا مش مؤهل."
+   },
+   {
+    "t": "note",
+    "x": "الرسملة تبدأ لما: في مصروفات على الأصل + في تكاليف اقتراض + الأنشطة اللازمة للتحضير بدأت. وتتوقف لما الأصل يبقى جاهز للاستخدام أو البيع."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "ما يُرسمل",
+      "c": [
+       {
+        "t": "فوائد القروض المخصصة للأصل"
+       },
+       {
+        "t": "فرق الصرف على القروض بالعملة الأجنبية (بحدود)"
+       },
+       {
+        "t": "تكاليف تمويل أخرى مرتبطة"
+       }
+      ]
+     },
+     {
+      "t": "ما لا يُرسمل",
+      "c": [
+       {
+        "t": "أصول جاهزة للاستخدام"
+       },
+       {
+        "t": "مخزون سريع الدوران"
+       },
+       {
+        "t": "أصول مقتناة بمنحة (بدون تكلفة اقتراض)"
+       },
+       {
+        "t": "تأخير متعمد في التنفيذ"
+       }
+      ]
+     },
+     {
+      "t": "معدل الرسملة",
+      "c": [
+       {
+        "t": "قرض مخصص: المعدل الفعلي للقرض"
+       },
+       {
+        "t": "قروض عامة: متوسط مرجح لمعدل الاقتراض"
+       },
+       {
+        "t": "تطبق النسبة على المصروفات المتراكمة"
+       }
+      ]
+     },
+     {
+      "t": "الإيقاف",
+      "c": [
+       {
+        "t": "توقف الأنشطة لفترة طويلة → إيقاف الرسملة"
+       },
+       {
+        "t": "تأخير عادي قصير → استمرار"
+       },
+       {
+        "t": "اكتمال الأصل → إيقاف نهائي"
+       }
+      ]
+     }
     ]
-  },
-  "en": {
-    "idea": [
-      {"t": "p", "x": "Interest is normally an expense. But if you borrow to build an asset that takes a long time to get ready, that interest is part of the cost of the asset because it is needed to get it there."},
-      {"t": "p", "x": "IAS 23 makes capitalisation mandatory for borrowing costs directly attributable to a qualifying asset. It is not a policy choice."},
-      {"t": "p", "x": "A qualifying asset takes a substantial period to be ready for its intended use or sale. Fast-moving inventory and assets ready on acquisition do not qualify."},
-      {"t": "note", "x": "Capitalisation starts when expenditure, borrowing costs and the preparation activities are all underway, and stops when the asset is ready."}
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "الخطوة",
+     "القاعدة",
+     "ملاحظة"
     ],
-    "tree": [
-      {"t": "tree", "x": [
-        {"t": "Capitalised", "c": [
-          {"t": "Interest on specific borrowings"},
-          {"t": "Exchange differences on foreign currency borrowings, within limits"},
-          {"t": "Other finance costs directly attributable"}
-        ]},
-        {"t": "Not capitalised", "c": [
-          {"t": "Assets ready for use"},
-          {"t": "Rapidly turning inventory"},
-          {"t": "Assets funded by grants"},
-          {"t": "Deliberate delays"}
-        ]},
-        {"t": "Capitalisation rate", "c": [
-          {"t": "Specific borrowing: the actual rate"},
-          {"t": "General borrowings: weighted average rate"},
-          {"t": "Applied to cumulative expenditure"}
-        ]},
-        {"t": "Suspension", "c": [
-          {"t": "Extended interruption of activities suspends capitalisation"},
-          {"t": "Brief normal delays do not"},
-          {"t": "Completion ends it permanently"}
-        ]}
-      ]}
-    ],
-    "steps": [
-      {"t": "table", "head": ["Step", "Rule", "Note"],
-       "rows": [
-         ["Is the asset qualifying?", "Substantial period to get ready", "Plant, bridge, ship; not ordinary inventory"],
-         ["Specific borrowing?", "Capitalise the actual interest", "Less any temporary investment income"],
-         ["General borrowings?", "Weighted average rate", "Applied to expenditure"],
-         ["When to start", "Expenditure, costs and activity", "All three together"],
-         ["When to stop", "Asset ready or extended suspension", "No capitalisation after readiness"],
-         ["Disclose", "Amount capitalised and rate", "Accounting policy"]
-       ]},
-      {"t": "p", "x": "If a specific borrowing exceeds the expenditure incurred, only the used portion is capitalised; the rest is interest expense."}
-    ],
-    "examples": [
-      {"t": "p", "x": "Example 1 — specific borrowing"},
-      {"t": "p", "x": "A 1,000,000 loan at 8% funds a factory build, with 600,000 spent during the year."},
-      {"t": "calc", "x": [["Interest 1,000,000 x 8%", "80,000"], ["Expenditure on the asset", "600,000"], ["Capitalised", "80,000"]]},
-      {"t": "p", "x": "Example 2 — general borrowings"},
-      {"t": "p", "x": "A 2,000,000 loan at 6% and a 1,000,000 loan at 10%. Weighted average rate is 7.33%. Cumulative expenditure on the asset is 900,000, so 66,000 is capitalised."},
-      {"t": "calc", "x": [["Weighted average rate", "7.33%"], ["Cumulative expenditure", "900,000"], ["Interest capitalised", "66,000"]]},
-      {"t": "je", "x": [["Asset under construction", "66,000", ""], ["Finance cost", "", "66,000"]]}
-    ],
-    "mistakes": [
-      {"t": "ul", "x": [
-        "Capitalising interest on a non-qualifying asset.",
-        "Continuing after the asset is complete.",
-        "Using the specific rate on general borrowings or the reverse.",
-        "Forgetting to deduct temporary investment income.",
-        "Capitalising during an extended suspension of activities."
-      ]}
+    "rows": [
+     [
+      "هل الأصل مؤهل؟",
+      "فترة تحضير طويلة",
+      "مصنع، جسر، سفينة؛ مش مخزون عادي"
+     ],
+     [
+      "هل القرض مخصص؟",
+      "نعم: رسملة الفائدة الفعلية",
+      "بعد خصم أي دخل استثماري مؤقت"
+     ],
+     [
+      "قروض عامة؟",
+      "متوسط مرجح للمعدل",
+      "تطبق على المصروفات"
+     ],
+     [
+      "متى تبدأ؟",
+      "مصروفات + تكاليف + أنشطة",
+      "الثلاثة معًا"
+     ],
+     [
+      "متى تتوقف؟",
+      "اكتمال الأصل أو توقف طويل",
+      "لا رسملة بعد الجاهزية"
+     ],
+     [
+      "الإفصاح",
+      "المبلغ المرسمل والمعدل",
+      "سياسة محاسبية"
+     ]
     ]
-  }
+   },
+   {
+    "t": "p",
+    "x": "لو القرض المخصص أكبر من المصروفات على الأصل، الرسملة تكون على الجزء المستخدم فقط، والباقي فائدة مصروف (أو دخل استثماري مؤقت لو استثمر)."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — قرض مخصص"
+   },
+   {
+    "t": "p",
+    "x": "قرض ١٠٠٠٠٠٠ بفائدة ٨٪ لبناء مصنع. خلال السنة صرف ٦٠٠٠٠٠ على البناء."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "فائدة القرض ١٠٠٠٠٠٠×٨٪",
+      "٨٠٠٠٠"
+     ],
+     [
+      "المصروف على الأصل",
+      "٦٠٠٠٠٠"
+     ],
+     [
+      "المرسمل (كامل الفائدة)",
+      "٨٠٠٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — قروض عامة"
+   },
+   {
+    "t": "p",
+    "x": "قرض ٢٠٠٠٠٠٠ بـ٦٪ وقرض ١٠٠٠٠٠٠ بـ١٠٪. متوسط مرجح = (٢٠٠٠٠٠٠×٦٪ + ١٠٠٠٠٠٠×١٠٪) ÷ ٣٠٠٠٠٠٠ = ٧٫٣٣٪. المصروف المتراكم على الأصل ٩٠٠٠٠٠ → رسملة ٦٦٠٠٠."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "المعدل المرجح",
+      "٧٫٣٣٪"
+     ],
+     [
+      "المصروف المتراكم",
+      "٩٠٠٠٠٠"
+     ],
+     [
+      "الفوائد المرسملة",
+      "٦٦٠٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "je",
+    "x": [
+     [
+      "الأصل تحت الإنشاء",
+      "٦٦٠٠٠",
+      ""
+     ],
+     [
+      "مصروف فائدة",
+      "",
+      "٦٦٠٠٠"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "رسملة الفوائد على أصل غير مؤهل (زي مخزون عادي أو أصل جاهز).",
+     "الاستمرار في الرسملة بعد اكتمال الأصل.",
+     "استخدام معدل القرض المخصص على قروض عامة أو العكس.",
+     "نسيان خصم الدخل الاستثماري المؤقت من الفائدة المرسملة.",
+     "الرسملة أثناء توقف طويل للأنشطة."
+    ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) نطاق IAS 23"
+   },
+   {
+    "t": "p",
+    "x": "المعيار يعالج رسملة تكاليف الاقتراض المتعلقة بأصل مؤهل."
+   },
+   {
+    "t": "p",
+    "x": "تكاليف الاقتراض تشمل الفوائد وأرباح الصرف الناتجة عن القروض بالعملة الأجنبية إلى حد اعتبارها تعديلًا للفائدة."
+   },
+   {
+    "t": "h3",
+    "x": "2) الأصل المؤهل"
+   },
+   {
+    "t": "p",
+    "x": "الأصل المؤهل هو الذي يستغرق فترة جوهرية ليصبح جاهزًا للاستخدام أو للبيع المقصود."
+   },
+   {
+    "t": "p",
+    "x": "أمثلة: مصانع قيد الإنشاء، أصول غير ملموسة تحتاج فترة تطوير، مخزون يحتاج دورة إنتاج طويلة."
+   },
+   {
+    "t": "p",
+    "x": "لا تعتبر الأصول الجاهزة للاستخدام فورًا أو المصنعة على دفعات متكررة أصولًا مؤهلة عادة."
+   },
+   {
+    "t": "h3",
+    "x": "3) القاعدة الأساسية"
+   },
+   {
+    "t": "p",
+    "x": "تكاليف الاقتراض المرتبطة مباشرة باقتناء أو إنشاء أو إنتاج أصل مؤهل تُرسمل كجزء من تكلفته."
+   },
+   {
+    "t": "p",
+    "x": "كل تكاليف اقتراض أخرى تُعترف مصروفًا في الفترة."
+   },
+   {
+    "t": "h3",
+    "x": "4) الأصول المقاسة بالقيمة العادلة"
+   },
+   {
+    "t": "p",
+    "x": "لا تُرسمل تكاليف الاقتراض في الأصول المقاسة بالقيمة العادلة، لأن قياسها لا يعتمد على التكلفة."
+   },
+   {
+    "t": "p",
+    "x": "مثل الأصول البيولوجية بالقيمة العادلة أو الاستثمارات العقارية بالقيمة العادلة."
+   },
+   {
+    "t": "h3",
+    "x": "5) بداية الرسملة"
+   },
+   {
+    "t": "p",
+    "x": "تبدأ عندما تتحقق ثلاثة شروط معًا: تحقق المصروفات على الأصل، وتكبد تكاليف اقتراض، وبدء الأنشطة اللازمة لإعداد الأصل."
+   },
+   {
+    "t": "h3",
+    "x": "6) وقف الرسملة مؤقتًا"
+   },
+   {
+    "t": "p",
+    "x": "توقف الرسملة خلال الفترات التي يتوقف فيها العمل النشط على إعداد الأصل لفترة ممتدة."
+   },
+   {
+    "t": "p",
+    "x": "التوقف المؤقت البسيط أو التأخير الإداري لا يوقف الرسملة."
+   },
+   {
+    "t": "h3",
+    "x": "7) نهاية الرسملة"
+   },
+   {
+    "t": "p",
+    "x": "تنتهي عندما يكون الأصل جاهزًا للاستخدام أو للبيع المقصود، ولو لم يُستخدم بعد."
+   },
+   {
+    "t": "p",
+    "x": "بعد ذلك تُعترف تكاليف الاقتراض مصروفًا."
+   },
+   {
+    "t": "h3",
+    "x": "8) الأصول المكتملة على مراحل"
+   },
+   {
+    "t": "p",
+    "x": "إذا اكتمل جزء من الأصل وأصبح جاهزًا للاستخدام بينما بقية الأجزاء تحت الإنشاء، يتوقف الترسمل على الجزء المكتمل."
+   },
+   {
+    "t": "h3",
+    "x": "9) مبلغ الترسمل — القرض المخصص"
+   },
+   {
+    "t": "p",
+    "x": "إذا كان القرض مخصصًا للأصل المؤهل، فالمبلغ المرسمل هو تكاليف الاقتراض الفعلية ناقص أي دخل من استثمار الأموال المقترضة مؤقتًا."
+   },
+   {
+    "t": "h3",
+    "x": "10) مبلغ الترسمل — القروض العامة"
+   },
+   {
+    "t": "p",
+    "x": "إذا كان التمويل من قروض عامة، يُطبق معدل الرسملة على متوسط المصروفات على الأصل."
+   },
+   {
+    "t": "p",
+    "x": "معدل الرسملة = إجمالي تكاليف الاقتراض ÷ المتوسط المرجح لأرصدة القروض العامة خلال الفترة."
+   },
+   {
+    "t": "p",
+    "x": "المبلغ المرسمل لا يتجاوز تكاليف الاقتراض المتكبدة فعلاً في الفترة."
+   },
+   {
+    "t": "h3",
+    "x": "11) مثال محلول 1 — قرض مخصص"
+   },
+   {
+    "t": "p",
+    "x": "قرض 2,000,000 بمعدل 6% لأجل بناء مصنع، واستُثمر 500,000 مؤقتًا بعائد 8,000."
+   },
+   {
+    "t": "p",
+    "x": "تكاليف الاقتراض 120,000 ناقص 8,000 = 112,000 تُرسمل."
+   },
+   {
+    "t": "h3",
+    "x": "12) مثال محلول 2 — معدل الرسملة"
+   },
+   {
+    "t": "p",
+    "x": "قروض عامة 5,000,000 بمعدل 8%، ومصروفات على الأصل المؤهل خلال السنة 1,200,000 بمتوسط مرجح 900,000."
+   },
+   {
+    "t": "p",
+    "x": "المرسمل = 900,000 × 8% = 72,000."
+   },
+   {
+    "t": "h3",
+    "x": "13) مثال محلول 3 — توقف العمل"
+   },
+   {
+    "t": "p",
+    "x": "توقف العمل 3 أشهر بسبب نزاع مع المقاول، والتمويل مستمر."
+   },
+   {
+    "t": "p",
+    "x": "تكاليف الاقتراض عن فترة التوقف تُعترف مصروفًا ولا تُرسمل."
+   },
+   {
+    "t": "h3",
+    "x": "14) الإفصاحات"
+   },
+   {
+    "t": "p",
+    "x": "المبلغ المرسمل خلال الفترة، والمعدل المستخدم لتحديد المبلغ المرسمل."
+   },
+   {
+    "t": "h3",
+    "x": "15) أخطاء شائعة"
+   },
+   {
+    "t": "p",
+    "x": "رسملة الفائدة على قرض عام بالكامل بدل تطبيق معدل الرسملة على المصروفات."
+   },
+   {
+    "t": "p",
+    "x": "الاستمرار في الرسملة بعد جاهزية الأصل."
+   },
+   {
+    "t": "p",
+    "x": "رسملة تكاليف اقتراض على أصول تُقاس بالقيمة العادلة."
+   },
+   {
+    "t": "p",
+    "x": "عدم خصم الدخل من الاستثمار المؤقت للأموال المقترضة."
+   },
+   {
+    "t": "h3",
+    "x": "16) نقاط امتحان"
+   },
+   {
+    "t": "p",
+    "x": "السؤال النمطي: هل الأصل مؤهل؟ ثم احسب المبلغ المرسمل وحدد الفترات المستبعدة."
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "Interest is normally an expense. But if you borrow to build an asset that takes a long time to get ready, that interest is part of the cost of the asset because it is needed to get it there."
+   },
+   {
+    "t": "p",
+    "x": "IAS 23 makes capitalisation mandatory for borrowing costs directly attributable to a qualifying asset. It is not a policy choice."
+   },
+   {
+    "t": "p",
+    "x": "A qualifying asset takes a substantial period to be ready for its intended use or sale. Fast-moving inventory and assets ready on acquisition do not qualify."
+   },
+   {
+    "t": "note",
+    "x": "Capitalisation starts when expenditure, borrowing costs and the preparation activities are all underway, and stops when the asset is ready."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "Capitalised",
+      "c": [
+       {
+        "t": "Interest on specific borrowings"
+       },
+       {
+        "t": "Exchange differences on foreign currency borrowings, within limits"
+       },
+       {
+        "t": "Other finance costs directly attributable"
+       }
+      ]
+     },
+     {
+      "t": "Not capitalised",
+      "c": [
+       {
+        "t": "Assets ready for use"
+       },
+       {
+        "t": "Rapidly turning inventory"
+       },
+       {
+        "t": "Assets funded by grants"
+       },
+       {
+        "t": "Deliberate delays"
+       }
+      ]
+     },
+     {
+      "t": "Capitalisation rate",
+      "c": [
+       {
+        "t": "Specific borrowing: the actual rate"
+       },
+       {
+        "t": "General borrowings: weighted average rate"
+       },
+       {
+        "t": "Applied to cumulative expenditure"
+       }
+      ]
+     },
+     {
+      "t": "Suspension",
+      "c": [
+       {
+        "t": "Extended interruption of activities suspends capitalisation"
+       },
+       {
+        "t": "Brief normal delays do not"
+       },
+       {
+        "t": "Completion ends it permanently"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "Step",
+     "Rule",
+     "Note"
+    ],
+    "rows": [
+     [
+      "Is the asset qualifying?",
+      "Substantial period to get ready",
+      "Plant, bridge, ship; not ordinary inventory"
+     ],
+     [
+      "Specific borrowing?",
+      "Capitalise the actual interest",
+      "Less any temporary investment income"
+     ],
+     [
+      "General borrowings?",
+      "Weighted average rate",
+      "Applied to expenditure"
+     ],
+     [
+      "When to start",
+      "Expenditure, costs and activity",
+      "All three together"
+     ],
+     [
+      "When to stop",
+      "Asset ready or extended suspension",
+      "No capitalisation after readiness"
+     ],
+     [
+      "Disclose",
+      "Amount capitalised and rate",
+      "Accounting policy"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "If a specific borrowing exceeds the expenditure incurred, only the used portion is capitalised; the rest is interest expense."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — specific borrowing"
+   },
+   {
+    "t": "p",
+    "x": "A 1,000,000 loan at 8% funds a factory build, with 600,000 spent during the year."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Interest 1,000,000 x 8%",
+      "80,000"
+     ],
+     [
+      "Expenditure on the asset",
+      "600,000"
+     ],
+     [
+      "Capitalised",
+      "80,000"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — general borrowings"
+   },
+   {
+    "t": "p",
+    "x": "A 2,000,000 loan at 6% and a 1,000,000 loan at 10%. Weighted average rate is 7.33%. Cumulative expenditure on the asset is 900,000, so 66,000 is capitalised."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Weighted average rate",
+      "7.33%"
+     ],
+     [
+      "Cumulative expenditure",
+      "900,000"
+     ],
+     [
+      "Interest capitalised",
+      "66,000"
+     ]
+    ]
+   },
+   {
+    "t": "je",
+    "x": [
+     [
+      "Asset under construction",
+      "66,000",
+      ""
+     ],
+     [
+      "Finance cost",
+      "",
+      "66,000"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Capitalising interest on a non-qualifying asset.",
+     "Continuing after the asset is complete.",
+     "Using the specific rate on general borrowings or the reverse.",
+     "Forgetting to deduct temporary investment income.",
+     "Capitalising during an extended suspension of activities."
+    ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Scope of IAS 23"
+   },
+   {
+    "t": "p",
+    "x": "The standard deals with capitalisation of borrowing costs that relate to a qualifying asset."
+   },
+   {
+    "t": "p",
+    "x": "Borrowing costs include interest and exchange differences on foreign currency borrowings to the extent they are regarded as an adjustment to interest."
+   },
+   {
+    "t": "h3",
+    "x": "2) Qualifying asset"
+   },
+   {
+    "t": "p",
+    "x": "A qualifying asset is one that necessarily takes a substantial period to get ready for its intended use or sale."
+   },
+   {
+    "t": "p",
+    "x": "Examples: factories under construction, intangibles needing a development period, inventory requiring a long production cycle."
+   },
+   {
+    "t": "p",
+    "x": "Assets ready for use when acquired and routine inventories are normally not qualifying assets."
+   },
+   {
+    "t": "h3",
+    "x": "3) The core rule"
+   },
+   {
+    "t": "p",
+    "x": "Borrowing costs directly attributable to the acquisition, construction or production of a qualifying asset are capitalised as part of its cost."
+   },
+   {
+    "t": "p",
+    "x": "All other borrowing costs are expensed in the period."
+   },
+   {
+    "t": "h3",
+    "x": "4) Assets measured at fair value"
+   },
+   {
+    "t": "p",
+    "x": "No borrowing costs are capitalised on assets measured at fair value, because their measurement is not cost based."
+   },
+   {
+    "t": "p",
+    "x": "For example biological assets or investment property at fair value."
+   },
+   {
+    "t": "h3",
+    "x": "5) Commencement"
+   },
+   {
+    "t": "p",
+    "x": "Capitalisation starts when three conditions are met: expenditure on the asset is being incurred, borrowing costs are being incurred, and activities to prepare the asset have begun."
+   },
+   {
+    "t": "h3",
+    "x": "6) Suspension"
+   },
+   {
+    "t": "p",
+    "x": "Capitalisation is suspended during extended periods in which active development of the asset is interrupted."
+   },
+   {
+    "t": "p",
+    "x": "A brief interruption or administrative delay does not suspend capitalisation."
+   },
+   {
+    "t": "h3",
+    "x": "7) Cessation"
+   },
+   {
+    "t": "p",
+    "x": "Capitalisation ends when the asset is substantially ready for its intended use or sale, even if not yet used."
+   },
+   {
+    "t": "p",
+    "x": "After that, borrowing costs are expensed."
+   },
+   {
+    "t": "h3",
+    "x": "8) Assets completed in parts"
+   },
+   {
+    "t": "p",
+    "x": "Where part of an asset is completed and ready for use while other parts continue, capitalisation stops for the completed part."
+   },
+   {
+    "t": "h3",
+    "x": "9) Amount: specific borrowing"
+   },
+   {
+    "t": "p",
+    "x": "For a borrowing specific to the qualifying asset, capitalise the actual borrowing costs less any investment income on the temporary investment of those borrowings."
+   },
+   {
+    "t": "h3",
+    "x": "10) Amount: general borrowings"
+   },
+   {
+    "t": "p",
+    "x": "Where funding comes from general borrowings, apply a capitalisation rate to the weighted average expenditure on the asset."
+   },
+   {
+    "t": "p",
+    "x": "Capitalisation rate = total borrowing costs divided by the weighted average of general borrowings outstanding during the period."
+   },
+   {
+    "t": "p",
+    "x": "The amount capitalised cannot exceed the borrowing costs actually incurred in the period."
+   },
+   {
+    "t": "h3",
+    "x": "11) Worked example 1: specific loan"
+   },
+   {
+    "t": "p",
+    "x": "A 2,000,000 loan at 6% funds a factory, and 500,000 is temporarily invested earning 8,000."
+   },
+   {
+    "t": "p",
+    "x": "Borrowing costs of 120,000 less 8,000 gives 112,000 capitalised."
+   },
+   {
+    "t": "h3",
+    "x": "12) Worked example 2: capitalisation rate"
+   },
+   {
+    "t": "p",
+    "x": "General borrowings of 5,000,000 at 8%, and expenditure on the qualifying asset averages 900,000 for the year."
+   },
+   {
+    "t": "p",
+    "x": "Capitalised amount = 900,000 x 8% = 72,000."
+   },
+   {
+    "t": "h3",
+    "x": "13) Worked example 3: suspension"
+   },
+   {
+    "t": "p",
+    "x": "Work stops for 3 months because of a dispute with the contractor while finance continues."
+   },
+   {
+    "t": "p",
+    "x": "Borrowing costs for the suspension period are expensed, not capitalised."
+   },
+   {
+    "t": "h3",
+    "x": "14) Disclosures"
+   },
+   {
+    "t": "p",
+    "x": "The amount of borrowing costs capitalised during the period and the rate used to determine that amount."
+   },
+   {
+    "t": "h3",
+    "x": "15) Common mistakes"
+   },
+   {
+    "t": "p",
+    "x": "Capitalising all interest on general borrowings instead of applying a rate to expenditure."
+   },
+   {
+    "t": "p",
+    "x": "Continuing to capitalise after the asset is ready."
+   },
+   {
+    "t": "p",
+    "x": "Capitalising on assets measured at fair value."
+   },
+   {
+    "t": "p",
+    "x": "Not deducting income from temporary investment of specific borrowings."
+   },
+   {
+    "t": "h3",
+    "x": "16) Exam points"
+   },
+   {
+    "t": "p",
+    "x": "Typical question: is the asset qualifying, then compute the capitalised amount and identify excluded periods."
+   }
+  ]
+ }
 }

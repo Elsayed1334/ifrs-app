@@ -158,6 +158,104 @@
      "عدم إفصاح الشركة الأم عن استخدام التابعة للمعيار."
     ]
    }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) ما هو IFRS 19"
+   },
+   {
+    "t": "p",
+    "x": "معيار إفصاح مبسط للشركات التابعة التي لا تخضع للمساءلة العامة، يسمح بإفصاحات أقل مع الاعتراف والقياس وفق المعايير الكاملة."
+   },
+   {
+    "t": "h3",
+    "x": "2) من يحق له التطبيق"
+   },
+   {
+    "t": "p",
+    "x": "الكيان التابع الذي لا تُتداول أدواته في سوق ولا يحتفظ بأصول كأمين لجمهور واسع."
+   },
+   {
+    "t": "p",
+    "x": "يجوز للشركة الأم أن تختار تطبيقه على شركاتها التابعة."
+   },
+   {
+    "t": "h3",
+    "x": "3) ماذا يتغير"
+   },
+   {
+    "t": "p",
+    "x": "الاعتراف والقياس يبقيان كما في المعايير الكاملة، والتغيير في الإفصاح فقط."
+   },
+   {
+    "t": "h3",
+    "x": "4) الإعفاءات الرئيسية"
+   },
+   {
+    "t": "p",
+    "x": "إعفاءات من إفصاحات القيمة العادلة، وإفصاحات الأدوات المالية التفصيلية، وإفصاحات مزايا العاملين المطولة."
+   },
+   {
+    "t": "h3",
+    "x": "5) ما يبقى إلزاميًا"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاحات الجوهرية التي تحتاجها المستخدمون لفهم القوائم، مثل السياسات والأحكام والالتزامات المحتملة."
+   },
+   {
+    "t": "h3",
+    "x": "6) التطبيق المتسق"
+   },
+   {
+    "t": "p",
+    "x": "يُطبق على كل القوائم المالية للكيان، ولا يجوز الاختيار الجزئي بين المعايير."
+   },
+   {
+    "t": "h3",
+    "x": "7) تاريخ التطبيق"
+   },
+   {
+    "t": "p",
+    "x": "يُطبق على الفترات التي تبدأ في أو بعد 1 يناير 2027، مع السماح بالتطبيق المبكر."
+   },
+   {
+    "t": "h3",
+    "x": "8) مثال محلول 1 — إعفاء"
+   },
+   {
+    "t": "p",
+    "x": "شركة تابعة لا تُتداول أدواتها، تختار IFRS 19 فلا تفصح عن جدول القيمة العادلة الكامل للأدوات المالية."
+   },
+   {
+    "t": "h3",
+    "x": "9) مثال محلول 2 — ما لا يُعفى"
+   },
+   {
+    "t": "p",
+    "x": "تظل ملزمة بالإفصاح عن الالتزامات المحتملة والأحداث اللاحقة الجوهرية."
+   },
+   {
+    "t": "h3",
+    "x": "10) أخطاء شائعة"
+   },
+   {
+    "t": "p",
+    "x": "الاعتقاد أن IFRS 19 يغير القياس."
+   },
+   {
+    "t": "p",
+    "x": "تطبيقه على كيان تُتداول أدواته."
+   },
+   {
+    "t": "h3",
+    "x": "11) نقاط امتحان"
+   },
+   {
+    "t": "p",
+    "x": "السؤال النمطي: هل الكيان مؤهل؟ وما نوع الإفصاحات التي تُعفى منها."
+   }
   ]
  },
  "en": {
@@ -309,6 +407,104 @@
      "Changing the election without accounting for it as a change in policy.",
      "The parent failing to disclose the subsidiary's use of the standard."
     ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) What IFRS 19 is"
+   },
+   {
+    "t": "p",
+    "x": "A reduced disclosure standard for subsidiaries without public accountability, allowing fewer disclosures while recognition and measurement follow full IFRS."
+   },
+   {
+    "t": "h3",
+    "x": "2) Who may apply it"
+   },
+   {
+    "t": "p",
+    "x": "A subsidiary whose instruments are not traded and which does not hold assets as a fiduciary for a broad group of outsiders."
+   },
+   {
+    "t": "p",
+    "x": "A parent may elect to apply it to its subsidiaries."
+   },
+   {
+    "t": "h3",
+    "x": "3) What changes"
+   },
+   {
+    "t": "p",
+    "x": "Recognition and measurement are unchanged; only disclosure is reduced."
+   },
+   {
+    "t": "h3",
+    "x": "4) Main reliefs"
+   },
+   {
+    "t": "p",
+    "x": "Relief from fair value disclosures, detailed financial instrument disclosures and lengthy employee benefit disclosures."
+   },
+   {
+    "t": "h3",
+    "x": "5) What remains required"
+   },
+   {
+    "t": "p",
+    "x": "Material disclosures users need to understand the statements, such as policies, judgements and contingent liabilities."
+   },
+   {
+    "t": "h3",
+    "x": "6) Consistent application"
+   },
+   {
+    "t": "p",
+    "x": "Applied to the entity's complete set of financial statements; selective application is not allowed."
+   },
+   {
+    "t": "h3",
+    "x": "7) Effective date"
+   },
+   {
+    "t": "p",
+    "x": "Applies to periods beginning on or after 1 January 2027, with early application permitted."
+   },
+   {
+    "t": "h3",
+    "x": "8) Worked example 1: relief"
+   },
+   {
+    "t": "p",
+    "x": "An unlisted subsidiary elects IFRS 19 and does not present the full fair value table for financial instruments."
+   },
+   {
+    "t": "h3",
+    "x": "9) Worked example 2: not relieved"
+   },
+   {
+    "t": "p",
+    "x": "It still discloses contingent liabilities and material subsequent events."
+   },
+   {
+    "t": "h3",
+    "x": "10) Common mistakes"
+   },
+   {
+    "t": "p",
+    "x": "Believing IFRS 19 changes measurement."
+   },
+   {
+    "t": "p",
+    "x": "Applying it to an entity with traded instruments."
+   },
+   {
+    "t": "h3",
+    "x": "11) Exam points"
+   },
+   {
+    "t": "p",
+    "x": "Typical question: is the entity eligible, and which disclosures are reduced."
    }
   ]
  }

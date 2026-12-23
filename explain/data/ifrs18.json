@@ -178,6 +178,140 @@
      "نسيان إعادة عرض الفترات المقارنة."
     ]
    }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) ما هو IFRS 18"
+   },
+   {
+    "t": "p",
+    "x": "معيار جديد للعرض والإفصاح في القوائم المالية يحل محل IAS 1، ويهدف إلى تحسين إمكانية مقارنة الأداء بين الشركات."
+   },
+   {
+    "t": "h3",
+    "x": "2) الأثر الرئيسي"
+   },
+   {
+    "t": "p",
+    "x": "إلزام بتصنيف الدخل والمصروفات في قائمة الدخل ضمن ثلاث فئات: التشغيلية، والاستثمارية، والتمويلية."
+   },
+   {
+    "t": "h3",
+    "x": "3) الفئات الثلاث"
+   },
+   {
+    "t": "p",
+    "x": "التشغيلية: الإيرادات والمصروفات من الأنشطة الرئيسية."
+   },
+   {
+    "t": "p",
+    "x": "الاستثمارية: العوائد من الاستثمارات والأصول غير المستخدمة في التشغيل."
+   },
+   {
+    "t": "p",
+    "x": "التمويلية: تكاليف التمويل والفوائد على الالتزامات."
+   },
+   {
+    "t": "h3",
+    "x": "4) المجاميع الإلزامية"
+   },
+   {
+    "t": "p",
+    "x": "الربح التشغيلي، والربح قبل التمويل والضريبة، والربح الصافي."
+   },
+   {
+    "t": "p",
+    "x": "تُعرض مجاميع فرعية محددة لتسهيل المقارنة."
+   },
+   {
+    "t": "h3",
+    "x": "5) البنود غير المتكررة"
+   },
+   {
+    "t": "p",
+    "x": "يجب الإفصاح عن البنود غير العادية أو غير المتكررة ضمن إيضاح منفصل، دون السماح بتصنيف تعسفي."
+   },
+   {
+    "t": "h3",
+    "x": "6) مقاييس الأداء الإدارية"
+   },
+   {
+    "t": "p",
+    "x": "إذا عرضت الشركة مقياس أداء غير معتمد من المعايير، يجب الإفصاح عن تعريفه ومطابقته مع أقرب مقياس في المعايير."
+   },
+   {
+    "t": "h3",
+    "x": "7) تجميع المعلومات"
+   },
+   {
+    "t": "p",
+    "x": "تحسين متطلبات التجميع والتفصيل، مع التركيز على المعلومات الجوهرية وتجنب الحشو."
+   },
+   {
+    "t": "h3",
+    "x": "8) قائمة التدفقات النقدية"
+   },
+   {
+    "t": "p",
+    "x": "تعديلات محددة في تصنيف بعض التدفقات، مع مبدأ الفئة الرئيسية للفائدة والفوائد المدفوعة."
+   },
+   {
+    "t": "h3",
+    "x": "9) التطبيق"
+   },
+   {
+    "t": "p",
+    "x": "يُطبق على الفترات التي تبدأ في أو بعد 1 يناير 2027، مع إتاحة التطبيق المبكر."
+   },
+   {
+    "t": "h3",
+    "x": "10) مثال محلول 1 — تصنيف"
+   },
+   {
+    "t": "p",
+    "x": "إيراد بيع منتجات 5,000,000 وتكلفتها 3,000,000 تُصنف تشغيلية."
+   },
+   {
+    "t": "p",
+    "x": "فوائد قرض 200,000 تُصنف تمويلية."
+   },
+   {
+    "t": "h3",
+    "x": "11) مثال محلول 2 — استثمار"
+   },
+   {
+    "t": "p",
+    "x": "أرباح استثمار في عقار غير مستخدم في التشغيل 150,000 تُصنف استثمارية."
+   },
+   {
+    "t": "h3",
+    "x": "12) مثال محلول 3 — مقياس إداري"
+   },
+   {
+    "t": "p",
+    "x": "تعرض الشركة مقياس أرباح معدلة 900,000، فيجب مطابقتها مع الربح التشغيلي وفق المعايير."
+   },
+   {
+    "t": "h3",
+    "x": "13) أخطاء شائعة"
+   },
+   {
+    "t": "p",
+    "x": "الاستمرار في تصنيف كل المصروفات ضمن بند واحد دون الفئات الثلاث."
+   },
+   {
+    "t": "p",
+    "x": "عرض مقياس معدل دون مطابقة."
+   },
+   {
+    "t": "h3",
+    "x": "14) نقاط امتحان"
+   },
+   {
+    "t": "p",
+    "x": "السؤال النمطي: صنّف بندًا في الفئة الصحيحة، واذكر المجاميع الإلزامية."
+   }
   ]
  },
  "en": {
@@ -349,6 +483,140 @@
      "Over-detailing, or aggregating in a way that hides a material item.",
      "Forgetting to restate the comparatives."
     ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) What IFRS 18 is"
+   },
+   {
+    "t": "p",
+    "x": "A new presentation and disclosure standard replacing IAS 1, aimed at improving comparability of performance between companies."
+   },
+   {
+    "t": "h3",
+    "x": "2) The main change"
+   },
+   {
+    "t": "p",
+    "x": "Income and expenses in profit or loss must be classified into three categories: operating, investing and financing."
+   },
+   {
+    "t": "h3",
+    "x": "3) The three categories"
+   },
+   {
+    "t": "p",
+    "x": "Operating: revenue and expenses from the main business activities."
+   },
+   {
+    "t": "p",
+    "x": "Investing: returns from investments and assets not used in operations."
+   },
+   {
+    "t": "p",
+    "x": "Financing: finance costs and interest on liabilities."
+   },
+   {
+    "t": "h3",
+    "x": "4) Required subtotals"
+   },
+   {
+    "t": "p",
+    "x": "Operating profit, profit before financing and tax, and net profit."
+   },
+   {
+    "t": "p",
+    "x": "Defined subtotals are presented to improve comparability."
+   },
+   {
+    "t": "h3",
+    "x": "5) Unusual items"
+   },
+   {
+    "t": "p",
+    "x": "Unusual or infrequent items must be disclosed in a separate note, without arbitrary classification."
+   },
+   {
+    "t": "h3",
+    "x": "6) Management-defined performance measures"
+   },
+   {
+    "t": "p",
+    "x": "Where a non-GAAP measure is presented, its definition and a reconciliation to the nearest IFRS measure are disclosed."
+   },
+   {
+    "t": "h3",
+    "x": "7) Aggregation"
+   },
+   {
+    "t": "p",
+    "x": "Improved requirements on aggregation and disaggregation, focused on material information rather than clutter."
+   },
+   {
+    "t": "h3",
+    "x": "8) Cash flow statement"
+   },
+   {
+    "t": "p",
+    "x": "Specific changes to the classification of certain cash flows, with a principal category for interest paid and received."
+   },
+   {
+    "t": "h3",
+    "x": "9) Effective date"
+   },
+   {
+    "t": "p",
+    "x": "Applies to periods beginning on or after 1 January 2027, with early application permitted."
+   },
+   {
+    "t": "h3",
+    "x": "10) Worked example 1: classification"
+   },
+   {
+    "t": "p",
+    "x": "Product revenue of 5,000,000 and cost of 3,000,000 are operating."
+   },
+   {
+    "t": "p",
+    "x": "Loan interest of 200,000 is financing."
+   },
+   {
+    "t": "h3",
+    "x": "11) Worked example 2: investing"
+   },
+   {
+    "t": "p",
+    "x": "Gains of 150,000 on an investment property not used in operations are investing."
+   },
+   {
+    "t": "h3",
+    "x": "12) Worked example 3: management measure"
+   },
+   {
+    "t": "p",
+    "x": "An entity presents adjusted profit of 900,000, which must be reconciled to IFRS operating profit."
+   },
+   {
+    "t": "h3",
+    "x": "13) Common mistakes"
+   },
+   {
+    "t": "p",
+    "x": "Continuing to present all expenses in one line without the three categories."
+   },
+   {
+    "t": "p",
+    "x": "Presenting an adjusted measure without reconciliation."
+   },
+   {
+    "t": "h3",
+    "x": "14) Exam points"
+   },
+   {
+    "t": "p",
+    "x": "Typical question: classify an item into the correct category and list the required subtotals."
    }
   ]
  }

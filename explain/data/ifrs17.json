@@ -191,6 +191,168 @@
      "نسيان إعادة تقدير التدفقات كل فترة وتحديث الهامش."
     ]
    }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) نطاق IFRS 17"
+   },
+   {
+    "t": "p",
+    "x": "المعيار يعالج عقود التأمين: الاعتراف والقياس والعرض والإفصاح، ويستبدل IFRS 4."
+   },
+   {
+    "t": "p",
+    "x": "يُطبق على عقود التأمين الصادرة، وعقود إعادة التأمين المحتفظ بها، وعقود الاستثمار ذات المشاركة التقديرية."
+   },
+   {
+    "t": "h3",
+    "x": "2) تجميع العقود"
+   },
+   {
+    "t": "p",
+    "x": "تُجمع العقود في محافظ ذات مخاطر متشابهة، ثم تُقسم إلى مجموعات: عقود خاسرة عند الاعتراف الأولي، وعقود لا يوجد عندها احتمال كبير بأن تصبح خاسرة، وباقي العقود."
+   },
+   {
+    "t": "p",
+    "x": "لا يجوز تجميع عقود صادرة في فترات مختلفة تزيد عن سنة."
+   },
+   {
+    "t": "h3",
+    "x": "3) مكونات القياس"
+   },
+   {
+    "t": "p",
+    "x": "التدفقات النقدية للوفاء: تقديرات التدفقات المستقبلية، وتعديل المخاطر غير المالية، وقيمة الوقت للنقود."
+   },
+   {
+    "t": "p",
+    "x": "هامش الخدمة التعاقدية: الربح غير المكتسب الذي يُعترف به على مدى تقديم الخدمة."
+   },
+   {
+    "t": "h3",
+    "x": "4) الاعتراف الأولي"
+   },
+   {
+    "t": "p",
+    "x": "تُقاس المجموعة بمجموع التدفقات النقدية للوفاء وهامش الخدمة التعاقدية."
+   },
+   {
+    "t": "p",
+    "x": "إذا كانت التدفقات النقدية للوفاء صافية سالبة عند الاعتراف الأولي، يُعترف بخسارة في الأرباح ولا يُنشأ هامش."
+   },
+   {
+    "t": "h3",
+    "x": "5) النموذج العام"
+   },
+   {
+    "t": "p",
+    "x": "يُعدل الالتزام في كل فترة بمقدار الخدمة المقدمة، وتُعترف إيرادات التأمين ومصروفات الخدمة."
+   },
+   {
+    "t": "h3",
+    "x": "6) هامش الخدمة التعاقدية"
+   },
+   {
+    "t": "p",
+    "x": "يُعترف به في الأرباح على مدى فترة التغطية، وفق كمية المنافع المقدمة في كل فترة."
+   },
+   {
+    "t": "p",
+    "x": "يُعدل الهامش بفرق الخبرة المتعلق بالخدمات المستقبلية فقط."
+   },
+   {
+    "t": "h3",
+    "x": "7) طريقة تخصيص علاوة"
+   },
+   {
+    "t": "p",
+    "x": "يجوز استخدامها لعقود قصيرة المدة إذا كان تبسيط القياس يعطي نتيجة معقولة، فتُعترف الإيرادات على أساس التغطية المتبقية."
+   },
+   {
+    "t": "h3",
+    "x": "8) العقود ذات المشاركة التقديرية"
+   },
+   {
+    "t": "p",
+    "x": "تُقاس بطريقة متغيرة تناسب طبيعة المشاركة في العوائد الأساسية."
+   },
+   {
+    "t": "h3",
+    "x": "9) عقود إعادة التأمين المحتفظ بها"
+   },
+   {
+    "t": "p",
+    "x": "تُقاس منفصلة عن العقود الأساسية، ويُعترف بها كأصل للخدمات المتبقية."
+   },
+   {
+    "t": "h3",
+    "x": "10) العرض"
+   },
+   {
+    "t": "p",
+    "x": "تُعرض محافظ العقود كأصول أو التزامات بحسب صافي الحقوق والالتزامات لكل محفظة."
+   },
+   {
+    "t": "p",
+    "x": "لا يُقاص بين عقود صادرة وعقود إعادة تأمين محتفظ بها."
+   },
+   {
+    "t": "h3",
+    "x": "11) الإفصاحات"
+   },
+   {
+    "t": "p",
+    "x": "تفسير المبالغ المعترف بها، والمخاطر، وتطور هامش الخدمة التعاقدية، وتحليل الأرباح."
+   },
+   {
+    "t": "h3",
+    "x": "12) مثال محلول 1 — خسارة عند الاعتراف"
+   },
+   {
+    "t": "p",
+    "x": "مجموعة عقود تدفقاتها النقدية للوفاء 1,200,000 والعلاوة المستلمة 1,100,000."
+   },
+   {
+    "t": "p",
+    "x": "يُعترف بخسارة 100,000 في الأرباح عند الاعتراف الأولي."
+   },
+   {
+    "t": "h3",
+    "x": "13) مثال محلول 2 — هامش الخدمة"
+   },
+   {
+    "t": "p",
+    "x": "علاوة 1,000,000 وتدفقات وفاء 800,000، فهامش الخدمة التعاقدية 200,000."
+   },
+   {
+    "t": "p",
+    "x": "يُعترف به على مدى فترة التغطية بنسبة الخدمة المقدمة."
+   },
+   {
+    "t": "h3",
+    "x": "14) أخطاء شائعة"
+   },
+   {
+    "t": "p",
+    "x": "تجميع عقود بمخاطر مختلفة في مجموعة واحدة."
+   },
+   {
+    "t": "p",
+    "x": "الاعتراف بالعقود الخاسرة على مدى المدة بدل الاعتراف الفوري."
+   },
+   {
+    "t": "p",
+    "x": "مقاصة أصول إعادة التأمين مع التزامات التأمين."
+   },
+   {
+    "t": "h3",
+    "x": "15) نقاط امتحان"
+   },
+   {
+    "t": "p",
+    "x": "السؤال النمطي: احسب هامش الخدمة التعاقدية أو الخسارة عند الاعتراف الأولي، واذكر مبدأ العرض."
+   }
   ]
  },
  "en": {
@@ -375,6 +537,168 @@
      "Mixing insurance finance income with the insurance service result.",
      "Failing to re-estimate cash flows each period and update the margin."
     ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Scope of IFRS 17"
+   },
+   {
+    "t": "p",
+    "x": "The standard covers insurance contracts: recognition, measurement, presentation and disclosure, replacing IFRS 4."
+   },
+   {
+    "t": "p",
+    "x": "It applies to insurance contracts issued, reinsurance contracts held, and investment contracts with discretionary participation features."
+   },
+   {
+    "t": "h3",
+    "x": "2) Grouping contracts"
+   },
+   {
+    "t": "p",
+    "x": "Contracts are grouped into portfolios with similar risks, then into groups: onerous at initial recognition, no significant possibility of becoming onerous, and the remainder."
+   },
+   {
+    "t": "p",
+    "x": "Contracts issued more than a year apart cannot be in the same group."
+   },
+   {
+    "t": "h3",
+    "x": "3) Measurement components"
+   },
+   {
+    "t": "p",
+    "x": "Fulfilment cash flows: estimates of future cash flows, an adjustment for non-financial risk, and the time value of money."
+   },
+   {
+    "t": "p",
+    "x": "Contractual service margin: unearned profit recognised as service is provided."
+   },
+   {
+    "t": "h3",
+    "x": "4) Initial recognition"
+   },
+   {
+    "t": "p",
+    "x": "A group is measured as the sum of fulfilment cash flows and the contractual service margin."
+   },
+   {
+    "t": "p",
+    "x": "If fulfilment cash flows are a net outflow at initial recognition, a loss is recognised in profit or loss and no margin arises."
+   },
+   {
+    "t": "h3",
+    "x": "5) General model"
+   },
+   {
+    "t": "p",
+    "x": "The liability is adjusted each period for service provided, with insurance revenue and service expenses recognised."
+   },
+   {
+    "t": "h3",
+    "x": "6) Contractual service margin"
+   },
+   {
+    "t": "p",
+    "x": "Recognised in profit or loss over the coverage period, based on the quantity of benefits provided each period."
+   },
+   {
+    "t": "p",
+    "x": "The margin is adjusted only for experience differences relating to future service."
+   },
+   {
+    "t": "h3",
+    "x": "7) Premium allocation approach"
+   },
+   {
+    "t": "p",
+    "x": "Available for short-duration contracts where simplified measurement gives a reasonable result, recognising revenue over the remaining coverage."
+   },
+   {
+    "t": "h3",
+    "x": "8) Discretionary participation contracts"
+   },
+   {
+    "t": "p",
+    "x": "Measured using a variable approach reflecting the nature of the participation in underlying returns."
+   },
+   {
+    "t": "h3",
+    "x": "9) Reinsurance held"
+   },
+   {
+    "t": "p",
+    "x": "Measured separately from the underlying contracts and recognised as an asset for remaining services."
+   },
+   {
+    "t": "h3",
+    "x": "10) Presentation"
+   },
+   {
+    "t": "p",
+    "x": "Portfolios of contracts are presented as assets or liabilities depending on net rights and obligations per portfolio."
+   },
+   {
+    "t": "p",
+    "x": "No offsetting between issued contracts and reinsurance held."
+   },
+   {
+    "t": "h3",
+    "x": "11) Disclosures"
+   },
+   {
+    "t": "p",
+    "x": "Explanation of recognised amounts, risks, the movement in the contractual service margin, and analysis of profit."
+   },
+   {
+    "t": "h3",
+    "x": "12) Worked example 1: onerous at inception"
+   },
+   {
+    "t": "p",
+    "x": "Fulfilment cash flows of 1,200,000 against a premium of 1,100,000."
+   },
+   {
+    "t": "p",
+    "x": "Recognise a loss of 100,000 in profit or loss at initial recognition."
+   },
+   {
+    "t": "h3",
+    "x": "13) Worked example 2: service margin"
+   },
+   {
+    "t": "p",
+    "x": "Premium of 1,000,000 and fulfilment cash flows of 800,000, giving a contractual service margin of 200,000."
+   },
+   {
+    "t": "p",
+    "x": "Recognised over the coverage period in proportion to service provided."
+   },
+   {
+    "t": "h3",
+    "x": "14) Common mistakes"
+   },
+   {
+    "t": "p",
+    "x": "Grouping contracts with different risks together."
+   },
+   {
+    "t": "p",
+    "x": "Spreading onerous contracts over the term instead of recognising the loss immediately."
+   },
+   {
+    "t": "p",
+    "x": "Offsetting reinsurance assets against insurance liabilities."
+   },
+   {
+    "t": "h3",
+    "x": "15) Exam points"
+   },
+   {
+    "t": "p",
+    "x": "Typical question: compute the contractual service margin or the initial loss, and state the presentation principle."
    }
   ]
  }

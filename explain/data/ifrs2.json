@@ -184,6 +184,172 @@
      "تجاهل التعديلات والإلغاءات وعدم تعجيل المصروف المتبقي."
     ]
    }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) نطاق IFRS 2"
+   },
+   {
+    "t": "p",
+    "x": "المعيار يعالج مدفوعات على أساس الأسهم: معاملات تُسوى بأدوات حقوق ملكية الشركة أو بمبلغ نقدي يعتمد على سعر سهمها."
+   },
+   {
+    "t": "p",
+    "x": "يشمل معاملات مع العاملين ومع أطراف أخرى تقدّم سلعًا أو خدمات."
+   },
+   {
+    "t": "h3",
+    "x": "2) المبدأ الأساسي"
+   },
+   {
+    "t": "p",
+    "x": "تعترف الشركة بالسلع أو الخدمات المستلمة في المعاملة، إما كمصروف أو كأصل، وبمقابل يقابلها في حقوق الملكية أو كالتزام."
+   },
+   {
+    "t": "h3",
+    "x": "3) معاملات مع العاملين — حقوق الملكية"
+   },
+   {
+    "t": "p",
+    "x": "تُقاس بالقيمة العادلة لأدوات حقوق الملكية الممنوحة في تاريخ المنح."
+   },
+   {
+    "t": "p",
+    "x": "لا يُعاد قياس القيمة العادلة بعد تاريخ المنح، ويُعترف بالمصروف على فترة الاستحقاق."
+   },
+   {
+    "t": "h3",
+    "x": "4) معاملات مع غير العاملين"
+   },
+   {
+    "t": "p",
+    "x": "تُقاس بالقيمة العادلة للسلع أو الخدمات المستلمة، ما لم يمكن قياسها بموثوقية فيُستخدم القيمة العادلة للأداة."
+   },
+   {
+    "t": "h3",
+    "x": "5) تاريخ المنح وتاريخ القياس"
+   },
+   {
+    "t": "p",
+    "x": "تاريخ المنح هو التاريخ الذي يتفق فيه الطرفان على الشروط، ويكون للترتيب قيمة عادلة قابلة للقياس."
+   },
+   {
+    "t": "h3",
+    "x": "6) شروط الاستحقاق"
+   },
+   {
+    "t": "p",
+    "x": "شروط الخدمة وشروط الأداء تُؤخذ في الاعتبار في قياس عدد الأدوات المتوقع استحقاقها."
+   },
+   {
+    "t": "p",
+    "x": "شروط السوق مثل سعر السهم المستهدف تُضمّن في القيمة العادلة عند القياس ولا تُعدل بعد ذلك."
+   },
+   {
+    "t": "h3",
+    "x": "7) التعديلات والإلغاء"
+   },
+   {
+    "t": "p",
+    "x": "عند تعديل الشروط، يُعترف بالفرق في القيمة العادلة الإضافية."
+   },
+   {
+    "t": "p",
+    "x": "عند إلغاء المنحة أو تسويتها، يُعترف المصروف المتبقي فورًا، مع مراعاة أي دفعة نقدية."
+   },
+   {
+    "t": "h3",
+    "x": "8) معاملات التسوية النقدية"
+   },
+   {
+    "t": "p",
+    "x": "تُقاس بالقيمة العادلة للالتزام في كل تاريخ تقرير، وتُعترف التغيرات في الأرباح حتى التسوية."
+   },
+   {
+    "t": "h3",
+    "x": "9) منح بخيار إعادة الشراء"
+   },
+   {
+    "t": "p",
+    "x": "إذا كان للشركة خيار إعادة شراء الأدوات، تُعالج كالتزام إذا كانت ملزمة، وتُفصل عند الحاجة."
+   },
+   {
+    "t": "h3",
+    "x": "10) الضريبة"
+   },
+   {
+    "t": "p",
+    "x": "يُطبق IAS 12 على الفروق المؤقتة الناتجة عن معاملات المدفوعات على أساس الأسهم."
+   },
+   {
+    "t": "h3",
+    "x": "11) الإفصاحات"
+   },
+   {
+    "t": "p",
+    "x": "وصف كل ترتيب، وطريقة القياس، وجدول حركة الأدوات، والقيمة العادلة المحددة وكيفية تحديدها."
+   },
+   {
+    "t": "h3",
+    "x": "12) مثال محلول 1 — منحة أسهم"
+   },
+   {
+    "t": "p",
+    "x": "مُنح عامل 1,000 خيار بقيمة عادلة 5 لكل خيار، مع استحقاق 3 سنوات."
+   },
+   {
+    "t": "p",
+    "x": "إجمالي المصروف 5,000 يوزع على 3 سنوات بمعدل 1,667 سنويًا."
+   },
+   {
+    "t": "h3",
+    "x": "13) مثال محلول 2 — شروط أداء"
+   },
+   {
+    "t": "p",
+    "x": "المنحة مشروطة بتحقيق نمو أرباح 10% سنويًا، والتوقع عند المنح 80% من الأدوات تستحق."
+   },
+   {
+    "t": "p",
+    "x": "يُقاس المصروف على أساس 80% من الأدوات، ويُعدل التقدير لاحقًا."
+   },
+   {
+    "t": "h3",
+    "x": "14) مثال محلول 3 — تسوية نقدية"
+   },
+   {
+    "t": "p",
+    "x": "منحة 10,000 وحدة تُسوى نقدًا، وقيمتها العادلة 12 نهاية السنة الأولى."
+   },
+   {
+    "t": "p",
+    "x": "يُعترف بالتزام 120,000 موزعة على فترة الاستحقاق."
+   },
+   {
+    "t": "h3",
+    "x": "15) أخطاء شائعة"
+   },
+   {
+    "t": "p",
+    "x": "إعادة قياس منح حقوق الملكية بعد تاريخ المنح."
+   },
+   {
+    "t": "p",
+    "x": "إغفال شروط الأداء في تقدير عدد الأدوات."
+   },
+   {
+    "t": "p",
+    "x": "الاعتراف بالمصروف كاملًا عند المنح بدل التوزيع على فترة الاستحقاق."
+   },
+   {
+    "t": "h3",
+    "x": "16) نقاط امتحان"
+   },
+   {
+    "t": "p",
+    "x": "السؤال النمطي: احسب المصروف السنوي، ثم اذكر أثر التعديل أو الإلغاء."
+   }
   ]
  },
  "en": {
@@ -361,6 +527,172 @@
      "Confusing a market condition with a non-market performance condition.",
      "Ignoring modifications and cancellations, and failing to accelerate the remaining expense."
     ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Scope of IFRS 2"
+   },
+   {
+    "t": "p",
+    "x": "The standard covers share-based payment: transactions settled in the entity's equity instruments or in cash based on the price of its shares."
+   },
+   {
+    "t": "p",
+    "x": "It covers transactions with employees and with other parties supplying goods or services."
+   },
+   {
+    "t": "h3",
+    "x": "2) Core principle"
+   },
+   {
+    "t": "p",
+    "x": "The entity recognises the goods or services received, as an expense or an asset, with a corresponding credit to equity or a liability."
+   },
+   {
+    "t": "h3",
+    "x": "3) Employee equity-settled awards"
+   },
+   {
+    "t": "p",
+    "x": "Measured at the fair value of the equity instruments granted at the grant date."
+   },
+   {
+    "t": "p",
+    "x": "Fair value is not remeasured after the grant date, and the expense is recognised over the vesting period."
+   },
+   {
+    "t": "h3",
+    "x": "4) Non-employee transactions"
+   },
+   {
+    "t": "p",
+    "x": "Measured at the fair value of the goods or services received, unless that cannot be measured reliably, in which case the fair value of the instrument is used."
+   },
+   {
+    "t": "h3",
+    "x": "5) Grant date and measurement date"
+   },
+   {
+    "t": "p",
+    "x": "The grant date is when the parties agree the terms and the arrangement has a measurable fair value."
+   },
+   {
+    "t": "h3",
+    "x": "6) Vesting conditions"
+   },
+   {
+    "t": "p",
+    "x": "Service and performance conditions affect the number of instruments expected to vest."
+   },
+   {
+    "t": "p",
+    "x": "Market conditions, such as a target share price, are built into fair value at measurement and are not adjusted later."
+   },
+   {
+    "t": "h3",
+    "x": "7) Modifications and cancellations"
+   },
+   {
+    "t": "p",
+    "x": "On modification, recognise any incremental fair value."
+   },
+   {
+    "t": "p",
+    "x": "On cancellation or settlement, recognise the remaining expense immediately, allowing for any cash payment."
+   },
+   {
+    "t": "h3",
+    "x": "8) Cash-settled transactions"
+   },
+   {
+    "t": "p",
+    "x": "Measured at the fair value of the liability at each reporting date, with changes recognised in profit or loss until settlement."
+   },
+   {
+    "t": "h3",
+    "x": "9) Repurchase options"
+   },
+   {
+    "t": "p",
+    "x": "Where the entity may repurchase the instruments, they are treated as a liability if obliged, and split where needed."
+   },
+   {
+    "t": "h3",
+    "x": "10) Tax"
+   },
+   {
+    "t": "p",
+    "x": "IAS 12 applies to temporary differences arising from share-based payment transactions."
+   },
+   {
+    "t": "h3",
+    "x": "11) Disclosures"
+   },
+   {
+    "t": "p",
+    "x": "Description of each arrangement, the measurement method, a movement schedule for instruments, and the fair value determined and how."
+   },
+   {
+    "t": "h3",
+    "x": "12) Worked example 1: share options"
+   },
+   {
+    "t": "p",
+    "x": "An employee is granted 1,000 options with a fair value of 5 each, vesting over 3 years."
+   },
+   {
+    "t": "p",
+    "x": "Total expense of 5,000 is spread over 3 years at 1,667 a year."
+   },
+   {
+    "t": "h3",
+    "x": "13) Worked example 2: performance conditions"
+   },
+   {
+    "t": "p",
+    "x": "The grant requires 10% annual profit growth and 80% of instruments are expected to vest."
+   },
+   {
+    "t": "p",
+    "x": "The expense is based on 80% of the instruments and the estimate is revised later."
+   },
+   {
+    "t": "h3",
+    "x": "14) Worked example 3: cash settled"
+   },
+   {
+    "t": "p",
+    "x": "A grant of 10,000 units settled in cash, with a fair value of 12 at the end of year one."
+   },
+   {
+    "t": "p",
+    "x": "Recognise a liability of 120,000 spread over the vesting period."
+   },
+   {
+    "t": "h3",
+    "x": "15) Common mistakes"
+   },
+   {
+    "t": "p",
+    "x": "Remeasuring equity-settled awards after the grant date."
+   },
+   {
+    "t": "p",
+    "x": "Ignoring performance conditions when estimating vesting."
+   },
+   {
+    "t": "p",
+    "x": "Recognising the whole expense at grant instead of over the vesting period."
+   },
+   {
+    "t": "h3",
+    "x": "16) Exam points"
+   },
+   {
+    "t": "p",
+    "x": "Typical question: compute the annual expense, then the effect of modification or cancellation."
    }
   ]
  }

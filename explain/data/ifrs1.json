@@ -180,6 +180,152 @@
      "الاعتقاد إن كل الإعفاءات متاحة — بعضها إلزامي بالاستبعاد."
     ]
    }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) هدف IFRS 1"
+   },
+   {
+    "t": "p",
+    "x": "المعيار يضمن أن أول قوائم مالية وفق المعايير الدولية تحتوي على معلومات شفافة وقابلة للمقارنة، وتوفر نقطة بداية مناسبة."
+   },
+   {
+    "t": "h3",
+    "x": "2) تاريخ الانتقال"
+   },
+   {
+    "t": "p",
+    "x": "تاريخ الانتقال هو بداية أول فترة تُعرض فيها معلومات مقارنة وفق المعايير الدولية."
+   },
+   {
+    "t": "p",
+    "x": "مثال: أول قوائم 2026 بمقارن 2025، فتاريخ الانتقال 1 يناير 2025."
+   },
+   {
+    "t": "h3",
+    "x": "3) الميزانية الافتتاحية"
+   },
+   {
+    "t": "p",
+    "x": "تُعد ميزانية افتتاحية وفق المعايير الدولية في تاريخ الانتقال، وتُعترف بكل الأصول والالتزامات التي تطلبها المعايير."
+   },
+   {
+    "t": "p",
+    "x": "تُشطب البنود التي لا تسمح بها المعايير، وتُعاد تصنيف البنود وفق تصنيفات المعايير."
+   },
+   {
+    "t": "h3",
+    "x": "4) سياسات محاسبية متسقة"
+   },
+   {
+    "t": "p",
+    "x": "تُطبق نفس السياسات في الميزانية الافتتاحية وكل الفترات المعروضة."
+   },
+   {
+    "t": "h3",
+    "x": "5) الإعفاءات الاختيارية"
+   },
+   {
+    "t": "p",
+    "x": "منها: الأعمال المشتركة، ومدفوعات الأسهم، وعقود التأمين، والقيمة العادلة أو إعادة التقييم كتكلفة مستنسبة، وإيجارات سابقة."
+   },
+   {
+    "t": "h3",
+    "x": "6) القيمة العادلة كتكلفة مستنسبة"
+   },
+   {
+    "t": "p",
+    "x": "يجوز قياس بند من الممتلكات والآلات والمعدات أو الاستثمار العقاري أو الأصل غير الملموس بالقيمة العادلة في تاريخ الانتقال واعتبارها التكلفة المستنسبة."
+   },
+   {
+    "t": "h3",
+    "x": "7) الاستثناءات الإلزامية"
+   },
+   {
+    "t": "p",
+    "x": "لا يجوز التطبيق الرجعي لبعض البنود، مثل شطب الأصول المالية وفق الظروف التي عُرفت لاحقًا، والمحاسبة عن عقود التأمين."
+   },
+   {
+    "t": "p",
+    "x": "تُطبق التقديرات في تاريخ الانتقال بما يعكس الظروف حينها."
+   },
+   {
+    "t": "h3",
+    "x": "8) التوفيق بين المعايير السابقة والدولية"
+   },
+   {
+    "t": "p",
+    "x": "يُفصح عن توفيق حقوق الملكية في تاريخ الانتقال ونهاية آخر فترة سنوية، وعن الربح للفترة الأخيرة."
+   },
+   {
+    "t": "p",
+    "x": "يُشرح الأثر الجوهري للانتقال على المركز المالي والتدفقات النقدية."
+   },
+   {
+    "t": "h3",
+    "x": "9) التقديرات"
+   },
+   {
+    "t": "p",
+    "x": "التقديرات في تاريخ الانتقال تُعد تقديرات جديدة ولا تُصحح بأثر رجعي إلا عند وجود خطأ."
+   },
+   {
+    "t": "h3",
+    "x": "10) مثال محلول 1 — تاريخ الانتقال"
+   },
+   {
+    "t": "p",
+    "x": "أول قوائم وفق الدولية لسنة 2026 مع مقارن 2025، فالميزانية الافتتاحية في 1 يناير 2025."
+   },
+   {
+    "t": "h3",
+    "x": "11) مثال محلول 2 — القيمة العادلة كتكلفة"
+   },
+   {
+    "t": "p",
+    "x": "أرض تكلفتها التاريخية 1,000,000 وقيمتها العادلة في تاريخ الانتقال 1,600,000."
+   },
+   {
+    "t": "p",
+    "x": "يجوز استخدام 1,600,000 كتكلفة مستنسبة، ولا تُعالج الزيادة كربح."
+   },
+   {
+    "t": "h3",
+    "x": "12) مثال محلول 3 — توفيق"
+   },
+   {
+    "t": "p",
+    "x": "حقوق الملكية وفق المعايير السابقة 5,000,000، وبعد التعديلات أصبحت 4,700,000."
+   },
+   {
+    "t": "p",
+    "x": "يُفصح عن التوفيق بندًا بندًا مع أسباب الفرق."
+   },
+   {
+    "t": "h3",
+    "x": "13) أخطاء شائعة"
+   },
+   {
+    "t": "p",
+    "x": "استخدام تقديرات لاحقة لتعديل الميزانية الافتتاحية."
+   },
+   {
+    "t": "p",
+    "x": "تطبيق استثناء إلزامي بأثر رجعي."
+   },
+   {
+    "t": "p",
+    "x": "عدم تقديم التوفيق الكامل."
+   },
+   {
+    "t": "h3",
+    "x": "14) نقاط امتحان"
+   },
+   {
+    "t": "p",
+    "x": "السؤال النمطي: حدد تاريخ الانتقال، ثم هل يُسمح أو يُمنع التطبيق الرجعي لبند معين."
+   }
   ]
  },
  "en": {
@@ -353,6 +499,152 @@
      "Using an optional exemption without disclosing it.",
      "Assuming every exemption is available — some exceptions are mandatory."
     ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Objective of IFRS 1"
+   },
+   {
+    "t": "p",
+    "x": "The standard ensures that an entity's first IFRS financial statements contain transparent, comparable information and provide a suitable starting point."
+   },
+   {
+    "t": "h3",
+    "x": "2) Date of transition"
+   },
+   {
+    "t": "p",
+    "x": "The beginning of the earliest period for which the entity presents comparative information under IFRS."
+   },
+   {
+    "t": "p",
+    "x": "For first IFRS statements for 2026 with 2025 comparatives, the date of transition is 1 January 2025."
+   },
+   {
+    "t": "h3",
+    "x": "3) Opening statement of financial position"
+   },
+   {
+    "t": "p",
+    "x": "Prepared under IFRS at the date of transition, recognising all assets and liabilities required by IFRS."
+   },
+   {
+    "t": "p",
+    "x": "Items not permitted by IFRS are derecognised and items are reclassified into IFRS categories."
+   },
+   {
+    "t": "h3",
+    "x": "4) Consistent policies"
+   },
+   {
+    "t": "p",
+    "x": "The same policies are applied in the opening statement and all periods presented."
+   },
+   {
+    "t": "h3",
+    "x": "5) Optional exemptions"
+   },
+   {
+    "t": "p",
+    "x": "Include business combinations, share-based payment, insurance contracts, fair value or revaluation as deemed cost, and prior leases."
+   },
+   {
+    "t": "h3",
+    "x": "6) Fair value as deemed cost"
+   },
+   {
+    "t": "p",
+    "x": "An item of property, plant and equipment, investment property or intangible may be measured at fair value at the date of transition and that fair value used as deemed cost."
+   },
+   {
+    "t": "h3",
+    "x": "7) Mandatory exceptions"
+   },
+   {
+    "t": "p",
+    "x": "Retrospective application is prohibited for some items, such as derecognition of financial assets based on conditions known later, and insurance contracts."
+   },
+   {
+    "t": "p",
+    "x": "Estimates at the date of transition reflect conditions then existing."
+   },
+   {
+    "t": "h3",
+    "x": "8) Reconciliations"
+   },
+   {
+    "t": "p",
+    "x": "Disclose reconciliations of equity at the date of transition and at the end of the last annual period, and of profit for the last period."
+   },
+   {
+    "t": "p",
+    "x": "Explain the material effect of the transition on financial position and cash flows."
+   },
+   {
+    "t": "h3",
+    "x": "9) Estimates"
+   },
+   {
+    "t": "p",
+    "x": "Estimates at the transition date are new estimates, not retrospective corrections, unless there was an error."
+   },
+   {
+    "t": "h3",
+    "x": "10) Worked example 1: transition date"
+   },
+   {
+    "t": "p",
+    "x": "First IFRS statements for 2026 with 2025 comparatives give an opening statement at 1 January 2025."
+   },
+   {
+    "t": "h3",
+    "x": "11) Worked example 2: deemed cost"
+   },
+   {
+    "t": "p",
+    "x": "Land with historical cost of 1,000,000 and fair value at transition of 1,600,000."
+   },
+   {
+    "t": "p",
+    "x": "The 1,600,000 may be used as deemed cost, with no gain recognised on the increase."
+   },
+   {
+    "t": "h3",
+    "x": "12) Worked example 3: reconciliation"
+   },
+   {
+    "t": "p",
+    "x": "Equity under previous GAAP of 5,000,000 becomes 4,700,000 after adjustments."
+   },
+   {
+    "t": "p",
+    "x": "Disclose the reconciliation item by item with reasons for the difference."
+   },
+   {
+    "t": "h3",
+    "x": "13) Common mistakes"
+   },
+   {
+    "t": "p",
+    "x": "Using later estimates to adjust the opening statement."
+   },
+   {
+    "t": "p",
+    "x": "Applying a mandatory exception retrospectively."
+   },
+   {
+    "t": "p",
+    "x": "Not providing the full reconciliations."
+   },
+   {
+    "t": "h3",
+    "x": "14) Exam points"
+   },
+   {
+    "t": "p",
+    "x": "Typical question: identify the transition date, then whether retrospective application is allowed or prohibited."
    }
   ]
  }

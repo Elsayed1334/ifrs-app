@@ -191,6 +191,148 @@
      "إغفال الإفصاح عن الطرق والافتراضات المستخدمة في تقدير القيمة العادلة."
     ]
    }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) نطاق IAS 41"
+   },
+   {
+    "t": "p",
+    "x": "المعيار يعالج الأصول البيولوجية والنشاط الزراعي: تحويل الأصول البيولوجية إلى منتجات زراعية."
+   },
+   {
+    "t": "p",
+    "x": "لا يغطي الأراضي الزراعية (IAS 16) ولا النباتات المثمرة (IAS 16) ولا المنتجات الزراعية بعد الحصاد (IAS 2)."
+   },
+   {
+    "t": "h3",
+    "x": "2) الأصل البيولوجي"
+   },
+   {
+    "t": "p",
+    "x": "حيوان أو نبات حي، ويُقاس عند الاعتراف الأولي وعند كل تاريخ تقرير بالقيمة العادلة ناقص تكاليف البيع."
+   },
+   {
+    "t": "h3",
+    "x": "3) شرط الاعتراف"
+   },
+   {
+    "t": "p",
+    "x": "السيطرة على الأصل نتيجة أحداث ماضية، واحتمال تدفق منافع اقتصادية مستقبلية، وإمكانية قياس القيمة العادلة أو التكلفة بموثوقية."
+   },
+   {
+    "t": "h3",
+    "x": "4) التغير في القيمة العادلة"
+   },
+   {
+    "t": "p",
+    "x": "الأرباح أو الخسائر الناتجة عن التغير في القيمة العادلة ناقص تكاليف البيع تُعترف في الأرباح في الفترة التي تحدث فيها."
+   },
+   {
+    "t": "h3",
+    "x": "5) تكاليف البيع"
+   },
+   {
+    "t": "p",
+    "x": "تشمل العمولات والرسوم والضرائب غير المستردة وتكاليف النقل، ولا تشمل تكاليف التمويل ولا مصاريف البيع العامة."
+   },
+   {
+    "t": "h3",
+    "x": "6) القيمة العادلة غير الموثوقة"
+   },
+   {
+    "t": "p",
+    "x": "إذا تعذر قياس القيمة العادلة بموثوقية عند الاعتراف الأولي، يُقاس الأصل بالتكلفة ناقص الإهلاك وخسائر الهبوط."
+   },
+   {
+    "t": "p",
+    "x": "عندما تصبح القيمة العادلة قابلة للقياس بموثوقية، يُعاد القياس إليها."
+   },
+   {
+    "t": "h3",
+    "x": "7) المنح الحكومية"
+   },
+   {
+    "t": "p",
+    "x": "المنحة المرتبطة بأصل بيولوجي مقاس بالقيمة العادلة ناقص تكاليف البيع تُعترف دخلًا عند استحقاقها، لا تُخصم من الأصل."
+   },
+   {
+    "t": "h3",
+    "x": "8) مجموعات الأصول البيولوجية"
+   },
+   {
+    "t": "p",
+    "x": "يُفصح عن كل مجموعة من الأصول البيولوجية بشكل منفصل، مع وصف الأنشطة والمقاييس غير المالية."
+   },
+   {
+    "t": "h3",
+    "x": "9) مثال محلول 1 — ماشية"
+   },
+   {
+    "t": "p",
+    "x": "قطيع قيمته العادلة ناقص تكاليف البيع 500,000 بداية السنة، و 560,000 نهايتها."
+   },
+   {
+    "t": "p",
+    "x": "يُعترف بربح 60,000 في الأرباح، ولو كان هناك شراء بـ 40,000 يُفصل أثره في الإفصاح."
+   },
+   {
+    "t": "h3",
+    "x": "10) مثال محلول 2 — محاصيل"
+   },
+   {
+    "t": "p",
+    "x": "محصول قائم تكلفته 80,000 وقيمته العادلة ناقص تكاليف البيع 110,000."
+   },
+   {
+    "t": "p",
+    "x": "يُقاس بـ 110,000 ويُعترف بربح 30,000."
+   },
+   {
+    "t": "h3",
+    "x": "11) مثال محلول 3 — بلا سوق نشط"
+   },
+   {
+    "t": "p",
+    "x": "أشجار بلا سوق نشط ولا تقديرات موثوقة، تُقاس بالتكلفة ناقص الإهلاك."
+   },
+   {
+    "t": "p",
+    "x": "يُفصح عن ذلك وعن سبب تعذر القياس."
+   },
+   {
+    "t": "h3",
+    "x": "12) الإفصاحات"
+   },
+   {
+    "t": "p",
+    "x": "وصف كل مجموعة، ومبالغ التغيرات في القيمة العادلة، والمقاييس غير المالية، والقيمة الدفترية للأصول المقاسة بالتكلفة."
+   },
+   {
+    "t": "h3",
+    "x": "13) أخطاء شائعة"
+   },
+   {
+    "t": "p",
+    "x": "قياس المنتجات الزراعية بعد الحصاد وفق IAS 41 بدل IAS 2."
+   },
+   {
+    "t": "p",
+    "x": "تأجيل الاعتراف بالتغير في القيمة العادلة إلى تاريخ البيع."
+   },
+   {
+    "t": "p",
+    "x": "خصم المنح الحكومية من الأصل البيولوجي."
+   },
+   {
+    "t": "h3",
+    "x": "14) نقاط امتحان"
+   },
+   {
+    "t": "p",
+    "x": "السؤال النمطي: هل البند أصل بيولوجي أم منتج زراعي، ثم القيد في تاريخ التقرير."
+   }
   ]
  },
  "en": {
@@ -375,6 +517,148 @@
      "Continuing to measure harvested produce at fair value after harvest.",
      "Omitting disclosure of the methods and assumptions used for fair value."
     ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Scope of IAS 41"
+   },
+   {
+    "t": "p",
+    "x": "The standard deals with biological assets and agricultural activity: the transformation of biological assets into agricultural produce."
+   },
+   {
+    "t": "p",
+    "x": "It does not cover agricultural land (IAS 16), bearer plants (IAS 16), or produce after harvest (IAS 2)."
+   },
+   {
+    "t": "h3",
+    "x": "2) Biological asset"
+   },
+   {
+    "t": "p",
+    "x": "A living animal or plant, measured on initial recognition and at each reporting date at fair value less costs to sell."
+   },
+   {
+    "t": "h3",
+    "x": "3) Recognition"
+   },
+   {
+    "t": "p",
+    "x": "Control of the asset from past events, probable future economic benefits, and fair value or cost that can be measured reliably."
+   },
+   {
+    "t": "h3",
+    "x": "4) Change in fair value"
+   },
+   {
+    "t": "p",
+    "x": "Gains or losses from changes in fair value less costs to sell are recognised in profit or loss in the period they arise."
+   },
+   {
+    "t": "h3",
+    "x": "5) Costs to sell"
+   },
+   {
+    "t": "p",
+    "x": "Include commissions, fees, non-refundable taxes and transport, and exclude finance costs and general selling expenses."
+   },
+   {
+    "t": "h3",
+    "x": "6) Fair value not reliable"
+   },
+   {
+    "t": "p",
+    "x": "If fair value cannot be measured reliably on initial recognition, the asset is measured at cost less depreciation and impairment."
+   },
+   {
+    "t": "p",
+    "x": "Once fair value becomes reliably measurable, it is remeasured to fair value."
+   },
+   {
+    "t": "h3",
+    "x": "7) Government grants"
+   },
+   {
+    "t": "p",
+    "x": "A grant relating to a biological asset measured at fair value less costs to sell is recognised as income when it becomes receivable, not deducted from the asset."
+   },
+   {
+    "t": "h3",
+    "x": "8) Groups of biological assets"
+   },
+   {
+    "t": "p",
+    "x": "Each group is disclosed separately, with a description of the activity and non-financial measures."
+   },
+   {
+    "t": "h3",
+    "x": "9) Worked example 1: livestock"
+   },
+   {
+    "t": "p",
+    "x": "A herd at fair value less costs to sell of 500,000 at the start and 560,000 at the end."
+   },
+   {
+    "t": "p",
+    "x": "Recognise a gain of 60,000 in profit or loss, with the effect of purchases disclosed separately."
+   },
+   {
+    "t": "h3",
+    "x": "10) Worked example 2: crops"
+   },
+   {
+    "t": "p",
+    "x": "A standing crop costing 80,000 with fair value less costs to sell of 110,000."
+   },
+   {
+    "t": "p",
+    "x": "Measured at 110,000 and a gain of 30,000 recognised."
+   },
+   {
+    "t": "h3",
+    "x": "11) Worked example 3: no active market"
+   },
+   {
+    "t": "p",
+    "x": "Trees with no active market and no reliable estimates are measured at cost less depreciation."
+   },
+   {
+    "t": "p",
+    "x": "That fact and the reason are disclosed."
+   },
+   {
+    "t": "h3",
+    "x": "12) Disclosures"
+   },
+   {
+    "t": "p",
+    "x": "Description of each group, fair value changes, non-financial measures, and the carrying amount of assets measured at cost."
+   },
+   {
+    "t": "h3",
+    "x": "13) Common mistakes"
+   },
+   {
+    "t": "p",
+    "x": "Measuring agricultural produce after harvest under IAS 41 instead of IAS 2."
+   },
+   {
+    "t": "p",
+    "x": "Deferring fair value changes until sale."
+   },
+   {
+    "t": "p",
+    "x": "Deducting government grants from the biological asset."
+   },
+   {
+    "t": "h3",
+    "x": "14) Exam points"
+   },
+   {
+    "t": "p",
+    "x": "Typical question: is the item a biological asset or produce, then the entry at the reporting date."
    }
   ]
  }

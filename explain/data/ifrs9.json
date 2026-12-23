@@ -1,143 +1,799 @@
 {
-  "id": "IFRS 9",
-  "slug": "ifrs-9",
-  "ar_title": "الأدوات المالية",
-  "en_title": "Financial Instruments",
-  "ar_sub": "تصنيف الأصول المالية، خسائر الائتمان المتوقعة، والتحوط",
-  "en_sub": "classification, expected credit losses and hedging",
-  "ar_full": "IFRS 9 — الأدوات المالية",
-  "en_full": "IFRS 9 — Financial Instruments",
-  "ar_desc": "شرح مفصل لمعيار IFRS 9: تصنيف وقياس الأصول والالتزامات المالية، خسائر الائتمان المتوقعة، التحوط، أمثلة محلولة، وأخطاء الامتحان.",
-  "ar": {
-    "idea": [
-      {"t": "p", "x": "IFRS 9 بيحكم البنود المالية: النقد، المدينون، الاستثمارات في سندات وأسهم، القروض، الدائنين، المشتقات. المشكلة اللي بيحلها: إزاي تصنّفها، وإزاي تقيسها، وإمتى تعترف بخسارة ائتمانية."},
-      {"t": "p", "x": "التصنيف ماشي على اختبارين: (١) نموذج الأعمال — هل بتحتفظ بالأصل لتحصيل التدفقات النقدية، أم للبيع، أم للاتنين؟ (٢) خصائص التدفقات — هل هي مجرد سداد أصل وفائدة (SPPI)؟"},
-      {"t": "p", "x": "أهم تغيير في ٢٠١٨: **الخسائر الائتمانية المتوقعة (ECL)** بدل الخسائر المتكبدة. مابقاش لازم يحصل تعثر فعلي عشان تعترف بخسارة — التوقع نفسه كافي، وده اللي خلى المخصصات تظهر أبكر."},
-      {"t": "note", "x": "القاعدة: الأصل المالي يُقاس بالقيمة العادلة عند الاعتراف الأول (مع تكاليف المعاملة في غير المقاسين بالقيمة العادلة عبر الأرباح)."}
-    ],
-    "tree": [
-      {"t": "tree", "x": [
-        {"t": "تصنيف الأصول المالية", "c": [
-          {"t": "تكلفة مستهلكة: نموذج تحصيل + SPPI"},
-          {"t": "قيمة عادلة عبر الدخل الشامل: تحصيل وبيع + SPPI"},
-          {"t": "قيمة عادلة عبر الأرباح: الباقي (تداول/غير SPPI)"},
-          {"t": "خيار القيمة العادلة لإزالة عدم تطابق محاسبي"}
-        ]},
-        {"t": "الالتزامات المالية", "c": [
-          {"t": "تكلفة مستهلكة (معظمها)"},
-          {"t": "قيمة عادلة عبر الأرباح (تداول/مشتقات)"},
-          {"t": "أثر المخاطر الائتمانية في الدخل الشامل للالتزامات المصنفة بالقيمة العادلة"}
-        ]},
-        {"t": "الخسائر الائتمانية المتوقعة", "c": [
-          {"t": "مرحلة ١: ١٢ شهر ECL (منذ الاعتراف الأول)"},
-          {"t": "مرحلة ٢: ECL مدى الحياة (زيادة كبيرة في المخاطر)"},
-          {"t": "مرحلة ٣: ECL مدى الحياة + فائدة على الصافي (تعثر)"},
-          {"t": "تبسيط: المدينون التجاريون بمصفوفة مخصصات"}
-        ]},
-        {"t": "التحوط", "c": [
-          {"t": "تحوط القيمة العادلة"},
-          {"t": "تحوط التدفقات النقدية"},
-          {"t": "تحوط صافي الاستثمار في عملية أجنبية"},
-          {"t": "توثيق العلاقة وفعاليتها"}
-        ]}
-      ]}
-    ],
-    "steps": [
-      {"t": "table", "head": ["المرحلة", "القاعدة", "ملاحظة"],
-       "rows": [
-         ["الاعتراف الأول", "قيمة عادلة + تكاليف معاملة", "الالتزامات التجارية بدون تكاليف"],
-         ["التصنيف", "نموذج الأعمال + SPPI", "قرار تجاري موثّق"],
-         ["القياس اللاحق", "تكلفة مستهلكة أو قيمة عادلة", "حسب التصنيف"],
-         ["الخسارة الائتمانية", "ECL على ١٢ شهر أو مدى الحياة", "مصفوفة للمدينين التجاريين"],
-         ["إعادة التصنيف", "فقط لو تغير نموذج الأعمال", "نادر ومستقبلي"],
-         ["الإفصاح", "الفئات، المخاطر، مراحل ECL", "تفصيل واسع"]
-       ]},
-      {"t": "p", "x": "مصفوفة المدينين: تحدد نسب خسارة متوقعة حسب عمر الدين (٣٠ يوم، ٦٠، ٩٠، أكثر) وتطبقها على الرصيد لكل شريحة — بدون تحليل فردي لكل عميل."}
-    ],
-    "examples": [
-      {"t": "p", "x": "مثال ١ — التصنيف"},
-      {"t": "p", "x": "سند بفائدة ثابتة ومدفوعات أصل دورية، والشركة تحتفظ به للتحصيل → تكلفة مستهلكة. نفس السند بس الشركة قد تبيعه لتلبية السيولة → قيمة عادلة عبر الدخل الشامل. سهم متداول → قيمة عادلة عبر الأرباح."},
-      {"t": "p", "x": "مثال ٢ — ECL بمصفوفة"},
-      {"t": "p", "x": "مدينون ١٠٠٠٠٠٠: ٧٠٠٠٠٠ غير مستحق (٠٫٥٪)، ٢٠٠٠٠٠ حتى ٦٠ يوم (٢٪)، ١٠٠٠٠٠ أكثر من ٩٠ يوم (١٠٪)."},
-      {"t": "calc", "x": [["٧٠٠٠٠٠ × ٠٫٥٪", "٣٥٠٠"], ["٢٠٠٠٠٠ × ٢٪", "٤٠٠٠"], ["١٠٠٠٠٠ × ١٠٪", "١٠٠٠٠"], ["المخصص المطلوب", "١٧٥٠٠"]]},
-      {"t": "je", "x": [["خسارة ائتمانية متوقعة", "١٧٥٠٠", ""], ["مخصص خسائر ائتمان", "", "١٧٥٠٠"]]},
-      {"t": "p", "x": "مثال ٣ — تكلفة مستهلكة بمعدل الفائدة الفعلي"},
-      {"t": "p", "x": "سند ١٠٠٠٠٠ بفائدة ٥٪ سنويًا، سعر الشراء ٩٥٠٠٠. معدل الفائدة الفعلي أعلى من الاسمي، والدخل يُعترف على أساس المعدل الفعلي مش الكوبون."}
-    ],
-    "mistakes": [
-      {"t": "ul", "x": [
-        "الاعتراف بالخسائر فقط عند التعثر (المعيار القديم) بدل ECL.",
-        "إهمال اختبار SPPI والاعتماد على نية الإدارة فقط.",
-        "تغيير التصنيف بسبب تغير النية — إعادة التصنيف فقط مع تغير نموذج الأعمال.",
-        "عدم فصل أثر المخاطر الائتمانية في الالتزامات المصنفة بالقيمة العادلة.",
-        "نسيان التوثيق في التحوط أو اختبار الفعالية."
-      ]}
+ "id": "IFRS 9",
+ "slug": "ifrs-9",
+ "ar_title": "الأدوات المالية",
+ "en_title": "Financial Instruments",
+ "ar_sub": "تصنيف الأصول المالية، خسائر الائتمان المتوقعة، والتحوط",
+ "en_sub": "classification, expected credit losses and hedging",
+ "ar_full": "IFRS 9 — الأدوات المالية",
+ "en_full": "IFRS 9 — Financial Instruments",
+ "ar_desc": "شرح مفصل لمعيار IFRS 9: تصنيف وقياس الأصول والالتزامات المالية، خسائر الائتمان المتوقعة، التحوط، أمثلة محلولة، وأخطاء الامتحان.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IFRS 9 بيحكم البنود المالية: النقد، المدينون، الاستثمارات في سندات وأسهم، القروض، الدائنين، المشتقات. المشكلة اللي بيحلها: إزاي تصنّفها، وإزاي تقيسها، وإمتى تعترف بخسارة ائتمانية."
+   },
+   {
+    "t": "p",
+    "x": "التصنيف ماشي على اختبارين: (١) نموذج الأعمال — هل بتحتفظ بالأصل لتحصيل التدفقات النقدية، أم للبيع، أم للاتنين؟ (٢) خصائص التدفقات — هل هي مجرد سداد أصل وفائدة (SPPI)؟"
+   },
+   {
+    "t": "p",
+    "x": "أهم تغيير في ٢٠١٨: **الخسائر الائتمانية المتوقعة (ECL)** بدل الخسائر المتكبدة. مابقاش لازم يحصل تعثر فعلي عشان تعترف بخسارة — التوقع نفسه كافي، وده اللي خلى المخصصات تظهر أبكر."
+   },
+   {
+    "t": "note",
+    "x": "القاعدة: الأصل المالي يُقاس بالقيمة العادلة عند الاعتراف الأول (مع تكاليف المعاملة في غير المقاسين بالقيمة العادلة عبر الأرباح)."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "تصنيف الأصول المالية",
+      "c": [
+       {
+        "t": "تكلفة مستهلكة: نموذج تحصيل + SPPI"
+       },
+       {
+        "t": "قيمة عادلة عبر الدخل الشامل: تحصيل وبيع + SPPI"
+       },
+       {
+        "t": "قيمة عادلة عبر الأرباح: الباقي (تداول/غير SPPI)"
+       },
+       {
+        "t": "خيار القيمة العادلة لإزالة عدم تطابق محاسبي"
+       }
+      ]
+     },
+     {
+      "t": "الالتزامات المالية",
+      "c": [
+       {
+        "t": "تكلفة مستهلكة (معظمها)"
+       },
+       {
+        "t": "قيمة عادلة عبر الأرباح (تداول/مشتقات)"
+       },
+       {
+        "t": "أثر المخاطر الائتمانية في الدخل الشامل للالتزامات المصنفة بالقيمة العادلة"
+       }
+      ]
+     },
+     {
+      "t": "الخسائر الائتمانية المتوقعة",
+      "c": [
+       {
+        "t": "مرحلة ١: ١٢ شهر ECL (منذ الاعتراف الأول)"
+       },
+       {
+        "t": "مرحلة ٢: ECL مدى الحياة (زيادة كبيرة في المخاطر)"
+       },
+       {
+        "t": "مرحلة ٣: ECL مدى الحياة + فائدة على الصافي (تعثر)"
+       },
+       {
+        "t": "تبسيط: المدينون التجاريون بمصفوفة مخصصات"
+       }
+      ]
+     },
+     {
+      "t": "التحوط",
+      "c": [
+       {
+        "t": "تحوط القيمة العادلة"
+       },
+       {
+        "t": "تحوط التدفقات النقدية"
+       },
+       {
+        "t": "تحوط صافي الاستثمار في عملية أجنبية"
+       },
+       {
+        "t": "توثيق العلاقة وفعاليتها"
+       }
+      ]
+     }
     ]
-  },
-  "en": {
-    "idea": [
-      {"t": "p", "x": "IFRS 9 covers financial items: cash, receivables, investments in bonds and shares, loans, payables and derivatives. It answers how to classify them, how to measure them, and when to recognise credit losses."},
-      {"t": "p", "x": "Classification turns on two tests: the business model (hold to collect, hold to collect and sell, or other) and the contractual cash flow characteristics (are they solely payments of principal and interest?)."},
-      {"t": "p", "x": "The big change in 2018 was expected credit losses replacing incurred losses. You no longer wait for default; the expectation itself creates the allowance, which brings losses forward."},
-      {"t": "note", "x": "Initial measurement is fair value plus transaction costs for assets not at fair value through profit or loss."}
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "المرحلة",
+     "القاعدة",
+     "ملاحظة"
     ],
-    "tree": [
-      {"t": "tree", "x": [
-        {"t": "Classification of assets", "c": [
-          {"t": "Amortised cost: hold to collect plus SPPI"},
-          {"t": "FVOCI: collect and sell plus SPPI"},
-          {"t": "FVTPL: everything else"},
-          {"t": "Fair value option to remove an accounting mismatch"}
-        ]},
-        {"t": "Financial liabilities", "c": [
-          {"t": "Amortised cost for most"},
-          {"t": "FVTPL for trading and derivatives"},
-          {"t": "Own credit risk on FVTPL liabilities goes to OCI"}
-        ]},
-        {"t": "Expected credit losses", "c": [
-          {"t": "Stage 1: 12-month ECL"},
-          {"t": "Stage 2: lifetime ECL on a significant increase in risk"},
-          {"t": "Stage 3: lifetime ECL and interest on the net amount"},
-          {"t": "Simplified approach: provision matrix for trade receivables"}
-        ]},
-        {"t": "Hedge accounting", "c": [
-          {"t": "Fair value hedges"},
-          {"t": "Cash flow hedges"},
-          {"t": "Net investment hedges"},
-          {"t": "Documentation and effectiveness"}
-        ]}
-      ]}
-    ],
-    "steps": [
-      {"t": "table", "head": ["Stage", "Rule", "Note"],
-       "rows": [
-         ["Initial recognition", "Fair value plus transaction costs", "Trade liabilities exclude transaction costs"],
-         ["Classification", "Business model plus SPPI", "Document the business decision"],
-         ["Subsequent measurement", "Amortised cost or fair value", "Follows classification"],
-         ["Credit loss", "12-month or lifetime ECL", "Provision matrix for receivables"],
-         ["Reclassification", "Only when the business model changes", "Rare and prospective"],
-         ["Disclosure", "Classes, risks, ECL stages", "Extensive"]
-       ]},
-      {"t": "p", "x": "A provision matrix sets loss rates by ageing band and applies them to each balance, with no individual assessment per customer."}
-    ],
-    "examples": [
-      {"t": "p", "x": "Example 1 — classification"},
-      {"t": "p", "x": "A bond with fixed interest and principal repayments held to collect is amortised cost. The same bond held with possible sales for liquidity is FVOCI. A listed share is FVTPL."},
-      {"t": "p", "x": "Example 2 — ECL by matrix"},
-      {"t": "p", "x": "Receivables of 1,000,000: 700,000 current at 0.5%, 200,000 up to 60 days at 2%, 100,000 over 90 days at 10%."},
-      {"t": "calc", "x": [["700,000 x 0.5%", "3,500"], ["200,000 x 2%", "4,000"], ["100,000 x 10%", "10,000"], ["Allowance required", "17,500"]]},
-      {"t": "je", "x": [["Expected credit loss expense", "17,500", ""], ["Allowance for credit losses", "", "17,500"]]},
-      {"t": "p", "x": "Example 3 — amortised cost"},
-      {"t": "p", "x": "A bond of 100,000 paying 5% is bought for 95,000. The effective interest rate is above the coupon, and income is recognised on the effective rate, not the coupon."}
-    ],
-    "mistakes": [
-      {"t": "ul", "x": [
-        "Recognising losses only on default, the old incurred loss model.",
-        "Skipping the SPPI test and relying on management intent.",
-        "Reclassifying because intent changed rather than the business model.",
-        "Failing to separate own credit risk on FVTPL liabilities.",
-        "Hedging without documentation or effectiveness testing."
-      ]}
+    "rows": [
+     [
+      "الاعتراف الأول",
+      "قيمة عادلة + تكاليف معاملة",
+      "الالتزامات التجارية بدون تكاليف"
+     ],
+     [
+      "التصنيف",
+      "نموذج الأعمال + SPPI",
+      "قرار تجاري موثّق"
+     ],
+     [
+      "القياس اللاحق",
+      "تكلفة مستهلكة أو قيمة عادلة",
+      "حسب التصنيف"
+     ],
+     [
+      "الخسارة الائتمانية",
+      "ECL على ١٢ شهر أو مدى الحياة",
+      "مصفوفة للمدينين التجاريين"
+     ],
+     [
+      "إعادة التصنيف",
+      "فقط لو تغير نموذج الأعمال",
+      "نادر ومستقبلي"
+     ],
+     [
+      "الإفصاح",
+      "الفئات، المخاطر، مراحل ECL",
+      "تفصيل واسع"
+     ]
     ]
-  }
+   },
+   {
+    "t": "p",
+    "x": "مصفوفة المدينين: تحدد نسب خسارة متوقعة حسب عمر الدين (٣٠ يوم، ٦٠، ٩٠، أكثر) وتطبقها على الرصيد لكل شريحة — بدون تحليل فردي لكل عميل."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — التصنيف"
+   },
+   {
+    "t": "p",
+    "x": "سند بفائدة ثابتة ومدفوعات أصل دورية، والشركة تحتفظ به للتحصيل → تكلفة مستهلكة. نفس السند بس الشركة قد تبيعه لتلبية السيولة → قيمة عادلة عبر الدخل الشامل. سهم متداول → قيمة عادلة عبر الأرباح."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — ECL بمصفوفة"
+   },
+   {
+    "t": "p",
+    "x": "مدينون ١٠٠٠٠٠٠: ٧٠٠٠٠٠ غير مستحق (٠٫٥٪)، ٢٠٠٠٠٠ حتى ٦٠ يوم (٢٪)، ١٠٠٠٠٠ أكثر من ٩٠ يوم (١٠٪)."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "٧٠٠٠٠٠ × ٠٫٥٪",
+      "٣٥٠٠"
+     ],
+     [
+      "٢٠٠٠٠٠ × ٢٪",
+      "٤٠٠٠"
+     ],
+     [
+      "١٠٠٠٠٠ × ١٠٪",
+      "١٠٠٠٠"
+     ],
+     [
+      "المخصص المطلوب",
+      "١٧٥٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "je",
+    "x": [
+     [
+      "خسارة ائتمانية متوقعة",
+      "١٧٥٠٠",
+      ""
+     ],
+     [
+      "مخصص خسائر ائتمان",
+      "",
+      "١٧٥٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "مثال ٣ — تكلفة مستهلكة بمعدل الفائدة الفعلي"
+   },
+   {
+    "t": "p",
+    "x": "سند ١٠٠٠٠٠ بفائدة ٥٪ سنويًا، سعر الشراء ٩٥٠٠٠. معدل الفائدة الفعلي أعلى من الاسمي، والدخل يُعترف على أساس المعدل الفعلي مش الكوبون."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "الاعتراف بالخسائر فقط عند التعثر (المعيار القديم) بدل ECL.",
+     "إهمال اختبار SPPI والاعتماد على نية الإدارة فقط.",
+     "تغيير التصنيف بسبب تغير النية — إعادة التصنيف فقط مع تغير نموذج الأعمال.",
+     "عدم فصل أثر المخاطر الائتمانية في الالتزامات المصنفة بالقيمة العادلة.",
+     "نسيان التوثيق في التحوط أو اختبار الفعالية."
+    ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) نطاق المعيار وتصنيف الأصول المالية"
+   },
+   {
+    "t": "p",
+    "x": "IFRS 9 يغطي: تصنيف وقياس الأدوات المالية، الاضمحلال (الخسائر الائتمانية المتوقعة)، والتحوط. التصنيف يعتمد على اختبارين: نموذج الأعمال (تحصيل التدفقات أم بيع الأصل أم الاثنان معًا)، وطبيعة التدفقات التعاقدية (SPPI)."
+   },
+   {
+    "t": "p",
+    "x": "النتيجة: تكلفة مستهلكة (نموذج تحصيل + SPPI)، قيمة عادلة عبر الدخل الشامل (نموذج تحصيل وبيع + SPPI، أو أدوات ملكية مختارة)، وقيمة عادلة عبر الربح (الباقي — بما فيه المشتقات والأدوات التي لا تستوفي SPPI)."
+   },
+   {
+    "t": "p",
+    "x": "مثال: سندات بغرض تحصيل الكوبونات حتى الاستحقاق ⇒ تكلفة مستهلكة. نفس السندات بمحفظة تديرها للسيولة مع بيع متوقع ⇒ FVOCI. أسهم متداولة ⇒ FVTPL افتراضيًا."
+   },
+   {
+    "t": "h3",
+    "x": "2) اختبار SPPI (الدفعات تمثل أصلًا ومقابلًا فقط)"
+   },
+   {
+    "t": "p",
+    "x": "التدفقات يجب أن تكون: أصلًا (سداد أصل المبلغ) + فائدة (مقابل الزمن، مخاطر الائتمان، السيولة، وتكاليف إدارية) + هامش ربح معقول. أي ربط بمؤشر حقوق ملكية، أو ذهب، أو ربح المؤسسة ⇒ يفشل الاختبار."
+   },
+   {
+    "t": "p",
+    "x": "الاستثناءات: التدفقات المرتبطة بمؤشر (مثل CPI) مقبولة لو الرابط «معدّل زمني»، ومعاملات الرفع المالي مقبولة لو لا تزيد التقلب بشكل غير متناسب."
+   },
+   {
+    "t": "p",
+    "x": "مثال: قرض بسعر 5% أو 3% أيهما أعلى ⇒ يستوفي SPPI. قرض بكوبون مرتبط بربح المدين ⇒ لا يستوفي، ويُقاس بالكامل بالقيمة العادلة."
+   },
+   {
+    "t": "h3",
+    "x": "3) الأدوات المالية المضمّنة (Embedded derivatives)"
+   },
+   {
+    "t": "p",
+    "x": "المشتق المضمّن يُفصل عن العقد الأساسي فقط لو: الأساس ليس أصلًا ماليًا في نطاق IFRS 9، والخصائص الاقتصادية ليست وثيقة الصلة، والعقد منفصلًا يفي بتعريف المشتق."
+   },
+   {
+    "t": "p",
+    "x": "لو الأصل الأساسي أصل مالي في نطاق المعيار، لا يُفصل: يُقاس العقد كله إما بالتكلفة المستهلكة (لو SPPI مستوفى) أو بالقيمة العادلة عبر الربح."
+   },
+   {
+    "t": "p",
+    "x": "مثال: سند بكوبون ثابت + خيار تحويل لأسهم المُصدر ⇒ يُقاس كله بالقيمة العادلة عبر الربح (لا فصل)."
+   },
+   {
+    "t": "h3",
+    "x": "4) الاضمحلال: نموذج الخسائر الائتمانية المتوقعة والمراحل الثلاث"
+   },
+   {
+    "t": "p",
+    "x": "المرحلة 1: من الاعتراف الأول حتى زيادة كبيرة في مخاطر الائتمان (SICR) ⇒ خسائر متوقعة 12 شهرًا، والفائدة على إجمالي القيمة الدفترية."
+   },
+   {
+    "t": "p",
+    "x": "المرحلة 2: بعد SICR ⇒ خسائر متوقعة لعمر الأصل، والفائدة على الإجمالي. المرحلة 3: أصل متعثر ائتمانيًا (أصل مشكوك في تحصيله) ⇒ خسائر لعمر الأصل، والفائدة على الصافي بعد المخصص."
+   },
+   {
+    "t": "p",
+    "x": "الخسائر المتوقعة ليست «الخسائر المحققة»: تُعترف من اليوم الأول، ولا تنتظر حدوث التعثر."
+   },
+   {
+    "t": "p",
+    "x": "مثال: قرض 1,000,000 يُمنح اليوم. لو احتمالية تعثر 12 شهرًا 2% ومعدل خسارة 45% ⇒ مخصص المرحلة 1 = 9,000."
+   },
+   {
+    "t": "h3",
+    "x": "5) قياس الخسائر المتوقعة"
+   },
+   {
+    "t": "p",
+    "x": "ECL = احتمال التعثر × معدل الخسارة عند التعثر × مبلغ التعرض عند التعثر (PD × LGD × EAD)، مخصومة بالقيمة الزمنية للنقود، مع أخذ المعلومات المستقبلية في الحسبان."
+   },
+   {
+    "t": "p",
+    "x": "الأساليب: التدفقات النقدية المحتملة، مصفوفة المخصصات، أو نموذج PD/LGD. الهدف تقدير محايد وموزون باحتمالات."
+   },
+   {
+    "t": "p",
+    "x": "مثال: مصفوفة أعمار الديون: 0–30 يومًا 1%، 31–90 يومًا 8%، أكثر من 90 يومًا 35% على رصيد كل شريحة."
+   },
+   {
+    "t": "h3",
+    "x": "6) المدينون التجاريون والأصول التعاقدية (المدخل المبسّط)"
+   },
+   {
+    "t": "p",
+    "x": "للمدينين التجاريين (وأصول العقد) دون مكوّن تمويلي جوهري، يُسمح بالمدخل المبسّط: مخصص على أساس الخسائر المتوقعة لعمر الأصل دون تتبع المراحل."
+   },
+   {
+    "t": "p",
+    "x": "مصفوفة المخصصات هي الطريقة العملية المتعارف عليها. المكوّن التمويلي الجوهري يستوجب تعديل القرض بمعدل السوق."
+   },
+   {
+    "t": "p",
+    "x": "مثال: مدينون 500,000، مصفوفة تعطي 2.5% ⇒ مخصص 12,500، مدينًا في الربح ودائنًا في مخصص الاضمحلال."
+   },
+   {
+    "t": "h3",
+    "x": "7) الإلغاء (Derecognition) والتعديل"
+   },
+   {
+    "t": "p",
+    "x": "يُلغى الأصل المالي عند انتهاء الحقوق التعاقدية أو عند تحويل المخاطر والمكافآت بشكل جوهري. لو احتُفظ ببعض المخاطر، يُستخدم اختبار السيطرة."
+   },
+   {
+    "t": "p",
+    "x": "تعديل التدفقات: لو التعديل جوهري ⇒ إلغاء وإثبات أصل جديد بالتكلفة المستهلكة والفرق في الربح. لو غير جوهري ⇒ يُعاد حساب القيمة الدفترية ويُسجَّل ربح/خسارة في الربح."
+   },
+   {
+    "t": "p",
+    "x": "مثال: إعادة هيكلة قرض 100,000 إلى 90,000 مع تمديد 3 سنوات ⇒ إلغاء وإثبات جديد، والخسارة 10,000 في الربح."
+   },
+   {
+    "t": "h3",
+    "x": "8) محاسبة التحوط: الأنواع الثلاثة"
+   },
+   {
+    "t": "p",
+    "x": "تحوط القيمة العادلة: أصل/التزام معترف به أو ارتباط مؤكد يُعاد قياسه بالتغير في القيمة العادلة مقابل الربح، مع تعديل بنود التحوط."
+   },
+   {
+    "t": "p",
+    "x": "تحوط التدفقات النقدية: الجزء الفعال في احتياطي التحوط (OCI) ويُعاد إلى الربح عند تحقق التدفق. تحوط استثمار أجنبي صافٍ: مثل التدفقات النقدية."
+   },
+   {
+    "t": "p",
+    "x": "مثال: قرض بسعر متغير مع مبادلة فائدة ثابتة = تحوط تدفقات نقدية؛ الجزء الفعال في OCI."
+   },
+   {
+    "t": "h3",
+    "x": "9) شروط أهلية التحوط وتوثيقه"
+   },
+   {
+    "t": "p",
+    "x": "أربعة شروط: علاقة اقتصادية، عدم تعارض، توثيق رسمي قبل التنفيذ (الهدف، الاستراتيجية، أداة التحوط، كيفية قياس الفعالية)، واختبار الفعالية Prospective."
+   },
+   {
+    "t": "p",
+    "x": "الجزء غير الفعال يذهب للربح مباشرة. لا يُشترط حد 80–125% القديم، لكن الفعالية يجب أن تكون واقعية."
+   },
+   {
+    "t": "p",
+    "x": "مثال: لو أداة التحوط غطّت 120% من التعرض، فالـ20% الزائدة غير فعالة وتُقاس قيمتها العادلة في الربح."
+   },
+   {
+    "t": "h3",
+    "x": "10) التصنيف الأولي للأدوات المالية (المصدر)"
+   },
+   {
+    "t": "p",
+    "x": "الالتزامات المالية تُقاس عادة بالتكلفة المستهلكة، ما لم تكن محتفظًا بها للمتاجرة أو مختارة بالقيمة العادلة. خيار القيمة العادلة يسمح به لو يزيل محاسبة غير متسقة (accounting mismatch)."
+   },
+   {
+    "t": "p",
+    "x": "تعديل الالتزام غير جوهري ⇒ ربح/خسارة في الربح. جوهري ⇒ إلغاء والتزام جديد."
+   },
+   {
+    "t": "p",
+    "x": "مثال: سند بسعر فائدة 6% مع تكاليف إصدار 2% ⇒ تُضاف التكاليف وتُستهلك بمعدل الفائدة الفعلي."
+   },
+   {
+    "t": "h3",
+    "x": "11) العرض والإفصاح"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاحات: فئات الأصول والالتزامات وتصنيفها، مبالغ ECL والمراحل، التعديلات، وفعالية التحوط."
+   },
+   {
+    "t": "p",
+    "x": "في قائمة المركز المالي: الأصول بفئاتها، والمخصصات كأثر صافٍ. الأرباح والخسائر في الربح، والجزء الفعال في OCI."
+   },
+   {
+    "t": "p",
+    "x": "ملاحظة امتحانية: ECL تُعرض كخسائر اضمحلال في الربح (خارج هامش الربح الإجمالي عادة)، وليست تعديلًا للإيراد."
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IFRS 9 covers financial items: cash, receivables, investments in bonds and shares, loans, payables and derivatives. It answers how to classify them, how to measure them, and when to recognise credit losses."
+   },
+   {
+    "t": "p",
+    "x": "Classification turns on two tests: the business model (hold to collect, hold to collect and sell, or other) and the contractual cash flow characteristics (are they solely payments of principal and interest?)."
+   },
+   {
+    "t": "p",
+    "x": "The big change in 2018 was expected credit losses replacing incurred losses. You no longer wait for default; the expectation itself creates the allowance, which brings losses forward."
+   },
+   {
+    "t": "note",
+    "x": "Initial measurement is fair value plus transaction costs for assets not at fair value through profit or loss."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "Classification of assets",
+      "c": [
+       {
+        "t": "Amortised cost: hold to collect plus SPPI"
+       },
+       {
+        "t": "FVOCI: collect and sell plus SPPI"
+       },
+       {
+        "t": "FVTPL: everything else"
+       },
+       {
+        "t": "Fair value option to remove an accounting mismatch"
+       }
+      ]
+     },
+     {
+      "t": "Financial liabilities",
+      "c": [
+       {
+        "t": "Amortised cost for most"
+       },
+       {
+        "t": "FVTPL for trading and derivatives"
+       },
+       {
+        "t": "Own credit risk on FVTPL liabilities goes to OCI"
+       }
+      ]
+     },
+     {
+      "t": "Expected credit losses",
+      "c": [
+       {
+        "t": "Stage 1: 12-month ECL"
+       },
+       {
+        "t": "Stage 2: lifetime ECL on a significant increase in risk"
+       },
+       {
+        "t": "Stage 3: lifetime ECL and interest on the net amount"
+       },
+       {
+        "t": "Simplified approach: provision matrix for trade receivables"
+       }
+      ]
+     },
+     {
+      "t": "Hedge accounting",
+      "c": [
+       {
+        "t": "Fair value hedges"
+       },
+       {
+        "t": "Cash flow hedges"
+       },
+       {
+        "t": "Net investment hedges"
+       },
+       {
+        "t": "Documentation and effectiveness"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "Stage",
+     "Rule",
+     "Note"
+    ],
+    "rows": [
+     [
+      "Initial recognition",
+      "Fair value plus transaction costs",
+      "Trade liabilities exclude transaction costs"
+     ],
+     [
+      "Classification",
+      "Business model plus SPPI",
+      "Document the business decision"
+     ],
+     [
+      "Subsequent measurement",
+      "Amortised cost or fair value",
+      "Follows classification"
+     ],
+     [
+      "Credit loss",
+      "12-month or lifetime ECL",
+      "Provision matrix for receivables"
+     ],
+     [
+      "Reclassification",
+      "Only when the business model changes",
+      "Rare and prospective"
+     ],
+     [
+      "Disclosure",
+      "Classes, risks, ECL stages",
+      "Extensive"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "A provision matrix sets loss rates by ageing band and applies them to each balance, with no individual assessment per customer."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — classification"
+   },
+   {
+    "t": "p",
+    "x": "A bond with fixed interest and principal repayments held to collect is amortised cost. The same bond held with possible sales for liquidity is FVOCI. A listed share is FVTPL."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — ECL by matrix"
+   },
+   {
+    "t": "p",
+    "x": "Receivables of 1,000,000: 700,000 current at 0.5%, 200,000 up to 60 days at 2%, 100,000 over 90 days at 10%."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "700,000 x 0.5%",
+      "3,500"
+     ],
+     [
+      "200,000 x 2%",
+      "4,000"
+     ],
+     [
+      "100,000 x 10%",
+      "10,000"
+     ],
+     [
+      "Allowance required",
+      "17,500"
+     ]
+    ]
+   },
+   {
+    "t": "je",
+    "x": [
+     [
+      "Expected credit loss expense",
+      "17,500",
+      ""
+     ],
+     [
+      "Allowance for credit losses",
+      "",
+      "17,500"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — amortised cost"
+   },
+   {
+    "t": "p",
+    "x": "A bond of 100,000 paying 5% is bought for 95,000. The effective interest rate is above the coupon, and income is recognised on the effective rate, not the coupon."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Recognising losses only on default, the old incurred loss model.",
+     "Skipping the SPPI test and relying on management intent.",
+     "Reclassifying because intent changed rather than the business model.",
+     "Failing to separate own credit risk on FVTPL liabilities.",
+     "Hedging without documentation or effectiveness testing."
+    ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Scope and classification of financial assets"
+   },
+   {
+    "t": "p",
+    "x": "IFRS 9 covers classification and measurement, impairment (expected credit losses) and hedge accounting. Classification rests on two tests: the business model (hold to collect, hold to collect and sell, or other) and the contractual cash flow characteristics (SPPI)."
+   },
+   {
+    "t": "p",
+    "x": "Outcome: amortised cost (hold to collect plus SPPI), fair value through OCI (hold to collect and sell plus SPPI, or an irrevocable equity election), and fair value through profit or loss (everything else, including derivatives and non-SPPI instruments)."
+   },
+   {
+    "t": "p",
+    "x": "Example: bonds held to collect coupons to maturity are amortised cost; the same bonds in a liquidity portfolio with expected sales are FVOCI; listed shares default to FVTPL."
+   },
+   {
+    "t": "h3",
+    "x": "2) The SPPI test"
+   },
+   {
+    "t": "p",
+    "x": "Cash flows must be solely payments of principal and interest: consideration for the time value of money, credit risk, liquidity and administrative costs, plus a reasonable profit margin. Linkage to an equity index, a commodity price or the issuer's profit fails the test."
+   },
+   {
+    "t": "p",
+    "x": "Exceptions: index-linked payments (e.g. CPI) pass where the link is a time-value adjustment, and leverage is acceptable where it does not increase variability disproportionately."
+   },
+   {
+    "t": "p",
+    "x": "Example: a loan at 5% or 3%, whichever is higher, passes SPPI; a loan paying a share of the borrower's profit fails and is measured at fair value in full."
+   },
+   {
+    "t": "h3",
+    "x": "3) Embedded derivatives"
+   },
+   {
+    "t": "p",
+    "x": "An embedded derivative is separated only where the host is not a financial asset in IFRS 9 scope, the economic characteristics are not closely related, and the terms meet the definition of a derivative on their own."
+   },
+   {
+    "t": "p",
+    "x": "Where the host is a financial asset in scope, no separation: the whole instrument is measured either at amortised cost (if SPPI is met) or at fair value through profit or loss."
+   },
+   {
+    "t": "p",
+    "x": "Example: a bond with a fixed coupon and an issuer equity conversion option is measured in full at FVTPL."
+   },
+   {
+    "t": "h3",
+    "x": "4) Impairment: the expected credit loss model and its three stages"
+   },
+   {
+    "t": "p",
+    "x": "Stage 1: from initial recognition until a significant increase in credit risk (SICR), recognise 12-month expected losses and interest on the gross carrying amount."
+   },
+   {
+    "t": "p",
+    "x": "Stage 2: after SICR, recognise lifetime expected losses, still with interest on the gross amount. Stage 3: credit-impaired assets take lifetime losses and interest on the net amount."
+   },
+   {
+    "t": "p",
+    "x": "Expected losses are not incurred losses: they are recognised from day one and do not wait for default."
+   },
+   {
+    "t": "p",
+    "x": "Example: a 1,000,000 loan with a 2% 12-month default probability and a 45% loss rate carries a stage 1 allowance of 9,000."
+   },
+   {
+    "t": "h3",
+    "x": "5) Measuring expected credit losses"
+   },
+   {
+    "t": "p",
+    "x": "ECL = probability of default x loss given default x exposure at default, discounted for the time value of money and adjusted for forward-looking information."
+   },
+   {
+    "t": "p",
+    "x": "Methods: probability-weighted scenarios, provision matrices, or a PD/LGD model. The estimate must be neutral and probability-weighted."
+   },
+   {
+    "t": "p",
+    "x": "Example: an ageing matrix of 1% for 0-30 days, 8% for 31-90 days and 35% beyond 90 days, applied to each bucket balance."
+   },
+   {
+    "t": "h3",
+    "x": "6) Trade receivables and contract assets (the simplified approach)"
+   },
+   {
+    "t": "p",
+    "x": "For trade receivables and contract assets without a significant financing component, the simplified approach applies: a lifetime expected loss allowance without tracking stages."
+   },
+   {
+    "t": "p",
+    "x": "A provision matrix is the usual practical expedient. A significant financing component requires discounting at a market rate."
+   },
+   {
+    "t": "p",
+    "x": "Example: receivables of 500,000 at a matrix rate of 2.5% give an allowance of 12,500, debited to profit and credited to the loss allowance."
+   },
+   {
+    "t": "h3",
+    "x": "7) Derecognition and modification"
+   },
+   {
+    "t": "p",
+    "x": "Derecognise when the contractual rights expire or when risks and rewards are transferred substantially. Where some risk is retained, apply the control test."
+   },
+   {
+    "t": "p",
+    "x": "Modification: a substantial modification derecognises the old asset and recognises a new one at amortised cost, with the difference in profit or loss. A non-substantial modification recalculates the carrying amount with a gain or loss in profit."
+   },
+   {
+    "t": "p",
+    "x": "Example: restructuring a 100,000 loan to 90,000 with a three-year extension is substantial, so the old loan is derecognised and a 10,000 loss recognised."
+   },
+   {
+    "t": "h3",
+    "x": "8) Hedge accounting: the three types"
+   },
+   {
+    "t": "p",
+    "x": "Fair value hedge: a recognised asset or liability, or a firm commitment, is remeasured for the hedged risk through profit or loss, with the hedging instrument adjusted in the same way."
+   },
+   {
+    "t": "p",
+    "x": "Cash flow hedge: the effective portion sits in the hedging reserve within OCI and is recycled when the cash flow affects profit. A net investment hedge follows cash flow hedge mechanics."
+   },
+   {
+    "t": "p",
+    "x": "Example: a variable-rate loan with a receive-variable, pay-fixed swap is a cash flow hedge, with the effective portion in OCI."
+   },
+   {
+    "t": "h3",
+    "x": "9) Hedge eligibility and documentation"
+   },
+   {
+    "t": "p",
+    "x": "Four conditions: an economic relationship, no offsetting dominant risk, formal documentation before designation (risk, strategy, instrument and effectiveness method), and a prospective effectiveness assessment."
+   },
+   {
+    "t": "p",
+    "x": "The ineffective portion goes to profit or loss immediately. The old 80-125% bright line is gone, but effectiveness must be realistic."
+   },
+   {
+    "t": "p",
+    "x": "Example: hedging 120% of an exposure leaves the excess 20% ineffective, measured at fair value through profit."
+   },
+   {
+    "t": "h3",
+    "x": "10) Initial measurement of financial liabilities (issuer)"
+   },
+   {
+    "t": "p",
+    "x": "Financial liabilities are normally measured at amortised cost unless held for trading or designated at fair value. The fair value option is available where it removes an accounting mismatch."
+   },
+   {
+    "t": "p",
+    "x": "A non-substantial modification adjusts the liability with a gain or loss in profit; a substantial one derecognises and recognises a new liability."
+   },
+   {
+    "t": "p",
+    "x": "Example: a 6% bond issued with 2% issue costs includes those costs in the liability and amortises them through the effective interest rate."
+   },
+   {
+    "t": "h3",
+    "x": "11) Presentation and disclosure"
+   },
+   {
+    "t": "p",
+    "x": "Disclose classes of financial assets and liabilities and their measurement, ECL amounts by stage, modifications, and hedge effectiveness."
+   },
+   {
+    "t": "p",
+    "x": "In the statement of financial position, present assets by class with allowances netted. Gains and losses go to profit, with the effective hedge portion in OCI."
+   },
+   {
+    "t": "p",
+    "x": "Exam note: ECL is presented as an impairment loss in profit (usually below gross profit), not as a reduction of revenue."
+   }
+  ]
+ }
 }

@@ -1,139 +1,723 @@
 {
-  "id": "IAS 8",
-  "slug": "ias-8",
-  "ar_title": "السياسات المحاسبية وتغييرات التقديرات والأخطاء",
-  "en_title": "Accounting Policies, Changes in Estimates and Errors",
-  "ar_sub": "إمتى تعدّل بالرجعي، وإمتى تعدّل بالمستقبل، وإمتى ده خطأ",
-  "en_sub": "when to adjust retrospectively, when prospectively, and when it is an error",
-  "ar_full": "IAS 8 — السياسات المحاسبية وتغييرات التقديرات والأخطاء",
-  "en_full": "IAS 8 — Accounting Policies, Changes in Accounting Estimates and Errors",
-  "ar_desc": "شرح مفصل لمعيار IAS 8: اختيار السياسة، تغيير التقدير، معالجة الأخطاء، أمثلة محلولة، وأخطاء الامتحان.",
-  "ar": {
-    "idea": [
-      {"t": "p", "x": "كل شركة بتختار سياسات محاسبية في المساحات اللي المعايير بتسمح فيها بالاختيار (زي نموذج التكلفة أو إعادة التقييم). IAS 8 بيحكم: إزاي تختار، وإيه يحصل لما تغيّر، وإيه الفرق بين تغيير السياسة وتغيير التقدير والخطأ."},
-      {"t": "p", "x": "المبدأ الحاكم: المعلومات المقارنة لازم تبقى ذات معنى. لو التغيير أثّر على الماضي، لازم تعدّل الماضي (رجعي). ولو التغيير ناتج عن معلومات جديدة عن المستقبل، يبقى مفيش حاجة تعدّلها في الماضي (مستقبلي)."},
-      {"t": "p", "x": "التصنيف هو كل حاجة في الامتحان: تغيير سياسة = رجعي، تغيير تقدير = مستقبلي، تصحيح خطأ = رجعي. غلطة واحدة في التصنيف = كل الأرقام غلط."},
-      {"t": "note", "x": "مش تغيير سياسة: تطبيق سياسة على أحداث لم تحدث قبل كده، أو على أحداث مختلفة في الجوهر."}
-    ],
-    "tree": [
-      {"t": "tree", "x": [
-        {"t": "اختيار السياسة", "c": [
-          {"t": "معيار ينطبق على الحالة"},
-          {"t": "لو مفيش: حكم يدوي يعكس المفاهيم والتعريفات"},
-          {"t": "الثبات من فترة لفترة"}
-        ]},
-        {"t": "تغيير السياسة", "c": [
-          {"t": "مطلوب بمعيار جديد (أحكام انتقالية)"},
-          {"t": "أو يعطي معلومات أكثر موثوقية"},
-          {"t": "التطبيق رجعي + تعديل الأرصدة الافتتاحية"},
-          {"t": "الإفصاح: سبب التغيير وأثره"}
-        ]},
-        {"t": "تغيير التقدير", "c": [
-          {"t": "عمر إنتاجي، قيمة متبقية، مخصصات، خسائر ائتمان متوقعة"},
-          {"t": "الأثر مستقبلي فقط"},
-          {"t": "لو أثّر على أصل وخصوم: يوزّع بينهم"}
-        ]},
-        {"t": "الأخطاء", "c": [
-          {"t": "إغفال أو تحريف ذو أهمية"},
-          {"t": "تصحيح رجعي"},
-          {"t": "لو خطأ جوهري: إعادة عرض السنة السابقة + رصيد افتتاحي"}
-        ]}
-      ]}
-    ],
-    "steps": [
-      {"t": "table", "head": ["الحالة", "المعالجة", "الأثر على القوائم"],
-       "rows": [
-         ["سياسة جديدة مطلوبة بمعيار", "حسب أحكام الانتقال في المعيار", "غالبًا رجعي"],
-         ["تغيير سياسة اختياري", "رجعي: تعديل الافتتاحي والأرصدة المقارنة", "يعدّل الأرباح المدورة"],
-         ["تغيير تقدير", "مستقبلي من تاريخ التغيير", "لا يمس الماضي"],
-         ["خطأ جوهري", "تصحيح رجعي + إعادة عرض المقارنة", "يعدّل الافتتاحي"],
-         ["خطأ غير جوهري", "يصحح في الفترة الحالية", "بدون إعادة عرض"]
-       ]},
-      {"t": "p", "x": "تغيير العمر الإنتاجي هو أشهر مثال على تغيير التقدير: القيمة الدفترية الحالية تُستهلك على العمر المتبقي الجديد، من غير أي تعديل رجعي."}
-    ],
-    "examples": [
-      {"t": "p", "x": "مثال ١ — تغيير سياسة (رجعي)"},
-      {"t": "p", "x": "شركة كانت تحمل المخزون بـFIFO وغيّرت للمتوسط المرجح. أثر التغيير: تخفيض مخزون افتتاحي ٣٠٠٠٠ (صافي ضريبة ٢٠٪ = ٢٤٠٠٠)."},
-      {"t": "je", "x": [["أرباح مدورة (افتتاحي)", "٢٤٠٠٠", ""], ["التزام ضريبي مؤجل", "", "٦٠٠٠"], ["مخزون", "", "٣٠٠٠٠"]]},
-      {"t": "p", "x": "مثال ٢ — تغيير تقدير (مستقبلي)"},
-      {"t": "p", "x": "أصل قيمته الدفترية ٩٠٠٠٠، عمر متبقي كان ٦ سنين، واتقرر إنه ٤ سنين. مفيش تعديل رجعي."},
-      {"t": "calc", "x": [["الاستهلاك القديم ٩٠٠٠٠÷٦", "١٥٠٠٠"], ["الاستهلاك الجديد ٩٠٠٠٠÷٤", "٢٢٥٠٠"], ["الزيادة السنوية", "٧٥٠٠"]]},
-      {"t": "p", "x": "مثال ٣ — خطأ جوهري"},
-      {"t": "p", "x": "اكتشف في ٢٠٢٦ إن مبيعات ٢٠٢٥ اتسجلت مرتين بـ٥٠٠٠٠. الضريبة ٢٠٪."},
-      {"t": "je", "x": [["أرباح مدورة (افتتاحي)", "٤٠٠٠٠", ""], ["التزام ضريبي حالي", "١٠٠٠٠", ""], ["مدينون", "", "٥٠٠٠٠"]]}
-    ],
-    "mistakes": [
-      {"t": "ul", "x": [
-        "معالجة تغيير التقدير بشكل رجعي — التقدير دائمًا مستقبلي.",
-        "تسمية تصحيح خطأ «تغيير تقدير» للهروب من إعادة العرض.",
-        "تطبيق تغيير السياسة رجعيًا على بنود لا يمكن قياس أثرها بشكل موثوق بدون إفصاح.",
-        "نسيان الأثر الضريبي عند تعديل الأرصدة الافتتاحية.",
-        "الإفصاح عن التغيير بدون ذكر سبب اختياره وأثره الرقمي."
-      ]}
+ "id": "IAS 8",
+ "slug": "ias-8",
+ "ar_title": "السياسات المحاسبية وتغييرات التقديرات والأخطاء",
+ "en_title": "Accounting Policies, Changes in Estimates and Errors",
+ "ar_sub": "إمتى تعدّل بالرجعي، وإمتى تعدّل بالمستقبل، وإمتى ده خطأ",
+ "en_sub": "when to adjust retrospectively, when prospectively, and when it is an error",
+ "ar_full": "IAS 8 — السياسات المحاسبية وتغييرات التقديرات والأخطاء",
+ "en_full": "IAS 8 — Accounting Policies, Changes in Accounting Estimates and Errors",
+ "ar_desc": "شرح مفصل لمعيار IAS 8: اختيار السياسة، تغيير التقدير، معالجة الأخطاء، أمثلة محلولة، وأخطاء الامتحان.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "كل شركة بتختار سياسات محاسبية في المساحات اللي المعايير بتسمح فيها بالاختيار (زي نموذج التكلفة أو إعادة التقييم). IAS 8 بيحكم: إزاي تختار، وإيه يحصل لما تغيّر، وإيه الفرق بين تغيير السياسة وتغيير التقدير والخطأ."
+   },
+   {
+    "t": "p",
+    "x": "المبدأ الحاكم: المعلومات المقارنة لازم تبقى ذات معنى. لو التغيير أثّر على الماضي، لازم تعدّل الماضي (رجعي). ولو التغيير ناتج عن معلومات جديدة عن المستقبل، يبقى مفيش حاجة تعدّلها في الماضي (مستقبلي)."
+   },
+   {
+    "t": "p",
+    "x": "التصنيف هو كل حاجة في الامتحان: تغيير سياسة = رجعي، تغيير تقدير = مستقبلي، تصحيح خطأ = رجعي. غلطة واحدة في التصنيف = كل الأرقام غلط."
+   },
+   {
+    "t": "note",
+    "x": "مش تغيير سياسة: تطبيق سياسة على أحداث لم تحدث قبل كده، أو على أحداث مختلفة في الجوهر."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "اختيار السياسة",
+      "c": [
+       {
+        "t": "معيار ينطبق على الحالة"
+       },
+       {
+        "t": "لو مفيش: حكم يدوي يعكس المفاهيم والتعريفات"
+       },
+       {
+        "t": "الثبات من فترة لفترة"
+       }
+      ]
+     },
+     {
+      "t": "تغيير السياسة",
+      "c": [
+       {
+        "t": "مطلوب بمعيار جديد (أحكام انتقالية)"
+       },
+       {
+        "t": "أو يعطي معلومات أكثر موثوقية"
+       },
+       {
+        "t": "التطبيق رجعي + تعديل الأرصدة الافتتاحية"
+       },
+       {
+        "t": "الإفصاح: سبب التغيير وأثره"
+       }
+      ]
+     },
+     {
+      "t": "تغيير التقدير",
+      "c": [
+       {
+        "t": "عمر إنتاجي، قيمة متبقية، مخصصات، خسائر ائتمان متوقعة"
+       },
+       {
+        "t": "الأثر مستقبلي فقط"
+       },
+       {
+        "t": "لو أثّر على أصل وخصوم: يوزّع بينهم"
+       }
+      ]
+     },
+     {
+      "t": "الأخطاء",
+      "c": [
+       {
+        "t": "إغفال أو تحريف ذو أهمية"
+       },
+       {
+        "t": "تصحيح رجعي"
+       },
+       {
+        "t": "لو خطأ جوهري: إعادة عرض السنة السابقة + رصيد افتتاحي"
+       }
+      ]
+     }
     ]
-  },
-  "en": {
-    "idea": [
-      {"t": "p", "x": "Companies choose accounting policies where standards allow a choice. IAS 8 governs how to choose, what happens when you change, and the difference between a policy change, an estimate change and an error."},
-      {"t": "p", "x": "The governing principle is that comparatives must stay meaningful. If a change affects the past, adjust the past. If it comes from new information about the future, change nothing in the past."},
-      {"t": "p", "x": "Classification is the whole exam question: policy change is retrospective, estimate change is prospective, error correction is retrospective. One misclassification makes every number wrong."},
-      {"t": "note", "x": "Not a policy change: applying a policy to events that never occurred before, or to events that are different in substance."}
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "الحالة",
+     "المعالجة",
+     "الأثر على القوائم"
     ],
-    "tree": [
-      {"t": "tree", "x": [
-        {"t": "Choosing a policy", "c": [
-          {"t": "A standard that applies to the item"},
-          {"t": "Otherwise judgement reflecting the concepts"},
-          {"t": "Consistency from period to period"}
-        ]},
-        {"t": "Change in policy", "c": [
-          {"t": "Required by a new standard (follow its transition rules)"},
-          {"t": "Or gives more reliable information"},
-          {"t": "Applied retrospectively with opening balance adjustment"},
-          {"t": "Disclose the reason and the effect"}
-        ]},
-        {"t": "Change in estimate", "c": [
-          {"t": "Useful lives, residual values, provisions, expected credit losses"},
-          {"t": "Prospective effect only"},
-          {"t": "Split between asset and liability when both are affected"}
-        ]},
-        {"t": "Errors", "c": [
-          {"t": "Omission or misstatement that is material"},
-          {"t": "Corrected retrospectively"},
-          {"t": "Material errors restate the comparative and the opening balance"}
-        ]}
-      ]}
-    ],
-    "steps": [
-      {"t": "table", "head": ["Situation", "Treatment", "Effect"],
-       "rows": [
-         ["New policy required by a standard", "Follow that standard's transition", "Usually retrospective"],
-         ["Voluntary policy change", "Retrospective: restate comparatives and opening balances", "Adjusts retained earnings"],
-         ["Change in estimate", "Prospective from the date of change", "Past untouched"],
-         ["Material error", "Retrospective correction and restatement", "Adjusts opening balance"],
-         ["Immaterial error", "Correct in the current period", "No restatement"]
-       ]},
-      {"t": "p", "x": "A change in useful life is the classic estimate change: the current carrying amount is depreciated over the new remaining life, with no retrospective adjustment."}
-    ],
-    "examples": [
-      {"t": "p", "x": "Example 1 — policy change, retrospective"},
-      {"t": "p", "x": "Inventory moves from FIFO to weighted average. The effect is a 30,000 reduction in opening inventory (after 20% tax: 24,000)."},
-      {"t": "je", "x": [["Retained earnings (opening)", "24,000", ""], ["Deferred tax liability", "", "6,000"], ["Inventory", "", "30,000"]]},
-      {"t": "p", "x": "Example 2 — estimate change, prospective"},
-      {"t": "p", "x": "An asset with carrying amount 90,000 had six years left; management now estimates four."},
-      {"t": "calc", "x": [["Old depreciation 90,000 / 6", "15,000"], ["New depreciation 90,000 / 4", "22,500"], ["Extra charge each year", "7,500"]]},
-      {"t": "p", "x": "Example 3 — material error"},
-      {"t": "p", "x": "In 2026 it is discovered that 2025 sales of 50,000 were recorded twice. Tax at 20%."},
-      {"t": "je", "x": [["Retained earnings (opening)", "40,000", ""], ["Current tax liability", "10,000", ""], ["Receivables", "", "50,000"]]}
-    ],
-    "mistakes": [
-      {"t": "ul", "x": [
-        "Treating an estimate change retrospectively.",
-        "Calling an error a 'change in estimate' to avoid restatement.",
-        "Applying a policy change retrospectively without disclosing where the effect cannot be measured reliably.",
-        "Forgetting the tax effect of an opening balance adjustment.",
-        "Disclosing the change without its reason and its numeric effect."
-      ]}
+    "rows": [
+     [
+      "سياسة جديدة مطلوبة بمعيار",
+      "حسب أحكام الانتقال في المعيار",
+      "غالبًا رجعي"
+     ],
+     [
+      "تغيير سياسة اختياري",
+      "رجعي: تعديل الافتتاحي والأرصدة المقارنة",
+      "يعدّل الأرباح المدورة"
+     ],
+     [
+      "تغيير تقدير",
+      "مستقبلي من تاريخ التغيير",
+      "لا يمس الماضي"
+     ],
+     [
+      "خطأ جوهري",
+      "تصحيح رجعي + إعادة عرض المقارنة",
+      "يعدّل الافتتاحي"
+     ],
+     [
+      "خطأ غير جوهري",
+      "يصحح في الفترة الحالية",
+      "بدون إعادة عرض"
+     ]
     ]
-  }
+   },
+   {
+    "t": "p",
+    "x": "تغيير العمر الإنتاجي هو أشهر مثال على تغيير التقدير: القيمة الدفترية الحالية تُستهلك على العمر المتبقي الجديد، من غير أي تعديل رجعي."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — تغيير سياسة (رجعي)"
+   },
+   {
+    "t": "p",
+    "x": "شركة كانت تحمل المخزون بـFIFO وغيّرت للمتوسط المرجح. أثر التغيير: تخفيض مخزون افتتاحي ٣٠٠٠٠ (صافي ضريبة ٢٠٪ = ٢٤٠٠٠)."
+   },
+   {
+    "t": "je",
+    "x": [
+     [
+      "أرباح مدورة (افتتاحي)",
+      "٢٤٠٠٠",
+      ""
+     ],
+     [
+      "التزام ضريبي مؤجل",
+      "",
+      "٦٠٠٠"
+     ],
+     [
+      "مخزون",
+      "",
+      "٣٠٠٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — تغيير تقدير (مستقبلي)"
+   },
+   {
+    "t": "p",
+    "x": "أصل قيمته الدفترية ٩٠٠٠٠، عمر متبقي كان ٦ سنين، واتقرر إنه ٤ سنين. مفيش تعديل رجعي."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "الاستهلاك القديم ٩٠٠٠٠÷٦",
+      "١٥٠٠٠"
+     ],
+     [
+      "الاستهلاك الجديد ٩٠٠٠٠÷٤",
+      "٢٢٥٠٠"
+     ],
+     [
+      "الزيادة السنوية",
+      "٧٥٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "مثال ٣ — خطأ جوهري"
+   },
+   {
+    "t": "p",
+    "x": "اكتشف في ٢٠٢٦ إن مبيعات ٢٠٢٥ اتسجلت مرتين بـ٥٠٠٠٠. الضريبة ٢٠٪."
+   },
+   {
+    "t": "je",
+    "x": [
+     [
+      "أرباح مدورة (افتتاحي)",
+      "٤٠٠٠٠",
+      ""
+     ],
+     [
+      "التزام ضريبي حالي",
+      "١٠٠٠٠",
+      ""
+     ],
+     [
+      "مدينون",
+      "",
+      "٥٠٠٠٠"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "معالجة تغيير التقدير بشكل رجعي — التقدير دائمًا مستقبلي.",
+     "تسمية تصحيح خطأ «تغيير تقدير» للهروب من إعادة العرض.",
+     "تطبيق تغيير السياسة رجعيًا على بنود لا يمكن قياس أثرها بشكل موثوق بدون إفصاح.",
+     "نسيان الأثر الضريبي عند تعديل الأرصدة الافتتاحية.",
+     "الإفصاح عن التغيير بدون ذكر سبب اختياره وأثره الرقمي."
+    ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) نطاق IAS 8 والاختيار بين السياسات"
+   },
+   {
+    "t": "p",
+    "x": "المعيار ينظم: اختيار وتغيير السياسات المحاسبية، التغييرات في التقديرات المحاسبية، وتصحيح الأخطاء. لا يغطي تصحيح الأخطاء في التقارير المرحلية (IAS 34) ولا المعالجة الضريبية."
+   },
+   {
+    "t": "p",
+    "x": "السياسة المحاسبية تُختار من المعايير: لو وُجد معيار يغطي البند ⇒ يُطبق. لو لا يوجد ⇒ تُستخدم أحكام الإدارة لاختيار سياسة تعطي معلومات ملائمة وموثوقة، بالرجوع إلى متطلبات معايير مشابهة، وتعريفات الإطار المفاهيمي، وقرارات الهيئات الأخرى."
+   },
+   {
+    "t": "p",
+    "x": "مثال: بند لا يغطيه أي معيار (مثل بعض الاشتراكات في منصات رقمية) ⇒ تُختار سياسة تعتمد على جوهر العقد وتُفصح عنها."
+   },
+   {
+    "t": "h3",
+    "x": "2) تغيير السياسة المحاسبية: متى يُسمح"
+   },
+   {
+    "t": "p",
+    "x": "يُغيَّر فقط إذا: طلبه معيار، أو أدى التغيير لمعلومات أكثر ملاءمة وموثوقية. لا يُغيَّر لمجرد الرغبة في نتيجة أفضل."
+   },
+   {
+    "t": "p",
+    "x": "لا يُعد تغييرًا في السياسة: تطبيق سياسة على معاملات لم تحدث سابقًا أو غير جوهرية، وتطبيق سياسة جديدة على بنود كانت غير جوهرية."
+   },
+   {
+    "t": "p",
+    "x": "مثال: التحول من FIFO إلى المتوسط المرجح غير مسموح كتغيير اختياري إلا لو أدى لمعلومات أكثر ملاءمة، وهو نادر."
+   },
+   {
+    "t": "h3",
+    "x": "3) التطبيق الرجعي وتعديل الفترات المقارنة"
+   },
+   {
+    "t": "p",
+    "x": "تغيير السياسة يُطبَّق رجعيًا: تُعدَّل أرصدة بداية أقدم فترة معروضة، والفترات المقارنة، ويُعدَّل الأثر في الأرباح المحتجزة الافتتاحية."
+   },
+   {
+    "t": "p",
+    "x": "يُعرض بيان ثالث لقائمة المركز المالي في بداية أقدم فترة مقارنة عند التطبيق الرجعي أو إعادة التصنيف."
+   },
+   {
+    "t": "p",
+    "x": "مثال: تغيير سياسة المخزون زاد مخزون بداية السنة بمقدار 100,000 ومعدل الضريبة 20% ⇒ زيادة الأرباح المحتجزة 80,000 والتزام ضريبي مؤجل 20,000."
+   },
+   {
+    "t": "h3",
+    "x": "4) استحالة التطبيق الرجعي"
+   },
+   {
+    "t": "p",
+    "x": "لو تعذّر تحديد الأثر لكل فترة أو الأثر التراكمي، يُطبَّق المعيار من أقرب تاريخ ممكن (بأثر مستقبلي)، مع الإفصاح عن سبب الاستحالة وتاريخ بدء التطبيق."
+   },
+   {
+    "t": "p",
+    "x": "مثال: تغيير في معيار يتطلب بيانات لم تُجمع سابقًا ⇒ يُطبق من بداية السنة التي توافرت فيها البيانات."
+   },
+   {
+    "t": "h3",
+    "x": "5) التغيير في التقدير المحاسبي"
+   },
+   {
+    "t": "p",
+    "x": "التقدير = حكم يعتمد على تقدير غير مؤكد (أعمار الأصول، مخصصات الديون، القيمة المتبقية). تغييره لا يُعد تصحيح خطأ، ويُطبَّق بأثر مستقبلي (prospective)."
+   },
+   {
+    "t": "p",
+    "x": "الأثر يُعترف به في الربح في فترة التغيير أو في الفترة الحالية والمستقبلية لو أثّر على الاثنين."
+   },
+   {
+    "t": "p",
+    "x": "مثال: تغيير عمر آلة من 10 إلى 8 سنوات ⇒ يُحسب الإهلاك الجديد على القيمة الدفترية المتبقية على 8 سنوات من تاريخ التغيير، بلا تعديل للسنوات السابقة."
+   },
+   {
+    "t": "h3",
+    "x": "6) التمييز بين تغيير التقدير وتغيير السياسة"
+   },
+   {
+    "t": "p",
+    "x": "لو كان التغيير في أساس القياس (مثل التحول من التكلفة إلى إعادة التقييم) ⇒ تغيير سياسة. لو تغيّرت مدخلات التقدير داخل نفس الطريقة (مثل معدل الخصم) ⇒ تغيير تقدير."
+   },
+   {
+    "t": "p",
+    "x": "صعوبة التمييز تُحل لصالح التقدير (أثر مستقبلي) عندما يتعلق التغيير بمبدأ جديد لم يُطبق قبلًا."
+   },
+   {
+    "t": "p",
+    "x": "مثال: تغيير طريقة الإهلاك من القسط الثابت إلى المتناقص ⇒ تغيير تقدير (نمط الاستهلاك) ويُعالج مستقبليًا."
+   },
+   {
+    "t": "h3",
+    "x": "7) الأخطاء الجوهرية وتصحيحها"
+   },
+   {
+    "t": "p",
+    "x": "الخطأ الجوهري في فترة سابقة يُصحَّح رجعيًا: تُعدَّل الأرصدة الافتتاحية والأرقام المقارنة، ويُفصح عن طبيعة الخطأ ومبلغ التصحيح لكل بند."
+   },
+   {
+    "t": "p",
+    "x": "لو كان الخطأ غير جوهري في الفترة السابقة وأصبح جوهريًا الآن ⇒ يُصحَّح رجعيًا أيضًا. الأخطاء غير الجوهرية في الفترة الحالية تُصحَّح في نفس الفترة."
+   },
+   {
+    "t": "p",
+    "x": "مثال: مصروف رأسمالي 200,000 سُجل خطأً كمصروف في السنة السابقة ومعدل الضريبة 20% ⇒ زيادة الأرباح المحتجزة 160,000، أصل 200,000، والتزام ضريبي مؤجل 40,000."
+   },
+   {
+    "t": "h3",
+    "x": "8) الإفصاحات المطلوبة"
+   },
+   {
+    "t": "p",
+    "x": "لتغيير السياسة: طبيعة التغيير، سبب التغيير، مبلغ التعديل على كل بند متأثر، ومبلغ التعديل على الأرباح المحتجزة."
+   },
+   {
+    "t": "p",
+    "x": "لتصحيح الخطأ: طبيعة الخطأ، مبلغ التصحيح في كل فترة معروضة، ومبلغ التصحيح على الأرباح المحتجزة الافتتاحية. وللتقدير: طبيعة ومبلغ التغيير وأثره المستقبلي إن أمكن."
+   },
+   {
+    "t": "h3",
+    "x": "9) أخطاء الامتحان المتكررة"
+   },
+   {
+    "t": "p",
+    "x": "معالجة تغيير التقدير رجعيًا (خطأ شائع)، وعدم تعديل المقارنة عند تصحيح خطأ جوهري، وإغفال أثر الضريبة في التعديلات الرجعية."
+   },
+   {
+    "t": "p",
+    "x": "الخلط بين إعادة التصنيف (تغيير في العرض) وتصحيح الخطأ: الأول لا يمس صافي الربح، والثاني يمسه."
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "Companies choose accounting policies where standards allow a choice. IAS 8 governs how to choose, what happens when you change, and the difference between a policy change, an estimate change and an error."
+   },
+   {
+    "t": "p",
+    "x": "The governing principle is that comparatives must stay meaningful. If a change affects the past, adjust the past. If it comes from new information about the future, change nothing in the past."
+   },
+   {
+    "t": "p",
+    "x": "Classification is the whole exam question: policy change is retrospective, estimate change is prospective, error correction is retrospective. One misclassification makes every number wrong."
+   },
+   {
+    "t": "note",
+    "x": "Not a policy change: applying a policy to events that never occurred before, or to events that are different in substance."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "Choosing a policy",
+      "c": [
+       {
+        "t": "A standard that applies to the item"
+       },
+       {
+        "t": "Otherwise judgement reflecting the concepts"
+       },
+       {
+        "t": "Consistency from period to period"
+       }
+      ]
+     },
+     {
+      "t": "Change in policy",
+      "c": [
+       {
+        "t": "Required by a new standard (follow its transition rules)"
+       },
+       {
+        "t": "Or gives more reliable information"
+       },
+       {
+        "t": "Applied retrospectively with opening balance adjustment"
+       },
+       {
+        "t": "Disclose the reason and the effect"
+       }
+      ]
+     },
+     {
+      "t": "Change in estimate",
+      "c": [
+       {
+        "t": "Useful lives, residual values, provisions, expected credit losses"
+       },
+       {
+        "t": "Prospective effect only"
+       },
+       {
+        "t": "Split between asset and liability when both are affected"
+       }
+      ]
+     },
+     {
+      "t": "Errors",
+      "c": [
+       {
+        "t": "Omission or misstatement that is material"
+       },
+       {
+        "t": "Corrected retrospectively"
+       },
+       {
+        "t": "Material errors restate the comparative and the opening balance"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "Situation",
+     "Treatment",
+     "Effect"
+    ],
+    "rows": [
+     [
+      "New policy required by a standard",
+      "Follow that standard's transition",
+      "Usually retrospective"
+     ],
+     [
+      "Voluntary policy change",
+      "Retrospective: restate comparatives and opening balances",
+      "Adjusts retained earnings"
+     ],
+     [
+      "Change in estimate",
+      "Prospective from the date of change",
+      "Past untouched"
+     ],
+     [
+      "Material error",
+      "Retrospective correction and restatement",
+      "Adjusts opening balance"
+     ],
+     [
+      "Immaterial error",
+      "Correct in the current period",
+      "No restatement"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "A change in useful life is the classic estimate change: the current carrying amount is depreciated over the new remaining life, with no retrospective adjustment."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — policy change, retrospective"
+   },
+   {
+    "t": "p",
+    "x": "Inventory moves from FIFO to weighted average. The effect is a 30,000 reduction in opening inventory (after 20% tax: 24,000)."
+   },
+   {
+    "t": "je",
+    "x": [
+     [
+      "Retained earnings (opening)",
+      "24,000",
+      ""
+     ],
+     [
+      "Deferred tax liability",
+      "",
+      "6,000"
+     ],
+     [
+      "Inventory",
+      "",
+      "30,000"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — estimate change, prospective"
+   },
+   {
+    "t": "p",
+    "x": "An asset with carrying amount 90,000 had six years left; management now estimates four."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Old depreciation 90,000 / 6",
+      "15,000"
+     ],
+     [
+      "New depreciation 90,000 / 4",
+      "22,500"
+     ],
+     [
+      "Extra charge each year",
+      "7,500"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — material error"
+   },
+   {
+    "t": "p",
+    "x": "In 2026 it is discovered that 2025 sales of 50,000 were recorded twice. Tax at 20%."
+   },
+   {
+    "t": "je",
+    "x": [
+     [
+      "Retained earnings (opening)",
+      "40,000",
+      ""
+     ],
+     [
+      "Current tax liability",
+      "10,000",
+      ""
+     ],
+     [
+      "Receivables",
+      "",
+      "50,000"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Treating an estimate change retrospectively.",
+     "Calling an error a 'change in estimate' to avoid restatement.",
+     "Applying a policy change retrospectively without disclosing where the effect cannot be measured reliably.",
+     "Forgetting the tax effect of an opening balance adjustment.",
+     "Disclosing the change without its reason and its numeric effect."
+    ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Scope and choosing accounting policies"
+   },
+   {
+    "t": "p",
+    "x": "IAS 8 governs the selection and change of accounting policies, changes in accounting estimates and correction of errors. It does not cover interim reporting under IAS 34 or tax treatment."
+   },
+   {
+    "t": "p",
+    "x": "A policy is selected from the standards: where a standard covers the item, apply it. Where none exists, management judgement is used to produce relevant and reliable information, referring to requirements in similar standards, the Conceptual Framework definitions and other standard-setters' decisions."
+   },
+   {
+    "t": "p",
+    "x": "Example: an item not covered by any standard, such as a digital platform subscription, requires a judgemental policy based on the substance of the contract, disclosed in the notes."
+   },
+   {
+    "t": "h3",
+    "x": "2) When a policy may change"
+   },
+   {
+    "t": "p",
+    "x": "Only when required by a standard, or when the change results in more relevant and reliable information. It cannot be changed merely to improve the reported result."
+   },
+   {
+    "t": "p",
+    "x": "Not a policy change: applying a policy to transactions that did not occur before or were immaterial, and applying a new policy to items that were previously immaterial."
+   },
+   {
+    "t": "p",
+    "x": "Example: moving from FIFO to weighted average is not an optional change unless it produces more relevant information, which is rare."
+   },
+   {
+    "t": "h3",
+    "x": "3) Retrospective application and restating comparatives"
+   },
+   {
+    "t": "p",
+    "x": "A policy change is applied retrospectively: opening balances of the earliest period presented and the comparatives are restated, with the effect adjusted against opening retained earnings."
+   },
+   {
+    "t": "p",
+    "x": "A third statement of financial position at the beginning of the earliest comparative period is presented on retrospective application or reclassification."
+   },
+   {
+    "t": "p",
+    "x": "Example: a change in inventory policy increasing opening inventory by 100,000 at a 20% tax rate raises retained earnings by 80,000 and a deferred tax liability by 20,000."
+   },
+   {
+    "t": "h3",
+    "x": "4) Impracticability of retrospective application"
+   },
+   {
+    "t": "p",
+    "x": "Where the period-specific or cumulative effect cannot be determined, the standard is applied from the earliest practicable date, prospectively, disclosing the reason and the date."
+   },
+   {
+    "t": "p",
+    "x": "Example: a standard requiring data never collected is applied from the start of the year in which the data became available."
+   },
+   {
+    "t": "h3",
+    "x": "5) Changes in accounting estimates"
+   },
+   {
+    "t": "p",
+    "x": "An estimate is a judgement based on uncertain inputs, such as useful lives, impairment allowances or residual values. Changing it is not an error correction and is applied prospectively."
+   },
+   {
+    "t": "p",
+    "x": "The effect is recognised in profit in the period of change, or in the current and future periods where it affects both."
+   },
+   {
+    "t": "p",
+    "x": "Example: reducing a machine life from 10 to 8 years depreciates the remaining carrying amount over the remaining 8 years, with no restatement of earlier periods."
+   },
+   {
+    "t": "h3",
+    "x": "6) Distinguishing estimates from policies"
+   },
+   {
+    "t": "p",
+    "x": "A change in the measurement basis, such as moving from cost to revaluation, is a policy change. A change in inputs within the same method, such as a discount rate, is an estimate change."
+   },
+   {
+    "t": "p",
+    "x": "Where the distinction is difficult, treat the change as an estimate where it relates to a new technique applied to a matter not previously addressed."
+   },
+   {
+    "t": "p",
+    "x": "Example: changing depreciation from straight-line to reducing balance is an estimate change, reflecting the consumption pattern, applied prospectively."
+   },
+   {
+    "t": "h3",
+    "x": "7) Material prior period errors"
+   },
+   {
+    "t": "p",
+    "x": "A material error in a prior period is corrected retrospectively: opening balances and comparatives are restated, disclosing the nature and amount of the correction for each line item."
+   },
+   {
+    "t": "p",
+    "x": "An error immaterial in the prior period but material now is also corrected retrospectively; immaterial current-period errors are corrected in the current period."
+   },
+   {
+    "t": "p",
+    "x": "Example: 200,000 of capital expenditure wrongly expensed last year at a 20% tax rate gives 160,000 added to retained earnings, a 200,000 asset and a 40,000 deferred tax liability."
+   },
+   {
+    "t": "h3",
+    "x": "8) Required disclosures"
+   },
+   {
+    "t": "p",
+    "x": "For a policy change: the nature and reason, the amount of the adjustment to each affected line item and to retained earnings."
+   },
+   {
+    "t": "p",
+    "x": "For an error correction: the nature of the error, the correction in each period presented and the correction to opening retained earnings. For estimates: the nature and amount of the change and its future effect where estimable."
+   },
+   {
+    "t": "h3",
+    "x": "9) Common exam errors"
+   },
+   {
+    "t": "p",
+    "x": "Treating an estimate change retrospectively, failing to restate comparatives on a material error correction, and omitting the tax effect from retrospective adjustments."
+   },
+   {
+    "t": "p",
+    "x": "Confusing a reclassification, a presentation change that does not affect profit, with an error correction, which does."
+   }
+  ]
+ }
 }

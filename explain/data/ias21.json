@@ -1,143 +1,741 @@
 {
-  "id": "IAS 21",
-  "slug": "ias-21",
-  "ar_title": "آثار التغيرات في أسعار صرف العملات الأجنبية",
-  "en_title": "The Effects of Changes in Foreign Exchange Rates",
-  "ar_sub": "عملة الوظيفة، ترجمة المعاملات، وترجمة القوائم",
-  "en_sub": "functional currency, translating transactions, translating statements",
-  "ar_full": "IAS 21 — آثار التغيرات في أسعار صرف العملات الأجنبية",
-  "en_full": "IAS 21 — The Effects of Changes in Foreign Exchange Rates",
-  "ar_desc": "شرح مفصل لمعيار IAS 21: العملة الوظيفية، ترجمة المعاملات، ترجمة القوائم المالية، أمثلة محلولة، وأخطاء الامتحان.",
-  "ar": {
-    "idea": [
-      {"t": "p", "x": "أي شركة بتشتري أو تبيع بعملة غير عملتها لازم تختار عملة واحدة تحاسب بيها. المعيار بيسميها **العملة الوظيفية**: عملة البيئة الاقتصادية الأساسية اللي بتعمل فيها الشركة."},
-      {"t": "p", "x": "العملة الوظيفية مش بالضرورة عملة البلد ولا عملة المقر. لو شركة سعودية بتاخد إيراداتها بالدولار وتكاليفها بالدولار وتمويلها بالدولار، عملتها الوظيفية الدولار حتى لو مقرها الرياض."},
-      {"t": "p", "x": "المعيار بيفرّق بين حالتين: (١) **معاملة** بعملة أجنبية داخل قوائم شركة → ترجمتها بسعر تاريخ المعاملة. (٢) **قوائم شركة أجنبية** كلها → ترجمتها بسعر الإقفال مع وضع فروق الترجمة في الدخل الشامل."},
-      {"t": "note", "x": "سعر الصرف المستخدم: تاريخ المعاملة للبنود النقدية بسعر الإقفال في كل تاريخ تقرير — الفرق يروح أرباح أو خسائر."}
-    ],
-    "tree": [
-      {"t": "tree", "x": [
-        {"t": "العملة الوظيفية", "c": [
-          {"t": "عملة التأثير الأساسي على أسعار البيع"},
-          {"t": "عملة البلد اللي بتنافس فيه والقوانين"},
-          {"t": "عملة التمويل والتشغيل"},
-          {"t": "اختيار حر لو مؤشرات مختلطة"}
-        ]},
-        {"t": "ترجمة المعاملات", "c": [
-          {"t": "عند الاعتراف: سعر تاريخ المعاملة"},
-          {"t": "بنود نقدية لاحقًا: سعر الإقفال"},
-          {"t": "بنود غير نقدية بالقيمة العادلة: سعر تاريخ القياس"},
-          {"t": "فروق الصرف → أرباح أو خسائر"}
-        ]},
-        {"t": "ترجمة قوائم منشأة أجنبية", "c": [
-          {"t": "الأصول والالتزامات: سعر الإقفال"},
-          {"t": "الدخل والمصروفات: سعر تاريخ المعاملة (أو متوسط)"},
-          {"t": "حقوق الملكية: أسعار تاريخية"},
-          {"t": "فرق الترجمة → الدخل الشامل الآخر"}
-        ]},
-        {"t": "عند التخلص", "c": [
-          {"t": "بيع المنشأة الأجنبية: فرق الترجمة يُعاد تصنيفه للأرباح"},
-          {"t": "بيع جزئي: يوزّع نسبيًا"}
-        ]}
-      ]}
-    ],
-    "steps": [
-      {"t": "table", "head": ["الحالة", "السعر", "مكان الفرق"],
-       "rows": [
-         ["شراء/بيع بعملة أجنبية", "سعر تاريخ المعاملة", "أرباح أو خسائر عند السداد"],
-         ["رصيد نقدي بعملة أجنبية", "سعر الإقفال", "أرباح أو خسائر"],
-         ["قرض بعملة أجنبية", "سعر الإقفال", "أرباح أو خسائر"],
-         ["أصل غير نقدي بالتكلفة", "سعر تاريخ الشراء", "لا يعاد تقييمه"],
-         ["منشأة أجنبية: أصول والتزامات", "سعر الإقفال", "دخل شامل آخر"],
-         ["منشأة أجنبية: دخل ومصروف", "سعر المعاملة أو متوسط", "دخل شامل آخر"]
-       ]},
-      {"t": "p", "x": "البنود غير النقدية المقاسة بالقيمة العادلة (زي استثمار عقاري) تُترجم بسعر تاريخ تحديد القيمة العادلة، والفرق جزء من تغير القيمة العادلة مش فرق صرف."}
-    ],
-    "examples": [
-      {"t": "p", "x": "مثال ١ — شراء بالأجل"},
-      {"t": "p", "x": "شراء مخزون بـ١٠٠٠٠ دولار وسعر الصرف ٣٫٧٥ → ٣٧٥٠٠. عند السداد السعر ٣٫٨٠."},
-      {"t": "calc", "x": [["قيمة الشراء ١٠٠٠٠ × ٣٫٧٥", "٣٧٥٠٠"], ["قيمة السداد ١٠٠٠٠ × ٣٫٨٠", "٣٨٠٠٠"], ["خسارة صرف", "٥٠٠"]]},
-      {"t": "je", "x": [["مخزون", "٣٧٥٠٠", ""], ["دائنون", "", "٣٧٥٠٠"], ["دائنون", "٣٧٥٠٠", ""], ["خسارة صرف", "٥٠٠", ""], ["نقدية", "", "٣٨٠٠٠"]]},
-      {"t": "p", "x": "مثال ٢ — ترجمة منشأة أجنبية"},
-      {"t": "p", "x": "أصول ٥٠٠٠٠٠ دولار، التزامات ٢٠٠٠٠٠، صافي أصول ٣٠٠٠٠٠. سعر الإقفال ٣٫٨٠، وسعر تاريخ الاستثمار ٣٫٥٠."},
-      {"t": "calc", "x": [["صافي الأصول بسعر الإقفال", "١١٤٠٠٠٠"], ["بتكلفة تاريخية ٣٠٠٠٠٠ × ٣٫٥٠", "١٠٥٠٠٠٠"], ["فرق ترجمة (OCI)", "٩٠٠٠٠"]]},
-      {"t": "p", "x": "مثال ٣ — التخلص"},
-      {"t": "p", "x": "عند بيع المنشأة الأجنبية، رصيد فرق الترجمة المتراكم في الدخل الشامل (٩٠٠٠٠) يُعاد تصنيفه لقائمة الدخل كجزء من ربح أو خسارة البيع."}
-    ],
-    "mistakes": [
-      {"t": "ul", "x": [
-        "افتراض أن العملة الوظيفية هي عملة بلد المقر بدون تحليل البيئة الاقتصادية.",
-        "استخدام سعر الإقفال لبنود غير نقدية مقاسة بالتكلفة.",
-        "وضع فروق ترجمة المنشأة الأجنبية في الأرباح بدل الدخل الشامل الآخر.",
-        "نسيان إعادة تصنيف فرق الترجمة عند بيع المنشأة.",
-        "ترجمة الإيرادات بسعر الإقفال بدل سعر تاريخ المعاملة."
-      ]}
+ "id": "IAS 21",
+ "slug": "ias-21",
+ "ar_title": "آثار التغيرات في أسعار صرف العملات الأجنبية",
+ "en_title": "The Effects of Changes in Foreign Exchange Rates",
+ "ar_sub": "عملة الوظيفة، ترجمة المعاملات، وترجمة القوائم",
+ "en_sub": "functional currency, translating transactions, translating statements",
+ "ar_full": "IAS 21 — آثار التغيرات في أسعار صرف العملات الأجنبية",
+ "en_full": "IAS 21 — The Effects of Changes in Foreign Exchange Rates",
+ "ar_desc": "شرح مفصل لمعيار IAS 21: العملة الوظيفية، ترجمة المعاملات، ترجمة القوائم المالية، أمثلة محلولة، وأخطاء الامتحان.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "أي شركة بتشتري أو تبيع بعملة غير عملتها لازم تختار عملة واحدة تحاسب بيها. المعيار بيسميها **العملة الوظيفية**: عملة البيئة الاقتصادية الأساسية اللي بتعمل فيها الشركة."
+   },
+   {
+    "t": "p",
+    "x": "العملة الوظيفية مش بالضرورة عملة البلد ولا عملة المقر. لو شركة سعودية بتاخد إيراداتها بالدولار وتكاليفها بالدولار وتمويلها بالدولار، عملتها الوظيفية الدولار حتى لو مقرها الرياض."
+   },
+   {
+    "t": "p",
+    "x": "المعيار بيفرّق بين حالتين: (١) **معاملة** بعملة أجنبية داخل قوائم شركة → ترجمتها بسعر تاريخ المعاملة. (٢) **قوائم شركة أجنبية** كلها → ترجمتها بسعر الإقفال مع وضع فروق الترجمة في الدخل الشامل."
+   },
+   {
+    "t": "note",
+    "x": "سعر الصرف المستخدم: تاريخ المعاملة للبنود النقدية بسعر الإقفال في كل تاريخ تقرير — الفرق يروح أرباح أو خسائر."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "العملة الوظيفية",
+      "c": [
+       {
+        "t": "عملة التأثير الأساسي على أسعار البيع"
+       },
+       {
+        "t": "عملة البلد اللي بتنافس فيه والقوانين"
+       },
+       {
+        "t": "عملة التمويل والتشغيل"
+       },
+       {
+        "t": "اختيار حر لو مؤشرات مختلطة"
+       }
+      ]
+     },
+     {
+      "t": "ترجمة المعاملات",
+      "c": [
+       {
+        "t": "عند الاعتراف: سعر تاريخ المعاملة"
+       },
+       {
+        "t": "بنود نقدية لاحقًا: سعر الإقفال"
+       },
+       {
+        "t": "بنود غير نقدية بالقيمة العادلة: سعر تاريخ القياس"
+       },
+       {
+        "t": "فروق الصرف → أرباح أو خسائر"
+       }
+      ]
+     },
+     {
+      "t": "ترجمة قوائم منشأة أجنبية",
+      "c": [
+       {
+        "t": "الأصول والالتزامات: سعر الإقفال"
+       },
+       {
+        "t": "الدخل والمصروفات: سعر تاريخ المعاملة (أو متوسط)"
+       },
+       {
+        "t": "حقوق الملكية: أسعار تاريخية"
+       },
+       {
+        "t": "فرق الترجمة → الدخل الشامل الآخر"
+       }
+      ]
+     },
+     {
+      "t": "عند التخلص",
+      "c": [
+       {
+        "t": "بيع المنشأة الأجنبية: فرق الترجمة يُعاد تصنيفه للأرباح"
+       },
+       {
+        "t": "بيع جزئي: يوزّع نسبيًا"
+       }
+      ]
+     }
     ]
-  },
-  "en": {
-    "idea": [
-      {"t": "p", "x": "Any company dealing in more than one currency must choose one currency to account in: the functional currency, the currency of the primary economic environment in which it operates."},
-      {"t": "p", "x": "The functional currency is not automatically the currency of the country or of head office. A Saudi company earning, spending and financing in dollars has a dollar functional currency even with its office in Riyadh."},
-      {"t": "p", "x": "The standard separates two cases: translating a foreign currency transaction into your own statements, and translating the whole statements of a foreign operation."},
-      {"t": "note", "x": "Monetary items are retranslated at closing rate each reporting date, and the difference goes to profit or loss."}
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "الحالة",
+     "السعر",
+     "مكان الفرق"
     ],
-    "tree": [
-      {"t": "tree", "x": [
-        {"t": "Functional currency", "c": [
-          {"t": "Currency driving sales prices"},
-          {"t": "Currency of the competitive environment and regulation"},
-          {"t": "Currency of financing and costs"},
-          {"t": "Judgement where indicators are mixed"}
-        ]},
-        {"t": "Transactions", "c": [
-          {"t": "Initially at the transaction date rate"},
-          {"t": "Monetary items later at closing rate"},
-          {"t": "Non-monetary items at fair value use the fair value date rate"},
-          {"t": "Exchange differences to profit or loss"}
-        ]},
-        {"t": "Foreign operation", "c": [
-          {"t": "Assets and liabilities at closing rate"},
-          {"t": "Income and expenses at transaction date rates or an average"},
-          {"t": "Equity at historical rates"},
-          {"t": "Translation difference to OCI"}
-        ]},
-        {"t": "On disposal", "c": [
-          {"t": "Recycle the translation reserve to profit or loss"},
-          {"t": "Partial disposal recycles proportionately"}
-        ]}
-      ]}
-    ],
-    "steps": [
-      {"t": "table", "head": ["Situation", "Rate", "Where the difference goes"],
-       "rows": [
-         ["Foreign currency purchase or sale", "Transaction date rate", "Profit or loss on settlement"],
-         ["Foreign currency cash balance", "Closing rate", "Profit or loss"],
-         ["Foreign currency loan", "Closing rate", "Profit or loss"],
-         ["Non-monetary item at cost", "Historical rate", "No retranslation"],
-         ["Foreign operation: assets and liabilities", "Closing rate", "OCI"],
-         ["Foreign operation: income and expenses", "Transaction date or average", "OCI"]
-       ]},
-      {"t": "p", "x": "Non-monetary items measured at fair value, such as investment property, are translated at the rate on the date fair value was determined; the movement is part of the fair value change, not an exchange difference."}
-    ],
-    "examples": [
-      {"t": "p", "x": "Example 1 — purchase on credit"},
-      {"t": "p", "x": "Inventory bought for 10,000 dollars at a rate of 3.75 (37,500). At settlement the rate is 3.80."},
-      {"t": "calc", "x": [["Cost 10,000 x 3.75", "37,500"], ["Settlement 10,000 x 3.80", "38,000"], ["Exchange loss", "500"]]},
-      {"t": "je", "x": [["Inventory", "37,500", ""], ["Payables", "", "37,500"], ["Payables", "37,500", ""], ["Exchange loss", "500", ""], ["Cash", "", "38,000"]]},
-      {"t": "p", "x": "Example 2 — translating a foreign operation"},
-      {"t": "p", "x": "Assets 500,000 dollars, liabilities 200,000, net assets 300,000. Closing rate 3.80; rate at acquisition 3.50."},
-      {"t": "calc", "x": [["Net assets at closing rate", "1,140,000"], ["Historical cost 300,000 x 3.50", "1,050,000"], ["Translation difference in OCI", "90,000"]]},
-      {"t": "p", "x": "Example 3 — disposal"},
-      {"t": "p", "x": "On disposal, the accumulated translation reserve of 90,000 is reclassified to profit or loss as part of the gain or loss on disposal."}
-    ],
-    "mistakes": [
-      {"t": "ul", "x": [
-        "Assuming the functional currency is the currency of the country of incorporation.",
-        "Using the closing rate for non-monetary items carried at cost.",
-        "Putting translation differences for a foreign operation through profit or loss.",
-        "Forgetting to recycle the translation reserve on disposal.",
-        "Translating revenue at the closing rate instead of the transaction date rate."
-      ]}
+    "rows": [
+     [
+      "شراء/بيع بعملة أجنبية",
+      "سعر تاريخ المعاملة",
+      "أرباح أو خسائر عند السداد"
+     ],
+     [
+      "رصيد نقدي بعملة أجنبية",
+      "سعر الإقفال",
+      "أرباح أو خسائر"
+     ],
+     [
+      "قرض بعملة أجنبية",
+      "سعر الإقفال",
+      "أرباح أو خسائر"
+     ],
+     [
+      "أصل غير نقدي بالتكلفة",
+      "سعر تاريخ الشراء",
+      "لا يعاد تقييمه"
+     ],
+     [
+      "منشأة أجنبية: أصول والتزامات",
+      "سعر الإقفال",
+      "دخل شامل آخر"
+     ],
+     [
+      "منشأة أجنبية: دخل ومصروف",
+      "سعر المعاملة أو متوسط",
+      "دخل شامل آخر"
+     ]
     ]
-  }
+   },
+   {
+    "t": "p",
+    "x": "البنود غير النقدية المقاسة بالقيمة العادلة (زي استثمار عقاري) تُترجم بسعر تاريخ تحديد القيمة العادلة، والفرق جزء من تغير القيمة العادلة مش فرق صرف."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — شراء بالأجل"
+   },
+   {
+    "t": "p",
+    "x": "شراء مخزون بـ١٠٠٠٠ دولار وسعر الصرف ٣٫٧٥ → ٣٧٥٠٠. عند السداد السعر ٣٫٨٠."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "قيمة الشراء ١٠٠٠٠ × ٣٫٧٥",
+      "٣٧٥٠٠"
+     ],
+     [
+      "قيمة السداد ١٠٠٠٠ × ٣٫٨٠",
+      "٣٨٠٠٠"
+     ],
+     [
+      "خسارة صرف",
+      "٥٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "je",
+    "x": [
+     [
+      "مخزون",
+      "٣٧٥٠٠",
+      ""
+     ],
+     [
+      "دائنون",
+      "",
+      "٣٧٥٠٠"
+     ],
+     [
+      "دائنون",
+      "٣٧٥٠٠",
+      ""
+     ],
+     [
+      "خسارة صرف",
+      "٥٠٠",
+      ""
+     ],
+     [
+      "نقدية",
+      "",
+      "٣٨٠٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — ترجمة منشأة أجنبية"
+   },
+   {
+    "t": "p",
+    "x": "أصول ٥٠٠٠٠٠ دولار، التزامات ٢٠٠٠٠٠، صافي أصول ٣٠٠٠٠٠. سعر الإقفال ٣٫٨٠، وسعر تاريخ الاستثمار ٣٫٥٠."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "صافي الأصول بسعر الإقفال",
+      "١١٤٠٠٠٠"
+     ],
+     [
+      "بتكلفة تاريخية ٣٠٠٠٠٠ × ٣٫٥٠",
+      "١٠٥٠٠٠٠"
+     ],
+     [
+      "فرق ترجمة (OCI)",
+      "٩٠٠٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "مثال ٣ — التخلص"
+   },
+   {
+    "t": "p",
+    "x": "عند بيع المنشأة الأجنبية، رصيد فرق الترجمة المتراكم في الدخل الشامل (٩٠٠٠٠) يُعاد تصنيفه لقائمة الدخل كجزء من ربح أو خسارة البيع."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "افتراض أن العملة الوظيفية هي عملة بلد المقر بدون تحليل البيئة الاقتصادية.",
+     "استخدام سعر الإقفال لبنود غير نقدية مقاسة بالتكلفة.",
+     "وضع فروق ترجمة المنشأة الأجنبية في الأرباح بدل الدخل الشامل الآخر.",
+     "نسيان إعادة تصنيف فرق الترجمة عند بيع المنشأة.",
+     "ترجمة الإيرادات بسعر الإقفال بدل سعر تاريخ المعاملة."
+    ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) النطاق والعملة الوظيفية"
+   },
+   {
+    "t": "p",
+    "x": "IAS 21 ينظم: ترجمة المعاملات بعملات أجنبية، وترجمة القوائم المالية للمنشآت الأجنبية، وتحويل العرض إلى عملة عرض مختلفة."
+   },
+   {
+    "t": "p",
+    "x": "العملة الوظيفية: عملة البيئة الاقتصادية الأساسية للمنشأة (التي تؤثر على أسعار البيع وتكاليف العمالة والمواد والتمويل). ليست بالضرورة عملة البلد ولا عملة العرض."
+   },
+   {
+    "t": "p",
+    "x": "مثال: شركة سعودية تبيع النفط بالدولار وتكاليفها بالدولار وتمويلها بالدولار ⇒ عملتها الوظيفية الدولار، وعملة عرضها الريال."
+   },
+   {
+    "t": "h3",
+    "x": "2) المعاملات بعملة أجنبية: التاريخ والسعر"
+   },
+   {
+    "t": "p",
+    "x": "يُسجَّل كل بند لأول مرة بسعر الصرف الفوري في تاريخ المعاملة. يُستخدم متوسط الفترة للمعاملات الكثيرة المتشابهة إذا لم تتقلب الأسعار جوهريًا."
+   },
+   {
+    "t": "p",
+    "x": "في تاريخ التقرير: البنود النقدية تُترجم بسعر الإغلاق، والبنود غير النقدية المقاسة بالتكلفة التاريخية بسعر تاريخ المعاملة، والمقاسة بالقيمة العادلة بسعر تاريخ تحديد القيمة العادلة."
+   },
+   {
+    "t": "p",
+    "x": "مثال: بيع بضاعة بـ10,000 دولار وسعر الصرف يوم البيع 3.75 ⇒ 37,500 ريال. لو السعر عند التحصيل 3.80 ⇒ فرق عملة 500 ريال ربح."
+   },
+   {
+    "t": "h3",
+    "x": "3) فروق العملة: أين تُعترف"
+   },
+   {
+    "t": "p",
+    "x": "الفروق من البنود النقدية تُعترف في الربح (أرباح أو خسائر) في فترة حدوثها، إلا لو كانت جزءًا من صافي استثمار في منشأة أجنبية (تُعترف في OCI)."
+   },
+   {
+    "t": "p",
+    "x": "الاستثناء المهم: الفروق المتعلقة ببنود نقدية تشكل جزءًا من صافي الاستثمار في منشأة أجنبية (مثل قرض طويل الأجل لا يُخطط لسداده) ⇒ OCI ويُعاد تصنيفها عند التخلص."
+   },
+   {
+    "t": "p",
+    "x": "مثال: قرض داخلي بالدولار لتمويل فرع أجنبي لا يُخطط لسداده ⇒ فروق العملة عليه في OCI."
+   },
+   {
+    "t": "h3",
+    "x": "4) ترجمة القوائم المالية للمنشأة الأجنبية"
+   },
+   {
+    "t": "p",
+    "x": "الأصول والالتزامات بسعر الإغلاق، الإيرادات والمصروفات بسعر تاريخ المعاملة (ويُسمح بالمتوسط)، وحقوق الملكية بسعر تاريخ نشوئها، وفروق الترجمة في OCI (احتياطي ترجمة العملات)."
+   },
+   {
+    "t": "p",
+    "x": "تُعرض فروق الترجمة في بند منفصل داخل حقوق الملكية، وتُعاد تصنيفها إلى الربح عند التخلص من المنشأة الأجنبية."
+   },
+   {
+    "t": "p",
+    "x": "مثال: صافي أصول فرع 1,000,000 دولار، سعر الإغلاق 3.80 وسعر تاريخ النشوء 3.75 ⇒ فرق ترجمة 50,000 في OCI."
+   },
+   {
+    "t": "h3",
+    "x": "5) التحويل إلى عملة العرض"
+   },
+   {
+    "t": "p",
+    "x": "بعد الترجمة إلى العملة الوظيفية، تُحوَّل القوائم إلى عملة العرض بأسعار الإغلاق للأصول والالتزامات والمتوسط للدخل، وفروق التحويل تُعرض في OCI لنفس السبب."
+   },
+   {
+    "t": "p",
+    "x": "لو كانت عملة العرض مختلفة عن العملة الوظيفية وعن عملة التقرير، تُعالج نفس المعالجة على مرحلتين."
+   },
+   {
+    "t": "h3",
+    "x": "6) التخلص من منشأة أجنبية"
+   },
+   {
+    "t": "p",
+    "x": "عند التخلص الكامل أو الجزئي (فقدان السيطرة) تُعاد فروق الترجمة المتراكمة إلى الربح كجزء من ربح/خسارة التخلص."
+   },
+   {
+    "t": "p",
+    "x": "في التخلص الجزئي دون فقدان السيطرة، يُنقل الجزء المتعلق بالحصة المتصرفة فقط إلى الربح (أو الأرباح المحتجزة حسب الطريقة)."
+   },
+   {
+    "t": "p",
+    "x": "مثال: بيع شركة تابعة أجنبية بفرق ترجمة متراكم 300,000 دائن ⇒ يُعترف به في الربح عند البيع."
+   },
+   {
+    "t": "h3",
+    "x": "7) تغيير العملة الوظيفية"
+   },
+   {
+    "t": "p",
+    "x": "لا يُغيَّر إلا إذا تغيّرت المعاملات والظروف الأساسية. يُطبَّق التغيير بأثر مستقبلي: تُترجم البنود غير النقدية بسعر تاريخ التغيير، وتُعامل فروق الترجمة الناتجة كما لو كانت ترجمة منشأة أجنبية."
+   },
+   {
+    "t": "p",
+    "x": "لا يُعد التغيير في العملة الوظيفية تغييرًا في السياسة المحاسبية."
+   },
+   {
+    "t": "h3",
+    "x": "8) الإفصاح"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح: العملة الوظيفية وعملة العرض وسبب أي تغيير، مبلغ فروق العملة المعترف بها في الربح، ومبلغ فروق الترجمة المتراكمة في حقوق الملكية."
+   },
+   {
+    "t": "p",
+    "x": "مثال: إفصاح عن أن فروق الترجمة المتراكمة 300,000 ستُعاد تصنيفها عند التخلص من الفرع."
+   },
+   {
+    "t": "h3",
+    "x": "9) أخطاء الامتحان المتكررة"
+   },
+   {
+    "t": "p",
+    "x": "استخدام سعر الإغلاق للبنود غير النقدية المقاسة بالتكلفة التاريخية، وإغفال أثر فروق العملة على المخزون المشترى بعملة أجنبية قبل البيع."
+   },
+   {
+    "t": "p",
+    "x": "معالجة فروق الترجمة في الربح بدلًا من OCI، وتجاهل الأثر الضريبي لفروق العملة."
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "Any company dealing in more than one currency must choose one currency to account in: the functional currency, the currency of the primary economic environment in which it operates."
+   },
+   {
+    "t": "p",
+    "x": "The functional currency is not automatically the currency of the country or of head office. A Saudi company earning, spending and financing in dollars has a dollar functional currency even with its office in Riyadh."
+   },
+   {
+    "t": "p",
+    "x": "The standard separates two cases: translating a foreign currency transaction into your own statements, and translating the whole statements of a foreign operation."
+   },
+   {
+    "t": "note",
+    "x": "Monetary items are retranslated at closing rate each reporting date, and the difference goes to profit or loss."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "Functional currency",
+      "c": [
+       {
+        "t": "Currency driving sales prices"
+       },
+       {
+        "t": "Currency of the competitive environment and regulation"
+       },
+       {
+        "t": "Currency of financing and costs"
+       },
+       {
+        "t": "Judgement where indicators are mixed"
+       }
+      ]
+     },
+     {
+      "t": "Transactions",
+      "c": [
+       {
+        "t": "Initially at the transaction date rate"
+       },
+       {
+        "t": "Monetary items later at closing rate"
+       },
+       {
+        "t": "Non-monetary items at fair value use the fair value date rate"
+       },
+       {
+        "t": "Exchange differences to profit or loss"
+       }
+      ]
+     },
+     {
+      "t": "Foreign operation",
+      "c": [
+       {
+        "t": "Assets and liabilities at closing rate"
+       },
+       {
+        "t": "Income and expenses at transaction date rates or an average"
+       },
+       {
+        "t": "Equity at historical rates"
+       },
+       {
+        "t": "Translation difference to OCI"
+       }
+      ]
+     },
+     {
+      "t": "On disposal",
+      "c": [
+       {
+        "t": "Recycle the translation reserve to profit or loss"
+       },
+       {
+        "t": "Partial disposal recycles proportionately"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "Situation",
+     "Rate",
+     "Where the difference goes"
+    ],
+    "rows": [
+     [
+      "Foreign currency purchase or sale",
+      "Transaction date rate",
+      "Profit or loss on settlement"
+     ],
+     [
+      "Foreign currency cash balance",
+      "Closing rate",
+      "Profit or loss"
+     ],
+     [
+      "Foreign currency loan",
+      "Closing rate",
+      "Profit or loss"
+     ],
+     [
+      "Non-monetary item at cost",
+      "Historical rate",
+      "No retranslation"
+     ],
+     [
+      "Foreign operation: assets and liabilities",
+      "Closing rate",
+      "OCI"
+     ],
+     [
+      "Foreign operation: income and expenses",
+      "Transaction date or average",
+      "OCI"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Non-monetary items measured at fair value, such as investment property, are translated at the rate on the date fair value was determined; the movement is part of the fair value change, not an exchange difference."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — purchase on credit"
+   },
+   {
+    "t": "p",
+    "x": "Inventory bought for 10,000 dollars at a rate of 3.75 (37,500). At settlement the rate is 3.80."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Cost 10,000 x 3.75",
+      "37,500"
+     ],
+     [
+      "Settlement 10,000 x 3.80",
+      "38,000"
+     ],
+     [
+      "Exchange loss",
+      "500"
+     ]
+    ]
+   },
+   {
+    "t": "je",
+    "x": [
+     [
+      "Inventory",
+      "37,500",
+      ""
+     ],
+     [
+      "Payables",
+      "",
+      "37,500"
+     ],
+     [
+      "Payables",
+      "37,500",
+      ""
+     ],
+     [
+      "Exchange loss",
+      "500",
+      ""
+     ],
+     [
+      "Cash",
+      "",
+      "38,000"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — translating a foreign operation"
+   },
+   {
+    "t": "p",
+    "x": "Assets 500,000 dollars, liabilities 200,000, net assets 300,000. Closing rate 3.80; rate at acquisition 3.50."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Net assets at closing rate",
+      "1,140,000"
+     ],
+     [
+      "Historical cost 300,000 x 3.50",
+      "1,050,000"
+     ],
+     [
+      "Translation difference in OCI",
+      "90,000"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — disposal"
+   },
+   {
+    "t": "p",
+    "x": "On disposal, the accumulated translation reserve of 90,000 is reclassified to profit or loss as part of the gain or loss on disposal."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Assuming the functional currency is the currency of the country of incorporation.",
+     "Using the closing rate for non-monetary items carried at cost.",
+     "Putting translation differences for a foreign operation through profit or loss.",
+     "Forgetting to recycle the translation reserve on disposal.",
+     "Translating revenue at the closing rate instead of the transaction date rate."
+    ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Scope and functional currency"
+   },
+   {
+    "t": "p",
+    "x": "IAS 21 covers translating foreign currency transactions, translating the financial statements of foreign operations, and translating presentation currency."
+   },
+   {
+    "t": "p",
+    "x": "The functional currency is the currency of the primary economic environment: the currency that influences selling prices, labour and material costs and financing. It is not necessarily the local currency or the presentation currency."
+   },
+   {
+    "t": "p",
+    "x": "Example: a Saudi company selling oil in dollars with dollar costs and dollar financing has a dollar functional currency and a riyal presentation currency."
+   },
+   {
+    "t": "h3",
+    "x": "2) Transactions: dates and rates"
+   },
+   {
+    "t": "p",
+    "x": "Record each item at the spot rate on the transaction date; use a period average for numerous similar transactions where rates do not fluctuate significantly."
+   },
+   {
+    "t": "p",
+    "x": "At the reporting date: monetary items at the closing rate, non-monetary items at historical cost at the transaction date rate, and those at fair value at the rate on the fair value date."
+   },
+   {
+    "t": "p",
+    "x": "Example: goods sold for 10,000 dollars at 3.75 give 37,500 riyals; settlement at 3.80 gives a 500 riyal exchange gain."
+   },
+   {
+    "t": "h3",
+    "x": "3) Where exchange differences go"
+   },
+   {
+    "t": "p",
+    "x": "Differences on monetary items are recognised in profit in the period, unless they form part of a net investment in a foreign operation, in which case they go to OCI."
+   },
+   {
+    "t": "p",
+    "x": "Example: a dollar intercompany loan to a foreign branch with no planned repayment produces exchange differences in OCI."
+   },
+   {
+    "t": "h3",
+    "x": "4) Translating a foreign operation"
+   },
+   {
+    "t": "p",
+    "x": "Assets and liabilities at the closing rate, income and expenses at transaction-date rates (an average is permitted), equity at historical rates, with translation differences in OCI within a foreign currency translation reserve."
+   },
+   {
+    "t": "p",
+    "x": "The reserve is recycled to profit on disposal of the foreign operation."
+   },
+   {
+    "t": "p",
+    "x": "Example: net assets of 1,000,000 dollars at a closing rate of 3.80 against a historical rate of 3.75 give a 50,000 translation difference in OCI."
+   },
+   {
+    "t": "h3",
+    "x": "5) Translation into a presentation currency"
+   },
+   {
+    "t": "p",
+    "x": "After translation into the functional currency, translate into the presentation currency at closing rates for assets and liabilities and average rates for income, with differences in OCI."
+   },
+   {
+    "t": "p",
+    "x": "Where the presentation currency differs from both the functional and reporting currency, the same two-stage approach applies."
+   },
+   {
+    "t": "h3",
+    "x": "6) Disposal of a foreign operation"
+   },
+   {
+    "t": "p",
+    "x": "On full disposal, or loss of control, the cumulative translation difference is recycled to profit as part of the gain or loss on disposal."
+   },
+   {
+    "t": "p",
+    "x": "On a partial disposal without loss of control, only the portion relating to the interest disposed is transferred to profit or retained earnings as appropriate."
+   },
+   {
+    "t": "p",
+    "x": "Example: selling a foreign subsidiary carrying a 300,000 credit translation reserve recognises it in profit on disposal."
+   },
+   {
+    "t": "h3",
+    "x": "7) Change of functional currency"
+   },
+   {
+    "t": "p",
+    "x": "It changes only where the underlying transactions and circumstances change, applied prospectively: non-monetary items are translated at the date of change and the resulting differences are treated as a translation of a foreign operation."
+   },
+   {
+    "t": "p",
+    "x": "A change of functional currency is not a change in accounting policy."
+   },
+   {
+    "t": "h3",
+    "x": "8) Disclosure"
+   },
+   {
+    "t": "p",
+    "x": "Disclose the functional and presentation currencies and any change with its reason, the amount of exchange differences recognised in profit, and the cumulative translation differences in equity."
+   },
+   {
+    "t": "p",
+    "x": "Example: disclose that a 300,000 cumulative translation reserve will be recycled on disposal of the branch."
+   },
+   {
+    "t": "h3",
+    "x": "9) Common exam errors"
+   },
+   {
+    "t": "p",
+    "x": "Using the closing rate for non-monetary items held at historical cost, and ignoring exchange effects on inventory bought in foreign currency before sale."
+   },
+   {
+    "t": "p",
+    "x": "Recognising translation differences in profit instead of OCI, and ignoring the tax effect of exchange differences."
+   }
+  ]
+ }
 }

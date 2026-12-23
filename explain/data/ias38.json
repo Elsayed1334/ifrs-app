@@ -179,6 +179,140 @@
      "رسملة تدريب أو إعلان كأصل غير ملموس."
     ]
    }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) النطاق والتعريف"
+   },
+   {
+    "t": "p",
+    "x": "الأصل غير الملموس: أصل قابل للتحديد، غير نقدي، بلا وجود مادي. «قابل للتحديد» يعني قابل للفصل (بيع أو ترخيص) أو ناشئ عن حقوق تعاقدية أو قانونية."
+   },
+   {
+    "t": "p",
+    "x": "لا يطبق على: الشهرة (IFRS 3)، الأصول المالية (IFRS 9)، حقوق التعدين، والأصول غير الملموسة المحتفظ بها للبيع (IFRS 5)."
+   },
+   {
+    "t": "p",
+    "x": "مثال: برنامج محاسبي مشترى بترخيص ⇒ أصل غير ملموس. قاعدة بيانات عملاء مبنية داخليًا وغير قابلة للفصل ⇒ لا تُعترف كأصل."
+   },
+   {
+    "t": "h3",
+    "x": "2) شروط الاعتراف والتكلفة"
+   },
+   {
+    "t": "p",
+    "x": "يُعترف عند احتمال منافع اقتصادية مستقبلية وإمكانية قياس التكلفة بموثوقية. التكلفة: سعر الشراء بعد الخصومات + التكاليف المباشرة لجعل الأصل جاهزًا للاستخدام."
+   },
+   {
+    "t": "p",
+    "x": "لا تُرسمل: تكاليف البحث، تكاليف ما قبل التشغيل، التدريب، الإعلان والترويج، وتكاليف إعادة توطين الأنشطة."
+   },
+   {
+    "t": "p",
+    "x": "مثال: ترخيص 500,000 + أتعاب قانونية 20,000 + اختبار جاهزية 30,000 ⇒ التكلفة 550,000، وأي إعلان عن الترخيص مصروف."
+   },
+   {
+    "t": "h3",
+    "x": "3) الأصول المطوّرة داخليًا: مرحلتا البحث والتطوير"
+   },
+   {
+    "t": "p",
+    "x": "مرحلة البحث: تُسجَّل مصروفًا دائمًا. مرحلة التطوير: تُرسمل فقط عند تحقق ستة شروط مجتمعة: الجدوى التقنية، نية الإتمام، القدرة على الاستخدام أو البيع، توليد منافع اقتصادية مستقبلية، توافر الموارد، والقدرة على قياس التكاليف بموثوقية."
+   },
+   {
+    "t": "p",
+    "x": "بعد رسملة التطوير، يُستهلك الأصل على عمره الإنتاجي، ويُختبر للاضمحلال سنويًا لو لم يكن جاهزًا للاستخدام."
+   },
+   {
+    "t": "p",
+    "x": "مثال: شركة برمجيات أنفقت 300,000 على البحث و700,000 على التطوير بعد إثبات الجدوى ⇒ تُرسمل 700,000."
+   },
+   {
+    "t": "h3",
+    "x": "4) العمر الإنتاجي: محدد أم غير محدد"
+   },
+   {
+    "t": "p",
+    "x": "محدد: يُستهلك على أفضل تقدير للعمر (أو وحدات الإنتاج). غير محدد: لا يُستهلك ويُختبر للاضمحلال سنويًا."
+   },
+   {
+    "t": "p",
+    "x": "العوامل: الاستخدام المتوقع، الدورات التقنية، الاستقرار التقني، الإجراءات القانونية، الاعتماد على موظفين أو أصول أخرى، والقيود التعاقدية."
+   },
+   {
+    "t": "p",
+    "x": "مثال: علامة تجارية مسجلة قابلة للتجديد إلى ما لا نهاية ⇒ عمر غير محدد ويُختبر سنويًا. ترخيص 5 سنوات ⇒ يُستهلك على 5 سنوات."
+   },
+   {
+    "t": "h3",
+    "x": "5) نموذج التكلفة ونموذج إعادة التقييم"
+   },
+   {
+    "t": "p",
+    "x": "نموذج التكلفة: التكلفة ناقص الإطفاء المتراكم وخسائر الاضمحلال. نموذج إعادة التقييم: القيمة العادلة ناقص الإطفاء اللاحق، ويُطبق فقط لو وُجد سوق نشط (نادر للأصول غير الملموسة)."
+   },
+   {
+    "t": "p",
+    "x": "لا يُسمح بإعادة تقييم الشهرة أو الأصول التي لا يوجد لها سوق نشط."
+   },
+   {
+    "t": "p",
+    "x": "مثال: تراخيص نقل تُتداول بسوق نشط ⇒ يمكن إعادة تقييمها. برمجيات داخلية ⇒ لا سوق نشط، تُبقى بالتكلفة."
+   },
+   {
+    "t": "h3",
+    "x": "6) الإطفاء: البداية والتوقف"
+   },
+   {
+    "t": "p",
+    "x": "يبدأ عندما يكون الأصل جاهزًا للاستخدام المقصود، ويتوقف عند تصنيفه للبيع أو إلغاء الاعتراف. القيمة المتبقية تكون صفرًا إلا لو يوجد التزام طرف ثالث بشرائه."
+   },
+   {
+    "t": "p",
+    "x": "طريقة الإطفاء تعكس نمط استهلاك المنافع، وتُراجع سنويًا مع العمر والقيمة المتبقية."
+   },
+   {
+    "t": "p",
+    "x": "مثال: برنامج بـ600,000 وعمر 4 سنوات ⇒ إطفاء 150,000 سنويًا بالقسط الثابت."
+   },
+   {
+    "t": "h3",
+    "x": "7) إلغاء الاعتراف"
+   },
+   {
+    "t": "p",
+    "x": "يُلغى عند التخلص أو عند عدم توقع منافع مستقبلية. الربح/الخسارة = صافي العائدات − القيمة الدفترية."
+   },
+   {
+    "t": "p",
+    "x": "مثال: بيع ترخيص بـ200,000 وقيمته الدفترية 150,000 ⇒ ربح 50,000."
+   },
+   {
+    "t": "h3",
+    "x": "8) الإفصاح"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح: الأعمار وطرق الإطفاء، إجمالي القيمة الدفترية والإطفاء المتراكم، مطابقة الحركة (إضافات، استبعادات، اضمحلال)، ومبلغ مصروف البحث والتطوير المعترف به كمصروف."
+   },
+   {
+    "t": "p",
+    "x": "للأصول غير محددة العمر: القيمة الدفترية وأسباب تحديد العمر كغير محدد."
+   },
+   {
+    "t": "h3",
+    "x": "9) أخطاء الامتحان المتكررة"
+   },
+   {
+    "t": "p",
+    "x": "رسملة مرحلة البحث، رسملة تكاليف الإعلان والتدريب، إطفاء أصل غير محدد العمر، وعدم اختبار الأصول غير الجاهزة للاستخدام سنويًا."
+   },
+   {
+    "t": "p",
+    "x": "الخلط بين تكاليف بدء التشغيل (تُرسمل فقط لو كانت جزءًا من تكلفة الأصل) وتكاليف ما قبل التشغيل (تُسجَّل مصروفًا)."
+   }
   ]
  },
  "en": {
@@ -351,6 +485,140 @@
      "Using the revaluation model without an active market.",
      "Capitalising training or advertising as an intangible."
     ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Scope and definition"
+   },
+   {
+    "t": "p",
+    "x": "An intangible asset is an identifiable non-monetary asset without physical substance. Identifiable means separable, capable of sale or licensing, or arising from contractual or legal rights."
+   },
+   {
+    "t": "p",
+    "x": "It excludes goodwill under IFRS 3, financial assets under IFRS 9, mineral rights and intangibles held for sale under IFRS 5."
+   },
+   {
+    "t": "p",
+    "x": "Example: purchased accounting software under licence is an intangible asset; an internally built, non-separable customer database is not recognised."
+   },
+   {
+    "t": "h3",
+    "x": "2) Recognition and cost"
+   },
+   {
+    "t": "p",
+    "x": "Recognise where future economic benefits are probable and cost is reliably measurable. Cost comprises the purchase price net of discounts plus directly attributable costs of preparing the asset for use."
+   },
+   {
+    "t": "p",
+    "x": "Do not capitalise research, start-up costs, training, advertising and promotion, or relocation costs."
+   },
+   {
+    "t": "p",
+    "x": "Example: a 500,000 licence plus 20,000 legal fees plus 30,000 readiness testing costs 550,000, while promotion of the licence is expensed."
+   },
+   {
+    "t": "h3",
+    "x": "3) Internally generated assets: research and development"
+   },
+   {
+    "t": "p",
+    "x": "Research is always expensed. Development is capitalised only where all six criteria are met: technical feasibility, intention to complete, ability to use or sell, probable future economic benefits, available resources, and reliable measurement of costs."
+   },
+   {
+    "t": "p",
+    "x": "Once capitalised, development is amortised over its useful life and tested annually for impairment if not yet available for use."
+   },
+   {
+    "t": "p",
+    "x": "Example: 300,000 of research and 700,000 of development after feasibility is proven capitalises 700,000."
+   },
+   {
+    "t": "h3",
+    "x": "4) Useful life: finite or indefinite"
+   },
+   {
+    "t": "p",
+    "x": "Finite lives are amortised over the best estimate of the period or units of production. Indefinite-life assets are not amortised and are tested annually for impairment."
+   },
+   {
+    "t": "p",
+    "x": "Factors include expected use, technical cycles, technical stability, legal provisions, dependence on other assets or staff, and contractual limits."
+   },
+   {
+    "t": "p",
+    "x": "Example: a renewable trademark with no foreseeable limit has an indefinite life and is tested annually; a five-year licence is amortised over five years."
+   },
+   {
+    "t": "h3",
+    "x": "5) Cost and revaluation models"
+   },
+   {
+    "t": "p",
+    "x": "Cost model: cost less accumulated amortisation and impairment. Revaluation model: fair value less subsequent amortisation, permitted only where an active market exists, which is rare for intangibles."
+   },
+   {
+    "t": "p",
+    "x": "Goodwill and assets without an active market cannot be revalued."
+   },
+   {
+    "t": "p",
+    "x": "Example: transferable licences traded in an active market may be revalued; internally developed software may not."
+   },
+   {
+    "t": "h3",
+    "x": "6) Amortisation: start and stop"
+   },
+   {
+    "t": "p",
+    "x": "Amortisation begins when the asset is available for its intended use and stops on classification as held for sale or derecognition. Residual value is nil unless a third party is committed to buy the asset."
+   },
+   {
+    "t": "p",
+    "x": "The method reflects the pattern of consumption and is reviewed annually together with the useful life and residual value."
+   },
+   {
+    "t": "p",
+    "x": "Example: 600,000 of software over four years gives 150,000 of amortisation a year."
+   },
+   {
+    "t": "h3",
+    "x": "7) Derecognition"
+   },
+   {
+    "t": "p",
+    "x": "Derecognise on disposal or when no future economic benefits are expected, with the gain or loss measured as net proceeds less carrying amount."
+   },
+   {
+    "t": "p",
+    "x": "Example: a licence sold for 200,000 with a carrying amount of 150,000 gives a 50,000 gain."
+   },
+   {
+    "t": "h3",
+    "x": "8) Disclosure"
+   },
+   {
+    "t": "p",
+    "x": "Disclose useful lives and amortisation methods, gross carrying amount and accumulated amortisation, a reconciliation of movements including additions, disposals and impairment, and the research and development expense recognised."
+   },
+   {
+    "t": "p",
+    "x": "For indefinite-life assets, disclose the carrying amount and the reasons for the indefinite assessment."
+   },
+   {
+    "t": "h3",
+    "x": "9) Common exam errors"
+   },
+   {
+    "t": "p",
+    "x": "Capitalising research, capitalising advertising and training, amortising an indefinite-life asset, and failing to test assets not yet available for use annually."
+   },
+   {
+    "t": "p",
+    "x": "Confusing start-up costs, capitalised only where part of the asset's cost, with pre-operating costs, which are expensed."
    }
   ]
  }

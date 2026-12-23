@@ -1,141 +1,745 @@
 {
-  "id": "IAS 12",
-  "slug": "ias-12",
-  "ar_title": "ضرائب الدخل",
-  "en_title": "Income Taxes",
-  "ar_sub": "الضريبة الحالية والمؤجلة: من فين بتيجي وإزاي تتقيس",
-  "en_sub": "current and deferred tax: where it comes from and how it is measured",
-  "ar_full": "IAS 12 — ضرائب الدخل",
-  "en_full": "IAS 12 — Income Taxes",
-  "ar_desc": "شرح مفصل لمعيار IAS 12: الضريبة الحالية، الفروق المؤقتة، الأصول والالتزامات الضريبية المؤجلة، أمثلة محلولة، وأخطاء الامتحان.",
-  "ar": {
-    "idea": [
-      {"t": "p", "x": "الربح المحاسبي مش هو الربح الضريبي. القوائم المالية بتتبع معايير المحاسبة، والإقرار الضريبي بيتبع قانون الضريبة. الفرق بينهم مش خطأ — هو طبيعة النظامين، وبسببه بيظهر بند «الضريبة المؤجلة»."},
-      {"t": "p", "x": "الفكرة الجوهرية: الضريبة المؤجلة هي أثر ضريبي مستقبلي ناتج عن فرق بين القيمة الدفترية للأصل/الالتزام وقاعدته الضريبية. لو الفرق هيخليك تدفع ضريبة أكتر بعدين → التزام ضريبي مؤجل. ولو هيخليك تدفع أقل → أصل ضريبي مؤجل."},
-      {"t": "p", "x": "المعادلة اللي بتحل ٩٠٪ من أسئلة الامتحان: **القاعدة الضريبية = المبلغ اللي هيتخصم ضريبيًا في المستقبل**. القيمة الدفترية − القاعدة الضريبية = فرق مؤقت، والفرق × معدل الضريبة = الضريبة المؤجلة."},
-      {"t": "note", "x": "قاعدة ذهنية: الأصل اللي قيمته الدفترية أعلى من قاعدته الضريبية بيعمل التزام مؤجل (هتدفع ضريبة على الفرق بعدين). العكس في الالتزامات."}
-    ],
-    "tree": [
-      {"t": "tree", "x": [
-        {"t": "الضريبة الحالية", "c": [
-          {"t": "على الربح الخاضع للضريبة للفترة"},
-          {"t": "بالمعدلات المُقرّة أو المقررة فعليًا"},
-          {"t": "أي تسويات عن فترات سابقة"}
-        ]},
-        {"t": "الفروق المؤقتة", "c": [
-          {"t": "خاضعة للضريبة → التزام مؤجل (استهلاك متسارع)"},
-          {"t": "قابلة للخصم → أصل مؤجل (مخصصات، خسائر ضريبية)"},
-          {"t": "لا تُعترف: الشهرة، الاعتراف الأولي لأصل غير تجاري"}
-        ]},
-        {"t": "القياس", "c": [
-          {"t": "بالمعدل المتوقع عند الانعكاس"},
-          {"t": "على أساس الطريقة المتوقعة للتحقق"},
-          {"t": "بدون خصم للقيمة الزمنية (إلا حالات نادرة)"}
-        ]},
-        {"t": "العرض", "c": [
-          {"t": "الضريبة المؤجلة تُصنف غير متداولة"},
-          {"t": "المقاصة لو في حق قانوني ونفس السلطة الضريبية"},
-          {"t": "الضريبة على بنود الدخل الشامل الآخر تروح للدخل الشامل"}
-        ]}
-      ]}
-    ],
-    "steps": [
-      {"t": "table", "head": ["الخطوة", "السؤال", "النتيجة"],
-       "rows": [
-         ["احسب الضريبة الحالية", "الربح الضريبي × المعدل", "مصروف/التزام حالي"],
-         ["حدد القاعدة الضريبية", "كام هيتخصم مستقبلًا؟", "رقم للمقارنة"],
-         ["الفرق المؤقت", "القيمة الدفترية − القاعدة", "خاضع أو قابل للخصم"],
-         ["قيّم المؤجلة", "الفرق × المعدل المتوقع", "أصل أو التزام مؤجل"],
-         ["راجع القابلية للاسترداد", "هل في أرباح مستقبلية كافية؟", "لو مش متأكد: لا تعترف بالأصل"],
-         ["أفصح", "المكونات والتسوية", "مصروف الضريبة وربطه بالضريبة المحاسبية"]
-       ]},
-      {"t": "p", "x": "الاستهلاك المتسارع ضريبيًا هو أشهر مثال: القيمة الدفترية أعلى من القاعدة → التزام مؤجل. والمخصصات غير المخصومة ضريبيًا حتى الدفع → أصل مؤجل."}
-    ],
-    "examples": [
-      {"t": "p", "x": "مثال ١ — استهلاك متسارع"},
-      {"t": "p", "x": "أصل تكلفته ١٠٠٠٠٠، استهلاك محاسبي ٢٠٠٠٠ سنويًا (قيمة دفترية ٨٠٠٠٠)، خصم ضريبي ٤٠٠٠٠ (قاعدة ضريبية ٦٠٠٠٠). المعدل ٢٠٪."},
-      {"t": "calc", "x": [["القيمة الدفترية", "٨٠٠٠٠"], ["القاعدة الضريبية", "٦٠٠٠٠"], ["فرق مؤقت خاضع", "٢٠٠٠٠"], ["التزام ضريبي مؤجل ٢٠٪", "٤٠٠٠"]]},
-      {"t": "je", "x": [["مصروف ضريبة مؤجلة", "٤٠٠٠", ""], ["التزام ضريبي مؤجل", "", "٤٠٠٠"]]},
-      {"t": "p", "x": "مثال ٢ — مخصص ضريبي غير مخصوم"},
-      {"t": "p", "x": "مخصص ضمان ٥٠٠٠٠ اتكوّن محاسبيًا، ومسموح بخصمه ضريبيًا عند الدفع فقط. المعدل ٢٠٪."},
-      {"t": "calc", "x": [["القيمة الدفترية للالتزام", "٥٠٠٠٠"], ["القاعدة الضريبية", "صفر"], ["فرق مؤقت قابل للخصم", "٥٠٠٠٠"], ["أصل ضريبي مؤجل", "١٠٠٠٠"]]},
-      {"t": "p", "x": "مثال ٣ — خسائر ضريبية مرحّلة"},
-      {"t": "p", "x": "خسارة ضريبية ٢٠٠٠٠٠ قابلة للترحيل ٥ سنين، والمعدل ٢٠٪، والشركة متوقعة أرباح مستقبلية كافية."},
-      {"t": "calc", "x": [["خسارة مرحّلة", "٢٠٠٠٠٠"], ["أصل ضريبي مؤجل ٢٠٪", "٤٠٠٠٠"], ["لو التوقع مش مؤكد", "لا يُعترف به"]]}
-    ],
-    "mistakes": [
-      {"t": "ul", "x": [
-        "احتساب الضريبة المؤجلة على فروق دائمة (غرامات، مصاريف غير مسموحة) — دي مش فروق مؤقتة.",
-        "الاعتراف بأصل ضريبي مؤجل عن خسائر بدون دليل على أرباح مستقبلية كافية.",
-        "تصنيف الضريبة المؤجلة كمتداولة في قائمة المركز المالي.",
-        "إغفال أثر تغير معدل الضريبة (يُطبّق على كل الأرصدة المؤجلة).",
-        "وضع الضريبة على بنود الدخل الشامل الآخر داخل قائمة الدخل بدل الدخل الشامل."
-      ]}
+ "id": "IAS 12",
+ "slug": "ias-12",
+ "ar_title": "ضرائب الدخل",
+ "en_title": "Income Taxes",
+ "ar_sub": "الضريبة الحالية والمؤجلة: من فين بتيجي وإزاي تتقيس",
+ "en_sub": "current and deferred tax: where it comes from and how it is measured",
+ "ar_full": "IAS 12 — ضرائب الدخل",
+ "en_full": "IAS 12 — Income Taxes",
+ "ar_desc": "شرح مفصل لمعيار IAS 12: الضريبة الحالية، الفروق المؤقتة، الأصول والالتزامات الضريبية المؤجلة، أمثلة محلولة، وأخطاء الامتحان.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "الربح المحاسبي مش هو الربح الضريبي. القوائم المالية بتتبع معايير المحاسبة، والإقرار الضريبي بيتبع قانون الضريبة. الفرق بينهم مش خطأ — هو طبيعة النظامين، وبسببه بيظهر بند «الضريبة المؤجلة»."
+   },
+   {
+    "t": "p",
+    "x": "الفكرة الجوهرية: الضريبة المؤجلة هي أثر ضريبي مستقبلي ناتج عن فرق بين القيمة الدفترية للأصل/الالتزام وقاعدته الضريبية. لو الفرق هيخليك تدفع ضريبة أكتر بعدين → التزام ضريبي مؤجل. ولو هيخليك تدفع أقل → أصل ضريبي مؤجل."
+   },
+   {
+    "t": "p",
+    "x": "المعادلة اللي بتحل ٩٠٪ من أسئلة الامتحان: **القاعدة الضريبية = المبلغ اللي هيتخصم ضريبيًا في المستقبل**. القيمة الدفترية − القاعدة الضريبية = فرق مؤقت، والفرق × معدل الضريبة = الضريبة المؤجلة."
+   },
+   {
+    "t": "note",
+    "x": "قاعدة ذهنية: الأصل اللي قيمته الدفترية أعلى من قاعدته الضريبية بيعمل التزام مؤجل (هتدفع ضريبة على الفرق بعدين). العكس في الالتزامات."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "الضريبة الحالية",
+      "c": [
+       {
+        "t": "على الربح الخاضع للضريبة للفترة"
+       },
+       {
+        "t": "بالمعدلات المُقرّة أو المقررة فعليًا"
+       },
+       {
+        "t": "أي تسويات عن فترات سابقة"
+       }
+      ]
+     },
+     {
+      "t": "الفروق المؤقتة",
+      "c": [
+       {
+        "t": "خاضعة للضريبة → التزام مؤجل (استهلاك متسارع)"
+       },
+       {
+        "t": "قابلة للخصم → أصل مؤجل (مخصصات، خسائر ضريبية)"
+       },
+       {
+        "t": "لا تُعترف: الشهرة، الاعتراف الأولي لأصل غير تجاري"
+       }
+      ]
+     },
+     {
+      "t": "القياس",
+      "c": [
+       {
+        "t": "بالمعدل المتوقع عند الانعكاس"
+       },
+       {
+        "t": "على أساس الطريقة المتوقعة للتحقق"
+       },
+       {
+        "t": "بدون خصم للقيمة الزمنية (إلا حالات نادرة)"
+       }
+      ]
+     },
+     {
+      "t": "العرض",
+      "c": [
+       {
+        "t": "الضريبة المؤجلة تُصنف غير متداولة"
+       },
+       {
+        "t": "المقاصة لو في حق قانوني ونفس السلطة الضريبية"
+       },
+       {
+        "t": "الضريبة على بنود الدخل الشامل الآخر تروح للدخل الشامل"
+       }
+      ]
+     }
     ]
-  },
-  "en": {
-    "idea": [
-      {"t": "p", "x": "Accounting profit is not taxable profit. Financial statements follow accounting standards; the tax return follows tax law. The gap is not an error, and deferred tax exists because of it."},
-      {"t": "p", "x": "Deferred tax is the future tax effect of the difference between the carrying amount of an asset or liability and its tax base. If the difference will make you pay more tax later, it is a deferred tax liability. If it will make you pay less, it is a deferred tax asset."},
-      {"t": "p", "x": "The equation that answers most exam questions: tax base is the amount deductible for tax in future periods. Carrying amount minus tax base is the temporary difference; times the tax rate, it is deferred tax."},
-      {"t": "note", "x": "Rule of thumb: an asset with a carrying amount above its tax base creates a deferred tax liability. Reverse it for liabilities."}
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "الخطوة",
+     "السؤال",
+     "النتيجة"
     ],
-    "tree": [
-      {"t": "tree", "x": [
-        {"t": "Current tax", "c": [
-          {"t": "On this period's taxable profit"},
-          {"t": "At rates enacted or substantively enacted"},
-          {"t": "Adjustments for prior periods"}
-        ]},
-        {"t": "Temporary differences", "c": [
-          {"t": "Taxable, giving a liability (accelerated tax depreciation)"},
-          {"t": "Deductible, giving an asset (provisions, tax losses)"},
-          {"t": "Exceptions: goodwill, initial recognition of a non-business asset"}
-        ]},
-        {"t": "Measurement", "c": [
-          {"t": "At the rate expected when the difference reverses"},
-          {"t": "Based on how the entity expects to recover or settle"},
-          {"t": "No discounting, except in narrow cases"}
-        ]},
-        {"t": "Presentation", "c": [
-          {"t": "Deferred tax is non-current"},
-          {"t": "Offset only with a legal right and the same tax authority"},
-          {"t": "Tax on OCI items goes to OCI"}
-        ]}
-      ]}
-    ],
-    "steps": [
-      {"t": "table", "head": ["Step", "Question", "Output"],
-       "rows": [
-         ["Current tax", "Taxable profit times rate", "Current expense and liability"],
-         ["Tax base", "How much is deductible later?", "A number to compare"],
-         ["Temporary difference", "Carrying amount minus tax base", "Taxable or deductible"],
-         ["Measure deferred tax", "Difference times expected rate", "Deferred asset or liability"],
-         ["Recoverability", "Are future profits likely?", "No asset without convincing evidence"],
-         ["Disclose", "Components and reconciliation", "Tax expense tied to accounting profit"]
-       ]},
-      {"t": "p", "x": "Accelerated tax depreciation is the classic liability; provisions not yet deducted create the classic asset."}
-    ],
-    "examples": [
-      {"t": "p", "x": "Example 1 — accelerated tax depreciation"},
-      {"t": "p", "x": "An asset costs 100,000; accounting depreciation 20,000 a year (carrying amount 80,000); tax deduction 40,000 (tax base 60,000). Rate 20%."},
-      {"t": "calc", "x": [["Carrying amount", "80,000"], ["Tax base", "60,000"], ["Taxable temporary difference", "20,000"], ["Deferred tax liability at 20%", "4,000"]]},
-      {"t": "je", "x": [["Deferred tax expense", "4,000", ""], ["Deferred tax liability", "", "4,000"]]},
-      {"t": "p", "x": "Example 2 — a provision deducted only when paid"},
-      {"t": "p", "x": "A warranty provision of 50,000 is recognised; tax deducts it only when paid. Rate 20%."},
-      {"t": "calc", "x": [["Carrying amount of liability", "50,000"], ["Tax base", "nil"], ["Deductible temporary difference", "50,000"], ["Deferred tax asset", "10,000"]]},
-      {"t": "p", "x": "Example 3 — tax losses carried forward"},
-      {"t": "p", "x": "Tax loss 200,000 usable for five years, rate 20%, and future taxable profits are expected."},
-      {"t": "calc", "x": [["Loss carried forward", "200,000"], ["Deferred tax asset at 20%", "40,000"], ["If recovery is doubtful", "recognise nothing"]]}
-    ],
-    "mistakes": [
-      {"t": "ul", "x": [
-        "Computing deferred tax on permanent differences such as fines; those are not temporary differences.",
-        "Recognising a deferred tax asset on losses without evidence of future taxable profit.",
-        "Presenting deferred tax as current.",
-        "Ignoring the effect of a change in tax rate on all deferred balances.",
-        "Putting tax on OCI items through profit or loss."
-      ]}
+    "rows": [
+     [
+      "احسب الضريبة الحالية",
+      "الربح الضريبي × المعدل",
+      "مصروف/التزام حالي"
+     ],
+     [
+      "حدد القاعدة الضريبية",
+      "كام هيتخصم مستقبلًا؟",
+      "رقم للمقارنة"
+     ],
+     [
+      "الفرق المؤقت",
+      "القيمة الدفترية − القاعدة",
+      "خاضع أو قابل للخصم"
+     ],
+     [
+      "قيّم المؤجلة",
+      "الفرق × المعدل المتوقع",
+      "أصل أو التزام مؤجل"
+     ],
+     [
+      "راجع القابلية للاسترداد",
+      "هل في أرباح مستقبلية كافية؟",
+      "لو مش متأكد: لا تعترف بالأصل"
+     ],
+     [
+      "أفصح",
+      "المكونات والتسوية",
+      "مصروف الضريبة وربطه بالضريبة المحاسبية"
+     ]
     ]
-  }
+   },
+   {
+    "t": "p",
+    "x": "الاستهلاك المتسارع ضريبيًا هو أشهر مثال: القيمة الدفترية أعلى من القاعدة → التزام مؤجل. والمخصصات غير المخصومة ضريبيًا حتى الدفع → أصل مؤجل."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — استهلاك متسارع"
+   },
+   {
+    "t": "p",
+    "x": "أصل تكلفته ١٠٠٠٠٠، استهلاك محاسبي ٢٠٠٠٠ سنويًا (قيمة دفترية ٨٠٠٠٠)، خصم ضريبي ٤٠٠٠٠ (قاعدة ضريبية ٦٠٠٠٠). المعدل ٢٠٪."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "القيمة الدفترية",
+      "٨٠٠٠٠"
+     ],
+     [
+      "القاعدة الضريبية",
+      "٦٠٠٠٠"
+     ],
+     [
+      "فرق مؤقت خاضع",
+      "٢٠٠٠٠"
+     ],
+     [
+      "التزام ضريبي مؤجل ٢٠٪",
+      "٤٠٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "je",
+    "x": [
+     [
+      "مصروف ضريبة مؤجلة",
+      "٤٠٠٠",
+      ""
+     ],
+     [
+      "التزام ضريبي مؤجل",
+      "",
+      "٤٠٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — مخصص ضريبي غير مخصوم"
+   },
+   {
+    "t": "p",
+    "x": "مخصص ضمان ٥٠٠٠٠ اتكوّن محاسبيًا، ومسموح بخصمه ضريبيًا عند الدفع فقط. المعدل ٢٠٪."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "القيمة الدفترية للالتزام",
+      "٥٠٠٠٠"
+     ],
+     [
+      "القاعدة الضريبية",
+      "صفر"
+     ],
+     [
+      "فرق مؤقت قابل للخصم",
+      "٥٠٠٠٠"
+     ],
+     [
+      "أصل ضريبي مؤجل",
+      "١٠٠٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "مثال ٣ — خسائر ضريبية مرحّلة"
+   },
+   {
+    "t": "p",
+    "x": "خسارة ضريبية ٢٠٠٠٠٠ قابلة للترحيل ٥ سنين، والمعدل ٢٠٪، والشركة متوقعة أرباح مستقبلية كافية."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "خسارة مرحّلة",
+      "٢٠٠٠٠٠"
+     ],
+     [
+      "أصل ضريبي مؤجل ٢٠٪",
+      "٤٠٠٠٠"
+     ],
+     [
+      "لو التوقع مش مؤكد",
+      "لا يُعترف به"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "احتساب الضريبة المؤجلة على فروق دائمة (غرامات، مصاريف غير مسموحة) — دي مش فروق مؤقتة.",
+     "الاعتراف بأصل ضريبي مؤجل عن خسائر بدون دليل على أرباح مستقبلية كافية.",
+     "تصنيف الضريبة المؤجلة كمتداولة في قائمة المركز المالي.",
+     "إغفال أثر تغير معدل الضريبة (يُطبّق على كل الأرصدة المؤجلة).",
+     "وضع الضريبة على بنود الدخل الشامل الآخر داخل قائمة الدخل بدل الدخل الشامل."
+    ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) الهدف والأساس: طريقة الالتزام في الميزانية"
+   },
+   {
+    "t": "p",
+    "x": "الضريبة تُحسب على الربح الخاضع للضريبة (قواعد ضريبية) وليس الربح المحاسبي. تُعترف بالضريبة الحالية والمؤجلة."
+   },
+   {
+    "t": "p",
+    "x": "الضريبة المؤجلة تُعترف بطريقة الالتزام: الفرق المؤقت بين القيمة الدفترية والأساس الضريبي للأصل أو الالتزام ⇒ أصل/التزام ضريبي مؤجل."
+   },
+   {
+    "t": "p",
+    "x": "مثال: أصل دفتري 1,000,000 وأساس ضريبي 700,000 ⇒ فرق مؤقت خاضع للضريبة 300,000 ⇒ التزام ضريبي مؤجل بمعدل 20% = 60,000."
+   },
+   {
+    "t": "h3",
+    "x": "2) الأساس الضريبي"
+   },
+   {
+    "t": "p",
+    "x": "الأساس الضريبي للأصل = المبلغ القابل للخصم ضريبيًا مستقبلًا. الأساس الضريبي للالتزام = القيمة الدفترية ناقص المبالغ القابلة للخصم مستقبلًا."
+   },
+   {
+    "t": "p",
+    "x": "مثال: مصروف مقدم دفتري 100,000، الأساس الضريبي صفر ⇒ فرق مؤقت خاضع 100,000 ⇒ التزام مؤجل. مخصص ضريبي غير مقبول ضريبيًا دفتري 50,000، أساس ضريبي صفر ⇒ أصل مؤجل 50,000 × المعدل."
+   },
+   {
+    "t": "h3",
+    "x": "3) الفروق المؤقتة الخاضعة والقابلة للخصم"
+   },
+   {
+    "t": "p",
+    "x": "خاضعة للضريبة ⇒ التزام مؤجل (مثل الإهلاك المتسارع ضريبيًا، إعادة التقييم، الفوائد المستحقة غير المحصلة)."
+   },
+   {
+    "t": "p",
+    "x": "قابلة للخصم ⇒ أصل مؤجل (مثل المخصصات غير المقبولة ضريبيًا حتى الدفع، خسائر ضريبية قابلة للترحيل، الإهلاك الزائد محاسبيًا)."
+   },
+   {
+    "t": "p",
+    "x": "مثال: مخصص إجازة مستحقة 200,000 غير مخصوم ضريبيًا حتى الدفع ⇒ أصل ضريبي مؤجل 200,000 × 20% = 40,000."
+   },
+   {
+    "t": "h3",
+    "x": "4) استثناءات الاعتراف الإلزامية"
+   },
+   {
+    "t": "p",
+    "x": "لا يُعترف بالضريبة المؤجلة على: الشهرة في الاعتراف الأولي، والاعتراف الأولي لأصل/التزام في معاملة ليست اندماجًا ولا تؤثر على الربح المحاسبي أو الخاضع للضريبة (الاستثناء الأولي)، والاستثمارات في الشركات التابعة لو يمكن التحكم في توقيت عكس الفرق."
+   },
+   {
+    "t": "p",
+    "x": "مثال: شراء آلة معفاة ضريبيًا لا يُنشئ ضريبة مؤجلة عند الاعتراف الأولي بموجب الاستثناء."
+   },
+   {
+    "t": "h3",
+    "x": "5) الخسائر الضريبية والترحيل"
+   },
+   {
+    "t": "p",
+    "x": "تُعترف بالخسائر الضريبية القابلة للترحيل كأصل ضريبي مؤجل فقط إذا كان من المرجح تحقق أرباح خاضعة مستقبلية كافية، ويُدعم ذلك بأدلة مقنعة."
+   },
+   {
+    "t": "p",
+    "x": "يُعاد تقييم الأصل المؤجل في كل تاريخ تقرير، ويُخفض لو لم يعد مرجحًا التحقق."
+   },
+   {
+    "t": "p",
+    "x": "مثال: خسارة ضريبية 1,000,000 وأرباح مستقبلية متوقعة 300,000 فقط ⇒ أصل مؤجل على 300,000 فقط (بمعدل الضريبة)."
+   },
+   {
+    "t": "h3",
+    "x": "6) معدل الضريبة والخصم"
+   },
+   {
+    "t": "p",
+    "x": "يُقاس بالمعدل المتوقع تطبيقه عند عكس الفرق المؤقت، بناءً على القوانين الصادرة أو المعلنة فعليًا في نهاية الفترة. لا يُخصم الأصل/الالتزام المؤجل."
+   },
+   {
+    "t": "p",
+    "x": "مثال: معدل 20% حاليًا ومعدل 22% معلن لسنة العكس ⇒ يُستخدم 22% للفرق الذي سيُعكس في تلك السنة."
+   },
+   {
+    "t": "h3",
+    "x": "7) العرض في القوائم"
+   },
+   {
+    "t": "p",
+    "x": "الضريبة المؤجلة تُصنف كأصل/التزام غير متداول دائمًا (لا يُقسَّم إلى متداول وغير متداول)."
+   },
+   {
+    "t": "p",
+    "x": "تُقاص الضرائب المؤجلة للأصول والالتزامات لنفس السلطة الضريبية ونفس المنشأة الخاضعة للضريبة."
+   },
+   {
+    "t": "p",
+    "x": "مثال: أصل مؤجل 100,000 والتزام مؤجل 60,000 لنفس الجهة الضريبية ⇒ يُعرض صافي 40,000 أصل."
+   },
+   {
+    "t": "h3",
+    "x": "8) البنود المعترف بها خارج الربح"
+   },
+   {
+    "t": "p",
+    "x": "الضريبة المؤجلة على بنود معترف بها في OCI تُعترف في OCI (مثل إعادة تقييم الممتلكات)، وعلى البنود المعترف بها في حقوق الملكية تُعترف في حقوق الملكية."
+   },
+   {
+    "t": "p",
+    "x": "مثال: ربح إعادة تقييم أرض 500,000 ومعدل 20% ⇒ OCI صافي 400,000 والتزام مؤجل 100,000."
+   },
+   {
+    "t": "h3",
+    "x": "9) الإفصاح وأخطاء الامتحان"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح: مكونات مصروف الضريبة (حالية ومؤجلة)، مطابقة بين المعدل الفعلي والمعدل القانوني، والأرصدة المؤجلة والحركة فيها."
+   },
+   {
+    "t": "p",
+    "x": "أخطاء متكررة: خصم الضريبة المؤجلة، تصنيفها متداولة، إغفال استثناء الاعتراف الأولي، والاعتراف بأصل ضريبي مؤجل على خسائر بلا أدلة على أرباح مستقبلية."
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "Accounting profit is not taxable profit. Financial statements follow accounting standards; the tax return follows tax law. The gap is not an error, and deferred tax exists because of it."
+   },
+   {
+    "t": "p",
+    "x": "Deferred tax is the future tax effect of the difference between the carrying amount of an asset or liability and its tax base. If the difference will make you pay more tax later, it is a deferred tax liability. If it will make you pay less, it is a deferred tax asset."
+   },
+   {
+    "t": "p",
+    "x": "The equation that answers most exam questions: tax base is the amount deductible for tax in future periods. Carrying amount minus tax base is the temporary difference; times the tax rate, it is deferred tax."
+   },
+   {
+    "t": "note",
+    "x": "Rule of thumb: an asset with a carrying amount above its tax base creates a deferred tax liability. Reverse it for liabilities."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "Current tax",
+      "c": [
+       {
+        "t": "On this period's taxable profit"
+       },
+       {
+        "t": "At rates enacted or substantively enacted"
+       },
+       {
+        "t": "Adjustments for prior periods"
+       }
+      ]
+     },
+     {
+      "t": "Temporary differences",
+      "c": [
+       {
+        "t": "Taxable, giving a liability (accelerated tax depreciation)"
+       },
+       {
+        "t": "Deductible, giving an asset (provisions, tax losses)"
+       },
+       {
+        "t": "Exceptions: goodwill, initial recognition of a non-business asset"
+       }
+      ]
+     },
+     {
+      "t": "Measurement",
+      "c": [
+       {
+        "t": "At the rate expected when the difference reverses"
+       },
+       {
+        "t": "Based on how the entity expects to recover or settle"
+       },
+       {
+        "t": "No discounting, except in narrow cases"
+       }
+      ]
+     },
+     {
+      "t": "Presentation",
+      "c": [
+       {
+        "t": "Deferred tax is non-current"
+       },
+       {
+        "t": "Offset only with a legal right and the same tax authority"
+       },
+       {
+        "t": "Tax on OCI items goes to OCI"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "Step",
+     "Question",
+     "Output"
+    ],
+    "rows": [
+     [
+      "Current tax",
+      "Taxable profit times rate",
+      "Current expense and liability"
+     ],
+     [
+      "Tax base",
+      "How much is deductible later?",
+      "A number to compare"
+     ],
+     [
+      "Temporary difference",
+      "Carrying amount minus tax base",
+      "Taxable or deductible"
+     ],
+     [
+      "Measure deferred tax",
+      "Difference times expected rate",
+      "Deferred asset or liability"
+     ],
+     [
+      "Recoverability",
+      "Are future profits likely?",
+      "No asset without convincing evidence"
+     ],
+     [
+      "Disclose",
+      "Components and reconciliation",
+      "Tax expense tied to accounting profit"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Accelerated tax depreciation is the classic liability; provisions not yet deducted create the classic asset."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — accelerated tax depreciation"
+   },
+   {
+    "t": "p",
+    "x": "An asset costs 100,000; accounting depreciation 20,000 a year (carrying amount 80,000); tax deduction 40,000 (tax base 60,000). Rate 20%."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Carrying amount",
+      "80,000"
+     ],
+     [
+      "Tax base",
+      "60,000"
+     ],
+     [
+      "Taxable temporary difference",
+      "20,000"
+     ],
+     [
+      "Deferred tax liability at 20%",
+      "4,000"
+     ]
+    ]
+   },
+   {
+    "t": "je",
+    "x": [
+     [
+      "Deferred tax expense",
+      "4,000",
+      ""
+     ],
+     [
+      "Deferred tax liability",
+      "",
+      "4,000"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — a provision deducted only when paid"
+   },
+   {
+    "t": "p",
+    "x": "A warranty provision of 50,000 is recognised; tax deducts it only when paid. Rate 20%."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Carrying amount of liability",
+      "50,000"
+     ],
+     [
+      "Tax base",
+      "nil"
+     ],
+     [
+      "Deductible temporary difference",
+      "50,000"
+     ],
+     [
+      "Deferred tax asset",
+      "10,000"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — tax losses carried forward"
+   },
+   {
+    "t": "p",
+    "x": "Tax loss 200,000 usable for five years, rate 20%, and future taxable profits are expected."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Loss carried forward",
+      "200,000"
+     ],
+     [
+      "Deferred tax asset at 20%",
+      "40,000"
+     ],
+     [
+      "If recovery is doubtful",
+      "recognise nothing"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Computing deferred tax on permanent differences such as fines; those are not temporary differences.",
+     "Recognising a deferred tax asset on losses without evidence of future taxable profit.",
+     "Presenting deferred tax as current.",
+     "Ignoring the effect of a change in tax rate on all deferred balances.",
+     "Putting tax on OCI items through profit or loss."
+    ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Aim and the liability method"
+   },
+   {
+    "t": "p",
+    "x": "Tax is computed on taxable profit under tax rules, not accounting profit. Both current and deferred tax are recognised."
+   },
+   {
+    "t": "p",
+    "x": "Deferred tax uses the liability method: the temporary difference between the carrying amount and the tax base of an asset or liability gives a deferred tax asset or liability."
+   },
+   {
+    "t": "p",
+    "x": "Example: an asset carried at 1,000,000 with a tax base of 700,000 gives a taxable temporary difference of 300,000 and a deferred tax liability of 60,000 at 20%."
+   },
+   {
+    "t": "h3",
+    "x": "2) The tax base"
+   },
+   {
+    "t": "p",
+    "x": "The tax base of an asset is the amount deductible for tax purposes in future. The tax base of a liability is its carrying amount less amounts deductible in future."
+   },
+   {
+    "t": "p",
+    "x": "Example: a prepaid expense of 100,000 with a nil tax base creates a taxable temporary difference; an accrual of 50,000 not yet deductible has a nil tax base and creates a deferred tax asset at the tax rate."
+   },
+   {
+    "t": "h3",
+    "x": "3) Taxable and deductible temporary differences"
+   },
+   {
+    "t": "p",
+    "x": "Taxable differences give a deferred tax liability: accelerated tax depreciation, revaluations and accrued interest not yet received."
+   },
+   {
+    "t": "p",
+    "x": "Deductible differences give a deferred tax asset: provisions not yet deductible, tax losses carried forward and excess accounting depreciation."
+   },
+   {
+    "t": "p",
+    "x": "Example: an accrued leave provision of 200,000 deductible only when paid gives a deferred tax asset of 200,000 x 20% = 40,000."
+   },
+   {
+    "t": "h3",
+    "x": "4) Recognition exceptions"
+   },
+   {
+    "t": "p",
+    "x": "No deferred tax is recognised on the initial recognition of goodwill, on the initial recognition of an asset or liability in a transaction that is not a business combination and affects neither accounting nor taxable profit, and on investments in subsidiaries where the timing of reversal can be controlled."
+   },
+   {
+    "t": "p",
+    "x": "Example: an asset bought with a tax exemption creates no deferred tax at initial recognition under the exemption."
+   },
+   {
+    "t": "h3",
+    "x": "5) Tax losses and carry-forward"
+   },
+   {
+    "t": "p",
+    "x": "Recognise tax losses carried forward as a deferred tax asset only where sufficient future taxable profit is probable, supported by convincing evidence."
+   },
+   {
+    "t": "p",
+    "x": "Reassess the deferred tax asset at each reporting date and reduce it where recovery is no longer probable."
+   },
+   {
+    "t": "p",
+    "x": "Example: a 1,000,000 tax loss with only 300,000 of probable future profits supports a deferred tax asset on 300,000."
+   },
+   {
+    "t": "h3",
+    "x": "6) Tax rates and discounting"
+   },
+   {
+    "t": "p",
+    "x": "Measure at the rate expected to apply when the difference reverses, based on laws enacted or substantively enacted by the reporting date. Deferred tax balances are not discounted."
+   },
+   {
+    "t": "p",
+    "x": "Example: a current 20% rate with an announced 22% for the reversal year means 22% is used for that difference."
+   },
+   {
+    "t": "h3",
+    "x": "7) Presentation"
+   },
+   {
+    "t": "p",
+    "x": "Deferred tax is always presented as non-current; it is never split between current and non-current."
+   },
+   {
+    "t": "p",
+    "x": "Offset deferred tax assets and liabilities for the same tax authority and the same taxable entity."
+   },
+   {
+    "t": "p",
+    "x": "Example: a 100,000 asset and a 60,000 liability for the same authority are presented net at 40,000."
+   },
+   {
+    "t": "h3",
+    "x": "8) Items recognised outside profit"
+   },
+   {
+    "t": "p",
+    "x": "Deferred tax on items recognised in OCI is recognised in OCI, such as a property revaluation, and on items recognised in equity it is recognised in equity."
+   },
+   {
+    "t": "p",
+    "x": "Example: a 500,000 land revaluation at a 20% rate gives 400,000 of net OCI and a 100,000 deferred tax liability."
+   },
+   {
+    "t": "h3",
+    "x": "9) Disclosure and exam errors"
+   },
+   {
+    "t": "p",
+    "x": "Disclose the components of tax expense (current and deferred), a reconciliation from the statutory to the effective rate, and the deferred tax balances and their movement."
+   },
+   {
+    "t": "p",
+    "x": "Recurring errors: discounting deferred tax, classifying it as current, ignoring the initial recognition exemption, and recognising a deferred tax asset on losses without evidence of future profits."
+   }
+  ]
+ }
 }

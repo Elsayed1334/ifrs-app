@@ -1,141 +1,681 @@
 {
-  "id": "IFRS 5",
-  "slug": "ifrs-5",
-  "ar_title": "الأصول غير المتداولة المحتفظ بها للبيع والعمليات المتوقفة",
-  "en_title": "Non-current Assets Held for Sale and Discontinued Operations",
-  "ar_sub": "الأصل اللي هيتباع قريب بيتقاس بطريقة تانية — وأرباحه بتتعرض لوحدها",
-  "en_sub": "an asset about to be sold is measured differently, and its results are shown separately",
-  "ar_full": "IFRS 5 — الأصول المحتفظ بها للبيع والعمليات المتوقفة",
-  "en_full": "IFRS 5 — Non-current Assets Held for Sale and Discontinued Operations",
-  "ar_desc": "شرح مفصل لمعيار IFRS 5: شروط التصنيف، القياس، وقف الاستهلاك، العرض، أمثلة محلولة، وأخطاء الامتحان.",
-  "ar": {
-    "idea": [
-      {"t": "p", "x": "الأصل اللي هيتحول لنقدية قريبًا مش زي الأصل اللي هيشتغل في الشركة سنين. عشان كده IFRS 5 بيقول: لو الأصل متاح للبيع فورًا والبيع محتمل جدًا، انقله لبند «محتفظ به للبيع» وقيّمه بالتكلفة أو القيمة العادلة ناقص تكاليف البيع، الأقل، وبلاش استهلاك."},
-      {"t": "p", "x": "الفكرة: استهلاك الأصل بيفترض إنك هتستخدمه. لو هتبيعه، الاستخدام خلص، فالمقياس المنطقي هو القيمة العادلة ناقصة تكاليف البيع."},
-      {"t": "p", "x": "ولما ده يكون خط نشاط كبير (عملية متوقفة)، لازم تعرض نتائجها منفصلة في قائمة الدخل — عشان المستخدم يشوف الربح من العمليات المستمرة لوحده."},
-      {"t": "note", "x": "شروط التصنيف: إدارة الشركة ملتزمة بخطة البيع، الأصل متاح للبيع فورًا بشروطه الحالية، والبيع متوقع يكتمل خلال ١٢ شهرًا."}
-    ],
-    "tree": [
-      {"t": "tree", "x": [
-        {"t": "شروط التصنيف كمحتفظ به للبيع", "c": [
-          {"t": "متاح للبيع فورًا في حالته الحالية"},
-          {"t": "البيع محتمل جدًا (خطة والتزام إداري)"},
-          {"t": "متوقع إتمامه خلال سنة"},
-          {"t": "سعر بيع معقول مقارنة بالقيمة العادلة"}
-        ]},
-        {"t": "القياس", "c": [
-          {"t": "الأقل من القيمة الدفترية والقيمة العادلة − تكاليف البيع"},
-          {"t": "إيقاف الاستهلاك من تاريخ التصنيف"},
-          {"t": "أي هبوط يُعترف فورًا"}
-        ]},
-        {"t": "العرض", "c": [
-          {"t": "بند منفصل في المركز المالي"},
-          {"t": "الالتزامات المرتبطة تُعرض منفصلة"},
-          {"t": "لا مقاصة بين أصول والتزامات مختلفة"}
-        ]},
-        {"t": "العمليات المتوقفة", "c": [
-          {"t": "خط نشاط كبير منفصل جغرافيًا أو منتجًا"},
-          {"t": "نتائجها في قائمة الدخل لبند منفصل"},
-          {"t": "إفصاح عن التدفقات النقدية"},
-          {"t": "إعادة عرض الفترات المقارنة"}
-        ]}
-      ]}
-    ],
-    "steps": [
-      {"t": "table", "head": ["الخطوة", "السؤال", "النتيجة"],
-       "rows": [
-         ["هل يستوفي الشروط؟", "متاح + محتمل + خلال سنة", "تصنيف كمحتفظ به للبيع"],
-         ["أوقف الاستهلاك", "من تاريخ التصنيف", "مفيش استهلاك بعد كده"],
-         ["قيّم", "الأقل من الدفترية و FVLCD", "خسارة لو FVLCD أقل"],
-         ["اعرض", "بند منفصل + إفصاح", "الأصول والالتزامات المرتبطة"],
-         ["لو الشروط اختلت", "أعد تصنيفه كأصل مستخدم", "قياس بأقل من (الدفترية المعدلة) والقابلة للاسترداد"]
-       ]},
-      {"t": "p", "x": "لو البيع اتأخر عن سنة بس السبب ظروف خارجة عن إرادتك والأصل لسه معروض بسعر معقول، التصنيف ممكن يفضل — لازم إفصاح."}
-    ],
-    "examples": [
-      {"t": "p", "x": "مثال ١ — القياس"},
-      {"t": "p", "x": "أصل قيمته الدفترية ٤٠٠٠٠٠، القيمة العادلة ٣٨٠٠٠٠، تكاليف البيع ١٥٠٠٠."},
-      {"t": "calc", "x": [["القيمة العادلة − تكاليف البيع", "٣٦٥٠٠٠"], ["القيمة الدفترية", "٤٠٠٠٠٠"], ["خسارة هبوط", "٣٥٠٠٠"]]},
-      {"t": "je", "x": [["خسارة هبوط", "٣٥٠٠٠", ""], ["أصل محتفظ به للبيع", "", "٣٥٠٠٠"]]},
-      {"t": "p", "x": "مثال ٢ — عملية متوقفة"},
-      {"t": "p", "x": "شركة قررت بيع فرعها بالكامل. ربح الفرع ٢٠٠٠٠٠، ربح الشركة قبل البيع ٥٠٠٠٠٠."},
-      {"t": "calc", "x": [["الربح من العمليات المستمرة", "٣٠٠٠٠٠"], ["ربح العملية المتوقفة (بعد الضريبة)", "٢٠٠٠٠٠"], ["إجمالي الربح", "٥٠٠٠٠٠"]]},
-      {"t": "p", "x": "مثال ٣ — رجوع التصنيف"},
-      {"t": "p", "x": "الأصل اتصنف للبيع، ثم قرار البيع اتلغى. يُقاس بأقل من: القيمة الدفترية المعدلة (كأنه فضل مستخدم واستُهلك) والقيمة القابلة للاسترداد. أي فرق مصروف."}
-    ],
-    "mistakes": [
-      {"t": "ul", "x": [
-        "الاستمرار في احتساب الاستهلاك بعد التصنيف للبيع.",
-        "تصنيف أصل للبيع بدون خطة معتمدة أو بسعر غير معقول.",
-        "المقاصة بين أصول محتفظ بها للبيع والتزاماتها في بند صافي واحد.",
-        "عرض نتائج العملية المتوقفة داخل العمليات المستمرة بدون فصل.",
-        "نسيان إعادة عرض الفترات المقارنة للعملية المتوقفة."
-      ]}
+ "id": "IFRS 5",
+ "slug": "ifrs-5",
+ "ar_title": "الأصول غير المتداولة المحتفظ بها للبيع والعمليات المتوقفة",
+ "en_title": "Non-current Assets Held for Sale and Discontinued Operations",
+ "ar_sub": "الأصل اللي هيتباع قريب بيتقاس بطريقة تانية — وأرباحه بتتعرض لوحدها",
+ "en_sub": "an asset about to be sold is measured differently, and its results are shown separately",
+ "ar_full": "IFRS 5 — الأصول المحتفظ بها للبيع والعمليات المتوقفة",
+ "en_full": "IFRS 5 — Non-current Assets Held for Sale and Discontinued Operations",
+ "ar_desc": "شرح مفصل لمعيار IFRS 5: شروط التصنيف، القياس، وقف الاستهلاك، العرض، أمثلة محلولة، وأخطاء الامتحان.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "الأصل اللي هيتحول لنقدية قريبًا مش زي الأصل اللي هيشتغل في الشركة سنين. عشان كده IFRS 5 بيقول: لو الأصل متاح للبيع فورًا والبيع محتمل جدًا، انقله لبند «محتفظ به للبيع» وقيّمه بالتكلفة أو القيمة العادلة ناقص تكاليف البيع، الأقل، وبلاش استهلاك."
+   },
+   {
+    "t": "p",
+    "x": "الفكرة: استهلاك الأصل بيفترض إنك هتستخدمه. لو هتبيعه، الاستخدام خلص، فالمقياس المنطقي هو القيمة العادلة ناقصة تكاليف البيع."
+   },
+   {
+    "t": "p",
+    "x": "ولما ده يكون خط نشاط كبير (عملية متوقفة)، لازم تعرض نتائجها منفصلة في قائمة الدخل — عشان المستخدم يشوف الربح من العمليات المستمرة لوحده."
+   },
+   {
+    "t": "note",
+    "x": "شروط التصنيف: إدارة الشركة ملتزمة بخطة البيع، الأصل متاح للبيع فورًا بشروطه الحالية، والبيع متوقع يكتمل خلال ١٢ شهرًا."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "شروط التصنيف كمحتفظ به للبيع",
+      "c": [
+       {
+        "t": "متاح للبيع فورًا في حالته الحالية"
+       },
+       {
+        "t": "البيع محتمل جدًا (خطة والتزام إداري)"
+       },
+       {
+        "t": "متوقع إتمامه خلال سنة"
+       },
+       {
+        "t": "سعر بيع معقول مقارنة بالقيمة العادلة"
+       }
+      ]
+     },
+     {
+      "t": "القياس",
+      "c": [
+       {
+        "t": "الأقل من القيمة الدفترية والقيمة العادلة − تكاليف البيع"
+       },
+       {
+        "t": "إيقاف الاستهلاك من تاريخ التصنيف"
+       },
+       {
+        "t": "أي هبوط يُعترف فورًا"
+       }
+      ]
+     },
+     {
+      "t": "العرض",
+      "c": [
+       {
+        "t": "بند منفصل في المركز المالي"
+       },
+       {
+        "t": "الالتزامات المرتبطة تُعرض منفصلة"
+       },
+       {
+        "t": "لا مقاصة بين أصول والتزامات مختلفة"
+       }
+      ]
+     },
+     {
+      "t": "العمليات المتوقفة",
+      "c": [
+       {
+        "t": "خط نشاط كبير منفصل جغرافيًا أو منتجًا"
+       },
+       {
+        "t": "نتائجها في قائمة الدخل لبند منفصل"
+       },
+       {
+        "t": "إفصاح عن التدفقات النقدية"
+       },
+       {
+        "t": "إعادة عرض الفترات المقارنة"
+       }
+      ]
+     }
     ]
-  },
-  "en": {
-    "idea": [
-      {"t": "p", "x": "An asset about to become cash is not like an asset that will work in the business for years. If it is available for immediate sale and the sale is highly probable, IFRS 5 moves it to held for sale and measures it at the lower of carrying amount and fair value less costs to sell. Depreciation stops."},
-      {"t": "p", "x": "The logic: depreciation assumes you will use the asset. If you are selling it, the sensible measure is what the market will pay."},
-      {"t": "p", "x": "When this is a major line of business, the results are shown separately as a discontinued operation so the reader can see continuing profit on its own."},
-      {"t": "note", "x": "Classification needs management commitment to a plan, immediate availability in its present condition, and completion expected within 12 months."}
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "الخطوة",
+     "السؤال",
+     "النتيجة"
     ],
-    "tree": [
-      {"t": "tree", "x": [
-        {"t": "Held for sale criteria", "c": [
-          {"t": "Available for immediate sale in present condition"},
-          {"t": "Sale highly probable with an active programme"},
-          {"t": "Expected to complete within one year"},
-          {"t": "Price reasonable relative to fair value"}
-        ]},
-        {"t": "Measurement", "c": [
-          {"t": "Lower of carrying amount and fair value less costs to sell"},
-          {"t": "Depreciation stops at classification"},
-          {"t": "Any write-down is recognised immediately"}
-        ]},
-        {"t": "Presentation", "c": [
-          {"t": "Separate line in the statement of financial position"},
-          {"t": "Related liabilities shown separately"},
-          {"t": "No offsetting of different assets and liabilities"}
-        ]},
-        {"t": "Discontinued operations", "c": [
-          {"t": "A major line of business, separate geographically or by product"},
-          {"t": "Results shown as a separate line in profit or loss"},
-          {"t": "Cash flows disclosed"},
-          {"t": "Comparatives restated"}
-        ]}
-      ]}
-    ],
-    "steps": [
-      {"t": "table", "head": ["Step", "Question", "Output"],
-       "rows": [
-         ["Do the criteria hold?", "Available, probable, within a year", "Classify as held for sale"],
-         ["Stop depreciation", "From the classification date", "No further depreciation"],
-         ["Measure", "Lower of carrying amount and FVLCD", "Write-down if FVLCD is lower"],
-         ["Present", "Separate lines with disclosure", "Assets and related liabilities"],
-         ["Criteria no longer met", "Reclassify as in use", "Measure at the lower of adjusted carrying amount and recoverable amount"]
-       ]},
-      {"t": "p", "x": "If a sale slips beyond a year for reasons outside your control while the asset stays actively marketed at a reasonable price, the classification can continue, with disclosure."}
-    ],
-    "examples": [
-      {"t": "p", "x": "Example 1 — measurement"},
-      {"t": "p", "x": "Carrying amount 400,000; fair value 380,000; costs to sell 15,000."},
-      {"t": "calc", "x": [["Fair value less costs to sell", "365,000"], ["Carrying amount", "400,000"], ["Write-down", "35,000"]]},
-      {"t": "je", "x": [["Impairment loss", "35,000", ""], ["Asset held for sale", "", "35,000"]]},
-      {"t": "p", "x": "Example 2 — discontinued operation"},
-      {"t": "p", "x": "A company decides to sell a whole division. Division profit 200,000; company profit before it 500,000."},
-      {"t": "calc", "x": [["Profit from continuing operations", "300,000"], ["Discontinued operation, net of tax", "200,000"], ["Total profit", "500,000"]]},
-      {"t": "p", "x": "Example 3 — classification reversed"},
-      {"t": "p", "x": "The sale is abandoned. The asset is measured at the lower of the adjusted carrying amount, as if it had stayed in use, and its recoverable amount. Any difference is an expense."}
-    ],
-    "mistakes": [
-      {"t": "ul", "x": [
-        "Continuing to depreciate after classification.",
-        "Classifying as held for sale without a committed plan or at an unreasonable price.",
-        "Netting held-for-sale assets against their liabilities in one line.",
-        "Showing discontinued results inside continuing operations.",
-        "Forgetting to restate comparatives for the discontinued operation."
-      ]}
+    "rows": [
+     [
+      "هل يستوفي الشروط؟",
+      "متاح + محتمل + خلال سنة",
+      "تصنيف كمحتفظ به للبيع"
+     ],
+     [
+      "أوقف الاستهلاك",
+      "من تاريخ التصنيف",
+      "مفيش استهلاك بعد كده"
+     ],
+     [
+      "قيّم",
+      "الأقل من الدفترية و FVLCD",
+      "خسارة لو FVLCD أقل"
+     ],
+     [
+      "اعرض",
+      "بند منفصل + إفصاح",
+      "الأصول والالتزامات المرتبطة"
+     ],
+     [
+      "لو الشروط اختلت",
+      "أعد تصنيفه كأصل مستخدم",
+      "قياس بأقل من (الدفترية المعدلة) والقابلة للاسترداد"
+     ]
     ]
-  }
+   },
+   {
+    "t": "p",
+    "x": "لو البيع اتأخر عن سنة بس السبب ظروف خارجة عن إرادتك والأصل لسه معروض بسعر معقول، التصنيف ممكن يفضل — لازم إفصاح."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — القياس"
+   },
+   {
+    "t": "p",
+    "x": "أصل قيمته الدفترية ٤٠٠٠٠٠، القيمة العادلة ٣٨٠٠٠٠، تكاليف البيع ١٥٠٠٠."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "القيمة العادلة − تكاليف البيع",
+      "٣٦٥٠٠٠"
+     ],
+     [
+      "القيمة الدفترية",
+      "٤٠٠٠٠٠"
+     ],
+     [
+      "خسارة هبوط",
+      "٣٥٠٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "je",
+    "x": [
+     [
+      "خسارة هبوط",
+      "٣٥٠٠٠",
+      ""
+     ],
+     [
+      "أصل محتفظ به للبيع",
+      "",
+      "٣٥٠٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — عملية متوقفة"
+   },
+   {
+    "t": "p",
+    "x": "شركة قررت بيع فرعها بالكامل. ربح الفرع ٢٠٠٠٠٠، ربح الشركة قبل البيع ٥٠٠٠٠٠."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "الربح من العمليات المستمرة",
+      "٣٠٠٠٠٠"
+     ],
+     [
+      "ربح العملية المتوقفة (بعد الضريبة)",
+      "٢٠٠٠٠٠"
+     ],
+     [
+      "إجمالي الربح",
+      "٥٠٠٠٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "مثال ٣ — رجوع التصنيف"
+   },
+   {
+    "t": "p",
+    "x": "الأصل اتصنف للبيع، ثم قرار البيع اتلغى. يُقاس بأقل من: القيمة الدفترية المعدلة (كأنه فضل مستخدم واستُهلك) والقيمة القابلة للاسترداد. أي فرق مصروف."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "الاستمرار في احتساب الاستهلاك بعد التصنيف للبيع.",
+     "تصنيف أصل للبيع بدون خطة معتمدة أو بسعر غير معقول.",
+     "المقاصة بين أصول محتفظ بها للبيع والتزاماتها في بند صافي واحد.",
+     "عرض نتائج العملية المتوقفة داخل العمليات المستمرة بدون فصل.",
+     "نسيان إعادة عرض الفترات المقارنة للعملية المتوقفة."
+    ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) نطاق IFRS 5 وشروط التصنيف كأصل محتفظ به للبيع"
+   },
+   {
+    "t": "p",
+    "x": "يطبَّق على الأصول غير المتداولة (أو مجموعة أصول للبيع) المتوقع تحقيقها عن طريق البيع وليس الاستخدام المستمر."
+   },
+   {
+    "t": "p",
+    "x": "شروط: القيمة الدفترية ستُسترد أساسًا من البيع، الأصل متاح للبيع الفوري في حالته الحالية، والبيع محتمل جدًا (probable) — وجود خطة ملتزمة بسعر معقول وتوقعات إتمام خلال 12 شهرًا."
+   },
+   {
+    "t": "p",
+    "x": "مثال: مبنى معروض للبيع بسعر سوقي مع وسيط ووجود مشترين محتملين ⇒ يصنَّف محتفظًا للبيع ويوقف الإهلاك."
+   },
+   {
+    "t": "h3",
+    "x": "2) القياس: الأقل بين القيمة الدفترية والقيمة العادلة ناقص تكاليف البيع"
+   },
+   {
+    "t": "p",
+    "x": "يُقاس الأقل بين القيمة الدفترية والقيمة العادلة ناقص تكاليف البيع (FVLCD)، وتُعترف بخسارة الاضمحلال عند التصنيف."
+   },
+   {
+    "t": "p",
+    "x": "لا يُستهلك الأصل (أو المكونات) بعد التصنيف، وتُعاد معالجة الربح/الخسارة اللاحقة على أساس التغير في FVLCD فقط."
+   },
+   {
+    "t": "p",
+    "x": "مثال: أصل دفتري 1,000,000 وقيمة عادلة 950,000 وتكاليف بيع 30,000 ⇒ خسارة 80,000، ويُقاس بـ920,000."
+   },
+   {
+    "t": "h3",
+    "x": "3) الأصول المستبعدة والأصول التي تُقاس بالقيمة العادلة"
+   },
+   {
+    "t": "p",
+    "x": "لا تُصنَّف كأصل محتفظ به للبيع: الأصول المؤجلة الضريبية، الأصول المالية المدرجة في IFRS 9 التي تُقاس بالقيمة العادلة عبر الربح، وحقوق التأمين. تُقاس بالقيمة العادلة وفق معيارها مع إفصاح منفصل."
+   },
+   {
+    "t": "p",
+    "x": "الأصل المستأجر (حق الاستخدام) يمكن تصنيفه للبيع لو استوفى الشروط."
+   },
+   {
+    "t": "h3",
+    "x": "4) العرض والإيضاح"
+   },
+   {
+    "t": "p",
+    "x": "تُعرض الأصول المحتفظ بها للبيع منفصلة في قائمة المركز المالي (ضمن الأصول المتداولة)، والالتزامات المرتبطة بها منفصلة. لا تُقاص الأصول مع الالتزامات."
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح: وصف الأصل، الوقائع والظروف، الخسائر المعترف بها، والقطاع الذي ينتمي إليه."
+   },
+   {
+    "t": "h3",
+    "x": "5) العمليات المتوقفة (Discontinued operations)"
+   },
+   {
+    "t": "p",
+    "x": "العملية المتوقفة: مكوّن تم التخلص منه أو مصنف كأصل محتفظ به للبيع، ويمثل خط أعمال رئيسيًا منفصلًا أو منطقة جغرافية رئيسية، أو شركة تابعة مشتراة لغرض إعادة البيع."
+   },
+   {
+    "t": "p",
+    "x": "تُعرض نتيجتها في قائمة الدخل كبند منفصل بعد الربح من العمليات المستمرة، مع الإفصاح عن الإيرادات والمصروفات والضريبة."
+   },
+   {
+    "t": "p",
+    "x": "مثال: بيع قسم كامل يمثل خط أعمال منفصل ⇒ يُعرض صافي ربح/خسارة القسم كبند منفصل."
+   },
+   {
+    "t": "h3",
+    "x": "6) خطة البيع والتغيرات فيها"
+   },
+   {
+    "t": "p",
+    "x": "لو لم يستوفِ الأصل الشروط في تاريخ التقرير، لا يُصنف محتفظًا للبيع. لو استوفاها لاحقًا، يُقاس بالأقل بين القيمة الدفترية المعدلة (كما لو لم يُوقف الإهلاك) وFVLCD."
+   },
+   {
+    "t": "p",
+    "x": "لو توقفت خطة البيع، يُعاد التصنيف كأصل مستخدم، ويُعاد الإهلاك بأثر رجعي من تاريخ التصنيف الأول (كما لو لم يحدث)."
+   },
+   {
+    "t": "h3",
+    "x": "7) خسائر وربح الاضمحلال اللاحق"
+   },
+   {
+    "t": "p",
+    "x": "الزيادة في القيمة العادلة ناقص تكاليف البيع تُعترف كربح، بحد أقصى الخسائر المتراكمة السابقة المعترف بها."
+   },
+   {
+    "t": "p",
+    "x": "مثال: خسارة سابقة 80,000 ثم ارتفع FVLCD إلى 980,000 ⇒ ربح 60,000 فقط (بحد 80,000)."
+   },
+   {
+    "t": "h3",
+    "x": "8) توزيعات الأصول على المالكين"
+   },
+   {
+    "t": "p",
+    "x": "عندما يُصنَّف أصل للبيع كتوزيع على المالكين (توزيع عيني)، يُعترف بالالتزام بقيمة FVLCD، والفرق في الربح/OCI حسب طبيعة الأصل."
+   },
+   {
+    "t": "h3",
+    "x": "9) أخطاء الامتحان المتكررة"
+   },
+   {
+    "t": "p",
+    "x": "الاستمرار في حساب الإهلاك بعد التصنيف، إغفال خصم تكاليف البيع من القيمة العادلة، وعدم عرض العمليات المتوقفة كبند منفصل."
+   },
+   {
+    "t": "p",
+    "x": "تصنيف أصل للبيع مع غياب خطة بيع جدية أو مع عدم إمكانية إتمام البيع خلال 12 شهرًا."
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "An asset about to become cash is not like an asset that will work in the business for years. If it is available for immediate sale and the sale is highly probable, IFRS 5 moves it to held for sale and measures it at the lower of carrying amount and fair value less costs to sell. Depreciation stops."
+   },
+   {
+    "t": "p",
+    "x": "The logic: depreciation assumes you will use the asset. If you are selling it, the sensible measure is what the market will pay."
+   },
+   {
+    "t": "p",
+    "x": "When this is a major line of business, the results are shown separately as a discontinued operation so the reader can see continuing profit on its own."
+   },
+   {
+    "t": "note",
+    "x": "Classification needs management commitment to a plan, immediate availability in its present condition, and completion expected within 12 months."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "Held for sale criteria",
+      "c": [
+       {
+        "t": "Available for immediate sale in present condition"
+       },
+       {
+        "t": "Sale highly probable with an active programme"
+       },
+       {
+        "t": "Expected to complete within one year"
+       },
+       {
+        "t": "Price reasonable relative to fair value"
+       }
+      ]
+     },
+     {
+      "t": "Measurement",
+      "c": [
+       {
+        "t": "Lower of carrying amount and fair value less costs to sell"
+       },
+       {
+        "t": "Depreciation stops at classification"
+       },
+       {
+        "t": "Any write-down is recognised immediately"
+       }
+      ]
+     },
+     {
+      "t": "Presentation",
+      "c": [
+       {
+        "t": "Separate line in the statement of financial position"
+       },
+       {
+        "t": "Related liabilities shown separately"
+       },
+       {
+        "t": "No offsetting of different assets and liabilities"
+       }
+      ]
+     },
+     {
+      "t": "Discontinued operations",
+      "c": [
+       {
+        "t": "A major line of business, separate geographically or by product"
+       },
+       {
+        "t": "Results shown as a separate line in profit or loss"
+       },
+       {
+        "t": "Cash flows disclosed"
+       },
+       {
+        "t": "Comparatives restated"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "Step",
+     "Question",
+     "Output"
+    ],
+    "rows": [
+     [
+      "Do the criteria hold?",
+      "Available, probable, within a year",
+      "Classify as held for sale"
+     ],
+     [
+      "Stop depreciation",
+      "From the classification date",
+      "No further depreciation"
+     ],
+     [
+      "Measure",
+      "Lower of carrying amount and FVLCD",
+      "Write-down if FVLCD is lower"
+     ],
+     [
+      "Present",
+      "Separate lines with disclosure",
+      "Assets and related liabilities"
+     ],
+     [
+      "Criteria no longer met",
+      "Reclassify as in use",
+      "Measure at the lower of adjusted carrying amount and recoverable amount"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "If a sale slips beyond a year for reasons outside your control while the asset stays actively marketed at a reasonable price, the classification can continue, with disclosure."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — measurement"
+   },
+   {
+    "t": "p",
+    "x": "Carrying amount 400,000; fair value 380,000; costs to sell 15,000."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Fair value less costs to sell",
+      "365,000"
+     ],
+     [
+      "Carrying amount",
+      "400,000"
+     ],
+     [
+      "Write-down",
+      "35,000"
+     ]
+    ]
+   },
+   {
+    "t": "je",
+    "x": [
+     [
+      "Impairment loss",
+      "35,000",
+      ""
+     ],
+     [
+      "Asset held for sale",
+      "",
+      "35,000"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — discontinued operation"
+   },
+   {
+    "t": "p",
+    "x": "A company decides to sell a whole division. Division profit 200,000; company profit before it 500,000."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Profit from continuing operations",
+      "300,000"
+     ],
+     [
+      "Discontinued operation, net of tax",
+      "200,000"
+     ],
+     [
+      "Total profit",
+      "500,000"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — classification reversed"
+   },
+   {
+    "t": "p",
+    "x": "The sale is abandoned. The asset is measured at the lower of the adjusted carrying amount, as if it had stayed in use, and its recoverable amount. Any difference is an expense."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Continuing to depreciate after classification.",
+     "Classifying as held for sale without a committed plan or at an unreasonable price.",
+     "Netting held-for-sale assets against their liabilities in one line.",
+     "Showing discontinued results inside continuing operations.",
+     "Forgetting to restate comparatives for the discontinued operation."
+    ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Scope and the held-for-sale classification criteria"
+   },
+   {
+    "t": "p",
+    "x": "IFRS 5 applies to non-current assets, or disposal groups, expected to be recovered principally through sale rather than continued use."
+   },
+   {
+    "t": "p",
+    "x": "Conditions: the carrying amount will be recovered mainly through sale, the asset is available for immediate sale in its present condition, and the sale is highly probable, meaning a committed plan, an active market at a reasonable price and expected completion within twelve months."
+   },
+   {
+    "t": "p",
+    "x": "Example: a building marketed through a broker at market price with interested buyers is classified as held for sale and depreciation stops."
+   },
+   {
+    "t": "h3",
+    "x": "2) Measurement: the lower of carrying amount and FVLCD"
+   },
+   {
+    "t": "p",
+    "x": "Measure at the lower of carrying amount and fair value less costs to sell, recognising an impairment loss on classification."
+   },
+   {
+    "t": "p",
+    "x": "Depreciation ceases on classification, and later gains or losses reflect changes in fair value less costs to sell only."
+   },
+   {
+    "t": "p",
+    "x": "Example: an asset carried at 1,000,000 with a fair value of 950,000 and 30,000 of selling costs takes an 80,000 loss and is carried at 920,000."
+   },
+   {
+    "t": "h3",
+    "x": "3) Excluded assets and fair value measurement"
+   },
+   {
+    "t": "p",
+    "x": "Excluded from held-for-sale classification: deferred tax assets, financial assets measured at fair value through profit or loss under IFRS 9, and insurance contracts. They continue under their own standards and are disclosed separately."
+   },
+   {
+    "t": "p",
+    "x": "A right-of-use asset may be classified as held for sale where the criteria are met."
+   },
+   {
+    "t": "h3",
+    "x": "4) Presentation and disclosure"
+   },
+   {
+    "t": "p",
+    "x": "Present held-for-sale assets separately within current assets and the related liabilities separately; assets and liabilities are not offset."
+   },
+   {
+    "t": "p",
+    "x": "Disclose a description of the asset, the facts and circumstances, any losses recognised, and the segment it belongs to."
+   },
+   {
+    "t": "h3",
+    "x": "5) Discontinued operations"
+   },
+   {
+    "t": "p",
+    "x": "A discontinued operation is a component that has been disposed of or is held for sale and represents a separate major line of business or geographical area, or a subsidiary acquired with a view to resale."
+   },
+   {
+    "t": "p",
+    "x": "Its result is presented as a separate line after profit from continuing operations, with disclosure of revenue, expenses and tax."
+   },
+   {
+    "t": "p",
+    "x": "Example: the sale of an entire division that is a separate major line of business is shown as a separate discontinued operations line."
+   },
+   {
+    "t": "h3",
+    "x": "6) Changes to the sale plan"
+   },
+   {
+    "t": "p",
+    "x": "Where the criteria are not met at the reporting date, the asset is not held for sale; where they are met later, measure at the lower of the adjusted carrying amount, as if depreciation had continued, and fair value less costs to sell."
+   },
+   {
+    "t": "p",
+    "x": "If the plan is dropped, reclassify the asset back to use and restart depreciation from the original classification date as if the classification had never happened."
+   },
+   {
+    "t": "h3",
+    "x": "7) Subsequent impairment losses and gains"
+   },
+   {
+    "t": "p",
+    "x": "Any increase in fair value less costs to sell is recognised as a gain, limited to the cumulative impairment losses previously recognised."
+   },
+   {
+    "t": "p",
+    "x": "Example: after an 80,000 loss, an increase to 980,000 gives a gain capped at 60,000 against the 80,000 ceiling."
+   },
+   {
+    "t": "h3",
+    "x": "8) Distributions to owners"
+   },
+   {
+    "t": "p",
+    "x": "Where an asset is held for distribution to owners, recognise a liability at fair value less costs to distribute, with any difference in profit or OCI according to the nature of the asset."
+   },
+   {
+    "t": "h3",
+    "x": "9) Common exam errors"
+   },
+   {
+    "t": "p",
+    "x": "Continuing to depreciate after classification, forgetting to deduct selling costs from fair value, and failing to show discontinued operations as a separate line."
+   },
+   {
+    "t": "p",
+    "x": "Classifying an asset as held for sale without a committed plan or a realistic twelve-month completion."
+   }
+  ]
+ }
 }

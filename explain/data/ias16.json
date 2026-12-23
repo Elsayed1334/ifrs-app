@@ -1,171 +1,967 @@
 {
-  "id": "IAS 16",
-  "slug": "ias-16",
-  "ar_title": "الممتلكات والآلات والمعدات",
-  "en_title": "Property, Plant and Equipment",
-  "ar_sub": "إمتى تبقى أصل، وبكام تتقاس، وإزاي تتحسب تكلفة الاستهلاك",
-  "en_sub": "when it is an asset, what it is measured at, and how depreciation really works",
-  "ar_full": "IAS 16 — الممتلكات والآلات والمعدات",
-  "en_full": "IAS 16 — Property, Plant and Equipment",
-  "ar_desc": "شرح مفصل لمعيار IAS 16: الفكرة، شجرة المفاهيم، الاعتراف والقياس والاستهلاك وإعادة التقييم، أمثلة محلولة، وأخطاء الامتحان.",
-  "ar": {
-    "idea": [
-      {"t": "p", "x": "IAS 16 بيحكم الأصول الملموسة اللي بتحتفظ بيها للاستخدام في الإنتاج أو الخدمة أو التأجير، وليس للبيع في سياق العمل العادي. الفكرة الأساسية إن الأصل ده «طاقة إنتاجية» بتستهلكها مع الوقت، فالمحاسبة لازم تنقل جزء من تكلفته لمصروف كل فترة بدل ما تتحمّله كله مرة واحدة."},
-      {"t": "p", "x": "المعيار بيدور حول ٣ أسئلة: هل ده أصل أصلًا (اعتراف)؟ بكام أقيسه أول مرة (قياس ابتدائي)؟ وإزاي أعدّله بعدين (استهلاك، إعادة تقييم، إطفاء بعد الاستبعاد)؟"},
-      {"t": "p", "x": "شرط الاعتراف: منافع اقتصادية مستقبلية محتملة + تكلفة يمكن قياسها بشكل موثوق. القيمة الحدية (materiality) بتطبق من المعيار نفسه: أدوات صغيرة زي السكين والمقص ممكن تكون مصروف فورًا لو المعيار مش بيجبرك ترسملها — بس لازم سياسة ثابتة."},
-      {"t": "note", "x": "قاعدة ذهنية: التكلفة = كل ما لزم لجعل الأصل في مكانه وحالته القادرة على العمل، وليس فقط ثمن الشراء. وكل ما بعد التشغيل التشغيلي يبقى مصروف."}
-    ],
-    "tree": [
-      {"t": "tree", "x": [
-        {"t": "تكلفة الشراء", "c": [
-          {"t": "سعر الشراء بعد خصومات"},
-          {"t": "رسوم استيراد + ضرائب غير مستردة"},
-          {"t": "تكاليف إعداد الموقع (تجهيز وتركيب)"},
-          {"t": "أتعاب مهنية للتركيب"},
-          {"t": "تكلفة تفكيك/إزالة (مخصص حسب IAS 37)"}
-        ]},
-        {"t": "قياس لاحق — اختيار السياسة", "c": [
-          {"t": "نموذج التكلفة: التكلفة − مجمع الاستهلاك − خسائر الهبوط"},
-          {"t": "نموذج إعادة التقييم: القيمة العادلة − الاستهلاك اللاحق − الهبوط"}
-        ]},
-        {"t": "الاستهلاك", "c": [
-          {"t": "قيمة قابلة للاستهلاك = التكلفة − القيمة المتبقية"},
-          {"t": "العمر الإنتاجي + طريقة الاستهلاك يُراجعان سنويًا"},
-          {"t": "الأرض لا تُستهلك؛ المباني تُستهلك"},
-          {"t": "المكوّنات المهمة تُستهلك كل واحد لوحده"}
-        ]},
-        {"t": "إعادة التقييم", "c": [
-          {"t": "الزيادة → دخل شامل آخر (فائض إعادة تقييم)"},
-          {"t": "النقص → مصروف، إلا بقدر ما يمسح فائض سابق لنفس الأصل"},
-          {"t": "الفائض يُحوّل لأرباح مدورة عند الاستبعاد"},
-          {"t": "لازم كل الأصول في نفس الفئة تُعاد تقييمها"}
-        ]},
-        {"t": "الاستبعاد", "c": [
-          {"t": "الربح/الخسارة = صافي المتحصلات − القيمة الدفترية"},
-          {"t": "مش إيراد، يظهر في قائمة الدخل كبند منفصل"}
-        ]}
-      ]}
-    ],
-    "steps": [
-      {"t": "p", "x": "الخطوات العملية بالترتيب:"},
-      {"t": "table", "head": ["المرحلة", "القاعدة", "ملاحظة عملية"],
-       "rows": [
-         ["الاعتراف", "منافع مستقبلية محتملة + تكلفة موثوقة", "قطع الغيار الدورية اللي بتتغير كل فترة تُرسمل لو عمرها أكثر من سنة"],
-         ["القياس الابتدائي", "التكلفة عند الشراء", "التكاليف الإدارية العامة والتدريب مش جزء من التكلفة"],
-         ["الاهلاك", "من تاريخ جاهزية الاستخدام", "مش من تاريخ الشراء — شهر الشراء بيختلف عن شهر الجاهزية"],
-         ["المراجعة", "العمر والطريقة والقيمة المتبقية سنويًا", "تغييرها تغيير في التقدير، بأثر مستقبلي، مش تصحيح فترة سابقة"],
-         ["إعادة التقييم", "للقيمة العادلة في تاريخ إعادة التقييم", "تطبق على فئة كاملة، والفائض يروح دخل شامل آخر"],
-         ["الإفصاح", "الأرضي والتفصيل حسب الفئة", "سياسة القياس، طرق الاستهلاك، أعمار، أرصدة أول/آخر الفترة"]
-       ]},
-      {"t": "p", "x": "نقطة الامتحان الكبيرة: مكونات الأصل (components). لو جزء من الأصل له عمر إنتاجي مختلف (زي محرك الطائرة أو سطح المبنى)، لازم يتستهلك لوحده. وإحلال جزء جديد: يتحسب أصل جديد ويُستبعد الجزء القديم بصافي قيمته الدفترية."},
-      {"t": "p", "x": "تكلفة الإقراض على أصل مؤهل (IAS 23) بتتضاف للتكلفة — دي نقطة بتتقاطع مع IAS 16 كتير في الامتحان."}
-    ],
-    "examples": [
-      {"t": "p", "x": "مثال ١ — تجميع التكلفة"},
-      {"t": "p", "x": "ماكينة: سعر الشراء ٥٠٠٠٠٠ بعد خصم ٢٠٠٠٠، رسوم شحن ١٥٠٠٠، تركيب ٢٥٠٠٠، تدريب العمال ١٠٠٠٠، تكلفة إزالة أساس قديم ٨٠٠٠، مصاريف إدارية ١٢٠٠٠."},
-      {"t": "calc", "x": [["صافي سعر الشراء", "٥٠٠٠٠٠"], ["شحن", "١٥٠٠٠"], ["تركيب", "٢٥٠٠٠"], ["إزالة الأساس (التزام)", "٨٠٠٠"], ["التدريب + إداري (مصروف)", "—"], ["التكلفة الرأسمالية", "٥٤٨٠٠٠"]]},
-      {"t": "je", "x": [["ماكينات", "٥٤٨٠٠٠", ""], ["مصروفات (تدريب + إداري)", "٢٢٠٠٠", ""], ["نقدية/دائنين", "", "٥٧٠٠٠٠"]]},
-      {"t": "p", "x": "مثال ٢ — استهلاك بمكونات"},
-      {"t": "p", "x": "مبنى تكلفته ٢٠٠٠٠٠٠، عمر ٤٠ سنة، وقيمة متبقية ٠. السطح (٣٠٠٠٠٠) له عمر ٢٠ سنة، والمصعد (٢٠٠٠٠٠) عمره ١٠ سنين."},
-      {"t": "calc", "x": [["الهيكل ١٥٠٠٠٠٠ ÷ ٤٠", "٣٧٥٠٠"], ["السطح ٣٠٠٠٠٠ ÷ ٢٠", "١٥٠٠٠"], ["المصعد ٢٠٠٠٠٠ ÷ ١٠", "٢٠٠٠٠"], ["الاستهلاك السنوي", "٧٢٥٠٠"]]},
-      {"t": "p", "x": "مثال ٣ — إعادة التقييم"},
-      {"t": "p", "x": "أصل تكلفته ١٠٠٠٠٠، مجمع استهلاكه ٤٠٠٠٠ (قيمة دفترية ٦٠٠٠٠). أعيد تقييمه لـ٩٠٠٠٠."},
-      {"t": "calc", "x": [["القيمة الدفترية", "٦٠٠٠٠"], ["القيمة العادلة", "٩٠٠٠٠"], ["فائض إعادة تقييم", "٣٠٠٠٠"]]},
-      {"t": "je", "x": [["مجمع الاستهلاك", "٤٠٠٠٠", ""], ["الأصل", "", "٦٠٠٠٠"], ["فائض إعادة تقييم (OCI)", "", "١٠٠٠٠"]]},
-      {"t": "p", "x": "القيد أعلاه بطريقة إلغاء المجمع (الأصل يبقى بـ٩٠٠٠٠). لو بعدها القيمة العادلة نزلت لـ٧٥٠٠٠، النقص ١٥٠٠٠ يُخصم من الفائض أولًا ثم الباقي مصروف."},
-      {"t": "p", "x": "مثال ٤ — استبعاد"},
-      {"t": "p", "x": "أصل تكلفته ٥٠٠٠٠ ومجمع استهلاكه ٣٨٠٠٠، اتباع بـ٩٠٠٠."},
-      {"t": "calc", "x": [["صافي المتحصلات", "٩٠٠٠"], ["القيمة الدفترية", "(١٢٠٠٠)"], ["خسارة استبعاد", "(٣٠٠٠)"]]}
-    ],
-    "mistakes": [
-      {"t": "ul", "x": [
-        "رسملة التدريب والمصاريف الإدارية — مش جزء من تكلفة الأصل.",
-        "بدء الاستهلاك من تاريخ الشراء بدل تاريخ الجاهزية للاستخدام.",
-        "نسيان القيمة المتبقية في معادلة الاستهلاك.",
-        "إعادة تقييم أصل واحد بس في الفئة — المعيار يفرض الفئة كاملة.",
-        "تحويل فائض إعادة التقييم لأرباح مدورة فورًا — التحويل بيحصل عند الاستبعاد أو بالتدريج مع الاستهلاك (سياسة).",
-        "احتساب ربح بيع الأصل كإيراد في قائمة الدخل بدل بند استبعاد منفصل."
-      ]}
+ "id": "IAS 16",
+ "slug": "ias-16",
+ "ar_title": "الممتلكات والآلات والمعدات",
+ "en_title": "Property, Plant and Equipment",
+ "ar_sub": "إمتى تبقى أصل، وبكام تتقاس، وإزاي تتحسب تكلفة الاستهلاك",
+ "en_sub": "when it is an asset, what it is measured at, and how depreciation really works",
+ "ar_full": "IAS 16 — الممتلكات والآلات والمعدات",
+ "en_full": "IAS 16 — Property, Plant and Equipment",
+ "ar_desc": "شرح مفصل لمعيار IAS 16: الفكرة، شجرة المفاهيم، الاعتراف والقياس والاستهلاك وإعادة التقييم، أمثلة محلولة، وأخطاء الامتحان.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IAS 16 بيحكم الأصول الملموسة اللي بتحتفظ بيها للاستخدام في الإنتاج أو الخدمة أو التأجير، وليس للبيع في سياق العمل العادي. الفكرة الأساسية إن الأصل ده «طاقة إنتاجية» بتستهلكها مع الوقت، فالمحاسبة لازم تنقل جزء من تكلفته لمصروف كل فترة بدل ما تتحمّله كله مرة واحدة."
+   },
+   {
+    "t": "p",
+    "x": "المعيار بيدور حول ٣ أسئلة: هل ده أصل أصلًا (اعتراف)؟ بكام أقيسه أول مرة (قياس ابتدائي)؟ وإزاي أعدّله بعدين (استهلاك، إعادة تقييم، إطفاء بعد الاستبعاد)؟"
+   },
+   {
+    "t": "p",
+    "x": "شرط الاعتراف: منافع اقتصادية مستقبلية محتملة + تكلفة يمكن قياسها بشكل موثوق. القيمة الحدية (materiality) بتطبق من المعيار نفسه: أدوات صغيرة زي السكين والمقص ممكن تكون مصروف فورًا لو المعيار مش بيجبرك ترسملها — بس لازم سياسة ثابتة."
+   },
+   {
+    "t": "note",
+    "x": "قاعدة ذهنية: التكلفة = كل ما لزم لجعل الأصل في مكانه وحالته القادرة على العمل، وليس فقط ثمن الشراء. وكل ما بعد التشغيل التشغيلي يبقى مصروف."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "تكلفة الشراء",
+      "c": [
+       {
+        "t": "سعر الشراء بعد خصومات"
+       },
+       {
+        "t": "رسوم استيراد + ضرائب غير مستردة"
+       },
+       {
+        "t": "تكاليف إعداد الموقع (تجهيز وتركيب)"
+       },
+       {
+        "t": "أتعاب مهنية للتركيب"
+       },
+       {
+        "t": "تكلفة تفكيك/إزالة (مخصص حسب IAS 37)"
+       }
+      ]
+     },
+     {
+      "t": "قياس لاحق — اختيار السياسة",
+      "c": [
+       {
+        "t": "نموذج التكلفة: التكلفة − مجمع الاستهلاك − خسائر الهبوط"
+       },
+       {
+        "t": "نموذج إعادة التقييم: القيمة العادلة − الاستهلاك اللاحق − الهبوط"
+       }
+      ]
+     },
+     {
+      "t": "الاستهلاك",
+      "c": [
+       {
+        "t": "قيمة قابلة للاستهلاك = التكلفة − القيمة المتبقية"
+       },
+       {
+        "t": "العمر الإنتاجي + طريقة الاستهلاك يُراجعان سنويًا"
+       },
+       {
+        "t": "الأرض لا تُستهلك؛ المباني تُستهلك"
+       },
+       {
+        "t": "المكوّنات المهمة تُستهلك كل واحد لوحده"
+       }
+      ]
+     },
+     {
+      "t": "إعادة التقييم",
+      "c": [
+       {
+        "t": "الزيادة → دخل شامل آخر (فائض إعادة تقييم)"
+       },
+       {
+        "t": "النقص → مصروف، إلا بقدر ما يمسح فائض سابق لنفس الأصل"
+       },
+       {
+        "t": "الفائض يُحوّل لأرباح مدورة عند الاستبعاد"
+       },
+       {
+        "t": "لازم كل الأصول في نفس الفئة تُعاد تقييمها"
+       }
+      ]
+     },
+     {
+      "t": "الاستبعاد",
+      "c": [
+       {
+        "t": "الربح/الخسارة = صافي المتحصلات − القيمة الدفترية"
+       },
+       {
+        "t": "مش إيراد، يظهر في قائمة الدخل كبند منفصل"
+       }
+      ]
+     }
     ]
-  },
-  "en": {
-    "idea": [
-      {"t": "p", "x": "IAS 16 governs tangible assets held for use in production, supply of services or rental, not for sale in the ordinary course of business. The core idea is that an asset is productive capacity consumed over time, so part of its cost must be charged to each period rather than all at once."},
-      {"t": "p", "x": "The standard answers three questions: is it an asset at all (recognition)? what do I measure it at first (initial measurement)? and how do I carry it afterwards (depreciation, revaluation, derecognition)?"},
-      {"t": "p", "x": "Recognition requires probable future economic benefits plus a cost that can be measured reliably. Materiality still applies: small items can be expensed if the policy is consistent."},
-      {"t": "note", "x": "Rule of thumb: cost is everything needed to bring the asset to the location and condition for its intended use, not just the invoice price. Anything after it is operating is an expense."}
+   }
+  ],
+  "steps": [
+   {
+    "t": "p",
+    "x": "الخطوات العملية بالترتيب:"
+   },
+   {
+    "t": "table",
+    "head": [
+     "المرحلة",
+     "القاعدة",
+     "ملاحظة عملية"
     ],
-    "tree": [
-      {"t": "tree", "x": [
-        {"t": "Cost of acquisition", "c": [
-          {"t": "Purchase price net of trade discounts"},
-          {"t": "Import duties and non-refundable taxes"},
-          {"t": "Site preparation and installation"},
-          {"t": "Professional fees to get it working"},
-          {"t": "Dismantling and restoration provision (IAS 37)"}
-        ]},
-        {"t": "Subsequent measurement — a policy choice", "c": [
-          {"t": "Cost model: cost less accumulated depreciation less impairment"},
-          {"t": "Revaluation model: fair value less later depreciation less impairment"}
-        ]},
-        {"t": "Depreciation", "c": [
-          {"t": "Depreciable amount = cost less residual value"},
-          {"t": "Useful life and method reviewed annually"},
-          {"t": "Land is not depreciated; buildings are"},
-          {"t": "Significant components are depreciated separately"}
-        ]},
-        {"t": "Revaluation", "c": [
-          {"t": "Increase goes to other comprehensive income (revaluation surplus)"},
-          {"t": "Decrease is an expense, except to reverse a previous surplus on that asset"},
-          {"t": "Surplus transferred to retained earnings on derecognition"},
-          {"t": "A whole class must be revalued together"}
-        ]},
-        {"t": "Derecognition", "c": [
-          {"t": "Gain or loss = net proceeds less carrying amount"},
-          {"t": "Not revenue; shown separately in profit or loss"}
-        ]}
-      ]}
-    ],
-    "steps": [
-      {"t": "p", "x": "The practical sequence:"},
-      {"t": "table", "head": ["Stage", "Rule", "Practical note"],
-       "rows": [
-         ["Recognition", "Probable benefits plus reliable cost", "Replacement parts with a life over one year are capitalised"],
-         ["Initial measurement", "Cost at acquisition", "Administration and staff training are never capitalised"],
-         ["Depreciation", "From the date it is available for use", "Not from the purchase date"],
-         ["Annual review", "Life, method and residual value", "Changes are estimates, applied prospectively"],
-         ["Revaluation", "To fair value at the revaluation date", "Whole class, surplus to OCI"],
-         ["Disclosure", "Detailed by class", "Measurement policy, methods, lives, opening and closing balances"]
-       ]},
-      {"t": "p", "x": "The big exam point is components. If a part of an asset has a different useful life, such as an aircraft engine or a building roof, it is depreciated separately. When a component is replaced, the new one is capitalised and the old one is derecognised at its carrying amount."},
-      {"t": "p", "x": "Borrowing costs on a qualifying asset (IAS 23) are capitalised into cost. That crossover appears in exams often."}
-    ],
-    "examples": [
-      {"t": "p", "x": "Example 1 — building up the cost"},
-      {"t": "p", "x": "A machine: purchase price 500,000 after a 20,000 discount, freight 15,000, installation 25,000, staff training 10,000, cost of removing an old foundation 8,000, administration 12,000."},
-      {"t": "calc", "x": [["Net purchase price", "500,000"], ["Freight", "15,000"], ["Installation", "25,000"], ["Removal obligation", "8,000"], ["Training and admin (expensed)", "—"], ["Capitalised cost", "548,000"]]},
-      {"t": "je", "x": [["Plant and machinery", "548,000", ""], ["Expenses (training and admin)", "22,000", ""], ["Cash / payables", "", "570,000"]]},
-      {"t": "p", "x": "Example 2 — depreciation by component"},
-      {"t": "p", "x": "A building costs 2,000,000 with a 40-year life and nil residual value. The roof (300,000) lasts 20 years and the lift (200,000) lasts 10 years."},
-      {"t": "calc", "x": [["Structure 1,500,000 / 40", "37,500"], ["Roof 300,000 / 20", "15,000"], ["Lift 200,000 / 10", "20,000"], ["Annual depreciation", "72,500"]]},
-      {"t": "p", "x": "Example 3 — revaluation"},
-      {"t": "p", "x": "An asset costs 100,000 with accumulated depreciation of 40,000 (carrying amount 60,000). It is revalued to 90,000."},
-      {"t": "calc", "x": [["Carrying amount", "60,000"], ["Fair value", "90,000"], ["Revaluation surplus", "30,000"]]},
-      {"t": "je", "x": [["Accumulated depreciation", "40,000", ""], ["Asset", "", "60,000"], ["Revaluation surplus (OCI)", "", "10,000"]]},
-      {"t": "p", "x": "That journal uses the elimination method, leaving the asset at 90,000. If fair value later fell to 75,000, the 15,000 decrease is charged against the surplus first and any excess to profit or loss."},
-      {"t": "p", "x": "Example 4 — disposal"},
-      {"t": "p", "x": "An asset costing 50,000 with accumulated depreciation of 38,000 is sold for 9,000."},
-      {"t": "calc", "x": [["Net proceeds", "9,000"], ["Carrying amount", "(12,000)"], ["Loss on disposal", "(3,000)"]]}
-    ],
-    "mistakes": [
-      {"t": "ul", "x": [
-        "Capitalising training and administration — neither is part of cost.",
-        "Starting depreciation at the purchase date instead of the date available for use.",
-        "Forgetting residual value in the depreciable amount.",
-        "Revaluing a single asset rather than the whole class.",
-        "Transferring the revaluation surplus to retained earnings immediately; it happens on derecognition or gradually as the asset is used.",
-        "Showing a gain on disposal as revenue instead of a separate line in profit or loss."
-      ]}
+    "rows": [
+     [
+      "الاعتراف",
+      "منافع مستقبلية محتملة + تكلفة موثوقة",
+      "قطع الغيار الدورية اللي بتتغير كل فترة تُرسمل لو عمرها أكثر من سنة"
+     ],
+     [
+      "القياس الابتدائي",
+      "التكلفة عند الشراء",
+      "التكاليف الإدارية العامة والتدريب مش جزء من التكلفة"
+     ],
+     [
+      "الاهلاك",
+      "من تاريخ جاهزية الاستخدام",
+      "مش من تاريخ الشراء — شهر الشراء بيختلف عن شهر الجاهزية"
+     ],
+     [
+      "المراجعة",
+      "العمر والطريقة والقيمة المتبقية سنويًا",
+      "تغييرها تغيير في التقدير، بأثر مستقبلي، مش تصحيح فترة سابقة"
+     ],
+     [
+      "إعادة التقييم",
+      "للقيمة العادلة في تاريخ إعادة التقييم",
+      "تطبق على فئة كاملة، والفائض يروح دخل شامل آخر"
+     ],
+     [
+      "الإفصاح",
+      "الأرضي والتفصيل حسب الفئة",
+      "سياسة القياس، طرق الاستهلاك، أعمار، أرصدة أول/آخر الفترة"
+     ]
     ]
-  }
+   },
+   {
+    "t": "p",
+    "x": "نقطة الامتحان الكبيرة: مكونات الأصل (components). لو جزء من الأصل له عمر إنتاجي مختلف (زي محرك الطائرة أو سطح المبنى)، لازم يتستهلك لوحده. وإحلال جزء جديد: يتحسب أصل جديد ويُستبعد الجزء القديم بصافي قيمته الدفترية."
+   },
+   {
+    "t": "p",
+    "x": "تكلفة الإقراض على أصل مؤهل (IAS 23) بتتضاف للتكلفة — دي نقطة بتتقاطع مع IAS 16 كتير في الامتحان."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — تجميع التكلفة"
+   },
+   {
+    "t": "p",
+    "x": "ماكينة: سعر الشراء ٥٠٠٠٠٠ بعد خصم ٢٠٠٠٠، رسوم شحن ١٥٠٠٠، تركيب ٢٥٠٠٠، تدريب العمال ١٠٠٠٠، تكلفة إزالة أساس قديم ٨٠٠٠، مصاريف إدارية ١٢٠٠٠."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "صافي سعر الشراء",
+      "٥٠٠٠٠٠"
+     ],
+     [
+      "شحن",
+      "١٥٠٠٠"
+     ],
+     [
+      "تركيب",
+      "٢٥٠٠٠"
+     ],
+     [
+      "إزالة الأساس (التزام)",
+      "٨٠٠٠"
+     ],
+     [
+      "التدريب + إداري (مصروف)",
+      "—"
+     ],
+     [
+      "التكلفة الرأسمالية",
+      "٥٤٨٠٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "je",
+    "x": [
+     [
+      "ماكينات",
+      "٥٤٨٠٠٠",
+      ""
+     ],
+     [
+      "مصروفات (تدريب + إداري)",
+      "٢٢٠٠٠",
+      ""
+     ],
+     [
+      "نقدية/دائنين",
+      "",
+      "٥٧٠٠٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — استهلاك بمكونات"
+   },
+   {
+    "t": "p",
+    "x": "مبنى تكلفته ٢٠٠٠٠٠٠، عمر ٤٠ سنة، وقيمة متبقية ٠. السطح (٣٠٠٠٠٠) له عمر ٢٠ سنة، والمصعد (٢٠٠٠٠٠) عمره ١٠ سنين."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "الهيكل ١٥٠٠٠٠٠ ÷ ٤٠",
+      "٣٧٥٠٠"
+     ],
+     [
+      "السطح ٣٠٠٠٠٠ ÷ ٢٠",
+      "١٥٠٠٠"
+     ],
+     [
+      "المصعد ٢٠٠٠٠٠ ÷ ١٠",
+      "٢٠٠٠٠"
+     ],
+     [
+      "الاستهلاك السنوي",
+      "٧٢٥٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "مثال ٣ — إعادة التقييم"
+   },
+   {
+    "t": "p",
+    "x": "أصل تكلفته ١٠٠٠٠٠، مجمع استهلاكه ٤٠٠٠٠ (قيمة دفترية ٦٠٠٠٠). أعيد تقييمه لـ٩٠٠٠٠."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "القيمة الدفترية",
+      "٦٠٠٠٠"
+     ],
+     [
+      "القيمة العادلة",
+      "٩٠٠٠٠"
+     ],
+     [
+      "فائض إعادة تقييم",
+      "٣٠٠٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "je",
+    "x": [
+     [
+      "مجمع الاستهلاك",
+      "٤٠٠٠٠",
+      ""
+     ],
+     [
+      "الأصل",
+      "",
+      "٦٠٠٠٠"
+     ],
+     [
+      "فائض إعادة تقييم (OCI)",
+      "",
+      "١٠٠٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "القيد أعلاه بطريقة إلغاء المجمع (الأصل يبقى بـ٩٠٠٠٠). لو بعدها القيمة العادلة نزلت لـ٧٥٠٠٠، النقص ١٥٠٠٠ يُخصم من الفائض أولًا ثم الباقي مصروف."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٤ — استبعاد"
+   },
+   {
+    "t": "p",
+    "x": "أصل تكلفته ٥٠٠٠٠ ومجمع استهلاكه ٣٨٠٠٠، اتباع بـ٩٠٠٠."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "صافي المتحصلات",
+      "٩٠٠٠"
+     ],
+     [
+      "القيمة الدفترية",
+      "(١٢٠٠٠)"
+     ],
+     [
+      "خسارة استبعاد",
+      "(٣٠٠٠)"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "رسملة التدريب والمصاريف الإدارية — مش جزء من تكلفة الأصل.",
+     "بدء الاستهلاك من تاريخ الشراء بدل تاريخ الجاهزية للاستخدام.",
+     "نسيان القيمة المتبقية في معادلة الاستهلاك.",
+     "إعادة تقييم أصل واحد بس في الفئة — المعيار يفرض الفئة كاملة.",
+     "تحويل فائض إعادة التقييم لأرباح مدورة فورًا — التحويل بيحصل عند الاستبعاد أو بالتدريج مع الاستهلاك (سياسة).",
+     "احتساب ربح بيع الأصل كإيراد في قائمة الدخل بدل بند استبعاد منفصل."
+    ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) النطاق والتكلفة الأولية"
+   },
+   {
+    "t": "p",
+    "x": "المعيار يغطي الممتلكات والآلات والمعدات: أصول ملموسة محتفظ بها للاستخدام في الإنتاج أو تقديم السلع/الخدمات أو للتأجير أو للأغراض الإدارية، ومتوقع استخدامها أكثر من فترة واحدة."
+   },
+   {
+    "t": "p",
+    "x": "التكلفة تشمل: سعر الشراء بعد الخصومات + الرسوم الجمركية غير المستردة + التكاليف المباشرة لجلب الأصل للموقع والحالة + تقدير تكاليف التفكيك والترميم (IAS 37)."
+   },
+   {
+    "t": "p",
+    "x": "لا تشمل: تكاليف فتح منشأة جديدة، تكاليف تدريب، خسائر أولية، ومصروفات إدارية عامة."
+   },
+   {
+    "t": "p",
+    "x": "مثال: آلة بثمن 1,000,000 + نقل وتركيب 50,000 + تفكيك مستقبلي مخصوم 30,000 ⇒ التكلفة 1,080,000."
+   },
+   {
+    "t": "h3",
+    "x": "2) الاعتراف والاستهلاك: المكونات"
+   },
+   {
+    "t": "p",
+    "x": "يُعترف بالأصل عند تحقق منافع اقتصادية مستقبلية وقياس موثوق للتكلفة. تُستهلك المكونات الجوهرية منفردة لو كانت لها أعمار أو أنماط استهلاك مختلفة (مثل جسم الطائرة والمحركات)."
+   },
+   {
+    "t": "p",
+    "x": "طريقة القسط الثابت أو المتناقص أو وحدات الإنتاج، حسب نمط استهلاك المنافع. القيمة المتبقية والأعمار تُراجع سنويًا."
+   },
+   {
+    "t": "p",
+    "x": "مثال: طائرة 100,000,000 منها محركات 30,000,000 بعمر 10 سنوات والجسم 20 سنة ⇒ إهلاك مختلف لكل مكوّن."
+   },
+   {
+    "t": "h3",
+    "x": "3) تاريخ بدء الاستهلاك ووقف الاستهلاك"
+   },
+   {
+    "t": "p",
+    "x": "يبدأ الاستهلاك عندما يكون الأصل جاهزًا للاستخدام المقصود، لا عند بدء التشغيل الفعلي. يتوقف عند تصنيفه كأصل محتفظ به للبيع (IFRS 5) أو عند إلغاء الاعتراف."
+   },
+   {
+    "t": "p",
+    "x": "الأرض لا تُستهلك؛ المباني تُستهلك."
+   },
+   {
+    "t": "p",
+    "x": "مثال: مصنع اكتمل في ديسمبر ولم يبدأ الإنتاج في مارس ⇒ الإهلاك يبدأ في ديسمبر."
+   },
+   {
+    "t": "h3",
+    "x": "4) نموذج التكلفة ونموذج إعادة التقييم"
+   },
+   {
+    "t": "p",
+    "x": "نموذج التكلفة: التكلفة ناقص الإهلاك المتراكم وخسائر الاضمحلال."
+   },
+   {
+    "t": "p",
+    "x": "نموذج إعادة التقييم: القيمة العادلة في تاريخ إعادة التقييم ناقص الإهلاك اللاحق. يُطبق على فئة كاملة من الأصول (لا على أصل منفرد)."
+   },
+   {
+    "t": "p",
+    "x": "إعادة التقييم تُجرى بانتظام بما يكفي لتفادي فرق جوهري عن القيمة الدفترية."
+   },
+   {
+    "t": "p",
+    "x": "مثال: فئة «مباني» تُعاد تقييمها كل 3 سنوات ⇒ يجب إعادة تقييم كل المباني في الفئة، لا مبنى واحد."
+   },
+   {
+    "t": "h3",
+    "x": "5) معالجة الزيادة والنقص في إعادة التقييم"
+   },
+   {
+    "t": "p",
+    "x": "الزيادة: تُعترف في OCI وتُجمَّع في «فائض إعادة التقييم» ضمن حقوق الملكية، إلا بالقدر الذي يعكس نقصًا سابقًا معترفًا به في الربح."
+   },
+   {
+    "t": "p",
+    "x": "النقص: يُعترف في الربح، إلا بالقدر الذي يعكس زيادة سابقة في فائض إعادة التقييم الخاص بنفس الأصل ⇒ يُخصم من الفائض في OCI."
+   },
+   {
+    "t": "p",
+    "x": "فائض إعادة التقييم لا يُوزع كتوزيعات؛ يمكن تحويله للأرباح المحتجزة عند تحققه (عند البيع أو الاستخدام)."
+   },
+   {
+    "t": "p",
+    "x": "مثال: أرض دفتريها 500,000 أُعيد تقييمها بـ700,000 ⇒ OCI 200,000. لو انخفضت بعدها لـ620,000 ⇒ نقص 80,000 يُخصم من الفائض، لا من الربح."
+   },
+   {
+    "t": "h3",
+    "x": "6) الإهلاك بعد إعادة التقييم"
+   },
+   {
+    "t": "p",
+    "x": "يُحسب الإهلاك على القيمة العادلة الجديدة ناقص القيمة المتبقية، على العمر المتبقي. يُفصح عن إجمالي القيمة الدفترية والإهلاك المتراكم."
+   },
+   {
+    "t": "p",
+    "x": "عند البيع، يُنقل رصيد فائض إعادة التقييم إلى الأرباح المحتجزة (ليس عبر الربح)."
+   },
+   {
+    "t": "p",
+    "x": "مثال: مبنى أُعيد تقييمه بـ1,200,000 وعمره المتبقي 20 سنة ⇒ إهلاك 60,000 سنويًا."
+   },
+   {
+    "t": "h3",
+    "x": "7) إلغاء الاعتراف"
+   },
+   {
+    "t": "p",
+    "x": "يُلغى الاعتراف عند التخلص من الأصل أو عند عدم توقع منافع اقتصادية مستقبلية. الربح/الخسارة = صافي عائدات البيع − القيمة الدفترية، ويُعترف به في الربح."
+   },
+   {
+    "t": "p",
+    "x": "مثال: بيع آلة بـ250,000 وقيمتها الدفترية 200,000 ⇒ ربح 50,000 في الربح."
+   },
+   {
+    "t": "h3",
+    "x": "8) الإفصاحات"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح: أساس القياس، طرق وأعمار الإهلاك، إجمالي القيمة الدفترية والإهلاك المتراكم، مطابقة الرصيد الافتتاحي والختامي (إضافات، استبعادات، إعادة تقييم، اضمحلال)، القيود على الملكية، والالتزامات التعاقدية لشراء أصول."
+   },
+   {
+    "t": "p",
+    "x": "للأصول المعاد تقييمها: تاريخ التقييم، والطريقة، وما إذا كان مقيّمًا مستقلاً."
+   },
+   {
+    "t": "h3",
+    "x": "9) أخطاء الامتحان المتكررة"
+   },
+   {
+    "t": "p",
+    "x": "بدء الإهلاك عند التشغيل بدلًا من الجهوزية، إغفال مكونات ذات أعمار مختلفة، ورسملة تكاليف التدريب أو الخسائر الأولية."
+   },
+   {
+    "t": "p",
+    "x": "الخلط بين معالجة الزيادة والنقص في إعادة التقييم، وإغفال مراجعة القيمة المتبقية سنويًا."
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IAS 16 governs tangible assets held for use in production, supply of services or rental, not for sale in the ordinary course of business. The core idea is that an asset is productive capacity consumed over time, so part of its cost must be charged to each period rather than all at once."
+   },
+   {
+    "t": "p",
+    "x": "The standard answers three questions: is it an asset at all (recognition)? what do I measure it at first (initial measurement)? and how do I carry it afterwards (depreciation, revaluation, derecognition)?"
+   },
+   {
+    "t": "p",
+    "x": "Recognition requires probable future economic benefits plus a cost that can be measured reliably. Materiality still applies: small items can be expensed if the policy is consistent."
+   },
+   {
+    "t": "note",
+    "x": "Rule of thumb: cost is everything needed to bring the asset to the location and condition for its intended use, not just the invoice price. Anything after it is operating is an expense."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "Cost of acquisition",
+      "c": [
+       {
+        "t": "Purchase price net of trade discounts"
+       },
+       {
+        "t": "Import duties and non-refundable taxes"
+       },
+       {
+        "t": "Site preparation and installation"
+       },
+       {
+        "t": "Professional fees to get it working"
+       },
+       {
+        "t": "Dismantling and restoration provision (IAS 37)"
+       }
+      ]
+     },
+     {
+      "t": "Subsequent measurement — a policy choice",
+      "c": [
+       {
+        "t": "Cost model: cost less accumulated depreciation less impairment"
+       },
+       {
+        "t": "Revaluation model: fair value less later depreciation less impairment"
+       }
+      ]
+     },
+     {
+      "t": "Depreciation",
+      "c": [
+       {
+        "t": "Depreciable amount = cost less residual value"
+       },
+       {
+        "t": "Useful life and method reviewed annually"
+       },
+       {
+        "t": "Land is not depreciated; buildings are"
+       },
+       {
+        "t": "Significant components are depreciated separately"
+       }
+      ]
+     },
+     {
+      "t": "Revaluation",
+      "c": [
+       {
+        "t": "Increase goes to other comprehensive income (revaluation surplus)"
+       },
+       {
+        "t": "Decrease is an expense, except to reverse a previous surplus on that asset"
+       },
+       {
+        "t": "Surplus transferred to retained earnings on derecognition"
+       },
+       {
+        "t": "A whole class must be revalued together"
+       }
+      ]
+     },
+     {
+      "t": "Derecognition",
+      "c": [
+       {
+        "t": "Gain or loss = net proceeds less carrying amount"
+       },
+       {
+        "t": "Not revenue; shown separately in profit or loss"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "p",
+    "x": "The practical sequence:"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Stage",
+     "Rule",
+     "Practical note"
+    ],
+    "rows": [
+     [
+      "Recognition",
+      "Probable benefits plus reliable cost",
+      "Replacement parts with a life over one year are capitalised"
+     ],
+     [
+      "Initial measurement",
+      "Cost at acquisition",
+      "Administration and staff training are never capitalised"
+     ],
+     [
+      "Depreciation",
+      "From the date it is available for use",
+      "Not from the purchase date"
+     ],
+     [
+      "Annual review",
+      "Life, method and residual value",
+      "Changes are estimates, applied prospectively"
+     ],
+     [
+      "Revaluation",
+      "To fair value at the revaluation date",
+      "Whole class, surplus to OCI"
+     ],
+     [
+      "Disclosure",
+      "Detailed by class",
+      "Measurement policy, methods, lives, opening and closing balances"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "The big exam point is components. If a part of an asset has a different useful life, such as an aircraft engine or a building roof, it is depreciated separately. When a component is replaced, the new one is capitalised and the old one is derecognised at its carrying amount."
+   },
+   {
+    "t": "p",
+    "x": "Borrowing costs on a qualifying asset (IAS 23) are capitalised into cost. That crossover appears in exams often."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — building up the cost"
+   },
+   {
+    "t": "p",
+    "x": "A machine: purchase price 500,000 after a 20,000 discount, freight 15,000, installation 25,000, staff training 10,000, cost of removing an old foundation 8,000, administration 12,000."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Net purchase price",
+      "500,000"
+     ],
+     [
+      "Freight",
+      "15,000"
+     ],
+     [
+      "Installation",
+      "25,000"
+     ],
+     [
+      "Removal obligation",
+      "8,000"
+     ],
+     [
+      "Training and admin (expensed)",
+      "—"
+     ],
+     [
+      "Capitalised cost",
+      "548,000"
+     ]
+    ]
+   },
+   {
+    "t": "je",
+    "x": [
+     [
+      "Plant and machinery",
+      "548,000",
+      ""
+     ],
+     [
+      "Expenses (training and admin)",
+      "22,000",
+      ""
+     ],
+     [
+      "Cash / payables",
+      "",
+      "570,000"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — depreciation by component"
+   },
+   {
+    "t": "p",
+    "x": "A building costs 2,000,000 with a 40-year life and nil residual value. The roof (300,000) lasts 20 years and the lift (200,000) lasts 10 years."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Structure 1,500,000 / 40",
+      "37,500"
+     ],
+     [
+      "Roof 300,000 / 20",
+      "15,000"
+     ],
+     [
+      "Lift 200,000 / 10",
+      "20,000"
+     ],
+     [
+      "Annual depreciation",
+      "72,500"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — revaluation"
+   },
+   {
+    "t": "p",
+    "x": "An asset costs 100,000 with accumulated depreciation of 40,000 (carrying amount 60,000). It is revalued to 90,000."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Carrying amount",
+      "60,000"
+     ],
+     [
+      "Fair value",
+      "90,000"
+     ],
+     [
+      "Revaluation surplus",
+      "30,000"
+     ]
+    ]
+   },
+   {
+    "t": "je",
+    "x": [
+     [
+      "Accumulated depreciation",
+      "40,000",
+      ""
+     ],
+     [
+      "Asset",
+      "",
+      "60,000"
+     ],
+     [
+      "Revaluation surplus (OCI)",
+      "",
+      "10,000"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "That journal uses the elimination method, leaving the asset at 90,000. If fair value later fell to 75,000, the 15,000 decrease is charged against the surplus first and any excess to profit or loss."
+   },
+   {
+    "t": "p",
+    "x": "Example 4 — disposal"
+   },
+   {
+    "t": "p",
+    "x": "An asset costing 50,000 with accumulated depreciation of 38,000 is sold for 9,000."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Net proceeds",
+      "9,000"
+     ],
+     [
+      "Carrying amount",
+      "(12,000)"
+     ],
+     [
+      "Loss on disposal",
+      "(3,000)"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Capitalising training and administration — neither is part of cost.",
+     "Starting depreciation at the purchase date instead of the date available for use.",
+     "Forgetting residual value in the depreciable amount.",
+     "Revaluing a single asset rather than the whole class.",
+     "Transferring the revaluation surplus to retained earnings immediately; it happens on derecognition or gradually as the asset is used.",
+     "Showing a gain on disposal as revenue instead of a separate line in profit or loss."
+    ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Scope and initial cost"
+   },
+   {
+    "t": "p",
+    "x": "The standard covers tangible assets held for use in production or supply of goods and services, for rental to others, or for administrative purposes, expected to be used for more than one period."
+   },
+   {
+    "t": "p",
+    "x": "Cost includes the purchase price net of discounts, non-recoverable import duties, directly attributable costs of bringing the asset to location and condition, and an estimate of dismantling and restoration costs under IAS 37."
+   },
+   {
+    "t": "p",
+    "x": "Excluded: costs of opening a new facility, training, initial operating losses and general administration."
+   },
+   {
+    "t": "p",
+    "x": "Example: a machine at 1,000,000 plus 50,000 of delivery and installation plus a discounted 30,000 restoration obligation costs 1,080,000."
+   },
+   {
+    "t": "h3",
+    "x": "2) Recognition and depreciation of components"
+   },
+   {
+    "t": "p",
+    "x": "Recognise when future economic benefits are probable and cost can be measured reliably. Depreciate significant components separately where they have different useful lives or consumption patterns, as with an aircraft airframe and engines."
+   },
+   {
+    "t": "p",
+    "x": "Use straight-line, reducing balance or units of production to reflect the pattern of benefit. Residual values and useful lives are reviewed annually."
+   },
+   {
+    "t": "p",
+    "x": "Example: a 100,000,000 aircraft with 30,000,000 of engines over ten years and an airframe over twenty is depreciated in two components."
+   },
+   {
+    "t": "h3",
+    "x": "3) When depreciation starts and stops"
+   },
+   {
+    "t": "p",
+    "x": "Depreciation starts when the asset is available for its intended use, not when it is brought into operation, and stops when it is classified as held for sale under IFRS 5 or derecognised."
+   },
+   {
+    "t": "p",
+    "x": "Land is not depreciated; buildings are."
+   },
+   {
+    "t": "p",
+    "x": "Example: a plant completed in December but first operated in March starts depreciating in December."
+   },
+   {
+    "t": "h3",
+    "x": "4) Cost model and revaluation model"
+   },
+   {
+    "t": "p",
+    "x": "Cost model: cost less accumulated depreciation and impairment losses."
+   },
+   {
+    "t": "p",
+    "x": "Revaluation model: fair value at the revaluation date less subsequent depreciation, applied to an entire class of assets rather than a single asset."
+   },
+   {
+    "t": "p",
+    "x": "Revaluations are made with sufficient regularity to avoid a material difference from carrying amount."
+   },
+   {
+    "t": "p",
+    "x": "Example: a buildings class revalued every three years requires every building in that class to be revalued, not one of them."
+   },
+   {
+    "t": "h3",
+    "x": "5) Accounting for revaluation increases and decreases"
+   },
+   {
+    "t": "p",
+    "x": "An increase is recognised in OCI and accumulated in a revaluation surplus within equity, except to the extent it reverses a decrease previously recognised in profit."
+   },
+   {
+    "t": "p",
+    "x": "A decrease goes to profit, except to the extent of a previous surplus on the same asset, which is taken to OCI."
+   },
+   {
+    "t": "p",
+    "x": "The surplus is not distributable; it may be transferred to retained earnings as it is realised through use or disposal."
+   },
+   {
+    "t": "p",
+    "x": "Example: land carried at 500,000 revalued to 700,000 creates 200,000 in OCI; a later fall to 620,000 is an 80,000 decrease against the surplus, not profit."
+   },
+   {
+    "t": "h3",
+    "x": "6) Depreciation after revaluation"
+   },
+   {
+    "t": "p",
+    "x": "Depreciate the new fair value less residual value over the remaining life, and disclose the gross carrying amount and accumulated depreciation."
+   },
+   {
+    "t": "p",
+    "x": "On disposal the remaining surplus is transferred to retained earnings, not through profit."
+   },
+   {
+    "t": "p",
+    "x": "Example: a building revalued to 1,200,000 with twenty years remaining is depreciated at 60,000 a year."
+   },
+   {
+    "t": "h3",
+    "x": "7) Derecognition"
+   },
+   {
+    "t": "p",
+    "x": "Derecognise on disposal or when no future economic benefits are expected. The gain or loss is the net disposal proceeds less the carrying amount, recognised in profit."
+   },
+   {
+    "t": "p",
+    "x": "Example: a machine sold for 250,000 with a carrying amount of 200,000 gives a 50,000 gain."
+   },
+   {
+    "t": "h3",
+    "x": "8) Disclosures"
+   },
+   {
+    "t": "p",
+    "x": "Disclose the measurement basis, depreciation methods and useful lives, gross carrying amount and accumulated depreciation, a reconciliation of opening and closing balances (additions, disposals, revaluation, impairment), restrictions on title and contractual commitments for acquisitions."
+   },
+   {
+    "t": "p",
+    "x": "For revalued assets, disclose the date of revaluation, the method used and whether an independent valuer was involved."
+   },
+   {
+    "t": "h3",
+    "x": "9) Common exam errors"
+   },
+   {
+    "t": "p",
+    "x": "Starting depreciation at first use rather than availability, ignoring components with different lives, and capitalising training costs or initial losses."
+   },
+   {
+    "t": "p",
+    "x": "Confusing the treatment of revaluation increases and decreases, and failing to review residual values annually."
+   }
+  ]
+ }
 }

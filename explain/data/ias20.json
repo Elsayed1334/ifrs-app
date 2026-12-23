@@ -1,137 +1,883 @@
 {
-  "id": "IAS 20",
-  "slug": "ias-20",
-  "ar_title": "المساعدات الحكومية والإفصاح عن الدعم الحكومي",
-  "en_title": "Accounting for Government Grants and Disclosure of Government Assistance",
-  "ar_sub": "الدعم الحكومي: إمتى تعترف بيه، وإمتى تأجله",
-  "en_sub": "government grants: when to recognise them and when to defer",
-  "ar_full": "IAS 20 — المساعدات الحكومية",
-  "en_full": "IAS 20 — Government Grants",
-  "ar_desc": "شرح مفصل لمعيار IAS 20: أنواع الدعم، الاعتراف، طريقتا العرض، الدعم المرتبط بالأصول، أمثلة محلولة، وأخطاء الامتحان.",
-  "ar": {
-    "idea": [
-      {"t": "p", "x": "الدعم الحكومي مش إيراد بيع — هو مساعدة بتقدمها الحكومة مقابل شرط. عشان كده المعيار بيقول: اعترف بيه **لما يكون في تأكيد معقول** إن الشركة هتستوفي الشروط وهتستلم الدعم، وبما يتناسب مع التكاليف اللي الدعم بيغطيها."},
-      {"t": "p", "x": "الفرق الجوهري: الدعم المرتبط بالدخل (تعويض مصروف) يروح قائمة الدخل على فترة الاستحقاق، والدعم المرتبط بالأصول يقلل قيمة الأصل أو يظهر كدخل مؤجل يتحول للدخل على عمر الأصل."},
-      {"t": "p", "x": "المبدأ: الدعم يُعترف بنفس الفترات اللي بيتحمل فيها المصروف المرتبط، مش في الفترة اللي اتحصل فيها النقد. يعني مطابقة (matching)."},
-      {"t": "note", "x": "الدعم المسترد (قرض بدون فائدة أو بسعر مخفض) يُقاس بفرق الفائدة ويُعالج حسب IAS 20 أو IAS 39/IFRS 9."}
-    ],
-    "tree": [
-      {"t": "tree", "x": [
-        {"t": "أنواع الدعم", "c": [
-          {"t": "دعم مرتبط بالدخل (تعويض مصروف)"},
-          {"t": "دعم مرتبط بالأصول (شراء أصل)"},
-          {"t": "قروض ميسّرة (فائدة أقل من السوق)"},
-          {"t": "إعفاءات ضريبية وأرصدة استثمارية"}
-        ]},
-        {"t": "شروط الاعتراف", "c": [
-          {"t": "تأكيد معقول باستيفاء الشروط"},
-          {"t": "استلام الدعم محتمل"},
-          {"t": "لو في شروط مستقبلية: يُؤجل"}
-        ]},
-        {"t": "العرض", "c": [
-          {"t": "طريقة الدخل: بند منفصل «إيرادات أخرى» أو «خصم من المصروف»"},
-          {"t": "طريقة رأس المال: تُخصم من الأصل (أقل شيوعًا)"},
-          {"t": "الدعم المرتبط بأصل: دخل مؤجل أو خصم من الأصل"}
-        ]},
-        {"t": "الإفصاح", "c": [
-          {"t": "السياسة المحاسبية"},
-          {"t": "طبيعة ومبالغ الدعم"},
-          {"t": "شروط غير مستوفاة وأحداث طارئة"}
-        ]}
-      ]}
-    ],
-    "steps": [
-      {"t": "table", "head": ["الحالة", "الاعتراف", "القياس", "الإفصاح"],
-       "rows": [
-         ["دعم دخل بلا شروط", "عند الاستلام", "بند إيراد آخر", "الطبيعة والمبلغ"],
-         ["دعم دخل بشروط", "على فترة الاستحقاق", "يُؤجل كدخل مؤجل", "الالتزام المتبقي"],
-         ["دعم أصل — طريقة الدخل", "على عمر الأصل", "دخل مؤجل يُطفأ", "السياسة"],
-         ["دعم أصل — طريقة رأس المال", "خصم من الأصل", "استهلاك على الصافي", "السياسة"],
-         ["قرض ميسّر", "بالقيمة العادلة", "فرق الفائدة يوزّع", "السياسة"]
-       ]},
-      {"t": "p", "x": "الدعم الذي يغطي خسائر سابقة أو يهدف لتعويض مصروف تم بالفعل يجوز الاعتراف به فورًا في قائمة الدخل — لكن لازم إفصاح."}
-    ],
-    "examples": [
-      {"t": "p", "x": "مثال ١ — دعم دخل"},
-      {"t": "p", "x": "دعم ١٢٠٠٠٠ لتوظيف ١٠ موظفين لمدة سنة."},
-      {"t": "calc", "x": [["الدعم الكلي", "١٢٠٠٠٠"], ["سنويًا (١٢ شهر)", "١٢٠٠٠٠"], ["شهريًا", "١٠٠٠٠"]]},
-      {"t": "je", "x": [["نقدية", "١٢٠٠٠٠", ""], ["دخل مؤجل", "", "١٢٠٠٠٠"], ["دخل مؤجل", "١٠٠٠٠", ""], ["إيراد دعم", "", "١٠٠٠٠"]]},
-      {"t": "p", "x": "مثال ٢ — دعم أصل"},
-      {"t": "p", "x": "دعم ٢٠٠٠٠٠ لشراء آلة بـ١٠٠٠٠٠٠ عمرها ٥ سنين — طريقة رأس المال."},
-      {"t": "calc", "x": [["تكلفة الآلة", "١٠٠٠٠٠٠"], ["الدعم", "(٢٠٠٠٠٠)"], ["القيمة الدفترية", "٨٠٠٠٠٠"], ["استهلاك سنوي ٨٠٠٠٠٠÷٥", "١٦٠٠٠٠"]]},
-      {"t": "p", "x": "لو استخدمت طريقة الدخل: الأصل ١٠٠٠٠٠٠ يُستهلك ٢٠٠٠٠٠ سنويًا، والدخل المؤجل ٢٠٠٠٠٠ يُطفأ بـ٤٠٠٠٠ سنويًا."}
-    ],
-    "mistakes": [
-      {"t": "ul", "x": [
-        "الاعتراف بالدعم كله فور الاستلام بدل توزيعه على فترات الاستحقاق.",
-        "الخلط بين الدعم المرتبط بالأصل والدعم المرتبط بالدخل.",
-        "الاعتراف بالدعم قبل وجود تأكيد معقول لاستيفاء الشروط.",
-        "عدم الإفصاح عن الشروط غير المستوفاة.",
-        "معالجة القرض الميسّر كقرض عادي بدون قياس فرق الفائدة."
-      ]}
+ "id": "IAS 20",
+ "slug": "ias-20",
+ "ar_title": "المساعدات الحكومية والإفصاح عن الدعم الحكومي",
+ "en_title": "Accounting for Government Grants and Disclosure of Government Assistance",
+ "ar_sub": "الدعم الحكومي: إمتى تعترف بيه، وإمتى تأجله",
+ "en_sub": "government grants: when to recognise them and when to defer",
+ "ar_full": "IAS 20 — المساعدات الحكومية",
+ "en_full": "IAS 20 — Government Grants",
+ "ar_desc": "شرح مفصل لمعيار IAS 20: أنواع الدعم، الاعتراف، طريقتا العرض، الدعم المرتبط بالأصول، أمثلة محلولة، وأخطاء الامتحان.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "الدعم الحكومي مش إيراد بيع — هو مساعدة بتقدمها الحكومة مقابل شرط. عشان كده المعيار بيقول: اعترف بيه **لما يكون في تأكيد معقول** إن الشركة هتستوفي الشروط وهتستلم الدعم، وبما يتناسب مع التكاليف اللي الدعم بيغطيها."
+   },
+   {
+    "t": "p",
+    "x": "الفرق الجوهري: الدعم المرتبط بالدخل (تعويض مصروف) يروح قائمة الدخل على فترة الاستحقاق، والدعم المرتبط بالأصول يقلل قيمة الأصل أو يظهر كدخل مؤجل يتحول للدخل على عمر الأصل."
+   },
+   {
+    "t": "p",
+    "x": "المبدأ: الدعم يُعترف بنفس الفترات اللي بيتحمل فيها المصروف المرتبط، مش في الفترة اللي اتحصل فيها النقد. يعني مطابقة (matching)."
+   },
+   {
+    "t": "note",
+    "x": "الدعم المسترد (قرض بدون فائدة أو بسعر مخفض) يُقاس بفرق الفائدة ويُعالج حسب IAS 20 أو IAS 39/IFRS 9."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "أنواع الدعم",
+      "c": [
+       {
+        "t": "دعم مرتبط بالدخل (تعويض مصروف)"
+       },
+       {
+        "t": "دعم مرتبط بالأصول (شراء أصل)"
+       },
+       {
+        "t": "قروض ميسّرة (فائدة أقل من السوق)"
+       },
+       {
+        "t": "إعفاءات ضريبية وأرصدة استثمارية"
+       }
+      ]
+     },
+     {
+      "t": "شروط الاعتراف",
+      "c": [
+       {
+        "t": "تأكيد معقول باستيفاء الشروط"
+       },
+       {
+        "t": "استلام الدعم محتمل"
+       },
+       {
+        "t": "لو في شروط مستقبلية: يُؤجل"
+       }
+      ]
+     },
+     {
+      "t": "العرض",
+      "c": [
+       {
+        "t": "طريقة الدخل: بند منفصل «إيرادات أخرى» أو «خصم من المصروف»"
+       },
+       {
+        "t": "طريقة رأس المال: تُخصم من الأصل (أقل شيوعًا)"
+       },
+       {
+        "t": "الدعم المرتبط بأصل: دخل مؤجل أو خصم من الأصل"
+       }
+      ]
+     },
+     {
+      "t": "الإفصاح",
+      "c": [
+       {
+        "t": "السياسة المحاسبية"
+       },
+       {
+        "t": "طبيعة ومبالغ الدعم"
+       },
+       {
+        "t": "شروط غير مستوفاة وأحداث طارئة"
+       }
+      ]
+     }
     ]
-  },
-  "en": {
-    "idea": [
-      {"t": "p", "x": "A government grant is not sales revenue; it is assistance given on a condition. Recognise it only when there is reasonable assurance the conditions will be met and the grant will be received, and recognise it in the periods in which the related costs are incurred."},
-      {"t": "p", "x": "Grants related to income are matched against the expense they compensate. Grants related to assets are either deducted from the asset or deferred and released over its life."},
-      {"t": "p", "x": "The principle is matching, not the timing of the cash."},
-      {"t": "note", "x": "A soft loan at below-market interest is measured at fair value with the benefit treated as a grant."}
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "الحالة",
+     "الاعتراف",
+     "القياس",
+     "الإفصاح"
     ],
-    "tree": [
-      {"t": "tree", "x": [
-        {"t": "Types", "c": [
-          {"t": "Grants related to income"},
-          {"t": "Grants related to assets"},
-          {"t": "Soft loans"},
-          {"t": "Tax credits and allowances"}
-        ]},
-        {"t": "Recognition", "c": [
-          {"t": "Reasonable assurance conditions will be met"},
-          {"t": "Receipt is probable"},
-          {"t": "Conditions not yet met: defer"}
-        ]},
-        {"t": "Presentation", "c": [
-          {"t": "Income method: separate income or deduction from expense"},
-          {"t": "Capital method: deduct from the asset"},
-          {"t": "Asset grants: deferred income or reduce the asset"}
-        ]},
-        {"t": "Disclosure", "c": [
-          {"t": "Accounting policy"},
-          {"t": "Nature and amounts"},
-          {"t": "Unfulfilled conditions and contingencies"}
-        ]}
-      ]}
-    ],
-    "steps": [
-      {"t": "table", "head": ["Situation", "Recognition", "Measurement", "Disclosure"],
-       "rows": [
-         ["Unconditional income grant", "On receipt", "Other income", "Nature and amount"],
-         ["Conditional income grant", "Over the earning period", "Deferred income", "Remaining liability"],
-         ["Asset grant, income method", "Over the asset life", "Deferred income released", "Policy"],
-         ["Asset grant, capital method", "Deduct from the asset", "Depreciate the net amount", "Policy"],
-         ["Soft loan", "At fair value", "Spread the interest benefit", "Policy"]
-       ]},
-      {"t": "p", "x": "A grant that compensates expenses already incurred, or losses already suffered, may be recognised immediately in profit or loss with disclosure."}
-    ],
-    "examples": [
-      {"t": "p", "x": "Example 1 — income grant"},
-      {"t": "p", "x": "A grant of 120,000 to employ ten staff for a year."},
-      {"t": "calc", "x": [["Total grant", "120,000"], ["Per month", "10,000"], ["Year one income", "120,000"]]},
-      {"t": "je", "x": [["Cash", "120,000", ""], ["Deferred income", "", "120,000"], ["Deferred income", "10,000", ""], ["Grant income", "", "10,000"]]},
-      {"t": "p", "x": "Example 2 — asset grant"},
-      {"t": "p", "x": "A grant of 200,000 towards a 1,000,000 machine with a five-year life, using the capital method."},
-      {"t": "calc", "x": [["Cost", "1,000,000"], ["Grant", "(200,000)"], ["Carrying amount", "800,000"], ["Annual depreciation", "160,000"]]},
-      {"t": "p", "x": "Under the income method the asset is depreciated at 200,000 a year and the deferred income released at 40,000 a year."}
-    ],
-    "mistakes": [
-      {"t": "ul", "x": [
-        "Recognising the whole grant on receipt instead of over the earning period.",
-        "Confusing asset-related and income-related grants.",
-        "Recognising a grant before reasonable assurance exists.",
-        "Not disclosing unfulfilled conditions.",
-        "Treating a soft loan as an ordinary loan with no fair value adjustment."
-      ]}
+    "rows": [
+     [
+      "دعم دخل بلا شروط",
+      "عند الاستلام",
+      "بند إيراد آخر",
+      "الطبيعة والمبلغ"
+     ],
+     [
+      "دعم دخل بشروط",
+      "على فترة الاستحقاق",
+      "يُؤجل كدخل مؤجل",
+      "الالتزام المتبقي"
+     ],
+     [
+      "دعم أصل — طريقة الدخل",
+      "على عمر الأصل",
+      "دخل مؤجل يُطفأ",
+      "السياسة"
+     ],
+     [
+      "دعم أصل — طريقة رأس المال",
+      "خصم من الأصل",
+      "استهلاك على الصافي",
+      "السياسة"
+     ],
+     [
+      "قرض ميسّر",
+      "بالقيمة العادلة",
+      "فرق الفائدة يوزّع",
+      "السياسة"
+     ]
     ]
-  }
+   },
+   {
+    "t": "p",
+    "x": "الدعم الذي يغطي خسائر سابقة أو يهدف لتعويض مصروف تم بالفعل يجوز الاعتراف به فورًا في قائمة الدخل — لكن لازم إفصاح."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — دعم دخل"
+   },
+   {
+    "t": "p",
+    "x": "دعم ١٢٠٠٠٠ لتوظيف ١٠ موظفين لمدة سنة."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "الدعم الكلي",
+      "١٢٠٠٠٠"
+     ],
+     [
+      "سنويًا (١٢ شهر)",
+      "١٢٠٠٠٠"
+     ],
+     [
+      "شهريًا",
+      "١٠٠٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "je",
+    "x": [
+     [
+      "نقدية",
+      "١٢٠٠٠٠",
+      ""
+     ],
+     [
+      "دخل مؤجل",
+      "",
+      "١٢٠٠٠٠"
+     ],
+     [
+      "دخل مؤجل",
+      "١٠٠٠٠",
+      ""
+     ],
+     [
+      "إيراد دعم",
+      "",
+      "١٠٠٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — دعم أصل"
+   },
+   {
+    "t": "p",
+    "x": "دعم ٢٠٠٠٠٠ لشراء آلة بـ١٠٠٠٠٠٠ عمرها ٥ سنين — طريقة رأس المال."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "تكلفة الآلة",
+      "١٠٠٠٠٠٠"
+     ],
+     [
+      "الدعم",
+      "(٢٠٠٠٠٠)"
+     ],
+     [
+      "القيمة الدفترية",
+      "٨٠٠٠٠٠"
+     ],
+     [
+      "استهلاك سنوي ٨٠٠٠٠٠÷٥",
+      "١٦٠٠٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "لو استخدمت طريقة الدخل: الأصل ١٠٠٠٠٠٠ يُستهلك ٢٠٠٠٠٠ سنويًا، والدخل المؤجل ٢٠٠٠٠٠ يُطفأ بـ٤٠٠٠٠ سنويًا."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "الاعتراف بالدعم كله فور الاستلام بدل توزيعه على فترات الاستحقاق.",
+     "الخلط بين الدعم المرتبط بالأصل والدعم المرتبط بالدخل.",
+     "الاعتراف بالدعم قبل وجود تأكيد معقول لاستيفاء الشروط.",
+     "عدم الإفصاح عن الشروط غير المستوفاة.",
+     "معالجة القرض الميسّر كقرض عادي بدون قياس فرق الفائدة."
+    ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) نطاق IAS 20"
+   },
+   {
+    "t": "p",
+    "x": "المعيار يعالج المنح الحكومية والمساعدات الحكومية الأخرى، والإفصاح عن أشكال الدعم الحكومي."
+   },
+   {
+    "t": "p",
+    "x": "لا يغطي المنح المرتبطة بالأصول البيولوجية وفق IAS 41، ولا الإعفاءات الضريبية التي تدخل في IAS 12، ولا المنح الممنوحة كحافز استثماري في بعض الحالات الخاصة."
+   },
+   {
+    "t": "h3",
+    "x": "2) تعريف المنحة الحكومية"
+   },
+   {
+    "t": "p",
+    "x": "تحويل موارد للشركة مقابل الالتزام بشروط معينة تتعلق بأنشطتها التشغيلية، وليس مقابل شراء سلع أو خدمات بأسعار السوق."
+   },
+   {
+    "t": "h3",
+    "x": "3) شرط الاعتراف"
+   },
+   {
+    "t": "p",
+    "x": "لا تعترف بالمنحة إلا عند يقين معقول بأن الشركة ستستوفي شروطها، وأن المنحة ستُستلم فعلاً."
+   },
+   {
+    "t": "p",
+    "x": "اليقين المعقول يُقيّم مع تطور الظروف، فلا تعترف بمنحة إضافية قبل استيفاء الشروط."
+   },
+   {
+    "t": "h3",
+    "x": "4) المبدأ: المطابقة"
+   },
+   {
+    "t": "p",
+    "x": "المنحة تُعترف في الأرباح على الفترات التي تتحمل فيها الشركة التكاليف التي قصدت المنحة تعويضها."
+   },
+   {
+    "t": "p",
+    "x": "لا تعترف بالمنحة كدخل فور استلامها إلا إذا لم تكن مرتبطة بأي تكلفة مستقبلية."
+   },
+   {
+    "t": "h3",
+    "x": "5) الطريقتان للعرض"
+   },
+   {
+    "t": "p",
+    "x": "طريقة الدخل: تُعرض المنحة كدخل، إما منفصلة أو بخصمها من المصروف المرتبط بها."
+   },
+   {
+    "t": "p",
+    "x": "طريقة رأس المال: تُخصم المنحة من القيمة الدفترية للأصل، وتظهر كدخل مخفض على العمر الإنتاجي."
+   },
+   {
+    "t": "p",
+    "x": "الطريقتان مقبولتان ولهما أثر واحد على صافي الربح على مدى العمر، لكن الأثر مختلف على السطر الذي يظهر فيه."
+   },
+   {
+    "t": "h3",
+    "x": "6) منحة مرتبطة بأصل"
+   },
+   {
+    "t": "p",
+    "x": "منحة لشراء أصل تخصم من تكلفة الأصل فيُخفّض الإهلاك السنوي، أو تُعرض كدخل مؤجل يُطفأ على عمر الأصل."
+   },
+   {
+    "t": "p",
+    "x": "لا تعترف بها كدخل عند الاستلام."
+   },
+   {
+    "t": "h3",
+    "x": "7) منحة مرتبطة بالدخل"
+   },
+   {
+    "t": "p",
+    "x": "تُعرض كدخل مؤجل أو تُخصم من المصروف المعني في الفترات التي تحملت فيها الشركة التكلفة."
+   },
+   {
+    "t": "p",
+    "x": "المنحة المخصصة لتعويض تكاليف تم تحملها في فترة سابقة قد تُعترف بها فورًا إذا أصبحت مستحقة."
+   },
+   {
+    "t": "h3",
+    "x": "8) المنح غير النقدية"
+   },
+   {
+    "t": "p",
+    "x": "مثل الأرض أو الأصول المقدمة مجانًا: تقاس بالقيمة العادلة عادة، ويجوز القياس بقيمة رمزية إذا تعذر تقدير القيمة العادلة."
+   },
+   {
+    "t": "h3",
+    "x": "9) سداد المنحة"
+   },
+   {
+    "t": "p",
+    "x": "يعالج السداد كتغير في التقدير المحاسبي وفق IAS 8، وليس كتصحيح خطأ."
+   },
+   {
+    "t": "p",
+    "x": "منحة مرتبطة بالدخل: يُخصم السداد من الدخل المؤجل، والزيادة عن الرصيد المتبقي تُعترف مصروفًا فورًا."
+   },
+   {
+    "t": "p",
+    "x": "منحة مرتبطة بأصل: يُعدل القيمة الدفترية أو يُخصم من الدخل المؤجل، مع الإهلاك التصحيحي."
+   },
+   {
+    "t": "h3",
+    "x": "10) القروض الحكومية الميسّرة"
+   },
+   {
+    "t": "p",
+    "x": "القرض بمعدل أقل من السوق يُقاس ابتداءً بالقيمة العادلة وفق IFRS 9."
+   },
+   {
+    "t": "p",
+    "x": "الفرق بين الحصيلة والقيمة العادلة يُعالج كمنحة حكومية وفق IAS 20."
+   },
+   {
+    "t": "h3",
+    "x": "11) الإفصاحات"
+   },
+   {
+    "t": "p",
+    "x": "طبيعة ومبالغ المنح المعترف بها، والشروط غير المستوفاة والأحداث الطارئة المتعلقة بالدعم الحكومي."
+   },
+   {
+    "t": "p",
+    "x": "أشكال الدعم الحكومي الأخرى التي استفادت منها الشركة ولم تُعترف بها كمبلغ في القوائم."
+   },
+   {
+    "t": "h3",
+    "x": "12) مثال محلول 1 — منحة أصل"
+   },
+   {
+    "t": "p",
+    "x": "منحة 300,000 لشراء آلة تكلفتها 1,000,000 وعمرها 10 سنوات بلا قيمة متبقية."
+   },
+   {
+    "t": "p",
+    "x": "الطريقة الأولى: تُخصم من الأصل فيصبح 700,000 والإهلاك السنوي 70,000 بدل 100,000."
+   },
+   {
+    "t": "p",
+    "x": "الطريقة الثانية: تُعرض كدخل مؤجل 300,000 يُطفأ بواقع 30,000 سنويًا."
+   },
+   {
+    "t": "h3",
+    "x": "13) مثال محلول 2 — منحة دخل"
+   },
+   {
+    "t": "p",
+    "x": "منحة 120,000 لتعويض رواتب تدريب على 3 سنوات."
+   },
+   {
+    "t": "p",
+    "x": "تُعترف 40,000 سنويًا على مدى السنوات الثلاث المطابقة للتكاليف."
+   },
+   {
+    "t": "h3",
+    "x": "14) مثال محلول 3 — سداد"
+   },
+   {
+    "t": "p",
+    "x": "منحة مرتبطة بالدخل 200,000، اعترف منها 80,000، ثم طُلب سداد 150,000."
+   },
+   {
+    "t": "p",
+    "x": "يُخصم 120,000 من الدخل المؤجل، ويُعترف 30,000 مصروفًا فورًا."
+   },
+   {
+    "t": "h3",
+    "x": "15) أخطاء شائعة"
+   },
+   {
+    "t": "p",
+    "x": "الاعتراف بالمنحة كدخل عند استلام النقد مباشرة."
+   },
+   {
+    "t": "p",
+    "x": "عدم إطفاء منحة مرتبطة بأصل على عمر الأصل."
+   },
+   {
+    "t": "p",
+    "x": "تجاهل شرط اليقين المعقول باستيفاء الشروط."
+   },
+   {
+    "t": "p",
+    "x": "معالجة السداد كتصحيح خطأ بدل تغير في التقدير."
+   },
+   {
+    "t": "h3",
+    "x": "16) نقاط امتحان"
+   },
+   {
+    "t": "p",
+    "x": "السؤال النمطي: صنّف المنحة (أصل أو دخل)، ثم حدد التوقيت والمبلغ الذي يدخل الأرباح كل سنة."
+   },
+   {
+    "t": "p",
+    "x": "اعرف الفرق بين العرض المنفصل وخصم المنحة من المصروف أو من الأصل."
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "A government grant is not sales revenue; it is assistance given on a condition. Recognise it only when there is reasonable assurance the conditions will be met and the grant will be received, and recognise it in the periods in which the related costs are incurred."
+   },
+   {
+    "t": "p",
+    "x": "Grants related to income are matched against the expense they compensate. Grants related to assets are either deducted from the asset or deferred and released over its life."
+   },
+   {
+    "t": "p",
+    "x": "The principle is matching, not the timing of the cash."
+   },
+   {
+    "t": "note",
+    "x": "A soft loan at below-market interest is measured at fair value with the benefit treated as a grant."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "Types",
+      "c": [
+       {
+        "t": "Grants related to income"
+       },
+       {
+        "t": "Grants related to assets"
+       },
+       {
+        "t": "Soft loans"
+       },
+       {
+        "t": "Tax credits and allowances"
+       }
+      ]
+     },
+     {
+      "t": "Recognition",
+      "c": [
+       {
+        "t": "Reasonable assurance conditions will be met"
+       },
+       {
+        "t": "Receipt is probable"
+       },
+       {
+        "t": "Conditions not yet met: defer"
+       }
+      ]
+     },
+     {
+      "t": "Presentation",
+      "c": [
+       {
+        "t": "Income method: separate income or deduction from expense"
+       },
+       {
+        "t": "Capital method: deduct from the asset"
+       },
+       {
+        "t": "Asset grants: deferred income or reduce the asset"
+       }
+      ]
+     },
+     {
+      "t": "Disclosure",
+      "c": [
+       {
+        "t": "Accounting policy"
+       },
+       {
+        "t": "Nature and amounts"
+       },
+       {
+        "t": "Unfulfilled conditions and contingencies"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "Situation",
+     "Recognition",
+     "Measurement",
+     "Disclosure"
+    ],
+    "rows": [
+     [
+      "Unconditional income grant",
+      "On receipt",
+      "Other income",
+      "Nature and amount"
+     ],
+     [
+      "Conditional income grant",
+      "Over the earning period",
+      "Deferred income",
+      "Remaining liability"
+     ],
+     [
+      "Asset grant, income method",
+      "Over the asset life",
+      "Deferred income released",
+      "Policy"
+     ],
+     [
+      "Asset grant, capital method",
+      "Deduct from the asset",
+      "Depreciate the net amount",
+      "Policy"
+     ],
+     [
+      "Soft loan",
+      "At fair value",
+      "Spread the interest benefit",
+      "Policy"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "A grant that compensates expenses already incurred, or losses already suffered, may be recognised immediately in profit or loss with disclosure."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — income grant"
+   },
+   {
+    "t": "p",
+    "x": "A grant of 120,000 to employ ten staff for a year."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Total grant",
+      "120,000"
+     ],
+     [
+      "Per month",
+      "10,000"
+     ],
+     [
+      "Year one income",
+      "120,000"
+     ]
+    ]
+   },
+   {
+    "t": "je",
+    "x": [
+     [
+      "Cash",
+      "120,000",
+      ""
+     ],
+     [
+      "Deferred income",
+      "",
+      "120,000"
+     ],
+     [
+      "Deferred income",
+      "10,000",
+      ""
+     ],
+     [
+      "Grant income",
+      "",
+      "10,000"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — asset grant"
+   },
+   {
+    "t": "p",
+    "x": "A grant of 200,000 towards a 1,000,000 machine with a five-year life, using the capital method."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Cost",
+      "1,000,000"
+     ],
+     [
+      "Grant",
+      "(200,000)"
+     ],
+     [
+      "Carrying amount",
+      "800,000"
+     ],
+     [
+      "Annual depreciation",
+      "160,000"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Under the income method the asset is depreciated at 200,000 a year and the deferred income released at 40,000 a year."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Recognising the whole grant on receipt instead of over the earning period.",
+     "Confusing asset-related and income-related grants.",
+     "Recognising a grant before reasonable assurance exists.",
+     "Not disclosing unfulfilled conditions.",
+     "Treating a soft loan as an ordinary loan with no fair value adjustment."
+    ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Scope of IAS 20"
+   },
+   {
+    "t": "p",
+    "x": "The standard covers government grants and other government assistance, and the disclosure of other forms of government support."
+   },
+   {
+    "t": "p",
+    "x": "It does not cover grants related to biological assets under IAS 41 or income tax relief under IAS 12."
+   },
+   {
+    "t": "h3",
+    "x": "2) What a government grant is"
+   },
+   {
+    "t": "p",
+    "x": "A transfer of resources to the entity in return for compliance with conditions relating to its operating activities, not for goods or services at market prices."
+   },
+   {
+    "t": "h3",
+    "x": "3) Recognition condition"
+   },
+   {
+    "t": "p",
+    "x": "Recognise a grant only when there is reasonable assurance the entity will comply with its conditions and the grant will be received."
+   },
+   {
+    "t": "p",
+    "x": "Reasonable assurance is reassessed as circumstances change, so no grant is recognised before the conditions are met."
+   },
+   {
+    "t": "h3",
+    "x": "4) The matching principle"
+   },
+   {
+    "t": "p",
+    "x": "A grant is recognised in profit or loss over the periods in which the entity recognises the costs the grant is intended to compensate."
+   },
+   {
+    "t": "p",
+    "x": "It is not income on receipt unless it relates to no future cost."
+   },
+   {
+    "t": "h3",
+    "x": "5) Two presentation methods"
+   },
+   {
+    "t": "p",
+    "x": "Income approach: present the grant as income, either separately or as a deduction from the related expense."
+   },
+   {
+    "t": "p",
+    "x": "Capital approach: deduct the grant from the carrying amount of the asset, so it reaches profit through lower depreciation."
+   },
+   {
+    "t": "p",
+    "x": "Both are acceptable and give the same total profit over the life, but they affect which line the amount appears in."
+   },
+   {
+    "t": "h3",
+    "x": "6) Grant related to an asset"
+   },
+   {
+    "t": "p",
+    "x": "A grant to buy an asset is deducted from the asset cost, lowering annual depreciation, or shown as deferred income amortised over the asset life."
+   },
+   {
+    "t": "p",
+    "x": "It is not recognised as income on receipt."
+   },
+   {
+    "t": "h3",
+    "x": "7) Grant related to income"
+   },
+   {
+    "t": "p",
+    "x": "Present it as deferred income or deduct it from the related expense in the periods in which the cost is incurred."
+   },
+   {
+    "t": "p",
+    "x": "A grant to compensate costs already incurred may be recognised immediately once it becomes receivable."
+   },
+   {
+    "t": "h3",
+    "x": "8) Non-monetary grants"
+   },
+   {
+    "t": "p",
+    "x": "Land or assets given free are measured at fair value, with a nominal amount allowed where fair value cannot be estimated."
+   },
+   {
+    "t": "h3",
+    "x": "9) Repayment of a grant"
+   },
+   {
+    "t": "p",
+    "x": "Repayment is treated as a change in accounting estimate under IAS 8, not as an error correction."
+   },
+   {
+    "t": "p",
+    "x": "Income-related grant: deduct the repayment from deferred income and recognise any excess immediately as an expense."
+   },
+   {
+    "t": "p",
+    "x": "Asset-related grant: adjust the carrying amount or deduct from deferred income, with corrected depreciation."
+   },
+   {
+    "t": "h3",
+    "x": "10) Government loans at below-market rates"
+   },
+   {
+    "t": "p",
+    "x": "A loan at a rate below market is measured initially at fair value under IFRS 9."
+   },
+   {
+    "t": "p",
+    "x": "The difference between proceeds and fair value is treated as a government grant under IAS 20."
+   },
+   {
+    "t": "h3",
+    "x": "11) Disclosures"
+   },
+   {
+    "t": "p",
+    "x": "Nature and amounts of recognised grants, unfulfilled conditions and contingencies attached to government assistance."
+   },
+   {
+    "t": "p",
+    "x": "Other forms of government assistance from which the entity has benefited without a recognised amount."
+   },
+   {
+    "t": "h3",
+    "x": "12) Worked example 1: asset grant"
+   },
+   {
+    "t": "p",
+    "x": "A grant of 300,000 towards a machine costing 1,000,000 with a 10-year life and no residual value."
+   },
+   {
+    "t": "p",
+    "x": "First method: deduct from the asset, giving 700,000 and depreciation of 70,000 instead of 100,000."
+   },
+   {
+    "t": "p",
+    "x": "Second method: show deferred income of 300,000 amortised at 30,000 a year."
+   },
+   {
+    "t": "h3",
+    "x": "13) Worked example 2: income grant"
+   },
+   {
+    "t": "p",
+    "x": "A grant of 120,000 to compensate training salaries over 3 years."
+   },
+   {
+    "t": "p",
+    "x": "Recognise 40,000 a year over the three years matching the costs."
+   },
+   {
+    "t": "h3",
+    "x": "14) Worked example 3: repayment"
+   },
+   {
+    "t": "p",
+    "x": "An income grant of 200,000 with 80,000 recognised, then 150,000 must be repaid."
+   },
+   {
+    "t": "p",
+    "x": "Deduct 120,000 from deferred income and recognise 30,000 immediately as an expense."
+   },
+   {
+    "t": "h3",
+    "x": "15) Common mistakes"
+   },
+   {
+    "t": "p",
+    "x": "Recognising a grant as income when the cash arrives."
+   },
+   {
+    "t": "p",
+    "x": "Not amortising an asset-related grant over the asset life."
+   },
+   {
+    "t": "p",
+    "x": "Ignoring the reasonable assurance condition."
+   },
+   {
+    "t": "p",
+    "x": "Treating a repayment as an error correction instead of a change in estimate."
+   },
+   {
+    "t": "h3",
+    "x": "16) Exam points"
+   },
+   {
+    "t": "p",
+    "x": "Typical question: classify the grant (asset or income), then state the timing and amount recognised each year."
+   },
+   {
+    "t": "p",
+    "x": "Know the difference between separate presentation and netting against the expense or the asset."
+   }
+  ]
+ }
 }

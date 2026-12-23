@@ -192,6 +192,144 @@
      "عدم ذكر الدعم المقدم بدون التزام تعاقدي."
     ]
    }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) هدف IFRS 12"
+   },
+   {
+    "t": "p",
+    "x": "المعيار يطلب الإفصاح الذي يمكّن المستخدم من تقييم طبيعة المخاطر المرتبطة بحصص الشركة في كيانات أخرى، وأثر تلك الحصص على المركز المالي والنتيجة والتدفقات النقدية."
+   },
+   {
+    "t": "h3",
+    "x": "2) الأحكام الجوهرية"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح عن الأحكام والافتراضات المهمة في تحديد السيطرة أو السيطرة المشتركة أو التأثير النافذ."
+   },
+   {
+    "t": "p",
+    "x": "وعند تغير الظروف، إعادة تقييم الاستنتاجات."
+   },
+   {
+    "t": "h3",
+    "x": "3) الحصص في الشركات التابعة"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح عن تكوين المجموعة، وحصة الأقلية، والمخاطر المتعلقة بالحصص، والقيود على تحويل الأموال."
+   },
+   {
+    "t": "h3",
+    "x": "4) الحصص غير المسيطرة الجوهرية"
+   },
+   {
+    "t": "p",
+    "x": "اسم التابعة، مكان النشاط، نسبة الملكية وحقوق التصويت، والأرباح الموزعة، والمعلومات المالية المختصرة."
+   },
+   {
+    "t": "h3",
+    "x": "5) القيود المفروضة"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح عن القيود الجوهرية على قدرة التابعة على تحويل أموال للشركة الأم أو سداد قروض."
+   },
+   {
+    "t": "h3",
+    "x": "6) المخاطر المتعلقة بحصص الأقلية"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح عن الاتفاقيات التعاقدية التي قد تتطلب موارد إضافية، مثل التزامات الدعم أو خيارات الشراء."
+   },
+   {
+    "t": "h3",
+    "x": "7) الحصص في المشاريع المشتركة والزميلة"
+   },
+   {
+    "t": "p",
+    "x": "طبيعة الحصة، واسم الكيان، والمعلومات المالية المختصرة، والالتزامات المحتملة."
+   },
+   {
+    "t": "h3",
+    "x": "8) الكيانات المهيكلة غير الموحدة"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح عن طبيعة المخاطر، وحجم الدعم المقدم، والالتزامات، والخسائر المتكبدة."
+   },
+   {
+    "t": "h3",
+    "x": "9) الأصول المحتفظ بها لصالح كيانات أخرى"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح عند تقديم خدمات مالية لأطراف أخرى، مثل إدارة الأصول أو الضمانات."
+   },
+   {
+    "t": "h3",
+    "x": "10) مثال محلول 1 — حصة أقلية"
+   },
+   {
+    "t": "p",
+    "x": "تابعة بنسبة 70% وحصة أقلية 30%، أرباح موزعة 200,000."
+   },
+   {
+    "t": "p",
+    "x": "تُفصح عن النسبة، والأرباح الموزعة للأقلية، والأصول والالتزامات المختصرة."
+   },
+   {
+    "t": "h3",
+    "x": "11) مثال محلول 2 — قيود"
+   },
+   {
+    "t": "p",
+    "x": "تابعة في بلد يفرض قيودًا على تحويل النقد بمبلغ 1,500,000."
+   },
+   {
+    "t": "p",
+    "x": "يُفصح عن القيد وأثره المحتمل على توزيعات الشركة الأم."
+   },
+   {
+    "t": "h3",
+    "x": "12) مثال محلول 3 — كيان مهيكل"
+   },
+   {
+    "t": "p",
+    "x": "شركة تُدار منفصلة ولا تُوحّد، وتلقت دعمًا 300,000."
+   },
+   {
+    "t": "p",
+    "x": "يُفصح عن طبيعة الكيان والدعم والخسائر."
+   },
+   {
+    "t": "h3",
+    "x": "13) أخطاء شائعة"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح عن الحصص دون وصف المخاطر."
+   },
+   {
+    "t": "p",
+    "x": "إغفال القيود على تحويل الأموال."
+   },
+   {
+    "t": "p",
+    "x": "عدم الإفصاح عن الأحكام المهمة في تقييم السيطرة."
+   },
+   {
+    "t": "h3",
+    "x": "14) نقاط امتحان"
+   },
+   {
+    "t": "p",
+    "x": "السؤال النمطي: ما الإفصاح المطلوب لحصة معينة أو لكيان مهيكل غير موحّد."
+   }
   ]
  },
  "en": {
@@ -377,6 +515,144 @@
      "Forgetting unconsolidated structured entities and the maximum exposure to loss.",
      "Not disclosing support provided without a contractual obligation."
     ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Objective of IFRS 12"
+   },
+   {
+    "t": "p",
+    "x": "The standard requires disclosures that enable users to evaluate the nature of, and risks associated with, interests in other entities and the effects of those interests on financial position, performance and cash flows."
+   },
+   {
+    "t": "h3",
+    "x": "2) Significant judgements"
+   },
+   {
+    "t": "p",
+    "x": "Disclose the judgements and assumptions made in determining control, joint control or significant influence."
+   },
+   {
+    "t": "p",
+    "x": "Reassess conclusions when circumstances change."
+   },
+   {
+    "t": "h3",
+    "x": "3) Interests in subsidiaries"
+   },
+   {
+    "t": "p",
+    "x": "Disclose the composition of the group, non-controlling interests, risks associated with the interests, and restrictions on transferring funds."
+   },
+   {
+    "t": "h3",
+    "x": "4) Material non-controlling interests"
+   },
+   {
+    "t": "p",
+    "x": "Name of the subsidiary, place of business, ownership and voting percentages, dividends paid, and summarised financial information."
+   },
+   {
+    "t": "h3",
+    "x": "5) Restrictions"
+   },
+   {
+    "t": "p",
+    "x": "Disclose material restrictions on the subsidiary's ability to transfer funds to the parent or repay loans."
+   },
+   {
+    "t": "h3",
+    "x": "6) Risks from non-controlling interests"
+   },
+   {
+    "t": "p",
+    "x": "Disclose contractual arrangements that could require additional resources, such as support obligations or purchase options."
+   },
+   {
+    "t": "h3",
+    "x": "7) Interests in joint ventures and associates"
+   },
+   {
+    "t": "p",
+    "x": "Nature of the interest, name of the entity, summarised financial information and contingent liabilities."
+   },
+   {
+    "t": "h3",
+    "x": "8) Unconsolidated structured entities"
+   },
+   {
+    "t": "p",
+    "x": "Disclose the nature of the risks, the size of support provided, commitments and losses incurred."
+   },
+   {
+    "t": "h3",
+    "x": "9) Assets held for others"
+   },
+   {
+    "t": "p",
+    "x": "Disclose where the entity provides financial services to other parties, such as asset management or guarantees."
+   },
+   {
+    "t": "h3",
+    "x": "10) Worked example 1: non-controlling interest"
+   },
+   {
+    "t": "p",
+    "x": "A 70% subsidiary with a 30% non-controlling interest and dividends paid of 200,000."
+   },
+   {
+    "t": "p",
+    "x": "Disclose the percentage, dividends paid to the NCI, and summarised assets and liabilities."
+   },
+   {
+    "t": "h3",
+    "x": "11) Worked example 2: restrictions"
+   },
+   {
+    "t": "p",
+    "x": "A subsidiary in a country restricting cash transfers by 1,500,000."
+   },
+   {
+    "t": "p",
+    "x": "Disclose the restriction and its potential effect on the parent's distributions."
+   },
+   {
+    "t": "h3",
+    "x": "12) Worked example 3: structured entity"
+   },
+   {
+    "t": "p",
+    "x": "A separately managed entity that is not consolidated and received support of 300,000."
+   },
+   {
+    "t": "p",
+    "x": "Disclose its nature, the support and the losses."
+   },
+   {
+    "t": "h3",
+    "x": "13) Common mistakes"
+   },
+   {
+    "t": "p",
+    "x": "Disclosing the interests without describing the risks."
+   },
+   {
+    "t": "p",
+    "x": "Omitting restrictions on transferring funds."
+   },
+   {
+    "t": "p",
+    "x": "Not disclosing significant judgements about control."
+   },
+   {
+    "t": "h3",
+    "x": "14) Exam points"
+   },
+   {
+    "t": "p",
+    "x": "Typical question: what disclosures are required for a specific interest or an unconsolidated structured entity."
    }
   ]
  }

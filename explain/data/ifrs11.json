@@ -175,6 +175,164 @@
      "نسيان أن العملية المشتركة قد تحتاج الاعتراف بحصة الالتزامات وليس فقط الأصول."
     ]
    }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) نطاق IFRS 11"
+   },
+   {
+    "t": "p",
+    "x": "المعيار يعالج الترتيبات المشتركة: اتفاقيات يسيطر عليها طرفان أو أكثر بشكل مشترك."
+   },
+   {
+    "t": "h3",
+    "x": "2) السيطرة المشتركة"
+   },
+   {
+    "t": "p",
+    "x": "تقاسم السيطرة تعاقديًا، ولا يتخذ أي طرف قرارًا منفردًا بشأن الأنشطة المهمة."
+   },
+   {
+    "t": "h3",
+    "x": "3) نوعا الترتيبات"
+   },
+   {
+    "t": "p",
+    "x": "عملية مشتركة: الأطراف لها حقوق في الأصول والالتزامات المتعلقة بالترتيب."
+   },
+   {
+    "t": "p",
+    "x": "مشروع مشترك: الأطراف لها حقوق في صافي أصول الترتيب."
+   },
+   {
+    "t": "h3",
+    "x": "4) تصنيف الترتيب"
+   },
+   {
+    "t": "p",
+    "x": "التصنيف يعتمد على الحقوق والالتزامات التعاقدية، لا على وجود كيان قانوني منفصل."
+   },
+   {
+    "t": "p",
+    "x": "الكيان المنفصل لا يعني تلقائيًا مشروعًا مشتركًا."
+   },
+   {
+    "t": "h3",
+    "x": "5) العملية المشتركة"
+   },
+   {
+    "t": "p",
+    "x": "يعترف كل طرف بحصته من الأصول والالتزامات والإيرادات والمصروفات وفق معاييرها المعنية."
+   },
+   {
+    "t": "h3",
+    "x": "6) المشروع المشترك"
+   },
+   {
+    "t": "p",
+    "x": "يُعترف بالاستثمار بطريقة حقوق الملكية وفق IAS 28."
+   },
+   {
+    "t": "h3",
+    "x": "7) اتفاقيات الأطراف"
+   },
+   {
+    "t": "p",
+    "x": "تُحدد طبيعة الترتيب وهيكله والتزامات الأطراف والأنشطة المهمة."
+   },
+   {
+    "t": "h3",
+    "x": "8) المحاسبة عن الحصص"
+   },
+   {
+    "t": "p",
+    "x": "إذا كان الترتيب عملية مشتركة، لا تُطبق طريقة حقوق الملكية."
+   },
+   {
+    "t": "p",
+    "x": "إذا كان مشروعًا مشتركًا، لا تُضم الأصول والالتزامات بنسبة الحصة."
+   },
+   {
+    "t": "h3",
+    "x": "9) البيع أو المساهمة"
+   },
+   {
+    "t": "p",
+    "x": "عند بيع أو مساهمة أصول في مشروع مشترك، يُعترف بجزء من الربح أو الخسارة وفق حقوق الأطراف الأخرى."
+   },
+   {
+    "t": "p",
+    "x": "في العملية المشتركة يُعترف بالربح أو الخسارة كاملًا إذا بيعت المخرجات للسوق."
+   },
+   {
+    "t": "h3",
+    "x": "10) مثال محلول 1 — التصنيف"
+   },
+   {
+    "t": "p",
+    "x": "اتفاقية لبناء طريق تتقاسم فيها الأطراف الأصول والالتزامات."
+   },
+   {
+    "t": "p",
+    "x": "تُصنف عملية مشتركة ويُعترف بالحصص."
+   },
+   {
+    "t": "h3",
+    "x": "11) مثال محلول 2 — مشروع مشترك"
+   },
+   {
+    "t": "p",
+    "x": "شركة منفصلة تُدار مشتركًا ويحصل الأطراف على توزيعات من صافي الأرباح."
+   },
+   {
+    "t": "p",
+    "x": "تُصنف مشروعًا مشتركًا ويُطبق IAS 28."
+   },
+   {
+    "t": "h3",
+    "x": "12) مثال محلول 3 — بيع أصل"
+   },
+   {
+    "t": "p",
+    "x": "باعت شركة أصلًا لمشروع مشترك بربح 400,000 وحصتها 40%."
+   },
+   {
+    "t": "p",
+    "x": "يُعترف بـ 240,000 ربحًا ويُؤجل 160,000."
+   },
+   {
+    "t": "h3",
+    "x": "13) الإفصاحات"
+   },
+   {
+    "t": "p",
+    "x": "طبيعة الترتيب، والحصص، والالتزامات المحتملة، والمعلومات المالية المختصرة."
+   },
+   {
+    "t": "h3",
+    "x": "14) أخطاء شائعة"
+   },
+   {
+    "t": "p",
+    "x": "التوحيد النسبي للعملية المشتركة."
+   },
+   {
+    "t": "p",
+    "x": "تصنيف كل ترتيب له كيان قانوني كمشروع مشترك."
+   },
+   {
+    "t": "p",
+    "x": "الاعتراف بكامل الربح عند بيع أصل لمشروع مشترك."
+   },
+   {
+    "t": "h3",
+    "x": "15) نقاط امتحان"
+   },
+   {
+    "t": "p",
+    "x": "السؤال النمطي: صنّف الترتيب، ثم اذكر طريقة المحاسبة والإفصاح."
+   }
   ]
  },
  "en": {
@@ -343,6 +501,164 @@
      "Not disclosing the significant judgements behind the classification.",
      "Forgetting that a joint operation may require recognising a share of liabilities, not just assets."
     ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Scope of IFRS 11"
+   },
+   {
+    "t": "p",
+    "x": "The standard deals with joint arrangements: arrangements over which two or more parties have joint control."
+   },
+   {
+    "t": "h3",
+    "x": "2) Joint control"
+   },
+   {
+    "t": "p",
+    "x": "Contractually agreed sharing of control, where no single party decides on the relevant activities unilaterally."
+   },
+   {
+    "t": "h3",
+    "x": "3) Two types"
+   },
+   {
+    "t": "p",
+    "x": "Joint operation: parties have rights to the assets and obligations for the liabilities of the arrangement."
+   },
+   {
+    "t": "p",
+    "x": "Joint venture: parties have rights to the net assets of the arrangement."
+   },
+   {
+    "t": "h3",
+    "x": "4) Classifying the arrangement"
+   },
+   {
+    "t": "p",
+    "x": "Classification depends on contractual rights and obligations, not on whether a separate legal entity exists."
+   },
+   {
+    "t": "p",
+    "x": "A separate vehicle does not automatically mean a joint venture."
+   },
+   {
+    "t": "h3",
+    "x": "5) Joint operation"
+   },
+   {
+    "t": "p",
+    "x": "Each party recognises its share of assets, liabilities, revenue and expenses under the applicable standards."
+   },
+   {
+    "t": "h3",
+    "x": "6) Joint venture"
+   },
+   {
+    "t": "p",
+    "x": "The investment is accounted for using the equity method under IAS 28."
+   },
+   {
+    "t": "h3",
+    "x": "7) Contractual terms"
+   },
+   {
+    "t": "p",
+    "x": "The parties' agreement determines the nature, structure, obligations and relevant activities of the arrangement."
+   },
+   {
+    "t": "h3",
+    "x": "8) Accounting for interests"
+   },
+   {
+    "t": "p",
+    "x": "For a joint operation, the equity method is not applied."
+   },
+   {
+    "t": "p",
+    "x": "For a joint venture, assets and liabilities are not consolidated proportionately."
+   },
+   {
+    "t": "h3",
+    "x": "9) Sales or contributions"
+   },
+   {
+    "t": "p",
+    "x": "On selling or contributing assets to a joint venture, only the portion attributable to other parties' interests is recognised."
+   },
+   {
+    "t": "p",
+    "x": "In a joint operation, the full gain is recognised where output is sold to the market."
+   },
+   {
+    "t": "h3",
+    "x": "10) Worked example 1: classification"
+   },
+   {
+    "t": "p",
+    "x": "A road building agreement where the parties share assets and liabilities."
+   },
+   {
+    "t": "p",
+    "x": "Classified as a joint operation, with shares recognised."
+   },
+   {
+    "t": "h3",
+    "x": "11) Worked example 2: joint venture"
+   },
+   {
+    "t": "p",
+    "x": "A separate company jointly managed, paying distributions from net profit."
+   },
+   {
+    "t": "p",
+    "x": "Classified as a joint venture, with IAS 28 applied."
+   },
+   {
+    "t": "h3",
+    "x": "12) Worked example 3: sale of an asset"
+   },
+   {
+    "t": "p",
+    "x": "An entity sells an asset to a joint venture at a gain of 400,000 and holds 40%."
+   },
+   {
+    "t": "p",
+    "x": "Recognise 240,000 and defer 160,000."
+   },
+   {
+    "t": "h3",
+    "x": "13) Disclosures"
+   },
+   {
+    "t": "p",
+    "x": "Nature of the arrangement, interests held, contingent liabilities and summarised financial information."
+   },
+   {
+    "t": "h3",
+    "x": "14) Common mistakes"
+   },
+   {
+    "t": "p",
+    "x": "Proportionate consolidation of a joint operation."
+   },
+   {
+    "t": "p",
+    "x": "Classifying every separate vehicle as a joint venture."
+   },
+   {
+    "t": "p",
+    "x": "Recognising the full gain on sale to a joint venture."
+   },
+   {
+    "t": "h3",
+    "x": "15) Exam points"
+   },
+   {
+    "t": "p",
+    "x": "Typical question: classify the arrangement, then state the accounting and disclosure."
    }
   ]
  }

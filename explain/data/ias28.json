@@ -176,6 +176,172 @@
      "إغفال إزالة أرباح المعاملات غير المحققة مع الشقيقة."
     ]
    }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) نطاق IAS 28"
+   },
+   {
+    "t": "p",
+    "x": "المعيار يعالج المحاسبة عن الاستثمارات في الشركات الزميلة والمشاريع المشتركة بطريقة حقوق الملكية."
+   },
+   {
+    "t": "h3",
+    "x": "2) تعريف الشركة الزميلة"
+   },
+   {
+    "t": "p",
+    "x": "كيان يمارس فيه المستثمر تأثيرًا نافذًا، والتأثير النافذ هو القدرة على المشاركة في قرارات السياسات المالية والتشغيلية دون سيطرة أو سيطرة مشتركة."
+   },
+   {
+    "t": "p",
+    "x": "وجود 20% أو أكثر من حقوق التصويت يفترض وجود تأثير نافذ ما لم يثبت العكس، وأقل من 20% يفترض عدمه ما لم يثبت العكس."
+   },
+   {
+    "t": "h3",
+    "x": "3) مؤشرات التأثير النافذ"
+   },
+   {
+    "t": "p",
+    "x": "تمثيل في مجلس الإدارة، مشاركة في وضع السياسات، معاملات جوهرية، تبادل موظفين إداريين، وتقديم معلومات فنية أساسية."
+   },
+   {
+    "t": "h3",
+    "x": "4) طريقة حقوق الملكية — البداية"
+   },
+   {
+    "t": "p",
+    "x": "يعترف بالاستثمار ابتداءً بالتكلفة."
+   },
+   {
+    "t": "p",
+    "x": "تُضاف حصة المستثمر من أرباح الزميلة بعد الاقتناء وتُخصم الخسائر والتوزيعات."
+   },
+   {
+    "t": "h3",
+    "x": "5) تعديلات القياس"
+   },
+   {
+    "t": "p",
+    "x": "تُعدل القوائم المالية للزميلة لتتوافق مع سياسات المستثمر عند الاختلاف."
+   },
+   {
+    "t": "p",
+    "x": "يُطبق موحدًا على كل المعاملات المماثلة في ظروف مشابهة."
+   },
+   {
+    "t": "h3",
+    "x": "6) الشهرة والفرق السالب"
+   },
+   {
+    "t": "p",
+    "x": "الزيادة في التكلفة عن حصة المستثمر من صافي القيمة العادلة للأصول تُعد شهرة وتُضمّن في القيمة الدفترية للاستثمار ولا تُطفأ منفصلة."
+   },
+   {
+    "t": "p",
+    "x": "الفرق السالب يُعترف به كدخل عند تحديد القيمة العادلة أول مرة."
+   },
+   {
+    "t": "h3",
+    "x": "7) الخسائر التي تتجاوز الاستثمار"
+   },
+   {
+    "t": "p",
+    "x": "يتوقف المستثمر عن الاعتراف بحصته من الخسائر عندما يصل الاستثمار إلى الصفر."
+   },
+   {
+    "t": "p",
+    "x": "يُستأنف الاعتراف بالخسائر عند وجود التزامات إضافية أو ضمانات مقدمة."
+   },
+   {
+    "t": "h3",
+    "x": "8) هبوط القيمة"
+   },
+   {
+    "t": "p",
+    "x": "يُطبق IAS 36 على الاستثمار ككل بعد تطبيق حقوق الملكية، وتُختبر الشهرة المضمّنة ضمن الاستثمار لا منفصلة."
+   },
+   {
+    "t": "h3",
+    "x": "9) الاستثناءات"
+   },
+   {
+    "t": "p",
+    "x": "لا تُطبق طريقة حقوق الملكية إذا كان المستثمر شركة استثمار تختار القياس بالقيمة العادمة وفق IFRS 9، أو إذا كانت الاستثمارات مصنفة كأصول محتفظ بها للبيع وفق IFRS 5."
+   },
+   {
+    "t": "h3",
+    "x": "10) مثال محلول 1 — الاستحواذ"
+   },
+   {
+    "t": "p",
+    "x": "اشترت 25% من زميلة بـ 2,000,000، وحصة صافي القيمة العادلة للأصول 1,800,000."
+   },
+   {
+    "t": "p",
+    "x": "الشهرة 200,000 تُضمّن في القيمة الدفترية للاستثمار."
+   },
+   {
+    "t": "h3",
+    "x": "11) مثال محلول 2 — الأرباح والتوزيعات"
+   },
+   {
+    "t": "p",
+    "x": "حصة المستثمر من أرباح الزميلة 300,000، والتوزيعات المستلمة 120,000."
+   },
+   {
+    "t": "p",
+    "x": "القيمة الدفترية ترتفع 300,000 وتنخفض 120,000، وصافي الأثر 180,000 زيادة."
+   },
+   {
+    "t": "h3",
+    "x": "12) مثال محلول 3 — الخسائر"
+   },
+   {
+    "t": "p",
+    "x": "القيمة الدفترية 500,000، حصة الخسائر 700,000، ولا التزامات إضافية."
+   },
+   {
+    "t": "p",
+    "x": "يعترف بخسائر 500,000 فقط، ويوقف الاعتراف، ويُفصح عن الخسائر غير المعترف بها 200,000."
+   },
+   {
+    "t": "h3",
+    "x": "13) الإفصاحات"
+   },
+   {
+    "t": "p",
+    "x": "اسم الزميلة وطبيعة العلاقة، ومكان النشاط، ونسبة الملكية وحقوق التصويت، والقيمة العادلة للاستثمار إن كان مدرجًا."
+   },
+   {
+    "t": "p",
+    "x": "ملخص المعلومات المالية للزميلة الجوهرية، وأرباحها وخسائرها وأصولها والتزاماتها."
+   },
+   {
+    "t": "h3",
+    "x": "14) أخطاء شائعة"
+   },
+   {
+    "t": "p",
+    "x": "إطفاء الشهرة المضمّنة في الاستثمار منفصلة."
+   },
+   {
+    "t": "p",
+    "x": "الاستمرار في الاعتراف بالخسائر بعد وصول الاستثمار إلى الصفر مع عدم وجود التزامات."
+   },
+   {
+    "t": "p",
+    "x": "عدم تعديل سياسات الزميلة لتتوافق مع سياسات المستثمر."
+   },
+   {
+    "t": "h3",
+    "x": "15) نقاط امتحان"
+   },
+   {
+    "t": "p",
+    "x": "السؤال النمطي: احسب القيمة الدفترية للاستثمار بعد سنة، ثم حدد الأثر في قائمة الدخل والدخل الشامل الآخر."
+   }
   ]
  },
  "en": {
@@ -345,6 +511,172 @@
      "Continuing to recognise losses after the carrying amount hits zero with no obligation.",
      "Failing to eliminate unrealised profits on transactions with the associate."
     ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Scope of IAS 28"
+   },
+   {
+    "t": "p",
+    "x": "The standard deals with accounting for investments in associates and joint ventures using the equity method."
+   },
+   {
+    "t": "h3",
+    "x": "2) What an associate is"
+   },
+   {
+    "t": "p",
+    "x": "An entity over which the investor has significant influence, meaning the power to participate in financial and operating policy decisions without control or joint control."
+   },
+   {
+    "t": "p",
+    "x": "Holding 20% or more of the voting power presumes significant influence unless it can be clearly shown otherwise, and less than 20% presumes it is absent unless clearly shown otherwise."
+   },
+   {
+    "t": "h3",
+    "x": "3) Indicators of significant influence"
+   },
+   {
+    "t": "p",
+    "x": "Board representation, participation in policy making, material transactions, interchange of managerial personnel, and provision of essential technical information."
+   },
+   {
+    "t": "h3",
+    "x": "4) Equity method: start"
+   },
+   {
+    "t": "p",
+    "x": "Recognise the investment initially at cost."
+   },
+   {
+    "t": "p",
+    "x": "Add the investor's share of post-acquisition profit and deduct losses and dividends."
+   },
+   {
+    "t": "h3",
+    "x": "5) Measurement adjustments"
+   },
+   {
+    "t": "p",
+    "x": "The associate's financial statements are adjusted to conform with the investor's accounting policies where they differ."
+   },
+   {
+    "t": "p",
+    "x": "Applied consistently to all similar transactions in similar circumstances."
+   },
+   {
+    "t": "h3",
+    "x": "6) Goodwill and bargain purchase"
+   },
+   {
+    "t": "p",
+    "x": "Any excess of cost over the share of fair value of net assets is goodwill, included in the investment carrying amount and not amortised separately."
+   },
+   {
+    "t": "p",
+    "x": "A shortfall is recognised as income when the fair value is first determined."
+   },
+   {
+    "t": "h3",
+    "x": "7) Losses exceeding the investment"
+   },
+   {
+    "t": "p",
+    "x": "The investor stops recognising its share of losses once the investment is reduced to zero."
+   },
+   {
+    "t": "p",
+    "x": "Recognition resumes when additional obligations or guarantees exist."
+   },
+   {
+    "t": "h3",
+    "x": "8) Impairment"
+   },
+   {
+    "t": "p",
+    "x": "IAS 36 is applied to the investment as a whole after the equity method, and goodwill inside the investment is not tested separately."
+   },
+   {
+    "t": "h3",
+    "x": "9) Exemptions"
+   },
+   {
+    "t": "p",
+    "x": "The equity method is not applied where the investor is an investment entity electing fair value under IFRS 9, or where the investment is classified as held for sale under IFRS 5."
+   },
+   {
+    "t": "h3",
+    "x": "10) Worked example 1: acquisition"
+   },
+   {
+    "t": "p",
+    "x": "A 25% associate is acquired for 2,000,000 and the share of fair value of net assets is 1,800,000."
+   },
+   {
+    "t": "p",
+    "x": "Goodwill of 200,000 is included in the carrying amount of the investment."
+   },
+   {
+    "t": "h3",
+    "x": "11) Worked example 2: profits and dividends"
+   },
+   {
+    "t": "p",
+    "x": "The share of the associate's profit is 300,000 and dividends received are 120,000."
+   },
+   {
+    "t": "p",
+    "x": "The carrying amount rises by 300,000 and falls by 120,000, a net increase of 180,000."
+   },
+   {
+    "t": "h3",
+    "x": "12) Worked example 3: losses"
+   },
+   {
+    "t": "p",
+    "x": "The carrying amount is 500,000, the share of losses is 700,000, and there are no further obligations."
+   },
+   {
+    "t": "p",
+    "x": "Recognise losses of 500,000 only, stop recognising, and disclose unrecognised losses of 200,000."
+   },
+   {
+    "t": "h3",
+    "x": "13) Disclosures"
+   },
+   {
+    "t": "p",
+    "x": "Name and nature of the associate, place of business, ownership and voting percentages, and fair value of the investment if listed."
+   },
+   {
+    "t": "p",
+    "x": "Summarised financial information for material associates: profit or loss, assets and liabilities."
+   },
+   {
+    "t": "h3",
+    "x": "14) Common mistakes"
+   },
+   {
+    "t": "p",
+    "x": "Amortising goodwill embedded in the investment separately."
+   },
+   {
+    "t": "p",
+    "x": "Continuing to recognise losses after the investment reaches zero with no obligations."
+   },
+   {
+    "t": "p",
+    "x": "Not conforming the associate's policies to the investor's policies."
+   },
+   {
+    "t": "h3",
+    "x": "15) Exam points"
+   },
+   {
+    "t": "p",
+    "x": "Typical question: compute the carrying amount after one year and state the effect in profit or loss and OCI."
    }
   ]
  }

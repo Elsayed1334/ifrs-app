@@ -184,6 +184,176 @@
      "تطبيق المعيار على اقتصاد تضخمه مرتفع لكنه مش «شديد»."
     ]
    }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) نطاق IAS 29"
+   },
+   {
+    "t": "p",
+    "x": "المعيار يُطبق على الكيانات التي تعمل في اقتصاد شديد التضخم، فتُعرض قوائمها المالية بعملة القوة الشرائية الحالية في تاريخ التقرير."
+   },
+   {
+    "t": "h3",
+    "x": "2) مؤشرات الاقتصاد شديد التضخم"
+   },
+   {
+    "t": "p",
+    "x": "معدل تضخم تراكمي يقترب من 100% أو يتجاوزها على مدى ثلاث سنوات."
+   },
+   {
+    "t": "p",
+    "x": "تسعير المعاملات بالعملة الأجنبية، والاحتفاظ بالنقد بالعملات الأجنبية، وربط الفوائد والأجور بمؤشر الأسعار."
+   },
+   {
+    "t": "h3",
+    "x": "3) المبدأ الأساسي"
+   },
+   {
+    "t": "p",
+    "x": "الأرقام التاريخية في قوائم الاقتصاد المتضخم لا تعبر عن القوة الشرائية الحالية، فتُعاد صياغتها بمؤشر أسعار عام."
+   },
+   {
+    "t": "h3",
+    "x": "4) الأصول والالتزامات النقدية"
+   },
+   {
+    "t": "p",
+    "x": "البقاء بالنقد والأصول والالتزامات النقدية بأرقامها الاسمية، لأنها معبرة بالفعل عن القوة الشرائية في تاريخ التقرير."
+   },
+   {
+    "t": "p",
+    "x": "الأصول والالتزامات المرتبطة بمؤشر أسعار تُعدل بالمؤشر."
+   },
+   {
+    "t": "h3",
+    "x": "5) الأصول غير النقدية"
+   },
+   {
+    "t": "p",
+    "x": "تُعاد صياغة الممتلكات والآلات والمعدات والمخزون والشهرة بتطبيق مؤشر الأسعار من تاريخ الاقتناء إلى تاريخ التقرير."
+   },
+   {
+    "t": "h3",
+    "x": "6) حقوق الملكية"
+   },
+   {
+    "t": "p",
+    "x": "تُعدل بنود حقوق الملكية من بداية الفترة أو من تاريخ المساهمة، ويُحدد أثر إعادة الصياغة في بند منفصل."
+   },
+   {
+    "t": "h3",
+    "x": "7) قائمة الدخل"
+   },
+   {
+    "t": "p",
+    "x": "تُعاد صياغة كل بنود قائمة الدخل بمؤشر الأسعار من تاريخ المعاملة إلى تاريخ التقرير."
+   },
+   {
+    "t": "p",
+    "x": "يُعرض أثر إعادة الصياغة على صافي المركز النقدي في بند منفصل ضمن الأرباح."
+   },
+   {
+    "t": "h3",
+    "x": "8) الربح أو الخسارة من صافي المركز النقدي"
+   },
+   {
+    "t": "p",
+    "x": "الكيان الذي يحتفظ بأصول نقدية أكبر من التزاماته النقدية يخسر قوة شرائية، والعكس يربح."
+   },
+   {
+    "t": "p",
+    "x": "هذا الربح أو الخسارة يُعرض منفصلًا ويُفسر أثره."
+   },
+   {
+    "t": "h3",
+    "x": "9) القوائم المقارنة"
+   },
+   {
+    "t": "p",
+    "x": "تُقاس كل الأرقام في القوائم المقارنة أيضًا بعملة القوة الشرائية في تاريخ التقرير الحالي، لا بعملة تاريخ المقارنة."
+   },
+   {
+    "t": "h3",
+    "x": "10) الأرقام في العملة الأجنبية"
+   },
+   {
+    "t": "p",
+    "x": "تُترجم النتائج والأصول الأجنبية وفق IAS 21 أولًا، ثم تُعاد صياغتها بمؤشر الاقتصاد المتضخم للكيان المعني."
+   },
+   {
+    "t": "h3",
+    "x": "11) مثال محلول 1 — أصل ثابت"
+   },
+   {
+    "t": "p",
+    "x": "أصل اقتُني بمبلغ 100,000 منذ ثلاث سنوات، مؤشر الأسعار ارتفع من 200 إلى 300."
+   },
+   {
+    "t": "p",
+    "x": "القيمة المعدلة = 100,000 × 300 ÷ 200 = 150,000."
+   },
+   {
+    "t": "h3",
+    "x": "12) مثال محلول 2 — صافي المركز النقدي"
+   },
+   {
+    "t": "p",
+    "x": "نقد 500,000، التزامات نقدية 200,000، التضخم خلال السنة 20%."
+   },
+   {
+    "t": "p",
+    "x": "صافي المركز النقدي 300,000 يخسر 300,000 × 20% = 60,000 تُعرض ضمن الأرباح."
+   },
+   {
+    "t": "h3",
+    "x": "13) مثال محلول 3 — مخزون"
+   },
+   {
+    "t": "p",
+    "x": "مخزون تكلفته 80,000 مشترى في منتصف السنة، المؤشر ارتفع 10% بعد الشراء."
+   },
+   {
+    "t": "p",
+    "x": "القيمة المعدلة = 88,000."
+   },
+   {
+    "t": "h3",
+    "x": "14) الإفصاحات"
+   },
+   {
+    "t": "p",
+    "x": "أن القوائم أُعيدت صياغتها بمؤشر الأسعار، ونوع ومستوى المؤشر وتاريخه، وأن العملة هي عملة القوة الشرائية الحالية."
+   },
+   {
+    "t": "h3",
+    "x": "15) أخطاء شائعة"
+   },
+   {
+    "t": "p",
+    "x": "إعادة صياغة النقد والأصول النقدية."
+   },
+   {
+    "t": "p",
+    "x": "استخدام مؤشر خاص بالشركة بدل مؤشر عام."
+   },
+   {
+    "t": "p",
+    "x": "عدم إعادة صياغة القوائم المقارنة."
+   },
+   {
+    "t": "p",
+    "x": "الخلط بين IAS 29 و IAS 21 عند وجود عمليات أجنبية."
+   },
+   {
+    "t": "h3",
+    "x": "16) نقاط امتحان"
+   },
+   {
+    "t": "p",
+    "x": "السؤال النمطي: احسب القيمة المعدلة لأصل أو بند مصروف، ثم اذكر بند ربح أو خسارة صافي المركز النقدي."
+   }
   ]
  },
  "en": {
@@ -361,6 +531,176 @@
      "Presenting comparatives at historical amounts without restatement.",
      "Applying the standard to an economy with high but not severe inflation."
     ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Scope of IAS 29"
+   },
+   {
+    "t": "p",
+    "x": "The standard applies to entities operating in a hyperinflationary economy, whose financial statements are stated in the measuring unit current at the end of the reporting period."
+   },
+   {
+    "t": "h3",
+    "x": "2) Indicators of hyperinflation"
+   },
+   {
+    "t": "p",
+    "x": "A cumulative inflation rate approaching or exceeding 100% over three years."
+   },
+   {
+    "t": "p",
+    "x": "Prices quoted in a foreign currency, holding cash in foreign currency, and interest and wages linked to a price index."
+   },
+   {
+    "t": "h3",
+    "x": "3) The core principle"
+   },
+   {
+    "t": "p",
+    "x": "Historical amounts in a hyperinflationary economy do not reflect current purchasing power, so they are restated using a general price index."
+   },
+   {
+    "t": "h3",
+    "x": "4) Monetary items"
+   },
+   {
+    "t": "p",
+    "x": "Cash and monetary assets and liabilities remain at their nominal amounts, since they already reflect current purchasing power at the reporting date."
+   },
+   {
+    "t": "p",
+    "x": "Assets and liabilities linked to a price index are adjusted."
+   },
+   {
+    "t": "h3",
+    "x": "5) Non-monetary assets"
+   },
+   {
+    "t": "p",
+    "x": "Property, plant and equipment, inventory and goodwill are restated by applying the price index from acquisition to the reporting date."
+   },
+   {
+    "t": "h3",
+    "x": "6) Equity"
+   },
+   {
+    "t": "p",
+    "x": "Equity components are restated from the beginning of the period or the date of contribution, with the effect shown in a separate component."
+   },
+   {
+    "t": "h3",
+    "x": "7) Income statement"
+   },
+   {
+    "t": "p",
+    "x": "All income statement items are restated by the index from the transaction date to the reporting date."
+   },
+   {
+    "t": "p",
+    "x": "The effect on the net monetary position is presented separately in profit or loss."
+   },
+   {
+    "t": "h3",
+    "x": "8) Gain or loss on the net monetary position"
+   },
+   {
+    "t": "p",
+    "x": "An entity holding more monetary assets than liabilities loses purchasing power, and the reverse gains."
+   },
+   {
+    "t": "p",
+    "x": "That gain or loss is presented separately and its effect explained."
+   },
+   {
+    "t": "h3",
+    "x": "9) Comparatives"
+   },
+   {
+    "t": "p",
+    "x": "All comparative amounts are also stated in the measuring unit current at the end of the current period, not the prior period's unit."
+   },
+   {
+    "t": "h3",
+    "x": "10) Foreign currency amounts"
+   },
+   {
+    "t": "p",
+    "x": "Foreign results and assets are translated under IAS 21 first, then restated by the relevant hyperinflationary index."
+   },
+   {
+    "t": "h3",
+    "x": "11) Worked example 1: plant"
+   },
+   {
+    "t": "p",
+    "x": "An asset was bought for 100,000 three years ago and the index moved from 200 to 300."
+   },
+   {
+    "t": "p",
+    "x": "Restated amount = 100,000 x 300 / 200 = 150,000."
+   },
+   {
+    "t": "h3",
+    "x": "12) Worked example 2: net monetary position"
+   },
+   {
+    "t": "p",
+    "x": "Cash of 500,000, monetary liabilities of 200,000, inflation of 20% for the year."
+   },
+   {
+    "t": "p",
+    "x": "The net monetary position of 300,000 loses 300,000 x 20% = 60,000, shown in profit or loss."
+   },
+   {
+    "t": "h3",
+    "x": "13) Worked example 3: inventory"
+   },
+   {
+    "t": "p",
+    "x": "Inventory costing 80,000 was bought mid-year and the index rose 10% afterwards."
+   },
+   {
+    "t": "p",
+    "x": "Restated amount = 88,000."
+   },
+   {
+    "t": "h3",
+    "x": "14) Disclosures"
+   },
+   {
+    "t": "p",
+    "x": "That the statements are restated for a general price index, the type and level of the index and its date, and that the currency is the current purchasing power currency."
+   },
+   {
+    "t": "h3",
+    "x": "15) Common mistakes"
+   },
+   {
+    "t": "p",
+    "x": "Restating cash and monetary items."
+   },
+   {
+    "t": "p",
+    "x": "Using an entity-specific index instead of a general one."
+   },
+   {
+    "t": "p",
+    "x": "Not restating comparatives."
+   },
+   {
+    "t": "p",
+    "x": "Confusing IAS 29 with IAS 21 when foreign operations exist."
+   },
+   {
+    "t": "h3",
+    "x": "16) Exam points"
+   },
+   {
+    "t": "p",
+    "x": "Typical question: restate an asset or expense and state the gain or loss on the net monetary position."
    }
   ]
  }

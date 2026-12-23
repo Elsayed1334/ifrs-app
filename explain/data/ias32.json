@@ -224,6 +224,200 @@
      "المقاصة بين حساب بنكي وأصل مالي والتزام مالي بدون حق قانوني قابل للتنفيذ."
     ]
    }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) نطاق IAS 32"
+   },
+   {
+    "t": "p",
+    "x": "المعيار يعالج العرض والإفصاح عن الأدوات المالية: تصنيفها التزامًا أو حق ملكية، ومقاصة الأصول بالالتزامات، والإفصاحات المرتبطة."
+   },
+   {
+    "t": "p",
+    "x": "القياس موضوع IFRS 9، والعرض هو موضوع IAS 32."
+   },
+   {
+    "t": "h3",
+    "x": "2) الالتزام المالي"
+   },
+   {
+    "t": "p",
+    "x": "أي التزام تعاقدي لتسليم نقد أو أصل مالي آخر، أو لتبادل أدوات مالية بشروط غير مواتية."
+   },
+   {
+    "t": "p",
+    "x": "أو عقد يُسوى بأدوات حقوق ملكية الكيان نفسه بعدد متغير منها."
+   },
+   {
+    "t": "h3",
+    "x": "3) أداة حقوق الملكية"
+   },
+   {
+    "t": "p",
+    "x": "عقد يثبت حقًا متبقيًا في أصول الكيان بعد خصم كل الالتزامات."
+   },
+   {
+    "t": "h3",
+    "x": "4) جوهر العقد لا شكله"
+   },
+   {
+    "t": "p",
+    "x": "التصنيف يعتمد على الجوهر التعاقدي لا على الاسم القانوني."
+   },
+   {
+    "t": "p",
+    "x": "الأسهم الممتازة القابلة للاسترداد إلزاميًا تُصنف التزامًا لأن الكيان ملزم بتسليم نقد."
+   },
+   {
+    "t": "h3",
+    "x": "5) الأسهم الممتازة"
+   },
+   {
+    "t": "p",
+    "x": "إذا كان الاسترداد إلزاميًا أو على خيار حامله، فهي التزام."
+   },
+   {
+    "t": "p",
+    "x": "إذا كان الاسترداد على خيار المُصدر وحده، فقد تُصنف حقوق ملكية."
+   },
+   {
+    "t": "h3",
+    "x": "6) الأدوات المركبة"
+   },
+   {
+    "t": "p",
+    "x": "الأداة التي تصدرها الشركة وتحمل التزامًا وجزءًا من حقوق الملكية تُفصل إلى مكونين."
+   },
+   {
+    "t": "p",
+    "x": "مثال: سند قابل للتحويل: الالتزام هو القيمة الحالية للتدفقات التعاقدية، وحق الملكية هو الفرق."
+   },
+   {
+    "t": "h3",
+    "x": "7) التكلفة الموزعة"
+   },
+   {
+    "t": "p",
+    "x": "تُوزع تكاليف إصدار الأداة المركبة على المكونين بنسبة القيم الدفترية."
+   },
+   {
+    "t": "h3",
+    "x": "8) أسهم الخزينة"
+   },
+   {
+    "t": "p",
+    "x": "شراء الشركة لأسهمها يُخصم من حقوق الملكية، والربح أو الخسارة على البيع لا تُعترف في الأرباح."
+   },
+   {
+    "t": "h3",
+    "x": "9) التوزيعات والمخصصات"
+   },
+   {
+    "t": "p",
+    "x": "التوزيعات على أدوات حقوق الملكية تُخصم من حقوق الملكية."
+   },
+   {
+    "t": "p",
+    "x": "الفوائد والتوزيعات على الالتزامات تُعترف مصروفًا أو إيرادًا حسب الأساس المحاسبي."
+   },
+   {
+    "t": "h3",
+    "x": "10) المقاصة"
+   },
+   {
+    "t": "p",
+    "x": "تُقاص الأصول المالية بالالتزامات فقط عند وجود حق قانوني قابل للتنفيذ حاليًا ونية للتسوية على أساس صافٍ أو في نفس الوقت."
+   },
+   {
+    "t": "p",
+    "x": "الحق المشروط أو المستقبلي لا يكفي."
+   },
+   {
+    "t": "h3",
+    "x": "11) الأدوات التي تُسوى بأسهم الكيان"
+   },
+   {
+    "t": "p",
+    "x": "العقد الذي يُسوى صافيًا نقديًا أو بأسهم يُصنف التزامًا إذا كان عدد الأسهم متغيرًا."
+   },
+   {
+    "t": "p",
+    "x": "العقد الذي يُسوى بعدد ثابت من الأسهم مقابل مبلغ ثابت يُصنف حقوق ملكية."
+   },
+   {
+    "t": "h3",
+    "x": "12) الإفصاحات"
+   },
+   {
+    "t": "p",
+    "x": "تفاصيل الأدوات المالية وأهميتها، وسياسات إدارة المخاطر، وتفاصيل الأدوات المركبة وحقوق التصويت."
+   },
+   {
+    "t": "h3",
+    "x": "13) مثال محلول 1 — سند قابل للتحويل"
+   },
+   {
+    "t": "p",
+    "x": "أصدرت الشركة سندًا 1,000,000 قابلًا للتحويل إلى أسهم بعد 3 سنوات، ومعدل السوق لسند مشابه غير قابل للتحويل 8%."
+   },
+   {
+    "t": "p",
+    "x": "الالتزام = القيمة الحالية للتدفقات بمعدل 8%، وحق الملكية = 1,000,000 ناقص قيمة الالتزام."
+   },
+   {
+    "t": "h3",
+    "x": "14) مثال محلول 2 — أسهم ممتازة"
+   },
+   {
+    "t": "p",
+    "x": "أسهم ممتازة بقيمة 500,000 تستحق الاسترداد في 2030 إلزاميًا."
+   },
+   {
+    "t": "p",
+    "x": "تُصنف التزامًا، والتوزيعات عليها تُعترف كمصروف فائدة."
+   },
+   {
+    "t": "h3",
+    "x": "15) مثال محلول 3 — المقاصة"
+   },
+   {
+    "t": "p",
+    "x": "رصيد مدين 200,000 ورصيد دائن 150,000 لنفس الطرف، مع حق قانوني واتفاق مقاصة."
+   },
+   {
+    "t": "p",
+    "x": "يُعرض صافي 50,000 في الميزانية مع الإفصاح عن المبالغ قبل المقاصة."
+   },
+   {
+    "t": "h3",
+    "x": "16) أخطاء شائعة"
+   },
+   {
+    "t": "p",
+    "x": "تصنيف الأسهم الممتازة القابلة للاسترداد إلزاميًا كحقوق ملكية."
+   },
+   {
+    "t": "p",
+    "x": "عدم فصل الأدوات المركبة."
+   },
+   {
+    "t": "p",
+    "x": "الاعتراف بأرباح بيع أسهم الخزينة في قائمة الدخل."
+   },
+   {
+    "t": "p",
+    "x": "المقاصة بدون حق قانوني قابل للتنفيذ."
+   },
+   {
+    "t": "h3",
+    "x": "17) نقاط امتحان"
+   },
+   {
+    "t": "p",
+    "x": "السؤال النمطي: صنّف الأداة التزامًا أو حقوق ملكية، ثم احسب مكونات الأداة المركبة."
+   }
   ]
  },
  "en": {
@@ -441,6 +635,200 @@
      "Treating distributions on an instrument classified as a liability as distributions to owners.",
      "Offsetting a bank balance against a financial liability without an enforceable legal right."
     ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Scope of IAS 32"
+   },
+   {
+    "t": "p",
+    "x": "The standard deals with presentation and disclosure of financial instruments: classification as liability or equity, offsetting, and related disclosures."
+   },
+   {
+    "t": "p",
+    "x": "Measurement is IFRS 9; presentation is IAS 32."
+   },
+   {
+    "t": "h3",
+    "x": "2) Financial liability"
+   },
+   {
+    "t": "p",
+    "x": "A contractual obligation to deliver cash or another financial asset, or to exchange financial instruments on potentially unfavourable terms."
+   },
+   {
+    "t": "p",
+    "x": "Or a contract that will be settled in the entity's own equity instruments with a variable number of them."
+   },
+   {
+    "t": "h3",
+    "x": "3) Equity instrument"
+   },
+   {
+    "t": "p",
+    "x": "A contract evidencing a residual interest in the assets of the entity after deducting all liabilities."
+   },
+   {
+    "t": "h3",
+    "x": "4) Substance over legal form"
+   },
+   {
+    "t": "p",
+    "x": "Classification follows contractual substance, not the legal label."
+   },
+   {
+    "t": "p",
+    "x": "Preference shares mandatorily redeemable are liabilities because the entity must deliver cash."
+   },
+   {
+    "t": "h3",
+    "x": "5) Preference shares"
+   },
+   {
+    "t": "p",
+    "x": "Where redemption is mandatory or at the holder's option, they are liabilities."
+   },
+   {
+    "t": "p",
+    "x": "Where redemption is at the issuer's option only, they may be equity."
+   },
+   {
+    "t": "h3",
+    "x": "6) Compound instruments"
+   },
+   {
+    "t": "p",
+    "x": "An instrument that contains both a liability and an equity component is split into the two components."
+   },
+   {
+    "t": "p",
+    "x": "Example: convertible bond, with the liability at the present value of contractual cash flows and equity as the residual."
+   },
+   {
+    "t": "h3",
+    "x": "7) Transaction costs"
+   },
+   {
+    "t": "p",
+    "x": "Issue costs of a compound instrument are allocated to the two components in proportion to their carrying amounts."
+   },
+   {
+    "t": "h3",
+    "x": "8) Treasury shares"
+   },
+   {
+    "t": "p",
+    "x": "A purchase of the entity's own shares is deducted from equity, and any gain or loss on sale is not recognised in profit or loss."
+   },
+   {
+    "t": "h3",
+    "x": "9) Distributions"
+   },
+   {
+    "t": "p",
+    "x": "Distributions on equity instruments are deducted from equity."
+   },
+   {
+    "t": "p",
+    "x": "Interest on liabilities is recognised as expense or income under the accrual basis."
+   },
+   {
+    "t": "h3",
+    "x": "10) Offsetting"
+   },
+   {
+    "t": "p",
+    "x": "Financial assets and liabilities are offset only where there is a legally enforceable current right and an intention to settle net or simultaneously."
+   },
+   {
+    "t": "p",
+    "x": "A conditional or future right is not enough."
+   },
+   {
+    "t": "h3",
+    "x": "11) Contracts settled in own shares"
+   },
+   {
+    "t": "p",
+    "x": "A contract settled net in cash or in shares is a liability where the number of shares varies."
+   },
+   {
+    "t": "p",
+    "x": "A contract settled in a fixed number of shares for a fixed amount is equity."
+   },
+   {
+    "t": "h3",
+    "x": "12) Disclosures"
+   },
+   {
+    "t": "p",
+    "x": "Details of financial instruments and their significance, risk management policies, and details of compound instruments and voting rights."
+   },
+   {
+    "t": "h3",
+    "x": "13) Worked example 1: convertible bond"
+   },
+   {
+    "t": "p",
+    "x": "A 1,000,000 convertible bond issued, convertible in 3 years, with a market rate of 8% for a similar non-convertible bond."
+   },
+   {
+    "t": "p",
+    "x": "Liability = present value of cash flows at 8%; equity = 1,000,000 less that liability."
+   },
+   {
+    "t": "h3",
+    "x": "14) Worked example 2: preference shares"
+   },
+   {
+    "t": "p",
+    "x": "Preference shares of 500,000 mandatorily redeemable in 2030."
+   },
+   {
+    "t": "p",
+    "x": "Classified as a liability, with distributions recognised as interest expense."
+   },
+   {
+    "t": "h3",
+    "x": "15) Worked example 3: offsetting"
+   },
+   {
+    "t": "p",
+    "x": "A receivable of 200,000 and a payable of 150,000 with the same counterparty, with a legal right and a set-off agreement."
+   },
+   {
+    "t": "p",
+    "x": "Present net 50,000 on the balance sheet and disclose the gross amounts."
+   },
+   {
+    "t": "h3",
+    "x": "16) Common mistakes"
+   },
+   {
+    "t": "p",
+    "x": "Classifying mandatorily redeemable preference shares as equity."
+   },
+   {
+    "t": "p",
+    "x": "Not splitting compound instruments."
+   },
+   {
+    "t": "p",
+    "x": "Recognising gains on sale of treasury shares in profit or loss."
+   },
+   {
+    "t": "p",
+    "x": "Offsetting without a legally enforceable right."
+   },
+   {
+    "t": "h3",
+    "x": "17) Exam points"
+   },
+   {
+    "t": "p",
+    "x": "Typical question: classify the instrument and compute the components of a compound instrument."
    }
   ]
  }

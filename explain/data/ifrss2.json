@@ -179,6 +179,168 @@
      "عدم ربط الأثر المالي المناخي بالقوائم المالية."
     ]
    }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) ما هو IFRS S2"
+   },
+   {
+    "t": "p",
+    "x": "معيار الإفصاحات المتعلقة بالمناخ، ويُطبق مع IFRS S1 ويستكمل متطلباته العامة."
+   },
+   {
+    "t": "p",
+    "x": "يطلب الإفصاح عن المخاطر والفرص المناخية المادية والانتقالية، وعن الانبعاثات والأهداف."
+   },
+   {
+    "t": "h3",
+    "x": "2) المحاور الأربعة"
+   },
+   {
+    "t": "p",
+    "x": "الحكامة، والاستراتيجية، وإدارة المخاطر، والمقاييس والأهداف، بنفس هيكل IFRS S1 مع تفاصيل مناخية."
+   },
+   {
+    "t": "h3",
+    "x": "3) المخاطر المادية"
+   },
+   {
+    "t": "p",
+    "x": "الأحداث المناخية الحادة مثل الفيضانات والأعاصير، والمزمنة مثل ارتفاع درجات الحرارة وتغير أنماط الأمطار."
+   },
+   {
+    "t": "h3",
+    "x": "4) مخاطر الانتقال"
+   },
+   {
+    "t": "p",
+    "x": "التغيرات في السياسات والتنظيم والتقنية وسلوك السوق والسمعة المرتبطة بالانتقال إلى اقتصاد منخفض الكربون."
+   },
+   {
+    "t": "h3",
+    "x": "5) الاستراتيجية والمرونة"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح عن أثر المخاطر والفرص على نموذج العمل وسلسلة القيمة، وعن مرونة الاستراتيجية في سيناريوهات مناخية مختلفة، ومنها سيناريو 1.5 درجة."
+   },
+   {
+    "t": "h3",
+    "x": "6) خطة الانتقال"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح عن خطة الانتقال وأهدافها والأنشطة والموارد المخصصة، إن وُجدت."
+   },
+   {
+    "t": "h3",
+    "x": "7) إدارة المخاطر"
+   },
+   {
+    "t": "p",
+    "x": "العمليات المستخدمة لتحديد وتقييم وترتيب أولويات المخاطر المناخية، وكيف تُدمج في إدارة المخاطر الكلية."
+   },
+   {
+    "t": "h3",
+    "x": "8) الغازات الدفيئة"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح عن الانبعاثات للنطاق 1 والنطاق 2، والنطاق 3 عند جوهريته، وفق بروتوكول الغازات الدفيئة."
+   },
+   {
+    "t": "p",
+    "x": "يُستخدم معيار عالمي للقياس، ويُفصح عن المنهجية والافتراضات."
+   },
+   {
+    "t": "h3",
+    "x": "9) المقاييس المالية"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح عن المبالغ الرأسمالية والنفقات المتعلقة بالمناخ، وأثرها على بنود القوائم المالية."
+   },
+   {
+    "t": "h3",
+    "x": "10) الأهداف"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح عن الأهداف المناخية، وفترتها، والأساس المستخدم، والتقدم المحرز."
+   },
+   {
+    "t": "h3",
+    "x": "11) الأجور والحوافز"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح عن نسبة الأجور المرتبطة بالمناخ في مكافآت الإدارة العليا."
+   },
+   {
+    "t": "h3",
+    "x": "12) القطاعات"
+   },
+   {
+    "t": "p",
+    "x": "تطبيق متطلبات قطاعية عند توفرها، مع مراعاة طبيعة النشاط والموقع الجغرافي."
+   },
+   {
+    "t": "h3",
+    "x": "13) الإعفاءات الانتقالية"
+   },
+   {
+    "t": "p",
+    "x": "إعفاءات مؤقتة في السنة الأولى للإفصاح عن النطاق 3 وبعض المقاييس المالية."
+   },
+   {
+    "t": "h3",
+    "x": "14) مثال محلول 1 — مخاطر مادية"
+   },
+   {
+    "t": "p",
+    "x": "مصنع في منطقة معرضة للفيضانات: يُفصح عن أثر الفيضان المحتمل على الطاقة الإنتاجية والتأمين."
+   },
+   {
+    "t": "h3",
+    "x": "15) مثال محلول 2 — انبعاثات"
+   },
+   {
+    "t": "p",
+    "x": "انبعاثات النطاق 1 = 20,000 طن، والنطاق 2 = 8,000 طن، تُفصح مع المنهجية."
+   },
+   {
+    "t": "h3",
+    "x": "16) مثال محلول 3 — هدف"
+   },
+   {
+    "t": "p",
+    "x": "هدف تخفيض الانبعاثات 30% بحلول 2030 من أساس 2024، مع التقدم السنوي."
+   },
+   {
+    "t": "h3",
+    "x": "17) أخطاء شائعة"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح عن النطاق 1 و 2 دون منهجية واضحة."
+   },
+   {
+    "t": "p",
+    "x": "إغفال سيناريو المرونة المناخية."
+   },
+   {
+    "t": "p",
+    "x": "أهداف بلا أساس قياس أو متابعة."
+   },
+   {
+    "t": "h3",
+    "x": "18) نقاط امتحان"
+   },
+   {
+    "t": "p",
+    "x": "السؤال النمطي: ما الإفصاح المطلوب لمخاطر مناخية معينة، وكيف تُعرض الانبعاثات والأهداف."
+   }
   ]
  },
  "en": {
@@ -351,6 +513,168 @@
      "A token scenario analysis with no stated assumptions.",
      "Not connecting the climate financial effects to the financial statements."
     ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) What IFRS S2 is"
+   },
+   {
+    "t": "p",
+    "x": "The climate-related disclosures standard, applied together with IFRS S1 and supplementing its general requirements."
+   },
+   {
+    "t": "p",
+    "x": "It requires disclosure of physical and transition climate risks and opportunities, emissions and targets."
+   },
+   {
+    "t": "h3",
+    "x": "2) The four pillars"
+   },
+   {
+    "t": "p",
+    "x": "Governance, strategy, risk management, and metrics and targets, following the IFRS S1 structure with climate-specific detail."
+   },
+   {
+    "t": "h3",
+    "x": "3) Physical risks"
+   },
+   {
+    "t": "p",
+    "x": "Acute events such as floods and hurricanes, and chronic changes such as rising temperatures and shifting rainfall patterns."
+   },
+   {
+    "t": "h3",
+    "x": "4) Transition risks"
+   },
+   {
+    "t": "p",
+    "x": "Changes in policy, regulation, technology, market behaviour and reputation associated with the move to a low-carbon economy."
+   },
+   {
+    "t": "h3",
+    "x": "5) Strategy and resilience"
+   },
+   {
+    "t": "p",
+    "x": "Disclose the effect on the business model and value chain, and the resilience of strategy under different climate scenarios, including a 1.5 degree scenario."
+   },
+   {
+    "t": "h3",
+    "x": "6) Transition plan"
+   },
+   {
+    "t": "p",
+    "x": "Disclose the transition plan, its targets, activities and resources allocated, where one exists."
+   },
+   {
+    "t": "h3",
+    "x": "7) Risk management"
+   },
+   {
+    "t": "p",
+    "x": "The processes used to identify, assess and prioritise climate risks, and how they integrate into overall risk management."
+   },
+   {
+    "t": "h3",
+    "x": "8) Greenhouse gases"
+   },
+   {
+    "t": "p",
+    "x": "Disclose Scope 1 and Scope 2 emissions, and Scope 3 where material, following the GHG Protocol."
+   },
+   {
+    "t": "p",
+    "x": "Use a global measurement standard and disclose the methodology and assumptions."
+   },
+   {
+    "t": "h3",
+    "x": "9) Financial metrics"
+   },
+   {
+    "t": "p",
+    "x": "Disclose climate-related capital expenditure and amounts, and their effect on the financial statement lines."
+   },
+   {
+    "t": "h3",
+    "x": "10) Targets"
+   },
+   {
+    "t": "p",
+    "x": "Disclose climate targets, the period, the basis used, and progress achieved."
+   },
+   {
+    "t": "h3",
+    "x": "11) Remuneration"
+   },
+   {
+    "t": "p",
+    "x": "Disclose the proportion of remuneration linked to climate in senior management incentives."
+   },
+   {
+    "t": "h3",
+    "x": "12) Industry requirements"
+   },
+   {
+    "t": "p",
+    "x": "Apply industry-specific requirements where available, reflecting the nature of activities and geographic location."
+   },
+   {
+    "t": "h3",
+    "x": "13) Transition reliefs"
+   },
+   {
+    "t": "p",
+    "x": "Temporary reliefs in the first year for Scope 3 and certain financial metrics."
+   },
+   {
+    "t": "h3",
+    "x": "14) Worked example 1: physical risk"
+   },
+   {
+    "t": "p",
+    "x": "A plant in a flood-prone area: disclose the potential effect on capacity and insurance."
+   },
+   {
+    "t": "h3",
+    "x": "15) Worked example 2: emissions"
+   },
+   {
+    "t": "p",
+    "x": "Scope 1 of 20,000 tonnes and Scope 2 of 8,000 tonnes, disclosed with the methodology."
+   },
+   {
+    "t": "h3",
+    "x": "16) Worked example 3: target"
+   },
+   {
+    "t": "p",
+    "x": "A 30% emissions reduction target by 2030 from a 2024 base, with annual progress."
+   },
+   {
+    "t": "h3",
+    "x": "17) Common mistakes"
+   },
+   {
+    "t": "p",
+    "x": "Disclosing Scope 1 and 2 without a clear methodology."
+   },
+   {
+    "t": "p",
+    "x": "Omitting the climate resilience scenario analysis."
+   },
+   {
+    "t": "p",
+    "x": "Targets with no measurement basis or tracking."
+   },
+   {
+    "t": "h3",
+    "x": "18) Exam points"
+   },
+   {
+    "t": "p",
+    "x": "Typical question: what disclosures are required for a climate risk, and how emissions and targets are presented."
    }
   ]
  }

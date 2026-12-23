@@ -156,6 +156,180 @@
      "عدم الإفصاح عن المصدر المستخدم أو عن عدم التأكد في التقديرات."
     ]
    }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) ما هو IFRS S1"
+   },
+   {
+    "t": "p",
+    "x": "معيار عام لمتطلبات الإفصاح عن المعلومات المالية المتعلقة بالاستدامة، صادر عن مجلس معايير الاستدامة الدولي."
+   },
+   {
+    "t": "p",
+    "x": "هدفه أن تُفصح الشركة عن مخاطر وفرص الاستدامة الجوهرية التي تؤثر في التدفقات النقدية والوصول إلى التمويل وتكلفته."
+   },
+   {
+    "t": "h3",
+    "x": "2) الارتباط بالقوائم المالية"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاحات تُعد جزءًا من التقرير المالي العام للشركة، وتُقرأ مع القوائم المالية لنفس الفترة."
+   },
+   {
+    "t": "p",
+    "x": "يجب أن تكون متصلة ومتكاملة مع القوائم، دون تناقض في البيانات أو الفترات."
+   },
+   {
+    "t": "h3",
+    "x": "3) الجوهرية"
+   },
+   {
+    "t": "p",
+    "x": "المعلومة جوهرية إذا كان حذفها أو تحريفها يمكن أن يؤثر في قرارات المستخدمين الرئيسيين."
+   },
+   {
+    "t": "p",
+    "x": "تُقيّم الجوهرية من منظور المستثمر، لا من منظور جمهور عام."
+   },
+   {
+    "t": "h3",
+    "x": "4) النطاق الزمني"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح عن الآثار المتوقعة على المدى القصير والمتوسط والطويل، مع تحديد الأفق الزمني المستخدم."
+   },
+   {
+    "t": "h3",
+    "x": "5) المحاور الأربعة"
+   },
+   {
+    "t": "p",
+    "x": "الحكامة: من يراقب المخاطر والفرص وكيف."
+   },
+   {
+    "t": "p",
+    "x": "الاستراتيجية: كيف تتعامل الشركة مع المخاطر والفرص."
+   },
+   {
+    "t": "p",
+    "x": "إدارة المخاطر: العمليات المستخدمة لتحديد وتقييم وإدارة المخاطر."
+   },
+   {
+    "t": "p",
+    "x": "المقاييس والأهداف: الأرقام المستخدمة والأهداف المعلنة والتقدم نحوها."
+   },
+   {
+    "t": "h3",
+    "x": "6) الحكامة"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح عن الجهة المسؤولة عن المراقبة، وكيف تُبلّغ الإدارة، وكيف تُدمج الاستدامة في المكافآت والحوافز."
+   },
+   {
+    "t": "h3",
+    "x": "7) الاستراتيجية"
+   },
+   {
+    "t": "p",
+    "x": "وصف المخاطر والفرص الجوهرية، وأثرها على نموذج العمل وسلسلة القيمة، والأثر المالي المتوقع."
+   },
+   {
+    "t": "p",
+    "x": "مرونة نموذج العمل والاستراتيجية في مواجهة سيناريوهات مختلفة."
+   },
+   {
+    "t": "h3",
+    "x": "8) إدارة المخاطر"
+   },
+   {
+    "t": "p",
+    "x": "العمليات والسياسات المستخدمة لتحديد وتقييم وترتيب أولويات المخاطر، وكيف تُدار، وكيف تُدمج مع إدارة المخاطر العامة."
+   },
+   {
+    "t": "h3",
+    "x": "9) المقاييس والأهداف"
+   },
+   {
+    "t": "p",
+    "x": "المقاييس المستخدمة لقياس الأداء، والأهداف المحددة وفترة تحققها، والتقدم المحرز."
+   },
+   {
+    "t": "h3",
+    "x": "10) الأحكام والافتراضات"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح عن الأحكام المهمة والافتراضات التي تؤثر في القياس، بما فيها عدم اليقين."
+   },
+   {
+    "t": "h3",
+    "x": "11) مقارنة المعلومات"
+   },
+   {
+    "t": "p",
+    "x": "تقديم أرقام مقارنة للفترات السابقة، وتوضيح أي تغيير في المقاييس أو الأهداف وأسبابه."
+   },
+   {
+    "t": "h3",
+    "x": "12) التوقيت والموقع"
+   },
+   {
+    "t": "p",
+    "x": "تُنشر الإفصاحات في نفس وقت القوائم المالية أو قريبًا منها، وفي نفس التقرير أو بتقاطع واضح معه."
+   },
+   {
+    "t": "h3",
+    "x": "13) الإعفاءات الانتقالية"
+   },
+   {
+    "t": "p",
+    "x": "في سنوات التطبيق الأولى، تُتاح إعفاءات مؤقتة تتعلق بالإفصاح عن سلسلة القيمة وعن بعض المقاييس."
+   },
+   {
+    "t": "h3",
+    "x": "14) مثال محلول 1 — جوهرية"
+   },
+   {
+    "t": "p",
+    "x": "شركة تصنيع: انقطاع إمدادات المياه قد يؤثر في الإنتاج والتكاليف، فهو موضوع جوهري يستحق الإفصاح."
+   },
+   {
+    "t": "h3",
+    "x": "15) مثال محلول 2 — الربط المالي"
+   },
+   {
+    "t": "p",
+    "x": "تكلفة إزالة الكربون المتوقعة 5,000,000 خلال خمس سنوات تُفصح مع ربطها ببنود القوائم المتأثرة."
+   },
+   {
+    "t": "h3",
+    "x": "16) أخطاء شائعة"
+   },
+   {
+    "t": "p",
+    "x": "معالجة التقرير كوثيقة تسويقية بدل إفصاح مالي."
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح العام دون مقاييس وأهداف قابلة للقياس."
+   },
+   {
+    "t": "p",
+    "x": "إغفال الأثر المالي المتوقع."
+   },
+   {
+    "t": "h3",
+    "x": "17) نقاط امتحان"
+   },
+   {
+    "t": "p",
+    "x": "السؤال النمطي: هل المعلومة جوهرية من منظور المستثمر؟ وما المحاور الأربعة التي يجب أن تُغطى."
+   }
   ]
  },
  "en": {
@@ -305,6 +479,180 @@
      "Covering only metrics and skipping governance and strategy.",
      "Not disclosing the source used, or the uncertainty in estimates."
     ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) What IFRS S1 is"
+   },
+   {
+    "t": "p",
+    "x": "A general standard for disclosure of sustainability-related financial information, issued by the International Sustainability Standards Board."
+   },
+   {
+    "t": "p",
+    "x": "Its purpose is for an entity to disclose material sustainability risks and opportunities that affect cash flows, access to finance and cost of capital."
+   },
+   {
+    "t": "h3",
+    "x": "2) Link to the financial statements"
+   },
+   {
+    "t": "p",
+    "x": "Disclosures are part of the entity's general purpose financial reporting and are read with the financial statements of the same period."
+   },
+   {
+    "t": "p",
+    "x": "They must be connected and integrated, with no contradiction in data or periods."
+   },
+   {
+    "t": "h3",
+    "x": "3) Materiality"
+   },
+   {
+    "t": "p",
+    "x": "Information is material if omitting or misstating it could influence decisions of primary users."
+   },
+   {
+    "t": "p",
+    "x": "Materiality is assessed from an investor perspective, not for a general audience."
+   },
+   {
+    "t": "h3",
+    "x": "4) Time horizons"
+   },
+   {
+    "t": "p",
+    "x": "Disclose expected effects over the short, medium and long term, and define the horizons used."
+   },
+   {
+    "t": "h3",
+    "x": "5) The four pillars"
+   },
+   {
+    "t": "p",
+    "x": "Governance: who oversees the risks and opportunities and how."
+   },
+   {
+    "t": "p",
+    "x": "Strategy: how the entity addresses them."
+   },
+   {
+    "t": "p",
+    "x": "Risk management: the processes used to identify, assess and manage them."
+   },
+   {
+    "t": "p",
+    "x": "Metrics and targets: the measures used, targets set and progress made."
+   },
+   {
+    "t": "h3",
+    "x": "6) Governance"
+   },
+   {
+    "t": "p",
+    "x": "Disclose the body responsible for oversight, how management reports to it, and how sustainability is reflected in remuneration and incentives."
+   },
+   {
+    "t": "h3",
+    "x": "7) Strategy"
+   },
+   {
+    "t": "p",
+    "x": "Describe the material risks and opportunities, their effect on the business model and value chain, and the expected financial effect."
+   },
+   {
+    "t": "p",
+    "x": "The resilience of the business model and strategy under different scenarios."
+   },
+   {
+    "t": "h3",
+    "x": "8) Risk management"
+   },
+   {
+    "t": "p",
+    "x": "The processes and policies used to identify, assess and prioritise risks, how they are managed, and how they integrate with overall risk management."
+   },
+   {
+    "t": "h3",
+    "x": "9) Metrics and targets"
+   },
+   {
+    "t": "p",
+    "x": "The measures used to track performance, targets set and the period to achieve them, and progress made."
+   },
+   {
+    "t": "h3",
+    "x": "10) Judgements and assumptions"
+   },
+   {
+    "t": "p",
+    "x": "Disclose significant judgements and assumptions affecting measurement, including uncertainty."
+   },
+   {
+    "t": "h3",
+    "x": "11) Comparatives"
+   },
+   {
+    "t": "p",
+    "x": "Present comparative amounts for prior periods and explain any change in metrics or targets and the reason."
+   },
+   {
+    "t": "h3",
+    "x": "12) Timing and location"
+   },
+   {
+    "t": "p",
+    "x": "Disclosures are published at the same time as the financial statements or close to it, in the same report or with a clear cross-reference."
+   },
+   {
+    "t": "h3",
+    "x": "13) Transition reliefs"
+   },
+   {
+    "t": "p",
+    "x": "In the first years of application, temporary reliefs apply to value chain disclosure and some metrics."
+   },
+   {
+    "t": "h3",
+    "x": "14) Worked example 1: materiality"
+   },
+   {
+    "t": "p",
+    "x": "For a manufacturer, water supply disruption could affect production and costs, so it is a material matter to disclose."
+   },
+   {
+    "t": "h3",
+    "x": "15) Worked example 2: financial link"
+   },
+   {
+    "t": "p",
+    "x": "Expected decarbonisation costs of 5,000,000 over five years are disclosed and linked to the affected statement lines."
+   },
+   {
+    "t": "h3",
+    "x": "16) Common mistakes"
+   },
+   {
+    "t": "p",
+    "x": "Treating the report as marketing rather than financial disclosure."
+   },
+   {
+    "t": "p",
+    "x": "General statements with no measurable metrics and targets."
+   },
+   {
+    "t": "p",
+    "x": "Omitting the expected financial effect."
+   },
+   {
+    "t": "h3",
+    "x": "17) Exam points"
+   },
+   {
+    "t": "p",
+    "x": "Typical question: is the information material from an investor perspective, and which four pillars must be covered."
    }
   ]
  }

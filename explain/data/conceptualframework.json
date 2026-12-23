@@ -161,6 +161,168 @@
      "تجاهل أن الهدف هو قرار المستثمر مش إرضاء كل الأطراف."
     ]
    }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) ما هو الإطار المفاهيمي"
+   },
+   {
+    "t": "p",
+    "x": "الإطار المفاهيمي ليس معيارًا، بل مجموعة مفاهيم تُبنى عليها المعايير وتُستخدم عند غياب معيار محدد."
+   },
+   {
+    "t": "p",
+    "x": "يحدد هدف التقارير المالية، وخصائص المعلومات المفيدة، وتعريف عناصر القوائم والاعتراف والقياس."
+   },
+   {
+    "t": "h3",
+    "x": "2) هدف التقارير المالية"
+   },
+   {
+    "t": "p",
+    "x": "توفير معلومات مالية عن الكيان تكون مفيدة للمستثمرين والمقرضين والدائنين الحاليين والمرتقبين في قراراتهم."
+   },
+   {
+    "t": "p",
+    "x": "المستخدمون الرئيسيون هم مقدمو رأس المال، لا الإدارة ولا الجهات التنظيمية."
+   },
+   {
+    "t": "h3",
+    "x": "3) الخصائص النوعية الأساسية"
+   },
+   {
+    "t": "p",
+    "x": "الملاءمة: القدرة على إحداث فرق في القرار، وتشمل القيمة التنبؤية والقيمة التأكيدية."
+   },
+   {
+    "t": "p",
+    "x": "التمثيل الصادق: اكتمال الوصف وحياديته وخلوّه من الأخطاء الجوهرية."
+   },
+   {
+    "t": "h3",
+    "x": "4) الخصائص المعززة"
+   },
+   {
+    "t": "p",
+    "x": "القابلية للمقارنة، والتحقق، والتوقيت المناسب، والقابلية للفهم."
+   },
+   {
+    "t": "p",
+    "x": "تكلفة الحصول على المعلومة تُؤخذ في الاعتبار عند فرض متطلبات الإفصاح."
+   },
+   {
+    "t": "h3",
+    "x": "5) عناصر القوائم المالية"
+   },
+   {
+    "t": "p",
+    "x": "الأصول: موارد اقتصادية حالية يسيطر عليها الكيان نتيجة أحداث ماضية."
+   },
+   {
+    "t": "p",
+    "x": "الالتزامات: التزامات حالية لتحويل موارد اقتصادية نتيجة أحداث ماضية."
+   },
+   {
+    "t": "p",
+    "x": "حقوق الملكية: المتبقي من الأصول بعد خصم الالتزامات."
+   },
+   {
+    "t": "p",
+    "x": "الدخل والمصروفات: زيادات ونقصان في الأصول أو الالتزامات تؤدي إلى تغير في حقوق الملكية."
+   },
+   {
+    "t": "h3",
+    "x": "6) خصائص الأصل والالتزام"
+   },
+   {
+    "t": "p",
+    "x": "الحق في الحصول على منفعة اقتصادية محتملة، والسيطرة عليه، والوجود الحالي الناتج عن حدث ماض."
+   },
+   {
+    "t": "p",
+    "x": "إمكانية إنفاذ الالتزام قانونيًا أو عمليًا."
+   },
+   {
+    "t": "h3",
+    "x": "7) الاعتراف"
+   },
+   {
+    "t": "p",
+    "x": "يُعترف بالبند إذا كان ملائمًا ويمثل تمثيلًا صادقًا، ويؤدي عدم الاعتراف إلى معلومات أقل فائدة."
+   },
+   {
+    "t": "p",
+    "x": "وجود عدم يقين لا يمنع الاعتراف إذا كان القياس موثوقًا بدرجة كافية."
+   },
+   {
+    "t": "h3",
+    "x": "8) أساس القياس"
+   },
+   {
+    "t": "p",
+    "x": "التكلفة التاريخية والقيمة الحالية، وتشمل القيمة العادلة وقيمة الاستخدام والقيمة الحالية للتدفقات."
+   },
+   {
+    "t": "p",
+    "x": "اختيار الأساس يعتمد على الملاءمة وخصائص المعلومات."
+   },
+   {
+    "t": "h3",
+    "x": "9) العرض والإفصاح"
+   },
+   {
+    "t": "p",
+    "x": "الهدف هو توفير معلومات ملائمة وقابلة للمقارنة، مع تصنيف البنود وتجميعها بشكل مفيد."
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح عن المعلومات غير المعترف بها عند جوهريتها."
+   },
+   {
+    "t": "h3",
+    "x": "10) الفرق عن المعايير"
+   },
+   {
+    "t": "p",
+    "x": "الإطار لا يلغي معيارًا، وعند التعارض يُطبق المعيار ويُذكر التعارض."
+   },
+   {
+    "t": "h3",
+    "x": "11) مثال محلول 1 — هل هو أصل"
+   },
+   {
+    "t": "p",
+    "x": "حق استخدام برنامج لمدة سنة قابلة للإلغاء: هل هناك سيطرة ومنفعة محتملة؟ يُقيّم على هذا الأساس."
+   },
+   {
+    "t": "h3",
+    "x": "12) مثال محلول 2 — التمثيل الصادق"
+   },
+   {
+    "t": "p",
+    "x": "تقدير مخصص بقيمة موثوقة مع إفصاح عن عدم اليقين يمثل تمثيلًا صادقًا، والامتناع عن الاعتراف لا يحسّن القرار."
+   },
+   {
+    "t": "h3",
+    "x": "13) أخطاء شائعة"
+   },
+   {
+    "t": "p",
+    "x": "التعامل مع الإطار كأنه معيار إلزامي."
+   },
+   {
+    "t": "p",
+    "x": "الخلط بين الملاءمة والتمثيل الصادق."
+   },
+   {
+    "t": "h3",
+    "x": "14) نقاط امتحان"
+   },
+   {
+    "t": "p",
+    "x": "السؤال النمطي: هل البند يستوفي تعريف أصل أو التزام، وما أساس القياس المناسب."
+   }
   ]
  },
  "en": {
@@ -315,6 +477,168 @@
      "Confusing the fundamental and enhancing characteristics.",
      "Forgetting the objective is investor decisions, not pleasing every party."
     ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) What the Conceptual Framework is"
+   },
+   {
+    "t": "p",
+    "x": "Not a standard but a set of concepts that standards are built on and that is used where no specific standard exists."
+   },
+   {
+    "t": "p",
+    "x": "It sets the objective of financial reporting, the qualitative characteristics of useful information, and the definitions, recognition and measurement of the elements."
+   },
+   {
+    "t": "h3",
+    "x": "2) Objective"
+   },
+   {
+    "t": "p",
+    "x": "Provide financial information about the reporting entity useful to existing and potential investors, lenders and other creditors in making decisions."
+   },
+   {
+    "t": "p",
+    "x": "Primary users are providers of capital, not management or regulators."
+   },
+   {
+    "t": "h3",
+    "x": "3) Fundamental qualitative characteristics"
+   },
+   {
+    "t": "p",
+    "x": "Relevance: capable of making a difference in decisions, including predictive and confirmatory value."
+   },
+   {
+    "t": "p",
+    "x": "Faithful representation: complete, neutral and free from material error."
+   },
+   {
+    "t": "h3",
+    "x": "4) Enhancing characteristics"
+   },
+   {
+    "t": "p",
+    "x": "Comparability, verifiability, timeliness and understandability."
+   },
+   {
+    "t": "p",
+    "x": "The cost of obtaining information is considered when setting disclosure requirements."
+   },
+   {
+    "t": "h3",
+    "x": "5) Elements"
+   },
+   {
+    "t": "p",
+    "x": "Assets: present economic resources controlled by the entity as a result of past events."
+   },
+   {
+    "t": "p",
+    "x": "Liabilities: present obligations to transfer economic resources as a result of past events."
+   },
+   {
+    "t": "p",
+    "x": "Equity: the residual interest in assets after deducting liabilities."
+   },
+   {
+    "t": "p",
+    "x": "Income and expenses: increases and decreases in assets or liabilities that change equity."
+   },
+   {
+    "t": "h3",
+    "x": "6) Asset and liability characteristics"
+   },
+   {
+    "t": "p",
+    "x": "A right to potential economic benefits, control of that right, and present existence from a past event."
+   },
+   {
+    "t": "p",
+    "x": "An obligation must be enforceable legally or practically."
+   },
+   {
+    "t": "h3",
+    "x": "7) Recognition"
+   },
+   {
+    "t": "p",
+    "x": "Recognise an item where it is relevant and faithfully represented, and non-recognition would give less useful information."
+   },
+   {
+    "t": "p",
+    "x": "Uncertainty does not prevent recognition where measurement is sufficiently reliable."
+   },
+   {
+    "t": "h3",
+    "x": "8) Measurement bases"
+   },
+   {
+    "t": "p",
+    "x": "Historical cost and current value, including fair value, value in use and present value of cash flows."
+   },
+   {
+    "t": "p",
+    "x": "The choice depends on relevance and the characteristics of the information."
+   },
+   {
+    "t": "h3",
+    "x": "9) Presentation and disclosure"
+   },
+   {
+    "t": "p",
+    "x": "The aim is relevant, comparable information, with useful classification and aggregation."
+   },
+   {
+    "t": "p",
+    "x": "Disclose unrecognised information where material."
+   },
+   {
+    "t": "h3",
+    "x": "10) Relation to standards"
+   },
+   {
+    "t": "p",
+    "x": "The Framework does not override a standard; where there is a conflict, the standard applies and the conflict is noted."
+   },
+   {
+    "t": "h3",
+    "x": "11) Worked example 1: is it an asset"
+   },
+   {
+    "t": "p",
+    "x": "A one-year cancellable software licence: assess control and potential benefits to decide whether it is an asset."
+   },
+   {
+    "t": "h3",
+    "x": "12) Worked example 2: faithful representation"
+   },
+   {
+    "t": "p",
+    "x": "A reliably estimated provision with disclosure of uncertainty is faithfully represented; refusing to recognise it does not improve decisions."
+   },
+   {
+    "t": "h3",
+    "x": "13) Common mistakes"
+   },
+   {
+    "t": "p",
+    "x": "Treating the Framework as a mandatory standard."
+   },
+   {
+    "t": "p",
+    "x": "Confusing relevance with faithful representation."
+   },
+   {
+    "t": "h3",
+    "x": "14) Exam points"
+   },
+   {
+    "t": "p",
+    "x": "Typical question: does the item meet the definition of an asset or liability, and which measurement basis fits."
    }
   ]
  }

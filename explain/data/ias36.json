@@ -1,151 +1,803 @@
 {
-  "id": "IAS 36",
-  "slug": "ias-36",
-  "ar_title": "هبوط قيمة الأصول",
-  "en_title": "Impairment of Assets",
-  "ar_sub": "إمتى تنزل قيمة الأصل، وبكام، وإزاي توزّع الخسارة",
-  "en_sub": "when an asset falls in value, by how much, and where the loss goes",
-  "ar_full": "IAS 36 — هبوط قيمة الأصول",
-  "en_full": "IAS 36 — Impairment of Assets",
-  "ar_desc": "شرح مفصل لمعيار IAS 36: مؤشرات الهبوط، القيمة القابلة للاسترداد، وحدات توليد النقد، توزيع الخسارة، أمثلة محلولة، وأخطاء الامتحان.",
-  "ar": {
-    "idea": [
-      {"t": "p", "x": "الأصل مايتحملش قيمة أكبر من اللي هيرجّعه. IAS 36 بيجبرك تسأل كل فترة: هل القيمة الدفترية أكبر من المبلغ اللي هلاقيه لو استخدمت الأصل أو بعته؟ لو أيوه، لازم تعترف بخسارة فورًا."},
-      {"t": "p", "x": "القيمة القابلة للاسترداد = الأكبر بين: القيمة العادلة ناقص تكاليف البيع، وقيمة الاستخدام (القيمة الحالية للتدفقات المستقبلية المتوقعة من الأصل)."},
-      {"t": "p", "x": "لو أي من الاتنين أعلى من القيمة الدفترية، خلاص مفيش هبوط — مش لازم تحسب الاتنين. وده سؤال امتحان متكرر: بياخد وقتك في حساب قيمة الاستخدام وإنت أصلًا مش محتاجها."},
-      {"t": "note", "x": "الشهرة والأصول غير الملموسة بعمر غير محدد تُختبر سنويًا حتى لو مفيش مؤشرات هبوط."}
-    ],
-    "tree": [
-      {"t": "tree", "x": [
-        {"t": "مؤشرات الهبوط", "c": [
-          {"t": "خارجية: انخفاض القيمة السوقية، تغير تقني/قانوني، معدلات فائدة"},
-          {"t": "داخلية: تلف مادي، خطط إعادة هيكلة، أداء أسوأ من المتوقع"},
-          {"t": "الشهرة/غير الملموس غير محدد العمر: سنويًا دائمًا"}
-        ]},
-        {"t": "قياس القيمة القابلة للاسترداد", "c": [
-          {"t": "القيمة العادلة − تكاليف البيع"},
-          {"t": "قيمة الاستخدام: تدفقات متوقعة مخصومة"},
-          {"t": "الأكبر من الاتنين"}
-        ]},
-        {"t": "وحدة توليد النقد (CGU)", "c": [
-          {"t": "أصغر مجموعة بتولّد تدفقات مستقلة"},
-          {"t": "الهبوط يُختبر على مستوى الوحدة"},
-          {"t": "الشهرة تُوزّع على الوحدات المستفيدة"}
-        ]},
-        {"t": "توزيع الخسارة", "c": [
-          {"t": "أولًا: تخفيض الشهرة"},
-          {"t": "ثم: الأصول الأخرى نسبيًا بقيمتها الدفترية"},
-          {"t": "لا تقل عن صافي القيمة العادلة/قيمة الاستخدام القابلة للتحقق"}
-        ]},
-        {"t": "الردّ", "c": [
-          {"t": "مسموح لأي أصل عدا الشهرة"},
-          {"t": "بس بحد أقصى القيمة الدفترية اللي كانت هتبقى بدون هبوط سابق"},
-          {"t": "الردّ يروح للأرباح (أو الدخل الشامل لو الأصل معاد تقييمه)"}
-        ]}
-      ]}
-    ],
-    "steps": [
-      {"t": "table", "head": ["الخطوة", "السؤال", "النتيجة"],
-       "rows": [
-         ["١. مؤشرات؟", "هل في دليل إن القيمة نزلت؟", "لو مفيش ومش شهرة → توقف"],
-         ["٢. القيمة القابلة للاسترداد", "الأكبر من FVLCD وقيمة الاستخدام", "رقم للمقارنة"],
-         ["٣. المقارنة", "القيمة الدفترية > القابلة للاسترداد؟", "لو أيوه → خسارة"],
-         ["٤. التوزيع", "على أي أصول؟", "الشهرة أولًا ثم الباقي"],
-         ["٥. الاعتراف", "في قائمة الدخل (إلا لو أصل معاد تقييمه)", "مصروف هبوط"],
-         ["٦. الإفصاح", "الخسارة والافتراضات", "تفصيل لكل فئة"]
-       ]},
-      {"t": "p", "x": "قيمة الاستخدام: تدفقات نقدية متوقعة من الاستخدام + قيمة نهائية عند البيع، مخصومة بمعدل ما قبل الضريبة يعكس المخاطر. التدفقات من الأصول الحالية فقط، مش من تحسينات مستقبلية."}
-    ],
-    "examples": [
-      {"t": "p", "x": "مثال ١ — مقارنة"},
-      {"t": "p", "x": "قيمة دفترية ٥٠٠٠٠٠. القيمة العادلة ناقص تكاليف بيع ٤٥٠٠٠٠. قيمة الاستخدام ٤٨٠٠٠٠."},
-      {"t": "calc", "x": [["القيمة القابلة للاسترداد (الأكبر)", "٤٨٠٠٠٠"], ["القيمة الدفترية", "٥٠٠٠٠٠"], ["خسارة هبوط", "٢٠٠٠٠"]]},
-      {"t": "je", "x": [["خسارة هبوط", "٢٠٠٠٠", ""], ["مجمع هبوط", "", "٢٠٠٠٠"]]},
-      {"t": "p", "x": "مثال ٢ — توزيع على وحدة توليد نقد"},
-      {"t": "p", "x": "وحدة: شهرة ١٠٠٠٠٠، ممتلكات ٤٠٠٠٠٠، أصول أخرى ٢٠٠٠٠٠. القيمة الدفترية ٧٠٠٠٠٠ والقابلة للاسترداد ٦٠٠٠٠٠ → خسارة ١٠٠٠٠٠."},
-      {"t": "calc", "x": [["خسارة الوحدة", "١٠٠٠٠٠"], ["تخصم من الشهرة", "١٠٠٠٠٠"], ["الباقي على الأصول الأخرى", "صفر"]]},
-      {"t": "p", "x": "لو الخسارة كانت ١٥٠٠٠٠: الشهرة تُشطب كلها ١٠٠٠٠٠، والباقي ٥٠٠٠٠ يوزّع على الأصول الأخرى بنسبة ٤٠٠:٢٠٠ → ٣٣٣٣٣ و١٦٦٦٧."},
-      {"t": "p", "x": "مثال ٣ — رد الهبوط"},
-      {"t": "p", "x": "أصل كانت قيمته الدفترية ٥٠٠٠٠٠، اتهبط لـ٤٠٠٠٠٠، وبعد سنتين القيمة القابلة للاسترداد بقت ٤٧٠٠٠٠. الردّ محدود بـ٤٥٠٠٠٠ (القيمة اللي كانت هتبقى بدون الهبوط لو استهلكت عادي)."}
-    ],
-    "mistakes": [
-      {"t": "ul", "x": [
-        "حساب قيمة الاستخدام وإنت مش محتاجها (لو القيمة العادلة أعلى من الدفترية).",
-        "إدخال تدفقات من تحسينات مستقبلية أو إعادة هيكلة لم تُلتزم بها بعد.",
-        "توزيع خسارة الهبوط على الشهرة والأصول بنسبة واحدة بدل ترتيب: الشهرة أولًا.",
-        "رد الهبوط للشهرة (ممنوع تمامًا).",
-        "رد الهبوط فوق القيمة الدفترية اللي كانت هتبقى بدون الهبوط السابق."
-      ]}
+ "id": "IAS 36",
+ "slug": "ias-36",
+ "ar_title": "هبوط قيمة الأصول",
+ "en_title": "Impairment of Assets",
+ "ar_sub": "إمتى تنزل قيمة الأصل، وبكام، وإزاي توزّع الخسارة",
+ "en_sub": "when an asset falls in value, by how much, and where the loss goes",
+ "ar_full": "IAS 36 — هبوط قيمة الأصول",
+ "en_full": "IAS 36 — Impairment of Assets",
+ "ar_desc": "شرح مفصل لمعيار IAS 36: مؤشرات الهبوط، القيمة القابلة للاسترداد، وحدات توليد النقد، توزيع الخسارة، أمثلة محلولة، وأخطاء الامتحان.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "الأصل مايتحملش قيمة أكبر من اللي هيرجّعه. IAS 36 بيجبرك تسأل كل فترة: هل القيمة الدفترية أكبر من المبلغ اللي هلاقيه لو استخدمت الأصل أو بعته؟ لو أيوه، لازم تعترف بخسارة فورًا."
+   },
+   {
+    "t": "p",
+    "x": "القيمة القابلة للاسترداد = الأكبر بين: القيمة العادلة ناقص تكاليف البيع، وقيمة الاستخدام (القيمة الحالية للتدفقات المستقبلية المتوقعة من الأصل)."
+   },
+   {
+    "t": "p",
+    "x": "لو أي من الاتنين أعلى من القيمة الدفترية، خلاص مفيش هبوط — مش لازم تحسب الاتنين. وده سؤال امتحان متكرر: بياخد وقتك في حساب قيمة الاستخدام وإنت أصلًا مش محتاجها."
+   },
+   {
+    "t": "note",
+    "x": "الشهرة والأصول غير الملموسة بعمر غير محدد تُختبر سنويًا حتى لو مفيش مؤشرات هبوط."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "مؤشرات الهبوط",
+      "c": [
+       {
+        "t": "خارجية: انخفاض القيمة السوقية، تغير تقني/قانوني، معدلات فائدة"
+       },
+       {
+        "t": "داخلية: تلف مادي، خطط إعادة هيكلة، أداء أسوأ من المتوقع"
+       },
+       {
+        "t": "الشهرة/غير الملموس غير محدد العمر: سنويًا دائمًا"
+       }
+      ]
+     },
+     {
+      "t": "قياس القيمة القابلة للاسترداد",
+      "c": [
+       {
+        "t": "القيمة العادلة − تكاليف البيع"
+       },
+       {
+        "t": "قيمة الاستخدام: تدفقات متوقعة مخصومة"
+       },
+       {
+        "t": "الأكبر من الاتنين"
+       }
+      ]
+     },
+     {
+      "t": "وحدة توليد النقد (CGU)",
+      "c": [
+       {
+        "t": "أصغر مجموعة بتولّد تدفقات مستقلة"
+       },
+       {
+        "t": "الهبوط يُختبر على مستوى الوحدة"
+       },
+       {
+        "t": "الشهرة تُوزّع على الوحدات المستفيدة"
+       }
+      ]
+     },
+     {
+      "t": "توزيع الخسارة",
+      "c": [
+       {
+        "t": "أولًا: تخفيض الشهرة"
+       },
+       {
+        "t": "ثم: الأصول الأخرى نسبيًا بقيمتها الدفترية"
+       },
+       {
+        "t": "لا تقل عن صافي القيمة العادلة/قيمة الاستخدام القابلة للتحقق"
+       }
+      ]
+     },
+     {
+      "t": "الردّ",
+      "c": [
+       {
+        "t": "مسموح لأي أصل عدا الشهرة"
+       },
+       {
+        "t": "بس بحد أقصى القيمة الدفترية اللي كانت هتبقى بدون هبوط سابق"
+       },
+       {
+        "t": "الردّ يروح للأرباح (أو الدخل الشامل لو الأصل معاد تقييمه)"
+       }
+      ]
+     }
     ]
-  },
-  "en": {
-    "idea": [
-      {"t": "p", "x": "An asset cannot carry more than it will give back. IAS 36 asks every period whether the carrying amount exceeds what the asset will recover through use or sale. If it does, the loss is recognised immediately."},
-      {"t": "p", "x": "Recoverable amount is the higher of fair value less costs of disposal and value in use (the present value of expected future cash flows)."},
-      {"t": "p", "x": "If either measure already exceeds carrying amount, there is no impairment and you do not need the other. Examiners like to bury you in a value-in-use calculation you never needed."},
-      {"t": "note", "x": "Goodwill and intangibles with an indefinite life are tested annually even without indicators."}
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "الخطوة",
+     "السؤال",
+     "النتيجة"
     ],
-    "tree": [
-      {"t": "tree", "x": [
-        {"t": "Impairment indicators", "c": [
-          {"t": "External: market value decline, legal or technological change, interest rates"},
-          {"t": "Internal: physical damage, restructuring plans, worse performance"},
-          {"t": "Goodwill and indefinite-life intangibles: every year regardless"}
-        ]},
-        {"t": "Recoverable amount", "c": [
-          {"t": "Fair value less costs of disposal"},
-          {"t": "Value in use: discounted expected cash flows"},
-          {"t": "The higher of the two"}
-        ]},
-        {"t": "Cash-generating unit", "c": [
-          {"t": "The smallest group generating independent cash flows"},
-          {"t": "Impairment tested at that level"},
-          {"t": "Goodwill allocated to the units that benefit"}
-        ]},
-        {"t": "Allocating the loss", "c": [
-          {"t": "First to goodwill"},
-          {"t": "Then to other assets pro rata to carrying amount"},
-          {"t": "Never below the highest of fair value less costs and value in use"}
-        ]},
-        {"t": "Reversal", "c": [
-          {"t": "Allowed for all assets except goodwill"},
-          {"t": "Capped at what the carrying amount would have been without the earlier loss"},
-          {"t": "Goes to profit or loss, or OCI for a revalued asset"}
-        ]}
-      ]}
-    ],
-    "steps": [
-      {"t": "table", "head": ["Step", "Question", "Output"],
-       "rows": [
-         ["1. Indicators?", "Any evidence of decline?", "If none and not goodwill, stop"],
-         ["2. Recoverable amount", "Higher of FVLCD and value in use", "One number to compare"],
-         ["3. Compare", "Carrying amount above recoverable amount?", "Then a loss exists"],
-         ["4. Allocate", "Which assets absorb it?", "Goodwill first, then the rest"],
-         ["5. Recognise", "Through profit or loss", "Impairment expense"],
-         ["6. Disclose", "Loss and key assumptions", "Detail by class"]
-       ]},
-      {"t": "p", "x": "Value in use uses pre-tax cash flows from the asset in its current condition, discounted at a pre-tax rate reflecting risk. No cash flows from future improvements you have not committed to."}
-    ],
-    "examples": [
-      {"t": "p", "x": "Example 1 — the comparison"},
-      {"t": "p", "x": "Carrying amount 500,000; fair value less costs of disposal 450,000; value in use 480,000."},
-      {"t": "calc", "x": [["Recoverable amount (higher)", "480,000"], ["Carrying amount", "500,000"], ["Impairment loss", "20,000"]]},
-      {"t": "je", "x": [["Impairment loss", "20,000", ""], ["Accumulated impairment", "", "20,000"]]},
-      {"t": "p", "x": "Example 2 — allocating to a cash-generating unit"},
-      {"t": "p", "x": "A unit holds goodwill 100,000, PPE 400,000 and other assets 200,000. Carrying amount 700,000, recoverable amount 600,000, so the loss is 100,000."},
-      {"t": "calc", "x": [["Loss", "100,000"], ["Charged to goodwill", "100,000"], ["Charged to other assets", "nil"]]},
-      {"t": "p", "x": "If the loss were 150,000, goodwill absorbs 100,000 and the remaining 50,000 is allocated to the other assets 400:200, giving 33,333 and 16,667."},
-      {"t": "p", "x": "Example 3 — reversal"},
-      {"t": "p", "x": "An asset carried at 500,000 was written down to 400,000. Two years later the recoverable amount is 470,000. The reversal is capped at 450,000, the amount that would have been carried had there been no impairment."}
-    ],
-    "mistakes": [
-      {"t": "ul", "x": [
-        "Computing value in use when fair value less costs already exceeds carrying amount.",
-        "Including cash flows from future improvements or uncommitted restructuring.",
-        "Allocating the loss pro rata across goodwill and other assets instead of goodwill first.",
-        "Reversing an impairment of goodwill, which is never allowed.",
-        "Reversing above the carrying amount that would have applied without the earlier loss."
-      ]}
+    "rows": [
+     [
+      "١. مؤشرات؟",
+      "هل في دليل إن القيمة نزلت؟",
+      "لو مفيش ومش شهرة → توقف"
+     ],
+     [
+      "٢. القيمة القابلة للاسترداد",
+      "الأكبر من FVLCD وقيمة الاستخدام",
+      "رقم للمقارنة"
+     ],
+     [
+      "٣. المقارنة",
+      "القيمة الدفترية > القابلة للاسترداد؟",
+      "لو أيوه → خسارة"
+     ],
+     [
+      "٤. التوزيع",
+      "على أي أصول؟",
+      "الشهرة أولًا ثم الباقي"
+     ],
+     [
+      "٥. الاعتراف",
+      "في قائمة الدخل (إلا لو أصل معاد تقييمه)",
+      "مصروف هبوط"
+     ],
+     [
+      "٦. الإفصاح",
+      "الخسارة والافتراضات",
+      "تفصيل لكل فئة"
+     ]
     ]
-  }
+   },
+   {
+    "t": "p",
+    "x": "قيمة الاستخدام: تدفقات نقدية متوقعة من الاستخدام + قيمة نهائية عند البيع، مخصومة بمعدل ما قبل الضريبة يعكس المخاطر. التدفقات من الأصول الحالية فقط، مش من تحسينات مستقبلية."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — مقارنة"
+   },
+   {
+    "t": "p",
+    "x": "قيمة دفترية ٥٠٠٠٠٠. القيمة العادلة ناقص تكاليف بيع ٤٥٠٠٠٠. قيمة الاستخدام ٤٨٠٠٠٠."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "القيمة القابلة للاسترداد (الأكبر)",
+      "٤٨٠٠٠٠"
+     ],
+     [
+      "القيمة الدفترية",
+      "٥٠٠٠٠٠"
+     ],
+     [
+      "خسارة هبوط",
+      "٢٠٠٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "je",
+    "x": [
+     [
+      "خسارة هبوط",
+      "٢٠٠٠٠",
+      ""
+     ],
+     [
+      "مجمع هبوط",
+      "",
+      "٢٠٠٠٠"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — توزيع على وحدة توليد نقد"
+   },
+   {
+    "t": "p",
+    "x": "وحدة: شهرة ١٠٠٠٠٠، ممتلكات ٤٠٠٠٠٠، أصول أخرى ٢٠٠٠٠٠. القيمة الدفترية ٧٠٠٠٠٠ والقابلة للاسترداد ٦٠٠٠٠٠ → خسارة ١٠٠٠٠٠."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "خسارة الوحدة",
+      "١٠٠٠٠٠"
+     ],
+     [
+      "تخصم من الشهرة",
+      "١٠٠٠٠٠"
+     ],
+     [
+      "الباقي على الأصول الأخرى",
+      "صفر"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "لو الخسارة كانت ١٥٠٠٠٠: الشهرة تُشطب كلها ١٠٠٠٠٠، والباقي ٥٠٠٠٠ يوزّع على الأصول الأخرى بنسبة ٤٠٠:٢٠٠ → ٣٣٣٣٣ و١٦٦٦٧."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٣ — رد الهبوط"
+   },
+   {
+    "t": "p",
+    "x": "أصل كانت قيمته الدفترية ٥٠٠٠٠٠، اتهبط لـ٤٠٠٠٠٠، وبعد سنتين القيمة القابلة للاسترداد بقت ٤٧٠٠٠٠. الردّ محدود بـ٤٥٠٠٠٠ (القيمة اللي كانت هتبقى بدون الهبوط لو استهلكت عادي)."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "حساب قيمة الاستخدام وإنت مش محتاجها (لو القيمة العادلة أعلى من الدفترية).",
+     "إدخال تدفقات من تحسينات مستقبلية أو إعادة هيكلة لم تُلتزم بها بعد.",
+     "توزيع خسارة الهبوط على الشهرة والأصول بنسبة واحدة بدل ترتيب: الشهرة أولًا.",
+     "رد الهبوط للشهرة (ممنوع تمامًا).",
+     "رد الهبوط فوق القيمة الدفترية اللي كانت هتبقى بدون الهبوط السابق."
+    ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) نطاق IAS 36 ومتى تختبر الاضمحلال"
+   },
+   {
+    "t": "p",
+    "x": "المعيار يطبَّق على معظم الأصول غير المالية: الممتلكات والآلات والمعدات، الأصول غير الملموسة، الشهرة، الاستثمارات في الشركات التابعة والزميلة، والأصول المؤجرة (حق الاستخدام). لا يطبَّق على المخزون (IAS 2) والأصول المالية (IFRS 9) والأصول الضريبية."
+   },
+   {
+    "t": "p",
+    "x": "الاختبار إلزامي سنويًا للشهرة والأصل غير الملموس غير محدد العمر والأصل غير الجاهز للاستخدام، وفي أي وقت عند وجود مؤشرات."
+   },
+   {
+    "t": "p",
+    "x": "مثال: آلة إنتاج تعطلت السوق الخاصة بمنتجها ⇒ مؤشر خارجي/داخلي يستوجب اختبار الاضمحلال فورًا وليس في نهاية السنة فقط."
+   },
+   {
+    "t": "h3",
+    "x": "2) مؤشرات الاضمحلال"
+   },
+   {
+    "t": "p",
+    "x": "مؤشرات خارجية: انخفاض كبير في قيمة الأصل السوقية، تغيرات تكنولوجية أو قانونية أو اقتصادية سلبية، ارتفاع أسعار الفائدة، صافي أصول الشركة أكبر من قيمتها السوقية."
+   },
+   {
+    "t": "p",
+    "x": "مؤشرات داخلية: تلف مادي، خطط إعادة هيكلة أو إيقاف، أداء اقتصادي أسوأ من المتوقع، تدفقات نقدية فعلية أقل من المخطط."
+   },
+   {
+    "t": "p",
+    "x": "وجود مؤشر لا يعني بالضرورة وجود خسارة؛ يعني أن تُقدَّر القيمة القابلة للاسترداد."
+   },
+   {
+    "t": "h3",
+    "x": "3) القيمة القابلة للاسترداد = الأعلى بين قيمتين"
+   },
+   {
+    "t": "p",
+    "x": "القيمة القابلة للاسترداد = الأعلى بين: القيمة العادلة ناقص تكاليف البيع (FVLCD)، وقيمة الاستخدام (VIU)."
+   },
+   {
+    "t": "p",
+    "x": "لو أي منهما أعلى من القيمة الدفترية، لا حاجة لحساب الأخرى (ما لم يكن الأصل شهرة أو غير ملموس غير محدد العمر، حيث يُشترط حساب VIU لو FVLCD غير متاح)."
+   },
+   {
+    "t": "p",
+    "x": "مثال: قيمة دفترية 900,000، FVLCD 850,000، VIU 920,000 ⇒ القيمة القابلة للاسترداد 920,000 ⇒ لا خسارة."
+   },
+   {
+    "t": "h3",
+    "x": "4) قيمة الاستخدام (VIU): الخطوات"
+   },
+   {
+    "t": "p",
+    "x": "١) تقدير التدفقات النقدية المستقبلية من الاستخدام المستمر والبيع النهائي. ٢) تطبيق افتراضات السوق الحالية (لا تُدرج تدفقات من إعادة هيكلة لم تُلتزم بها، ولا تحسينات مستقبلية). ٣) خصم التدفقات بمعدل قبل الضريبة يعكس تقييم السوق الحالي للقيمة الزمنية والمخاطر الخاصة بالأصل."
+   },
+   {
+    "t": "p",
+    "x": "التدفقات تُقدَّر للأصل في حالته الحالية، وتُستثنى تكاليف التمويل والضرائب، وتُستخدم أسعار السوق للسلع المتوقعة."
+   },
+   {
+    "t": "p",
+    "x": "مثال: تدفقات 300,000 سنويًا لمدة 5 سنوات ومعدل 10% ⇒ القيمة الحالية 1,137,236 (معامل الأقساط 3.7908)."
+   },
+   {
+    "t": "h3",
+    "x": "5) وحدات توليد النقد (CGU) وتوزيع الشهرة"
+   },
+   {
+    "t": "p",
+    "x": "لو لم يولّد الأصل تدفقات مستقلة، يُختبر ضمن وحدة توليد النقد (أصغر مجموعة أصول تولّد تدفقات مستقلة). الوحدة لا تكون أكبر من المستوى الذي تُراقب به الإدارة الأداء."
+   },
+   {
+    "t": "p",
+    "x": "الشهرة تُوزع على الوحدات المستفيدة من اندماج الأعمال، وتُختبر مع الوحدة. لو انخفضت قيمة الوحدة، تُخصَّص الخسارة بالترتيب: الشهرة أولًا، ثم الأصول الأخرى بالتناسب مع القيمة الدفترية، وبما لا يقل أي أصل عن أعلى قيمة من (FVLCD، VIU، صفر)."
+   },
+   {
+    "t": "p",
+    "x": "مثال: وحدة دفترية 1,000,000 منها شهرة 300,000، القيمة القابلة للاسترداد 850,000 ⇒ خسارة 150,000 تُخصَّص كلها للشهرة."
+   },
+   {
+    "t": "h3",
+    "x": "6) قياس خسارة الاضمحلال وإثباتها"
+   },
+   {
+    "t": "p",
+    "x": "الخسارة = القيمة الدفترية − القيمة القابلة للاسترداد، وتُسجَّل في الربح فورًا (ضمن المصروفات الإدارية أو بند مستقل) ما لم يكن الأصل معاد تقييمه، فتُعالج كتخفيض في فائض إعادة التقييم."
+   },
+   {
+    "t": "p",
+    "x": "بعد الخسارة، يُعدَّل الإهلاك للأعوام التالية على القيمة الدفترية الجديدة بعد خصم قيمة الإنقاذ."
+   },
+   {
+    "t": "p",
+    "x": "مثال: قيمة دفترية 900,000 وقابلة للاسترداد 700,000 ⇒ خسارة 200,000، والإهلاك يُحسب على 700,000."
+   },
+   {
+    "t": "h3",
+    "x": "7) عكس خسارة الاضمحلال"
+   },
+   {
+    "t": "p",
+    "x": "يُعكس الاضمحلال للأصول غير الشهرة فقط، وعندما يكون هناك تغير في التقديرات المستخدمة في تحديد القيمة القابلة للاسترداد. لا يُعكس بسبب مرور الوقت أو ارتفاع السوق وحده."
+   },
+   {
+    "t": "p",
+    "x": "حد العكس: لا تتجاوز القيمة الدفترية ما كانت ستكون عليه لو لم تُعترف بالخسارة (بعد الإهلاك). عكس الشهرة ممنوع دائمًا."
+   },
+   {
+    "t": "p",
+    "x": "مثال: أصل دفتري 700,000 كان سيكون 800,000 لولا الخسارة، والقيمة القابلة للاسترداد الآن 850,000 ⇒ عكس بحد أقصى 100,000."
+   },
+   {
+    "t": "h3",
+    "x": "8) أصول محددة: الشهرة والأصول غير الملموسة"
+   },
+   {
+    "t": "p",
+    "x": "الشهرة: تُختبر سنويًا، ولا تُطفى دوريًا، وتُعرض بالتكلفة ناقص خسائر الاضمحلال. أي خسارة على الشهرة لا تُعكس أبدًا."
+   },
+   {
+    "t": "p",
+    "x": "الأصل غير الملموس غير محدد العمر لا يُطفى ويُختبر سنويًا. الأصل غير الجاهز للاستخدام يُختبر سنويًا."
+   },
+   {
+    "t": "p",
+    "x": "مثال: علامة تجارية مسجلة بلا حد لعمرها ⇒ تُختبر سنويًا؛ لو قيمتها الدفترية 2,000,000 وقابلة للاسترداد 1,850,000 ⇒ خسارة 150,000."
+   },
+   {
+    "t": "h3",
+    "x": "9) الإفصاح"
+   },
+   {
+    "t": "p",
+    "x": "الإفصاح: مبلغ خسائر الاضمحلال المعترف بها وعكوسها لكل فئة أصول، والأحداث والظروف التي أدت إليها، والقيمة القابلة للاسترداد وكيفية تحديدها، ومعدل الخصم المستخدم."
+   },
+   {
+    "t": "p",
+    "x": "للشهرة: توزيعها على الوحدات، والافتراضات الأساسية، وتحليل الحساسية للتغيرات المعقولة في الافتراضات."
+   },
+   {
+    "t": "p",
+    "x": "مثال: تحليل حساسية يوضح أنه لو زاد معدل الخصم 1% لزادت الخسارة بمبلغ معين — إفصاح إلزامي لو كانت القيمة الدفترية قريبة من القيمة القابلة للاسترداد."
+   },
+   {
+    "t": "h3",
+    "x": "10) أخطاء الامتحان المتكررة"
+   },
+   {
+    "t": "p",
+    "x": "استخدام القيمة العادلة بدلًا من FVLCD (بدون خصم تكاليف البيع)، واستخدام معدل خصم بعد الضريبة، وترحيل عكس الخسارة إلى الشهرة."
+   },
+   {
+    "t": "p",
+    "x": "اختبار أصل فردي بدلًا من وحدة توليد النقد عندما لا يولّد الأصل تدفقات مستقلة، وإغفال تعديل الإهلاك بعد الخسارة."
+   },
+   {
+    "t": "p",
+    "x": "الخلط بين الاضمحلال بموجب IAS 36 وتخفيض المخزون بموجب IAS 2 (الأخير يقاس بالتكلفة أو صافي القيمة القابلة للتحقق)."
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "An asset cannot carry more than it will give back. IAS 36 asks every period whether the carrying amount exceeds what the asset will recover through use or sale. If it does, the loss is recognised immediately."
+   },
+   {
+    "t": "p",
+    "x": "Recoverable amount is the higher of fair value less costs of disposal and value in use (the present value of expected future cash flows)."
+   },
+   {
+    "t": "p",
+    "x": "If either measure already exceeds carrying amount, there is no impairment and you do not need the other. Examiners like to bury you in a value-in-use calculation you never needed."
+   },
+   {
+    "t": "note",
+    "x": "Goodwill and intangibles with an indefinite life are tested annually even without indicators."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "Impairment indicators",
+      "c": [
+       {
+        "t": "External: market value decline, legal or technological change, interest rates"
+       },
+       {
+        "t": "Internal: physical damage, restructuring plans, worse performance"
+       },
+       {
+        "t": "Goodwill and indefinite-life intangibles: every year regardless"
+       }
+      ]
+     },
+     {
+      "t": "Recoverable amount",
+      "c": [
+       {
+        "t": "Fair value less costs of disposal"
+       },
+       {
+        "t": "Value in use: discounted expected cash flows"
+       },
+       {
+        "t": "The higher of the two"
+       }
+      ]
+     },
+     {
+      "t": "Cash-generating unit",
+      "c": [
+       {
+        "t": "The smallest group generating independent cash flows"
+       },
+       {
+        "t": "Impairment tested at that level"
+       },
+       {
+        "t": "Goodwill allocated to the units that benefit"
+       }
+      ]
+     },
+     {
+      "t": "Allocating the loss",
+      "c": [
+       {
+        "t": "First to goodwill"
+       },
+       {
+        "t": "Then to other assets pro rata to carrying amount"
+       },
+       {
+        "t": "Never below the highest of fair value less costs and value in use"
+       }
+      ]
+     },
+     {
+      "t": "Reversal",
+      "c": [
+       {
+        "t": "Allowed for all assets except goodwill"
+       },
+       {
+        "t": "Capped at what the carrying amount would have been without the earlier loss"
+       },
+       {
+        "t": "Goes to profit or loss, or OCI for a revalued asset"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "Step",
+     "Question",
+     "Output"
+    ],
+    "rows": [
+     [
+      "1. Indicators?",
+      "Any evidence of decline?",
+      "If none and not goodwill, stop"
+     ],
+     [
+      "2. Recoverable amount",
+      "Higher of FVLCD and value in use",
+      "One number to compare"
+     ],
+     [
+      "3. Compare",
+      "Carrying amount above recoverable amount?",
+      "Then a loss exists"
+     ],
+     [
+      "4. Allocate",
+      "Which assets absorb it?",
+      "Goodwill first, then the rest"
+     ],
+     [
+      "5. Recognise",
+      "Through profit or loss",
+      "Impairment expense"
+     ],
+     [
+      "6. Disclose",
+      "Loss and key assumptions",
+      "Detail by class"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Value in use uses pre-tax cash flows from the asset in its current condition, discounted at a pre-tax rate reflecting risk. No cash flows from future improvements you have not committed to."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — the comparison"
+   },
+   {
+    "t": "p",
+    "x": "Carrying amount 500,000; fair value less costs of disposal 450,000; value in use 480,000."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Recoverable amount (higher)",
+      "480,000"
+     ],
+     [
+      "Carrying amount",
+      "500,000"
+     ],
+     [
+      "Impairment loss",
+      "20,000"
+     ]
+    ]
+   },
+   {
+    "t": "je",
+    "x": [
+     [
+      "Impairment loss",
+      "20,000",
+      ""
+     ],
+     [
+      "Accumulated impairment",
+      "",
+      "20,000"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — allocating to a cash-generating unit"
+   },
+   {
+    "t": "p",
+    "x": "A unit holds goodwill 100,000, PPE 400,000 and other assets 200,000. Carrying amount 700,000, recoverable amount 600,000, so the loss is 100,000."
+   },
+   {
+    "t": "calc",
+    "x": [
+     [
+      "Loss",
+      "100,000"
+     ],
+     [
+      "Charged to goodwill",
+      "100,000"
+     ],
+     [
+      "Charged to other assets",
+      "nil"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "If the loss were 150,000, goodwill absorbs 100,000 and the remaining 50,000 is allocated to the other assets 400:200, giving 33,333 and 16,667."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — reversal"
+   },
+   {
+    "t": "p",
+    "x": "An asset carried at 500,000 was written down to 400,000. Two years later the recoverable amount is 470,000. The reversal is capped at 450,000, the amount that would have been carried had there been no impairment."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Computing value in use when fair value less costs already exceeds carrying amount.",
+     "Including cash flows from future improvements or uncommitted restructuring.",
+     "Allocating the loss pro rata across goodwill and other assets instead of goodwill first.",
+     "Reversing an impairment of goodwill, which is never allowed.",
+     "Reversing above the carrying amount that would have applied without the earlier loss."
+    ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Scope of IAS 36 and when to test"
+   },
+   {
+    "t": "p",
+    "x": "The standard applies to most non-financial assets: property, plant and equipment, intangible assets, goodwill, investments in subsidiaries and associates, and right-of-use assets. It does not apply to inventory (IAS 2), financial assets (IFRS 9) or deferred tax assets."
+   },
+   {
+    "t": "p",
+    "x": "Annual testing is mandatory for goodwill, intangibles with an indefinite life and assets not yet available for use, and is required at any time indicators exist."
+   },
+   {
+    "t": "p",
+    "x": "Example: a production line whose end market collapsed must be tested for impairment immediately, not only at the year end."
+   },
+   {
+    "t": "h3",
+    "x": "2) Impairment indicators"
+   },
+   {
+    "t": "p",
+    "x": "External indicators: a significant fall in market value, adverse changes in technology, law or the economy, rising interest rates, and a market capitalisation below net assets."
+   },
+   {
+    "t": "p",
+    "x": "Internal indicators: physical damage, restructuring or discontinuation plans, worse economic performance than expected, and actual cash flows below budget."
+   },
+   {
+    "t": "p",
+    "x": "An indicator does not mean a loss exists; it means the recoverable amount must be estimated."
+   },
+   {
+    "t": "h3",
+    "x": "3) Recoverable amount: the higher of two figures"
+   },
+   {
+    "t": "p",
+    "x": "Recoverable amount is the higher of fair value less costs of disposal (FVLCD) and value in use (VIU)."
+   },
+   {
+    "t": "p",
+    "x": "Where either exceeds the carrying amount, the other need not be computed, except that VIU must still be calculated where FVLCD is not available for goodwill or an indefinite-life intangible."
+   },
+   {
+    "t": "p",
+    "x": "Example: carrying amount 900,000, FVLCD 850,000 and VIU 920,000 give a recoverable amount of 920,000, so no loss."
+   },
+   {
+    "t": "h3",
+    "x": "4) Value in use: the steps"
+   },
+   {
+    "t": "p",
+    "x": "Estimate future cash flows from continuing use and final disposal; use current market assumptions, excluding cash flows from restructuring not yet committed and future improvements; discount at a pre-tax rate reflecting the market's view of the time value of money and the asset-specific risks."
+   },
+   {
+    "t": "p",
+    "x": "Cash flows are for the asset in its current condition, exclude financing costs and taxes, and use market prices for expected commodities."
+   },
+   {
+    "t": "p",
+    "x": "Example: 300,000 a year for five years at 10% gives a present value of 1,137,236 (annuity factor 3.7908)."
+   },
+   {
+    "t": "h3",
+    "x": "5) Cash-generating units and allocating goodwill"
+   },
+   {
+    "t": "p",
+    "x": "Where an asset does not generate independent cash flows, test it within its cash-generating unit: the smallest group of assets that generates largely independent cash flows, never larger than the level monitored by management."
+   },
+   {
+    "t": "p",
+    "x": "Goodwill is allocated to the units that benefit from the business combination and tested with them. A unit loss is allocated first to goodwill, then to other assets pro rata, with no asset taken below the highest of FVLCD, VIU and nil."
+   },
+   {
+    "t": "p",
+    "x": "Example: a unit with 1,000,000 of net assets including 300,000 of goodwill and a recoverable amount of 850,000 takes a 150,000 loss, all against goodwill."
+   },
+   {
+    "t": "h3",
+    "x": "6) Measuring and recognising the loss"
+   },
+   {
+    "t": "p",
+    "x": "The loss is the carrying amount less the recoverable amount, taken to profit immediately unless the asset is carried under the revaluation model, where it is treated as a revaluation decrease."
+   },
+   {
+    "t": "p",
+    "x": "Depreciation for later periods is based on the revised carrying amount less residual value."
+   },
+   {
+    "t": "p",
+    "x": "Example: a carrying amount of 900,000 against a recoverable amount of 700,000 gives a 200,000 loss, and depreciation then runs on 700,000."
+   },
+   {
+    "t": "h3",
+    "x": "7) Reversing an impairment loss"
+   },
+   {
+    "t": "p",
+    "x": "Reversal is allowed for assets other than goodwill, and only where the estimates used to determine the recoverable amount have changed. It is not reversed for the mere passage of time or a market recovery alone."
+   },
+   {
+    "t": "p",
+    "x": "The reversal is capped at the carrying amount that would have applied had no loss been recognised, after depreciation. Goodwill is never reversed."
+   },
+   {
+    "t": "p",
+    "x": "Example: an asset carried at 700,000 that would have been 800,000 without the loss, with a recoverable amount of 850,000, takes a reversal capped at 100,000."
+   },
+   {
+    "t": "h3",
+    "x": "8) Specific assets: goodwill and intangibles"
+   },
+   {
+    "t": "p",
+    "x": "Goodwill is tested annually, not amortised, presented at cost less impairment, and any loss is never reversed."
+   },
+   {
+    "t": "p",
+    "x": "An indefinite-life intangible is not amortised and is tested annually. An asset not yet available for use is also tested annually."
+   },
+   {
+    "t": "p",
+    "x": "Example: a registered trademark with no foreseeable life is tested annually; carried at 2,000,000 against a recoverable amount of 1,850,000, the loss is 150,000."
+   },
+   {
+    "t": "h3",
+    "x": "9) Disclosure"
+   },
+   {
+    "t": "p",
+    "x": "Disclose impairment losses recognised and reversed by class of asset, the events and circumstances behind them, the recoverable amount and how it was determined, and the discount rate used."
+   },
+   {
+    "t": "p",
+    "x": "For goodwill, disclose the allocation to units, the key assumptions, and a sensitivity analysis for reasonably possible changes."
+   },
+   {
+    "t": "p",
+    "x": "Example: where carrying amount is close to recoverable amount, a sensitivity disclosure showing the effect of a 1% rise in the discount rate is required."
+   },
+   {
+    "t": "h3",
+    "x": "10) Common exam errors"
+   },
+   {
+    "t": "p",
+    "x": "Using fair value instead of FVLCD without deducting costs of disposal, discounting at a post-tax rate, and reversing a loss against goodwill."
+   },
+   {
+    "t": "p",
+    "x": "Testing an individual asset rather than its cash-generating unit where the asset has no independent cash flows, and failing to adjust depreciation after the loss."
+   },
+   {
+    "t": "p",
+    "x": "Confusing IAS 36 impairment with IAS 2 inventory write-down, which is measured at the lower of cost and net realisable value."
+   }
+  ]
+ }
 }

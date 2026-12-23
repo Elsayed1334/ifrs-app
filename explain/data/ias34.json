@@ -176,6 +176,168 @@
      "اختبار الشهرة كل ربع وإثقال الإفصاح، أو إهمال مؤشر هبوط واضح."
     ]
    }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) هدف IAS 34"
+   },
+   {
+    "t": "p",
+    "x": "المعيار يحدد الحد الأدنى لمحتوى التقارير المالية المرحلية ومبادئ الاعتراف والقياس فيها."
+   },
+   {
+    "t": "p",
+    "x": "التقرير المرحلي إما قوائم كاملة أو قوائم مختصرة، ويُعد لفترة أقل من سنة مالية كاملة."
+   },
+   {
+    "t": "h3",
+    "x": "2) هل التقرير إلزامي"
+   },
+   {
+    "t": "p",
+    "x": "المعيار لا يفرض إعداد تقارير مرحلية، لكنه ينظمها إن أُعدت أو إذا ألزمت بها جهة تنظيمية أو سوق."
+   },
+   {
+    "t": "h3",
+    "x": "3) مبادئ الاعتراف والقياس"
+   },
+   {
+    "t": "p",
+    "x": "تُطبق نفس السياسات المحاسبية المستخدمة في القوائم السنوية."
+   },
+   {
+    "t": "p",
+    "x": "تُقاس المبالغ على أساس السنة المالية حتى تاريخه، لا كأن الفترة المرحلية سنة مستقلة."
+   },
+   {
+    "t": "h3",
+    "x": "4) الجوهرية"
+   },
+   {
+    "t": "p",
+    "x": "تُقيّم الجوهرية بالنسبة للبيانات المالية المرحلية، فقد يكون بند جوهريًا في التقرير المرحلي وغير جوهري في السنوي."
+   },
+   {
+    "t": "h3",
+    "x": "5) الحد الأدنى لمحتوى التقرير"
+   },
+   {
+    "t": "p",
+    "x": "ميزانية عمومية، قائمة دخل، قائمة دخل شامل، قائمة تغيرات حقوق الملكية، قائمة تدفقات نقدية، وإيضاحات مختارة."
+   },
+   {
+    "t": "p",
+    "x": "يجب أن تشمل الفترة المرحلية الحالية والفترات المقارنة المطلوبة."
+   },
+   {
+    "t": "h3",
+    "x": "6) الفترات المقارنة"
+   },
+   {
+    "t": "p",
+    "x": "ميزانية مقارنة في نهاية السنة المالية السابقة، وقوائم دخل مرحلية مقارنة لنفس الفترة من السنة السابقة والسنة المالية حتى تاريخه."
+   },
+   {
+    "t": "h3",
+    "x": "7) الإيضاحات المختارة"
+   },
+   {
+    "t": "p",
+    "x": "بيان أن السياسات مطبقة بذاتها، وتفسير الأحداث والمعاملات الجوهرية، وتغيرات في التقديرات والأخطاء."
+   },
+   {
+    "t": "p",
+    "x": "الإيرادات الموسمية، التغيرات في بنود غير عادية، إصدارات وسداد أدوات دين أو حقوق ملكية، توزيعات، أحداث لاحقة جوهرية."
+   },
+   {
+    "t": "h3",
+    "x": "8) الموسمية"
+   },
+   {
+    "t": "p",
+    "x": "الأنشطة الموسمية أو الدورية تُفصح عن طبيعتها، ولا تُعالج بأسلوب التوزيع السنوي التعسفي."
+   },
+   {
+    "t": "p",
+    "x": "لا يُؤجل الاعتراف بمصروف يمكن تقديره بشكل موثوق لمجرد أنه سيُستنفد في وقت لاحق من السنة."
+   },
+   {
+    "t": "h3",
+    "x": "9) تغيرات التقديرات"
+   },
+   {
+    "t": "p",
+    "x": "تُعترف في الفترة المرحلية التي تحدث فيها، كما في القوائم السنوية."
+   },
+   {
+    "t": "h3",
+    "x": "10) انخفاض قيمة الأصول"
+   },
+   {
+    "t": "p",
+    "x": "تُختبر مؤشرات الهبوط في نهاية كل فترة مرحلية، وتُعترف الخسارة في الفترة التي تظهر فيها المؤشرات."
+   },
+   {
+    "t": "h3",
+    "x": "11) الضريبة"
+   },
+   {
+    "t": "p",
+    "x": "تُحتسب ضريبة الدخل على أساس أفضل تقدير للمعدل السنوي المتوقع مطبقًا على الأرباح قبل الضريبة للسنة حتى تاريخه."
+   },
+   {
+    "t": "h3",
+    "x": "12) مثال محلول 1 — مصروف سنوي"
+   },
+   {
+    "t": "p",
+    "x": "تأمين سنوي 120,000 يُخصم على 12 شهرًا، فيُعترف 30,000 في تقرير الربع الأول."
+   },
+   {
+    "t": "h3",
+    "x": "13) مثال محلول 2 — الضريبة"
+   },
+   {
+    "t": "p",
+    "x": "ربح السنة حتى تاريخه 800,000، المعدل السنوي المتوقع 20%."
+   },
+   {
+    "t": "p",
+    "x": "مصروف الضريبة المرحلي = 160,000."
+   },
+   {
+    "t": "h3",
+    "x": "14) مثال محلول 3 — مبيعات موسمية"
+   },
+   {
+    "t": "p",
+    "x": "70% من المبيعات تحدث في الربع الرابع، ويجب الإفصاح عن الطبيعة الموسمية وعدم توزيع الإيراد على الأرباع."
+   },
+   {
+    "t": "h3",
+    "x": "15) أخطاء شائعة"
+   },
+   {
+    "t": "p",
+    "x": "معالجة كل ربع كسنة مستقلة وتوزيع المصاريف السنوية بالتساوي اعتباطًا."
+   },
+   {
+    "t": "p",
+    "x": "إغفال الفترات المقارنة."
+   },
+   {
+    "t": "p",
+    "x": "عدم تحديث اختبار الهبوط في نهاية الفترة المرحلية."
+   },
+   {
+    "t": "h3",
+    "x": "16) نقاط امتحان"
+   },
+   {
+    "t": "p",
+    "x": "السؤال النمطي: أي سياسة تُطبق على مصروف أو إيراد في تقرير مرحلي، وما الإيضاح المطلوب."
+   }
   ]
  },
  "en": {
@@ -345,6 +507,168 @@
      "Charging a full annual cost to the first quarter.",
      "Testing goodwill every quarter and bloating disclosures, or ignoring a clear impairment indicator."
     ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Objective of IAS 34"
+   },
+   {
+    "t": "p",
+    "x": "The standard sets the minimum content of interim financial reports and the recognition and measurement principles for them."
+   },
+   {
+    "t": "p",
+    "x": "An interim report is either a complete or a condensed set of statements for a period shorter than a full financial year."
+   },
+   {
+    "t": "h3",
+    "x": "2) Is it mandatory"
+   },
+   {
+    "t": "p",
+    "x": "The standard does not require interim reporting, but governs it when an entity prepares interim reports or is required to by a regulator or market."
+   },
+   {
+    "t": "h3",
+    "x": "3) Recognition and measurement"
+   },
+   {
+    "t": "p",
+    "x": "Apply the same accounting policies as the annual statements."
+   },
+   {
+    "t": "p",
+    "x": "Amounts are measured on a year-to-date basis, not as if the interim period were a separate year."
+   },
+   {
+    "t": "h3",
+    "x": "4) Materiality"
+   },
+   {
+    "t": "p",
+    "x": "Materiality is assessed against the interim data, so an item may be material in an interim report and immaterial annually."
+   },
+   {
+    "t": "h3",
+    "x": "5) Minimum content"
+   },
+   {
+    "t": "p",
+    "x": "Balance sheet, income statement, statement of comprehensive income, statement of changes in equity, cash flow statement and selected notes."
+   },
+   {
+    "t": "p",
+    "x": "The current interim period and the required comparative periods must be included."
+   },
+   {
+    "t": "h3",
+    "x": "6) Comparatives"
+   },
+   {
+    "t": "p",
+    "x": "A balance sheet at the end of the prior financial year, and comparative interim income statements for the same period last year and year to date."
+   },
+   {
+    "t": "h3",
+    "x": "7) Selected notes"
+   },
+   {
+    "t": "p",
+    "x": "A statement that the same policies were applied, explanation of material events and transactions, and changes in estimates and errors."
+   },
+   {
+    "t": "p",
+    "x": "Seasonality of revenue, changes in unusual items, issues and repayments of debt or equity, dividends and material subsequent events."
+   },
+   {
+    "t": "h3",
+    "x": "8) Seasonality"
+   },
+   {
+    "t": "p",
+    "x": "Seasonal or cyclical activity is disclosed as such and is not smoothed by arbitrary annual allocation."
+   },
+   {
+    "t": "p",
+    "x": "A cost that can be reliably estimated is not deferred merely because it will be consumed later in the year."
+   },
+   {
+    "t": "h3",
+    "x": "9) Changes in estimates"
+   },
+   {
+    "t": "p",
+    "x": "Recognised in the interim period in which they occur, as in annual statements."
+   },
+   {
+    "t": "h3",
+    "x": "10) Impairment"
+   },
+   {
+    "t": "p",
+    "x": "Impairment indicators are assessed at each interim reporting date and the loss is recognised in the period the indicators arise."
+   },
+   {
+    "t": "h3",
+    "x": "11) Income tax"
+   },
+   {
+    "t": "p",
+    "x": "Tax is accrued using the best estimate of the annual effective rate applied to year-to-date profit before tax."
+   },
+   {
+    "t": "h3",
+    "x": "12) Worked example 1: annual expense"
+   },
+   {
+    "t": "p",
+    "x": "Annual insurance of 120,000 is spread over 12 months, so 30,000 is recognised in the first quarter."
+   },
+   {
+    "t": "h3",
+    "x": "13) Worked example 2: tax"
+   },
+   {
+    "t": "p",
+    "x": "Year-to-date profit of 800,000 and an expected annual rate of 20%."
+   },
+   {
+    "t": "p",
+    "x": "Interim tax expense = 160,000."
+   },
+   {
+    "t": "h3",
+    "x": "14) Worked example 3: seasonal sales"
+   },
+   {
+    "t": "p",
+    "x": "70% of sales occur in the fourth quarter; disclose the seasonal nature and do not spread revenue across quarters."
+   },
+   {
+    "t": "h3",
+    "x": "15) Common mistakes"
+   },
+   {
+    "t": "p",
+    "x": "Treating each quarter as a separate year and smoothing annual costs arbitrarily."
+   },
+   {
+    "t": "p",
+    "x": "Omitting comparative periods."
+   },
+   {
+    "t": "p",
+    "x": "Not refreshing impairment testing at the interim date."
+   },
+   {
+    "t": "h3",
+    "x": "16) Exam points"
+   },
+   {
+    "t": "p",
+    "x": "Typical question: how is a cost or revenue treated in an interim report, and what disclosure is needed."
    }
   ]
  }

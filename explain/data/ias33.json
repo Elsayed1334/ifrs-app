@@ -199,6 +199,192 @@
      "استخدام عدد الأسهم آخر السنة بدل المتوسط المرجح."
     ]
    }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) هدف IAS 33"
+   },
+   {
+    "t": "p",
+    "x": "المعيار يحدد كيفية حساب وعرض ربحية السهم الأساسية والمخففة، لتحسين إمكانية المقارنة بين الكيانات في نفس الفترة وبين فترات مختلفة."
+   },
+   {
+    "t": "p",
+    "x": "يُطبق على الكيانات التي تُتداول أسهمها في سوق، أو التي تُعد قوائمها لتقديمها لهيئة تنظيمية لإصدار أسهم."
+   },
+   {
+    "t": "h3",
+    "x": "2) البسط والمقام الأساسي"
+   },
+   {
+    "t": "p",
+    "x": "البسط: الربح أو الخسارة العائدة لحملة الأسهم العادية بعد خصم توزيعات الأسهم الممتازة."
+   },
+   {
+    "t": "p",
+    "x": "المقام: المتوسط المرجح لعدد الأسهم العادية القائمة خلال الفترة."
+   },
+   {
+    "t": "h3",
+    "x": "3) المتوسط المرجح"
+   },
+   {
+    "t": "p",
+    "x": "يُرجح عدد الأسهم بالمدة التي كانت فيها قائمة، محسوبًا بعدد الأيام أو الأشهر."
+   },
+   {
+    "t": "p",
+    "x": "الأسهم المصدرة مقابل نقد تدخل من تاريخ استلام النقد، لا من تاريخ الإصدار القانوني."
+   },
+   {
+    "t": "h3",
+    "x": "4) تعديل المقارنات"
+   },
+   {
+    "t": "p",
+    "x": "إذا تغير عدد الأسهم دون تغير في الموارد (تجزئة أسهم، إصدار مجاني، تجزئة عكسية)، يُعدل عدد الأسهم للفترات السابقة كما لو كان التغير موجودًا من البداية."
+   },
+   {
+    "t": "h3",
+    "x": "5) إصدار الحقوق"
+   },
+   {
+    "t": "p",
+    "x": "إصدار الحقوق يحمل عنصر منحة، ويُعامل بعامل تعديل يُحسب من القيمة العادلة قبل الإصدار وسعر الاستحقاق."
+   },
+   {
+    "t": "h3",
+    "x": "6) الربح المخفف"
+   },
+   {
+    "t": "p",
+    "x": "البسط يُعدل بإضافة توزيعات الأسهم الممتازة المحتملة والفوائد بعد الضريبة على الأدوات القابلة للتحويل."
+   },
+   {
+    "t": "p",
+    "x": "المقام يُعدل بزيادة الأسهم التي كانت ستنشأ لو حُولت كل الأدوات المخففة."
+   },
+   {
+    "t": "h3",
+    "x": "7) الأسهم المحتملة"
+   },
+   {
+    "t": "p",
+    "x": "الخيارات وأوامر الشراء تُعالج بطريقة أسهم الخزينة: الزيادة في الأسهم = عدد الأسهم الممنوحة ناقص الأسهم التي كان يمكن شراؤها بالقيمة العادلة بمبلغ الاستحقاق."
+   },
+   {
+    "t": "p",
+    "x": "الأدوات القابلة للتحويل تعالج بطريقة إذا حُولت."
+   },
+   {
+    "t": "h3",
+    "x": "8) ترتيب الأدوات المخففة"
+   },
+   {
+    "t": "p",
+    "x": "تُختبر الأدوات من الأكثر تخفيفًا للأقل، وتُضم كل أداة ما دام الأثر ما زال مخففًا."
+   },
+   {
+    "t": "p",
+    "x": "لا يُسمح بتضمين أداة تزيد ربحية السهم."
+   },
+   {
+    "t": "h3",
+    "x": "9) الخسارة"
+   },
+   {
+    "t": "p",
+    "x": "في حالة الخسارة، لا تُضم الأدوات المخففة لأنها تقلل الخسارة لكل سهم، وهو أثر غير مخفف."
+   },
+   {
+    "t": "h3",
+    "x": "10) العرض والإفصاح"
+   },
+   {
+    "t": "p",
+    "x": "تُعرض ربحية السهم الأساسية والمخففة في قائمة الدخل لكل فئة من الأسهم العادية."
+   },
+   {
+    "t": "p",
+    "x": "يُفصح عن مبالغ البسط والمقام المستخدمة، والأدوات التي قد تخفف مستقبلًا ولم تُضم."
+   },
+   {
+    "t": "h3",
+    "x": "11) مثال محلول 1 — المتوسط المرجح"
+   },
+   {
+    "t": "p",
+    "x": "1,000,000 سهم قائمة طوال السنة، وأُصدر 200,000 سهم في أول يوليو."
+   },
+   {
+    "t": "p",
+    "x": "المتوسط المرجح = 1,000,000 + 200,000 × 6/12 = 1,100,000."
+   },
+   {
+    "t": "h3",
+    "x": "12) مثال محلول 2 — الربح الأساسي"
+   },
+   {
+    "t": "p",
+    "x": "ربح 2,200,000، توزيعات أسهم ممتازة 200,000، المتوسط المرجح 1,100,000."
+   },
+   {
+    "t": "p",
+    "x": "الربح الأساسي للسهم = 2,000,000 ÷ 1,100,000 = 1.82."
+   },
+   {
+    "t": "h3",
+    "x": "13) مثال محلول 3 — الخيارات"
+   },
+   {
+    "t": "p",
+    "x": "100,000 خيار بسعر استحقاق 10، ومتوسط سعر السوق 20."
+   },
+   {
+    "t": "p",
+    "x": "الأسهم التي كان يمكن شراؤها = 100,000 × 10 ÷ 20 = 50,000، فالزيادة المخففة = 50,000 سهم."
+   },
+   {
+    "t": "h3",
+    "x": "14) مثال محلول 4 — سند قابل للتحويل"
+   },
+   {
+    "t": "p",
+    "x": "سند 1,000,000 بفائدة 6%، الضريبة 25%، يمكن تحويله إلى 200,000 سهم."
+   },
+   {
+    "t": "p",
+    "x": "أثر البسط = 60,000 × 75% = 45,000، وأثر المقام = 200,000 سهم، ويُضم إن كان مخففًا."
+   },
+   {
+    "t": "h3",
+    "x": "15) أخطاء شائعة"
+   },
+   {
+    "t": "p",
+    "x": "عدم تعديل أرقام المقارنة بعد تجزئة الأسهم."
+   },
+   {
+    "t": "p",
+    "x": "تضمين الأدوات غير المخففة."
+   },
+   {
+    "t": "p",
+    "x": "استخدام عدد الأسهم في نهاية السنة بدل المتوسط المرجح."
+   },
+   {
+    "t": "p",
+    "x": "إهمال أثر الضريبة على الفوائد في الأدوات القابلة للتحويل."
+   },
+   {
+    "t": "h3",
+    "x": "16) نقاط امتحان"
+   },
+   {
+    "t": "p",
+    "x": "السؤال النمطي: احسب ربحية السهم الأساسية ثم المخففة، مع ترتيب الأدوات."
+   }
   ]
  },
  "en": {
@@ -391,6 +577,192 @@
      "Including an anti-dilutive instrument that raises EPS.",
      "Using the closing number of shares instead of the weighted average."
     ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Objective of IAS 33"
+   },
+   {
+    "t": "p",
+    "x": "The standard prescribes how to compute and present basic and diluted earnings per share, improving comparability between entities in the same period and across periods."
+   },
+   {
+    "t": "p",
+    "x": "It applies to entities whose shares trade in a market, or that file statements with a regulator to issue shares."
+   },
+   {
+    "t": "h3",
+    "x": "2) Basic numerator and denominator"
+   },
+   {
+    "t": "p",
+    "x": "Numerator: profit or loss attributable to ordinary shareholders after deducting preference dividends."
+   },
+   {
+    "t": "p",
+    "x": "Denominator: the weighted average number of ordinary shares outstanding during the period."
+   },
+   {
+    "t": "h3",
+    "x": "3) Weighted average"
+   },
+   {
+    "t": "p",
+    "x": "Shares are weighted by the time they were outstanding, measured in days or months."
+   },
+   {
+    "t": "p",
+    "x": "Shares issued for cash are included from the date the cash is receivable, not the legal issue date."
+   },
+   {
+    "t": "h3",
+    "x": "4) Restating comparatives"
+   },
+   {
+    "t": "p",
+    "x": "Where the number of shares changes without a change in resources (share split, bonus issue, reverse split), the share numbers for prior periods are adjusted as if the change had always existed."
+   },
+   {
+    "t": "h3",
+    "x": "5) Rights issue"
+   },
+   {
+    "t": "p",
+    "x": "A rights issue contains a bonus element and is handled with an adjustment factor computed from the fair value before the issue and the exercise price."
+   },
+   {
+    "t": "h3",
+    "x": "6) Diluted earnings"
+   },
+   {
+    "t": "p",
+    "x": "The numerator is adjusted for potential preference dividends and after-tax interest on convertible instruments."
+   },
+   {
+    "t": "p",
+    "x": "The denominator is increased by the shares that would arise if all dilutive instruments were converted."
+   },
+   {
+    "t": "h3",
+    "x": "7) Potential shares"
+   },
+   {
+    "t": "p",
+    "x": "Options and warrants use the treasury stock method: incremental shares = options granted less shares that could be bought at fair value with the exercise proceeds."
+   },
+   {
+    "t": "p",
+    "x": "Convertibles are handled on an if-converted basis."
+   },
+   {
+    "t": "h3",
+    "x": "8) Ranking dilutive instruments"
+   },
+   {
+    "t": "p",
+    "x": "Test instruments from the most dilutive to the least, including each one while it remains dilutive."
+   },
+   {
+    "t": "p",
+    "x": "An instrument that increases earnings per share is not included."
+   },
+   {
+    "t": "h3",
+    "x": "9) Losses"
+   },
+   {
+    "t": "p",
+    "x": "In a loss, potential shares are not included because they reduce the loss per share, which is anti-dilutive."
+   },
+   {
+    "t": "h3",
+    "x": "10) Presentation and disclosure"
+   },
+   {
+    "t": "p",
+    "x": "Present basic and diluted EPS in the income statement for each class of ordinary shares."
+   },
+   {
+    "t": "p",
+    "x": "Disclose the numerator and denominator used, and instruments that could dilute in future but were not included."
+   },
+   {
+    "t": "h3",
+    "x": "11) Worked example 1: weighted average"
+   },
+   {
+    "t": "p",
+    "x": "1,000,000 shares outstanding all year and 200,000 issued on 1 July."
+   },
+   {
+    "t": "p",
+    "x": "Weighted average = 1,000,000 + 200,000 x 6/12 = 1,100,000."
+   },
+   {
+    "t": "h3",
+    "x": "12) Worked example 2: basic EPS"
+   },
+   {
+    "t": "p",
+    "x": "Profit 2,200,000, preference dividends 200,000, weighted average 1,100,000."
+   },
+   {
+    "t": "p",
+    "x": "Basic EPS = 2,000,000 / 1,100,000 = 1.82."
+   },
+   {
+    "t": "h3",
+    "x": "13) Worked example 3: options"
+   },
+   {
+    "t": "p",
+    "x": "100,000 options with an exercise price of 10 and an average market price of 20."
+   },
+   {
+    "t": "p",
+    "x": "Shares that could be bought = 100,000 x 10 / 20 = 50,000, so incremental shares = 50,000."
+   },
+   {
+    "t": "h3",
+    "x": "14) Worked example 4: convertible bond"
+   },
+   {
+    "t": "p",
+    "x": "A 1,000,000 bond at 6% with a 25% tax rate, convertible into 200,000 shares."
+   },
+   {
+    "t": "p",
+    "x": "Numerator effect = 60,000 x 75% = 45,000 and denominator effect = 200,000 shares, included only if dilutive."
+   },
+   {
+    "t": "h3",
+    "x": "15) Common mistakes"
+   },
+   {
+    "t": "p",
+    "x": "Not restating comparatives after a share split."
+   },
+   {
+    "t": "p",
+    "x": "Including anti-dilutive instruments."
+   },
+   {
+    "t": "p",
+    "x": "Using year-end shares instead of the weighted average."
+   },
+   {
+    "t": "p",
+    "x": "Ignoring the tax effect of interest on convertibles."
+   },
+   {
+    "t": "h3",
+    "x": "16) Exam points"
+   },
+   {
+    "t": "p",
+    "x": "Typical question: compute basic EPS then diluted EPS, ranking the instruments."
    }
   ]
  }

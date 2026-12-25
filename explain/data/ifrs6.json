@@ -1,0 +1,616 @@
+{
+ "id": "IFRS 6",
+ "slug": "ifrs-6",
+ "ar_title": "استكشاف وتقييم الموارد المعدنية",
+ "en_title": "Exploration for and Evaluation of Mineral Resources",
+ "ar_sub": "مرحلة ما قبل الجدوى لها معيار خاص يستثنيها من قواعد الإطار — والامتحان يسأل عن حدودها",
+ "en_sub": "the pre-feasibility phase gets its own standard and an exemption from the Framework — exams test its boundaries",
+ "ar_full": "IFRS 6 — استكشاف وتقييم الموارد المعدنية",
+ "en_full": "IFRS 6 — Exploration for and Evaluation of Mineral Resources",
+ "ar_desc": "شرح مفصل لمعيار IFRS 6: النطاق، الاعتراف بأصول الاستكشاف والتقييم، القياس بالتكلفة أو إعادة التقييم، مؤشرات الانخفاض في القيمة، العرض والإفصاح، والعلاقة مع IAS 16 وIAS 36 وIAS 37، مع أمثلة رقمية ونقاط امتحان.",
+ "en_desc": "A full deep dive on IFRS 6: scope, recognition of exploration and evaluation assets, the cost and revaluation models, impairment indicators, presentation and disclosure, and its links to IAS 16, IAS 36 and IAS 37, with worked numbers and exam points.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "شركة تعدين تصرف ملايين على مسوحات جيولوجية وحفر استكشافي وأخذ عينات، وهي لسه مش عارفة إذا كان المنجم فيه خام يكفي ولا لأ. في هذه المرحلة مفيش «أصل» بالمعنى العادي: مفيش منفعة اقتصادية مؤكدة، ومفيش التزام تعاقدي، ومفيش إيراد. الإطار المفاهيمي كان هيقول: لا تعترف بشيء إلا إذا كانت المنفعة المحتملة كافية — وهو حكم صعب ومكلف. عشان كده المعايير عملت استثناء مؤقت: معيار IFRS 6 بيسمح للشركة تعترف بأصول استكشاف وتقييم، ويأجل الحكم على المنفعة لحد ما توصل لقرار الجدوى."
+   },
+   {
+    "t": "p",
+    "x": "المعيار قصير جداً — ٢٧ فقرة تقريباً — لأنه مش معيار قياس كامل، بل «جسر» مؤقت. هو لا يقول لك كيف تُقاس التكلفة بالتفصيل، ولا كيف تُحسب الإهلاك، ولا كيف يُقاس الانخفاض. هو يقول: اعترف بالتكلفة، اختر سياسة محاسبية متسقة، قِس بالتكلفة أو بإعادة التقييم، وطبّق IAS 36 على الانخفاض. والباقي يُستكمل من المعايير الأخرى بعد ما تخرج من نطاق IFRS 6."
+   },
+   {
+    "t": "p",
+    "x": "الحد الفاصل بين IFRS 6 وباقي المعايير هو «الجدوى الفنية والتجارية». قبل إثبات وجود احتياطي قابل للاستخراج تجارياً، أنت داخل IFRS 6. بعد الإثبات والالتزام بتطوير المنجم، تخرج من IFRS 6 وتدخل IAS 16 للأصول الملموسة أو IAS 38 للأصول غير الملموسة، ويبدأ الإهلاك أو الإطفاء على أساس وحدات الإنتاج عادة. أي مسألة امتحان تبدأ بسؤال: نحن في أي مرحلة؟"
+   },
+   {
+    "t": "p",
+    "x": "نقطة الامتحان الكبيرة هي أن IFRS 6 لا يعطي إعفاءً من الانخفاض في القيمة. الشركة لا تستطيع أن تقول «الأصل في مرحلة استكشاف فلا نختبره». المعيار يضع مؤشرات خاصة بالاستكشاف، وإذا وُجد أي مؤشر يُطبَّق IAS 36 كاملاً: تحديد وحدة توليد النقد، وقيمة الاستخدام، والقيمة العادلة ناقص تكاليف البيع، وإثبات الخسارة. هذا هو أكثر ما يُسأل عنه في هذا المعيار."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "IFRS 6",
+      "c": [
+       {
+        "t": "النطاق",
+        "c": [
+         {
+          "t": "استكشاف وتقييم الموارد المعدنية"
+         },
+         {
+          "t": "قبل إثبات الجدوى الفنية والتجارية"
+         },
+         {
+          "t": "لا يغطي التطوير بعد الجدوى"
+         }
+        ]
+       },
+       {
+        "t": "الاعتراف",
+        "c": [
+         {
+          "t": "سياسة محاسبية متسقة"
+         },
+         {
+          "t": "اعترف بتكاليف الاستكشاف والتقييم كأصل"
+         },
+         {
+          "t": "إعفاء مؤقت من بعض متطلبات الإطار"
+         }
+        ]
+       },
+       {
+        "t": "القياس",
+        "c": [
+         {
+          "t": "عند الاعتراف: بالتكلفة"
+         },
+         {
+          "t": "لاحقاً: نموذج التكلفة أو إعادة التقييم"
+         },
+         {
+          "t": "إعادة التصنيف عند الجدوى"
+         }
+        ]
+       },
+       {
+        "t": "الانخفاض",
+        "c": [
+         {
+          "t": "مؤشرات خاصة بالاستكشاف"
+         },
+         {
+          "t": "تطبيق IAS 36 كاملاً"
+         },
+         {
+          "t": "وحدة توليد النقد: منطقة الاستكشاف"
+         }
+        ]
+       },
+       {
+        "t": "العرض والإفصاح",
+        "c": [
+         {
+          "t": "ملموس أو غير ملموس بحسب الطبيعة"
+         },
+         {
+          "t": "الإفصاح عن المبالغ والتدفقات والسياسة"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "السؤال",
+     "الأساس",
+     "النتيجة"
+    ],
+    "rows": [
+     [
+      "هل التكلفة صُرفت في مرحلة استكشاف وتقييم؟",
+      "قبل إثبات الجدوى التجارية",
+      "داخل نطاق IFRS 6 — اعترف كأصل استكشاف وتقييم"
+     ],
+     [
+      "هل ثبتت الجدوى وبدأ التطوير؟",
+      "قرار استثماري معتمد ودراسة جدوى",
+      "اخرج من IFRS 6 إلى IAS 16 أو IAS 38"
+     ],
+     [
+      "هل يوجد مؤشر انخفاض؟",
+      "قائمة مؤشرات IFRS 6",
+      "اختبر وفق IAS 36 وأثبت الخسارة"
+     ],
+     [
+      "ما نموذج القياس المختار؟",
+      "سياسة محاسبية متسقة",
+      "التكلفة أو إعادة التقييم — لا خلط بينهما للأصل نفسه"
+     ]
+    ]
+   },
+   {
+    "t": "table",
+    "head": [
+     "المؤشر",
+     "المعنى العملي"
+    ],
+    "rows": [
+     [
+      "انتهاء الحق في التنقيب في المنطقة المحددة",
+      "لا مجال لاستكمال العمل — الأصل بلا قيمة مستقبلية"
+     ],
+     [
+      "عدم وجود خطة لاستكمال الاستكشاف في المنطقة",
+      "الإنفاق توقف بلا قرار استمرار"
+     ],
+     [
+      "عدم وجود موارد قابلة للاستخراج تجارياً",
+      "نتائج الحفر لم تُثبت جدوى"
+     ],
+     [
+      "إشارات من بيانات داخلية بأن القيمة الدفترية قد لا تُسترد",
+      "تجاوزات في التكلفة أو نتائج سلبية"
+     ]
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — تجميع التكلفة: شركة دفعت في 20X1: حقوق تعدين ٣٠٠٠٠٠، مسوحات جيولوجية ٤٠٠٠٠٠، حفر استكشافي ١٥٠٠٠٠٠، أخذ عينات وتحاليل ٢٠٠٠٠٠، دراسات فنية أولية ١٠٠٠٠٠، ومصروفات إدارية عامة ٥٠٠٠٠٠. التكاليف القابلة للاعتراف كأصل استكشاف وتقييم = ٣٠٠٠٠٠ + ٤٠٠٠٠٠ + ١٥٠٠٠٠٠ + ٢٠٠٠٠٠ + ١٠٠٠٠٠ = ٢٥٠٠٠٠٠. المصروفات الإدارية العامة تُحمّل على الفترة ولا تُرسمل لأنها لا ترتبط مباشرة بالاستكشاف."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — الانتقال بعد الجدوى: في 20X2 أثبتت الدراسة وجود احتياطي قابل للاستخراج تجارياً، واعتمدت الإدارة خطة تطوير بتكلفة ٦٠٠٠٠٠٠. في هذه اللحظة يُعاد تصنيف أصل الاستكشاف (٢٥٠٠٠٠٠) إلى أصل تطوير تحت الإنشاء ضمن IAS 16، ويبدأ الإهلاك بعد بدء الإنتاج على أساس وحدات الإنتاج. لا يبدأ الإهلاك في مرحلة الاستكشاف لأن الأصل لسه مش جاهز للاستخدام."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٣ — انخفاض في القيمة: في 20X3 ظهر مؤشران: انتهاء رخصة التنقيب في جزء من المنطقة، ونتائج حفر سلبية في الجزء الآخر. القيمة الدفترية لأصل الاستكشاف ٢٥٠٠٠٠٠، والقيمة العادلة ناقص تكاليف البيع ٩٠٠٠٠٠، وقيمة الاستخدام (على أساس وحدة توليد النقد = منطقة الاستكشاف) ١٢٠٠٠٠٠. القيمة القابلة للاسترداد = الأقل من ٩٠٠٠٠٠ و١٢٠٠٠٠٠ = ١٢٠٠٠٠٠. خسارة الانخفاض = ٢٥٠٠٠٠٠ − ١٢٠٠٠٠٠ = ١٣٠٠٠٠٠ تُثبت فوراً في الربح أو الخسارة."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٤ — إعادة التقييم: لو اختارت الشركة نموذج إعادة التقييم، وارتفعت القيمة العادلة لأصل الاستكشاف من ٢٥٠٠٠٠٠ إلى ٢٨٠٠٠٠٠، يُثبت الفرق ٣٠٠٠٠٠ في الدخل الشامل الآخر ويُجمّع في فائض إعادة التقييم، ما لم يكن هناك انخفاض سابق مُثبت في الربح أو الخسارة فيُرَد منه أولاً. والمهم في الامتحان: النموذج يُختار سياسة ويُطبق على كل أصول الاستكشاف والتقييم المماثلة، ولا يُخلط بين التكلفة وإعادة التقييم."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "رسملة المصروفات الإدارية العامة ضمن أصل الاستكشاف — المعيار يسمح بالتكاليف المرتبطة مباشرة بالاستكشاف والتقييم.",
+     "الاعتقاد بأن IFRS 6 يعفي من اختبار الانخفاض — المؤشرات الخاصة تُطبَّق ثم IAS 36 كاملاً.",
+     "بدء الإهلاك في مرحلة الاستكشاف قبل إثبات الجدوى وبدء الإنتاج.",
+     "الاستمرار في تصنيف الأصل ضمن IFRS 6 بعد اعتماد خطة التطوير — يجب إعادة التصنيف إلى IAS 16 أو IAS 38.",
+     "تحديد وحدة توليد النقد على مستوى الشركة كلها بدل منطقة الاستكشاف — IAS 36 يمنع الوحدة الأكبر من اللازم.",
+     "إغفال الإفصاح عن التدفقات النقدية الخارجة على الاستكشاف والتقييم ضمن أنشطة الاستثمار."
+    ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) نطاق IFRS 6 وما لا يغطيه"
+   },
+   {
+    "t": "p",
+    "x": "المعيار يُطبَّق على نفقات الاستكشاف والتقييم للموارد المعدنية، أي على المرحلة التي تسبق إثبات وجود احتياطي قابل للاستخراج تجارياً. ويشمل النفقات التي تصرفها المنشأة قبل تأكيد الجدوى الفنية والتجارية، أياً كان تصنيفها المحاسبي: أصول ملموسة مثل المعدات والحفر، أو غير ملموسة مثل حقوق التنقيب والدراسات."
+   },
+   {
+    "t": "p",
+    "x": "المعيار لا يغطي تطوير المنجم بعد الجدوى، ولا إنتاج المعادن وبيعها، ولا التزامات إعادة التأهيل بعد الإغلاق — كل هذه تُحكم بمعاييرها: IAS 16 للأصول الملموسة، IAS 38 للأصول غير الملموسة، IAS 37 للمخصصات، IFRS 15 للإيراد."
+   },
+   {
+    "t": "h3",
+    "x": "2) الاعتراف وسياسة محاسبية متسقة"
+   },
+   {
+    "t": "p",
+    "x": "عند الاعتراف، تختار المنشأة سياسة محاسبية لتكاليف الاستكشاف والتقييم وتطبقها بانتظام. المعيار لا يفرض سياسة واحدة، لكنه يشترط أن تعكس السياسة طبيعة النفقة وأن تُطبق على كل الحالات المماثلة. والاعتراف مسموح بموجب إعفاء مؤقت من بعض متطلبات الإطار المفاهيمي المتعلقة باحتمالية المنافع الاقتصادية المستقبلية."
+   },
+   {
+    "t": "ul",
+    "x": [
+     "الإعفاء مؤقت: يُراجع عند تطوير المعيار وليس ترخيصاً دائماً لتجاهل الإطار.",
+     "السياسة تُفصح عنها، وأي تغيير فيها يُعامل وفق IAS 8.",
+     "التكاليف التي لا ترتبط مباشرة بالاستكشاف (مصروفات إدارية عامة) تُحمّل على الفترة."
+    ]
+   },
+   {
+    "t": "h3",
+    "x": "3) القياس عند الاعتراف: التكلفة"
+   },
+   {
+    "t": "p",
+    "x": "تُقاس أصول الاستكشاف والتقييم عند الاعتراف بالتكلفة، وتشمل ما يرتبط مباشرة بالاستكشاف: حقوق الحصول على حقوق التنقيب، الدراسات الجيولوجية والجيوفيزيائية، الحفر الاستكشافي، أخذ العينات والتحاليل، والدراسات الفنية والاقتصادية الأولية. وتُستبعد المصروفات العامة والتكاليف التي لا صلة لها بالمنطقة محل الاستكشاف."
+   },
+   {
+    "t": "h3",
+    "x": "4) القياس اللاحق: التكلفة أو إعادة التقييم"
+   },
+   {
+    "t": "p",
+    "x": "بعد الاعتراف، تُقاس أصول الاستكشاف والتقييم بإحدى طريقتين: نموذج التكلفة (التكلفة ناقص أي خسارة انخفاض متراكمة)، أو نموذج إعادة التقييم الذي يعكس التغيرات في القيمة العادلة. والنموذج المختار يُطبق على كل الأصول المماثلة، وليس على أصل واحد. وهذا هو الفرق العملي عن IAS 16: IFRS 6 يسمح بإعادة تقييم أصول الاستكشاف قبل إعادة تصنيفها."
+   },
+   {
+    "t": "h3",
+    "x": "5) الانخفاض في القيمة: مؤشرات خاصة ثم IAS 36"
+   },
+   {
+    "t": "p",
+    "x": "المعيار يضع قائمة مؤشرات تستدعي اختبار الانخفاض: انتهاء الحق في التنقيب في المنطقة، أو عدم وجود خطة لاستكمال الاستكشاف، أو عدم وجود موارد قابلة للاستخراج تجارياً، أو بيانات داخلية تشير إلى أن القيمة الدفترية قد لا تُسترد. وإذا وُجد أي مؤشر، يُطبَّق IAS 36: تُحدد وحدة توليد النقد (غالباً منطقة الاستكشاف)، وتُقاس القيمة القابلة للاسترداد، وتُثبت الخسارة في الربح أو الخسارة."
+   },
+   {
+    "t": "table",
+    "head": [
+     "الحالة",
+     "المعالجة"
+    ],
+    "rows": [
+     [
+      "مؤشر واحد فقط موجود",
+      "اختبار انخفاض إلزامي وفق IAS 36"
+     ],
+     [
+      "القيمة القابلة للاسترداد أقل من الدفترية",
+      "خسارة انخفاض تُثبت في الربح أو الخسارة"
+     ],
+     [
+      "ارتفاع لاحق في القيمة القابلة للاسترداد",
+      "يُرد من الخسارة السابقة في الربح أو الخسارة (ما عدا الشهرة)"
+     ],
+     [
+      "إعادة تقييم بعد الانخفاض",
+      "تُعالج وفق النموذج المختار وسياسة إعادة التقييم"
+     ]
+    ]
+   },
+   {
+    "t": "h3",
+    "x": "6) العرض والإفصاح"
+   },
+   {
+    "t": "p",
+    "x": "تُصنف أصول الاستكشاف والتقييم في قائمة المركز المالي كملموسة أو غير ملموسة بحسب طبيعتها، ويُفصح عن السياسة المحاسبية والمبالغ المعترف بها والتدفقات النقدية الناتجة عن الاستكشاف والتقييم. وتُعرض التدفقات الخارجة عادة ضمن أنشطة الاستثمار في قائمة التدفقات النقدية."
+   },
+   {
+    "t": "h3",
+    "x": "7) العلاقة مع المعايير الأخرى"
+   },
+   {
+    "t": "ul",
+    "x": [
+     "IAS 16 / IAS 38: تُطبق بعد الجدوى عند إعادة التصنيف، ومنها الإهلاك أو الإطفاء.",
+     "IAS 36: تُطبق على الانخفاض في القيمة كاملاً.",
+     "IAS 37: مخصصات إعادة التأهيل والتزامات الإغلاق.",
+     "IFRS 1: عند التحول لأول مرة، يجوز قياس أصول الاستكشاف بالتكلفة السابقة مع استثناءات محددة."
+    ]
+   },
+   {
+    "t": "h3",
+    "x": "8) نقاط الامتحان"
+   },
+   {
+    "t": "ul",
+    "x": [
+     "السؤال الأول دائماً: هل نحن قبل الجدوى أم بعدها؟ الجواب يحدد المعيار.",
+     "IFRS 6 لا يعفي من اختبار الانخفاض — المؤشرات تُنشئ الالتزام بالاختبار.",
+     "وحدة توليد النقد في الاستكشاف: منطقة الاستكشاف وليس الشركة.",
+     "الإعفاء من الإطار مؤقت ويُفصح عنه.",
+     "لا إهلاك قبل بدء الإنتاج، ولا إعادة تصنيف بعد الجدوى إلا وفق IAS 16/38.",
+     "التكاليف الإدارية العامة لا تُرسمل في أصل الاستكشاف."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "A mining company spends millions on geological surveys, exploration drilling and sampling, and still does not know whether the deposit is worth developing. In that phase there is no asset in the ordinary sense: no confirmed future economic benefit, no contractual right to revenue. The Conceptual Framework would say: do not recognise anything unless the probable benefits are sufficient — a hard and expensive judgement. So the standards created a temporary exemption: IFRS 6 allows the entity to recognise exploration and evaluation assets and to postpone the judgement until the feasibility decision."
+   },
+   {
+    "t": "p",
+    "x": "The standard is short — around 27 paragraphs — because it is not a full measurement standard, but a bridge. It does not tell you how to build the cost, how to depreciate, or how to measure impairment. It says: recognise the expenditure, pick a consistent accounting policy, measure at cost or revaluation, and apply IAS 36 to impairment. Everything else comes from other standards once you leave IFRS 6."
+   },
+   {
+    "t": "p",
+    "x": "The dividing line between IFRS 6 and the rest is technical and commercial feasibility. Before a commercially recoverable reserve is demonstrated, you are inside IFRS 6. After that, once development is committed, you leave IFRS 6 for IAS 16 (tangible) or IAS 38 (intangible), and depreciation or amortisation begins, usually on a units-of-production basis. Every exam question starts with: which phase are we in?"
+   },
+   {
+    "t": "p",
+    "x": "The big exam point is that IFRS 6 gives no exemption from impairment. An entity cannot say \"the asset is still at exploration stage, so we do not test it\". The standard lists exploration-specific indicators, and if any exists IAS 36 applies in full: identify the cash-generating unit, measure value in use and fair value less costs of disposal, and recognise the loss. That is what is tested most often."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "IFRS 6",
+      "c": [
+       {
+        "t": "Scope",
+        "c": [
+         {
+          "t": "Exploration and evaluation of mineral resources"
+         },
+         {
+          "t": "Before technical and commercial feasibility"
+         },
+         {
+          "t": "Does not cover development after feasibility"
+         }
+        ]
+       },
+       {
+        "t": "Recognition",
+        "c": [
+         {
+          "t": "Consistent accounting policy"
+         },
+         {
+          "t": "Recognise E&E expenditure as an asset"
+         },
+         {
+          "t": "Temporary exemption from parts of the Framework"
+         }
+        ]
+       },
+       {
+        "t": "Measurement",
+        "c": [
+         {
+          "t": "On recognition: at cost"
+         },
+         {
+          "t": "Later: cost model or revaluation model"
+         },
+         {
+          "t": "Reclassify once feasibility is established"
+         }
+        ]
+       },
+       {
+        "t": "Impairment",
+        "c": [
+         {
+          "t": "Exploration-specific indicators"
+         },
+         {
+          "t": "Apply IAS 36 in full"
+         },
+         {
+          "t": "CGU: the exploration area"
+         }
+        ]
+       },
+       {
+        "t": "Presentation",
+        "c": [
+         {
+          "t": "Tangible or intangible by nature"
+         },
+         {
+          "t": "Disclose amounts, cash flows and policy"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "Question",
+     "Basis",
+     "Outcome"
+    ],
+    "rows": [
+     [
+      "Was the cost incurred in the exploration and evaluation phase?",
+      "Before commercial feasibility",
+      "Inside IFRS 6 — recognise an E&E asset"
+     ],
+     [
+      "Is feasibility established and development committed?",
+      "Approved investment decision and feasibility study",
+      "Leave IFRS 6 for IAS 16 or IAS 38"
+     ],
+     [
+      "Is there an impairment indicator?",
+      "The IFRS 6 indicator list",
+      "Test under IAS 36 and recognise the loss"
+     ],
+     [
+      "Which measurement model is chosen?",
+      "Consistent accounting policy",
+      "Cost or revaluation — not mixed for the same asset"
+     ]
+    ]
+   },
+   {
+    "t": "table",
+    "head": [
+     "Indicator",
+     "Practical meaning"
+    ],
+    "rows": [
+     [
+      "The right to explore in the specific area has expired",
+      "No way to continue — no future benefit"
+     ],
+     [
+      "No plan to continue exploration in the area",
+      "Spending has stopped with no decision to resume"
+     ],
+     [
+      "No commercially recoverable resources",
+      "Drilling did not demonstrate feasibility"
+     ],
+     [
+      "Internal data suggests the carrying amount may not be recovered",
+      "Cost overruns or negative results"
+     ]
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — building the cost: in 20X1 the entity paid 300,000 for mining rights, 400,000 for geological surveys, 1,500,000 for exploration drilling, 200,000 for sampling and assays, 100,000 for preliminary technical studies, and 500,000 of general administration. Capitalisable E&E cost = 300,000 + 400,000 + 1,500,000 + 200,000 + 100,000 = 2,500,000. General administration is expensed because it does not relate directly to exploration."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — moving on after feasibility: in 20X2 the study demonstrated a commercially recoverable reserve and management approved a 6,000,000 development plan. The E&E asset of 2,500,000 is reclassified to an asset under construction within IAS 16, and depreciation starts when production begins, usually on a units-of-production basis. No depreciation is charged during the exploration phase because the asset is not yet available for use."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — impairment: in 20X3 two indicators appeared: the exploration licence for part of the area expired, and drilling in the rest gave negative results. Carrying amount 2,500,000; fair value less costs of disposal 900,000; value in use (CGU = exploration area) 1,200,000. Recoverable amount = the higher of 900,000 and 1,200,000 = 1,200,000. Impairment loss = 2,500,000 − 1,200,000 = 1,300,000, recognised immediately in profit or loss."
+   },
+   {
+    "t": "p",
+    "x": "Example 4 — revaluation: if the entity chose the revaluation model and fair value rose from 2,500,000 to 2,800,000, the 300,000 increase goes to other comprehensive income and is accumulated in revaluation surplus, unless it reverses a previous impairment recognised in profit or loss, in which case it is recognised in profit or loss first. Exam point: the model is a policy applied to all similar E&E assets, not a choice per asset."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Capitalising general administration inside an E&E asset — only expenditure directly related to exploration and evaluation qualifies.",
+     "Assuming IFRS 6 exempts the asset from impairment — specific indicators trigger a full IAS 36 test.",
+     "Starting depreciation during exploration, before feasibility and production.",
+     "Keeping the asset inside IFRS 6 after development is committed — reclassify to IAS 16 or IAS 38.",
+     "Defining the CGU at entity level rather than the exploration area — IAS 36 prohibits an unnecessarily large unit.",
+     "Omitting disclosure of the cash outflows on exploration and evaluation, usually within investing activities."
+    ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Scope of IFRS 6 and what it does not cover"
+   },
+   {
+    "t": "p",
+    "x": "The standard applies to exploration and evaluation expenditure on mineral resources — the phase before a commercially recoverable reserve is demonstrated. It covers expenditure incurred before technical and commercial feasibility is established, whatever its accounting classification: tangible assets such as rigs and drilling, or intangibles such as exploration rights and studies."
+   },
+   {
+    "t": "p",
+    "x": "It does not cover mine development after feasibility, production and sale of minerals, or decommissioning obligations — those follow IAS 16, IAS 38, IAS 37 and IFRS 15 respectively."
+   },
+   {
+    "t": "h3",
+    "x": "2) Recognition and a consistent accounting policy"
+   },
+   {
+    "t": "p",
+    "x": "On recognition, the entity chooses an accounting policy for exploration and evaluation expenditure and applies it consistently. The standard does not mandate one policy, but the policy must reflect the nature of the expenditure and be applied to all similar items. Recognition is permitted under a temporary exemption from parts of the Conceptual Framework dealing with the probability of future economic benefits."
+   },
+   {
+    "t": "ul",
+    "x": [
+     "The exemption is temporary: it is reviewed as the standard is developed, not a permanent licence to ignore the Framework.",
+     "The policy is disclosed, and any change is accounted for under IAS 8.",
+     "Costs not directly related to exploration (general administration) are expensed."
+    ]
+   },
+   {
+    "t": "h3",
+    "x": "3) Measurement on recognition: cost"
+   },
+   {
+    "t": "p",
+    "x": "E&E assets are measured at cost on recognition, including costs directly related to exploration: acquisition of exploration rights, geological and geophysical studies, exploration drilling, sampling and assays, and preliminary technical and economic studies. General overheads and costs unrelated to the specific area are excluded."
+   },
+   {
+    "t": "h3",
+    "x": "4) Subsequent measurement: cost or revaluation"
+   },
+   {
+    "t": "p",
+    "x": "After recognition, E&E assets are measured using either the cost model (cost less accumulated impairment) or the revaluation model reflecting changes in fair value. The chosen model applies to all assets of the same class, not to a single asset. That is the practical difference from IAS 16: IFRS 6 permits revaluation of E&E assets before they are reclassified."
+   },
+   {
+    "t": "h3",
+    "x": "5) Impairment: specific indicators, then IAS 36"
+   },
+   {
+    "t": "p",
+    "x": "The standard lists indicators that require an impairment test: the right to explore in the area has expired, no further exploration is planned, no commercially recoverable resources exist, or internal data suggests the carrying amount may not be recovered. If any indicator exists, IAS 36 applies: identify the cash-generating unit (usually the exploration area), measure the recoverable amount, and recognise the loss in profit or loss."
+   },
+   {
+    "t": "table",
+    "head": [
+     "Situation",
+     "Treatment"
+    ],
+    "rows": [
+     [
+      "A single indicator exists",
+      "Impairment test is mandatory under IAS 36"
+     ],
+     [
+      "Recoverable amount below carrying amount",
+      "Impairment loss in profit or loss"
+     ],
+     [
+      "Later increase in recoverable amount",
+      "Reversal of the prior loss in profit or loss (except goodwill)"
+     ],
+     [
+      "Revaluation after impairment",
+      "Follows the chosen model and revaluation policy"
+     ]
+    ]
+   },
+   {
+    "t": "h3",
+    "x": "6) Presentation and disclosure"
+   },
+   {
+    "t": "p",
+    "x": "E&E assets are presented in the statement of financial position as tangible or intangible according to their nature, with disclosure of the accounting policy, the amounts recognised, and the cash flows arising from exploration and evaluation. Cash outflows are usually presented within investing activities."
+   },
+   {
+    "t": "h3",
+    "x": "7) Interaction with other standards"
+   },
+   {
+    "t": "ul",
+    "x": [
+     "IAS 16 / IAS 38: applied after feasibility and reclassification, including depreciation or amortisation.",
+     "IAS 36: applies to impairment in full.",
+     "IAS 37: provisions for rehabilitation and closure obligations.",
+     "IFRS 1: on first-time adoption, E&E assets may be measured at deemed cost with limited exceptions."
+    ]
+   },
+   {
+    "t": "h3",
+    "x": "8) Exam points"
+   },
+   {
+    "t": "ul",
+    "x": [
+     "First question always: before or after feasibility? That decides the standard.",
+     "IFRS 6 does not exempt from impairment — the indicators create the obligation to test.",
+     "The CGU in exploration is the exploration area, not the whole entity.",
+     "The Framework exemption is temporary and disclosed.",
+     "No depreciation before production, and no reclassification after feasibility except under IAS 16/38.",
+     "General administration is never capitalised into an E&E asset."
+    ]
+   }
+  ]
+ }
+}

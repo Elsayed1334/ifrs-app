@@ -123,6 +123,7 @@ document.getElementById('pb').onclick=function(){window.print();};
  set(s);
 })();
 </script>
+<script src="https://elsayed1334.github.io/ads/ads.js?v=2" defer></script>
 </body></html>
 """ % dict(ar_full=d['ar_full'], en_full=d['en_full'], ar_desc=d['ar_desc'], slug=d['slug'],
            id=d['id'], ar_title=d['ar_title'], en_title=d['en_title'], ar_sub=d['ar_sub'], en_sub=d['en_sub'],
@@ -146,6 +147,7 @@ def all_page(items):
 </main>
 <footer><div class="in"><span class="ar">إتقان IFRS — مجاني دائماً.</span><span class="en">Itqan IFRS — free, always.</span></div></footer>
 <script>document.getElementById('pb').onclick=function(){window.print();};(function(){var K='itqan_explain_lang';function set(l){document.documentElement.lang=l;document.documentElement.dir=(l==='ar'?'rtl':'ltr');var b=document.getElementById('lg');if(b)b.textContent=(l==='ar'?'English':'العربية');try{localStorage.setItem(K,l);}catch(e){}}document.getElementById('lg').onclick=function(){set(document.documentElement.lang==='ar'?'en':'ar');};var s='ar';try{s=localStorage.getItem(K)||'ar';}catch(e){}set(s);})();</script>
+<script src="https://elsayed1334.github.io/ads/ads.js?v=2" defer></script>
 </body></html>""" % (len(items), len(items), ''.join(parts))
 
 def index_page(items):
@@ -166,6 +168,7 @@ def index_page(items):
 </main>
 <footer><div class="in"><span class="ar">إتقان IFRS — مجاني دائماً.</span><span class="en">Itqan IFRS — free, always.</span></div></footer>
 <script>(function(){var K='itqan_explain_lang';function set(l){document.documentElement.lang=l;document.documentElement.dir=(l==='ar'?'rtl':'ltr');var b=document.getElementById('lg');if(b)b.textContent=(l==='ar'?'English':'العربية');try{localStorage.setItem(K,l);}catch(e){}}document.getElementById('lg').onclick=function(){set(document.documentElement.lang==='ar'?'en':'ar');};var s='ar';try{s=localStorage.getItem(K)||'ar';}catch(e){}set(s);})();</script>
+<script src="https://elsayed1334.github.io/ads/ads.js?v=2" defer></script>
 </body></html>""" % (len(items), len(items), cards)
 
 def validate_all():

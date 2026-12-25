@@ -1,0 +1,512 @@
+{
+ "id": "IAS 26",
+ "slug": "ias-26",
+ "ar_title": "المحاسبة والتقارير عن خطط منافع التقاعد",
+ "en_title": "Accounting and Reporting by Retirement Benefit Plans",
+ "ar_sub": "المعيار اللي يحكم قوائم صندوق التقاعد نفسه — مش قوائم صاحب العمل",
+ "en_sub": "the standard for the pension plan's own statements — not the employer's",
+ "ar_full": "IAS 26 — المحاسبة والتقارير عن خطط منافع التقاعد",
+ "en_full": "IAS 26 — Accounting and Reporting by Retirement Benefit Plans",
+ "ar_desc": "شرح مفصل لمعيار IAS 26: الفرق بين قوائم الصندوق وقوائم صاحب العمل، خطط الاشتراك المحدد وخطة المنافع المحددة، صافي الأصول المتاحة للمنافع، القيمة الحالية الاكتوارية للمنافع الموعودة، الفائض أو العجز، وتقرير الخبير الاكتواري، مع أمثلة رقمية.",
+ "en_desc": "A deep dive on IAS 26: plan statements versus employer statements, defined contribution and defined benefit plans, net assets available for benefits, the actuarial present value of promised benefits, surplus or deficit, the actuary's report, and worked numbers.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "في كل صندوق تقاعد طرفان: صاحب العمل اللي بيدفع الاشتراكات، والصندوق اللي بيحتفظ بالأصول ويدفع المنافع للمشتركين. IAS 19 يحكم قوائم صاحب العمل: إزاي يعترف بالتزامه تجاه الصندوق ويقيس تكلفة المنافع. أما IAS 26 فيحكم قوائم الصندوق نفسه: إيه اللي يظهر في قوائمه، وإزاي تُقاس أصوله، وإيه اللي يُفصح عنه للمشتركين وأصحاب العمل."
+   },
+   {
+    "t": "p",
+    "x": "المحور في IAS 26 هو «صافي الأصول المتاحة للمنافع»: الأصول مطروحاً منها الالتزامات (ما عدا القيمة الاكتوارية للمنافع الموعودة). والقياس الأساسي للأصول هو القيمة العادلة، لأن الهدف هو بيان ما يمكن استخدامه فعلاً لدفع المنافع، لا التكلفة التاريخية للأصول المستثمرة."
+   },
+   {
+    "t": "p",
+    "x": "المعيار يفرّق بين نوعين من الخطط فرقاً جوهرياً في المعلومات: خطة الاشتراك المحدد، وفيها المنفعة معروفة من رصيد كل مشترك (الاشتراكات + العائد)، فلا حاجة لتقييم اكتواري للمنافع، وإنما تُفصح عن صافي الأصول وسياسة التمويل. وخطة المنافع المحددة، وفيها المنفعة موعودة بمستوى معين، فيجب عرض القيمة الحالية الاكتوارية للمنافع الموعودة إلى جانب صافي الأصول، والفرق بينهما فائض أو عجز."
+   },
+   {
+    "t": "p",
+    "x": "نقطة الامتحان المهمة: IAS 26 لا يحدد معدلات اكتوارية ولا يفترضات، بل يشترط أن تكون المنافع الموعودة مقاسة بقيمة حالية اكتوارية باستخدام افتراضات حالية متسقة، وأن يقدم الخبير الاكتواري تقريراً يوضح ما إذا كانت المنافع كافية أو غير كافية. والقارئ للقوائم يرى الفرق بين الأصول والمنافع الموعودة بلا مواربة."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "IAS 26",
+      "c": [
+       {
+        "t": "النطاق",
+        "c": [
+         {
+          "t": "قوائم خطة التقاعد نفسها"
+         },
+         {
+          "t": "ليس قوائم صاحب العمل (IAS 19)"
+         },
+         {
+          "t": "خطط الاشتراك المحدد والمنافع المحددة"
+         }
+        ]
+       },
+       {
+        "t": "القياس",
+        "c": [
+         {
+          "t": "الأصول بالقيمة العادلة"
+         },
+         {
+          "t": "صافي الأصول المتاحة للمنافع"
+         },
+         {
+          "t": "المنافع الموعودة بالقيمة الحالية الاكتوارية"
+         }
+        ]
+       },
+       {
+        "t": "العرض",
+        "c": [
+         {
+          "t": "قائمة صافي الأصول المتاحة للمنافع"
+         },
+         {
+          "t": "قائمة التغيرات في صافي الأصول"
+         },
+         {
+          "t": "الفائض أو العجز في خطة المنافع المحددة"
+         }
+        ]
+       },
+       {
+        "t": "الإفصاح",
+        "c": [
+         {
+          "t": "سياسة التمويل"
+         },
+         {
+          "t": "وصف الخطة وشروط العضوية"
+         },
+         {
+          "t": "تقرير الخبير الاكتواري"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "السؤال",
+     "الأساس",
+     "النتيجة"
+    ],
+    "rows": [
+     [
+      "هل القوائم للصندوق أم لصاحب العمل؟",
+      "هوية المعدّ للقوائم",
+      "الصندوق ← IAS 26، صاحب العمل ← IAS 19"
+     ],
+     [
+      "هل الخطة اشتراك محدد؟",
+      "المنفعة = رصيد المشترك",
+      "لا تقييم اكتواري للمنافع؛ عرض صافي الأصول وسياسة التمويل"
+     ],
+     [
+      "هل الخطة منافع محددة؟",
+      "المنفعة موعودة بمستوى",
+      "عرض القيمة الحالية الاكتوارية للمنافع والفائض/العجز"
+     ],
+     [
+      "هل الأصول كافية لتغطية المنافع؟",
+      "تقرير الخبير الاكتواري",
+      "إفصاح عن الكفاية أو عدمها"
+     ]
+    ]
+   },
+   {
+    "t": "table",
+    "head": [
+     "البند",
+     "أين يظهر"
+    ],
+    "rows": [
+     [
+      "الاستثمارات",
+      "قائمة صافي الأصول بالقيمة العادلة"
+     ],
+     [
+      "الاشتراكات المستحقة",
+      "أصول في قائمة صافي الأصول"
+     ],
+     [
+      "المنافع المستحقة الدفع",
+      "التزامات في قائمة صافي الأصول"
+     ],
+     [
+      "القيمة الحالية للمنافع الموعودة",
+      "إفصاح في خطة المنافع المحددة مع الفائض/العجز"
+     ]
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — خطة اشتراك محدد: صندوق اشتراكات، أصوله بالقيمة العادلة ١٢٠٠٠٠٠٠، والتزاماته المستحقة ٨٠٠٠٠٠، فصافي الأصول المتاحة للمنافع ١١٢٠٠٠٠٠. لا يوجد تقييم اكتواري للمنافع، ويُفصح عن سياسة التمويل ومصادر الاشتراكات (صاحب العمل والمشتركين)."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — خطة منافع محددة: صافي الأصول ٤٠٠٠٠٠٠٠، والقيمة الحالية الاكتوارية للمنافع الموعودة ٤٥٠٠٠٠٠٠، فالعجز ٥٠٠٠٠٠٠. يُعرض العجز في القوائم، ويُفصح عن الافتراضات الاكتوارية الأساسية (معدل الخصم، معدل الأجر، معدل الوفيات) وتاريخ التقييم."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٣ — كفاية الأصول: لو كانت القيمة العادلة للأصول ٤٨٠٠٠٠٠٠ مقابل منافع ٤٥٠٠٠٠٠٠، فالفائض ٣٠٠٠٠٠٠، ويجب أن يبيّن تقرير الخبير الاكتواري ما إذا كانت المنافع الموعودة مغطاة، وأن الإفصاح يوضح ما إذا كان الفائض قابلاً للاستخدام لصالح المشتركين أو قد يُرد لصاحب العمل وفق نظام الخطة."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "خلط قوائم الصندوق (IAS 26) بقوائم صاحب العمل (IAS 19).",
+     "قياس استثمارات الصندوق بالتكلفة التاريخية بدل القيمة العادلة.",
+     "إغفال القيمة الحالية الاكتوارية للمنافع في خطة المنافع المحددة.",
+     "تقديم تقييم اكتواري بدون تقرير الخبير الاكتواري وافتراضاته.",
+     "عدم الإفصاح عن سياسة التمويل وشروط العضوية والمنافع الموعودة.",
+     "إدراج المنافع الموعودة ضمن الالتزامات في قائمة صافي الأصول بدل عرضها في الإفصاح مع الفائض/العجز."
+    ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) النطاق: الصندوق لا صاحب العمل"
+   },
+   {
+    "t": "p",
+    "x": "يُطبق IAS 26 على القوائم المالية لخطط منافع التقاعد، سواء كانت خطة اشتراك محدد أو منافع محددة، وسواء كانت الخطة منفصلة أو داخل المنشأة. ولا يُطبق على قوائم صاحب العمل، التي تخضع لـ IAS 19. وقد تُعدّ الخطة قوائم كاملة أو بياناً مالياً موجزاً إذا كانت معلوماتها محدودة، مع الإفصاح عما استُثني."
+   },
+   {
+    "t": "h3",
+    "x": "2) صافي الأصول المتاحة للمنافع"
+   },
+   {
+    "t": "p",
+    "x": "الهدف من قوائم الخطة هو بيان صافي الأصول المتاحة للمنافع: الاستثمارات والاشتراكات المستحقة والنقد، مطروحاً منها الالتزامات المستحقة الدفع. وتُقاس الاستثمارات بالقيمة العادلة، لأن الغرض هو بيان ما يمكن استخدامه فعلاً لسداد المنافع."
+   },
+   {
+    "t": "h3",
+    "x": "3) خطة الاشتراك المحدد"
+   },
+   {
+    "t": "p",
+    "x": "في خطة الاشتراك المحدد تُحدد منفعة كل مشترك برصيده (الاشتراكات والعائد عليها)، ولا يوجد التزام بمنفعة معينة بمستوى مضمون. لذلك تُعرض قائمة بصافي الأصول المتاحة للمنافع وقائمة بالتغيرات فيه، ويُفصح عن سياسة التمويل ووصف الخطة وشروط العضوية."
+   },
+   {
+    "t": "h3",
+    "x": "4) خطة المنافع المحددة"
+   },
+   {
+    "t": "p",
+    "x": "في خطة المنافع المحددة تُعرض القيمة الحالية الاكتوارية للمنافع الموعودة باستخدام افتراضات حالية، ويُقارن بها صافي الأصول المتاحة للمنافع لبيان الفائض أو العجز. ولا تُدرج المنافع الموعودة كالتزام في قائمة صافي الأصول، بل تُعرض في الإفصاح مع المقارنة، لأنها ليست التزاماً حالياً بالمعنى نفسه."
+   },
+   {
+    "t": "h3",
+    "x": "5) تقرير الخبير الاكتواري"
+   },
+   {
+    "t": "p",
+    "x": "يشترط المعيار أن يقدم خبير اكتواري تقريراً عن القيمة الحالية للمنافع الموعودة، يوضح ما إذا كانت الأصول كافية لتغطيتها، ويبين الافتراضات المستخدمة (معدل الخصم، معدل الأجور، معدل الوفيات، تاريخ التقييم). والتقرير جزء من الإفصاح وليس رأياً على القوائم."
+   },
+   {
+    "t": "h3",
+    "x": "6) قائمة التغيرات في صافي الأصول"
+   },
+   {
+    "t": "p",
+    "x": "تُعرض التغيرات في صافي الأصول خلال الفترة: الاشتراكات، والمنافع المدفوعة، والعائد على الاستثمار، والمصروفات الإدارية، وأي تغيرات أخرى. وهذا يوضح للمشترك من أين جاءت الزيادة أو النقص في أصول الصندوق."
+   },
+   {
+    "t": "h3",
+    "x": "7) الإفصاح"
+   },
+   {
+    "t": "ul",
+    "x": [
+     "وصف الخطة والجهة الممولة وشروط العضوية والمنافع الموعودة.",
+     "سياسة التمويل وأثرها على الاشتراكات.",
+     "القيمة العادلة للاستثمارات وتوزيعها بحسب النوع.",
+     "الافتراضات الاكتوارية وتاريخ التقييم وتقرير الخبير الاكتواري.",
+     "ما إذا كان الفائض قابلاً للاستخدام لصالح المشتركين أو يُرد لصاحب العمل."
+    ]
+   },
+   {
+    "t": "h3",
+    "x": "8) نقاط الامتحان"
+   },
+   {
+    "t": "ul",
+    "x": [
+     "أول سؤال: القوائم للصندوق أم لصاحب العمل؟ IAS 26 مقابل IAS 19.",
+     "الاستثمارات بالقيمة العادلة دائماً.",
+     "المنافع الموعودة تُقاس بالقيمة الحالية الاكتوارية وتُقارن بالأصول، ولا تُعرض كالتزام في قائمة صافي الأصول.",
+     "تقرير الخبير الاكتواري عنصر إفصاح أساسي في خطة المنافع المحددة.",
+     "في خطة الاشتراك المحدد لا يوجد تقييم اكتواري للمنافع."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "Every retirement plan has two sides: the employer that pays contributions, and the plan that holds the assets and pays benefits to members. IAS 19 governs the employer's statements: how it recognises its obligation to the plan and measures the cost of benefits. IAS 26 governs the plan's own statements: what appears in them, how assets are measured, and what is disclosed to members and employers."
+   },
+   {
+    "t": "p",
+    "x": "The centre of IAS 26 is net assets available for benefits: assets less liabilities (excluding the actuarial present value of promised benefits). Investments are measured at fair value, because the purpose is to show what can actually be used to pay benefits, not the historical cost of the portfolio."
+   },
+   {
+    "t": "p",
+    "x": "The standard treats two plan types very differently. In a defined contribution plan each member's benefit is the balance of contributions plus returns, so no actuarial valuation of benefits is needed; disclosure covers net assets and the funding policy. In a defined benefit plan the benefit is promised at a level, so the actuarial present value of promised benefits must be presented alongside net assets, and the difference is a surplus or deficit."
+   },
+   {
+    "t": "p",
+    "x": "The exam point: IAS 26 does not set actuarial rates or assumptions. It requires promised benefits to be measured as an actuarial present value using current assumptions, and requires the actuary to report whether the assets are sufficient. The reader sees the gap between assets and promised benefits without disguise."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "IAS 26",
+      "c": [
+       {
+        "t": "Scope",
+        "c": [
+         {
+          "t": "The retirement plan's own statements"
+         },
+         {
+          "t": "Not the employer's statements (IAS 19)"
+         },
+         {
+          "t": "Defined contribution and defined benefit plans"
+         }
+        ]
+       },
+       {
+        "t": "Measurement",
+        "c": [
+         {
+          "t": "Assets at fair value"
+         },
+         {
+          "t": "Net assets available for benefits"
+         },
+         {
+          "t": "Promised benefits at actuarial present value"
+         }
+        ]
+       },
+       {
+        "t": "Presentation",
+        "c": [
+         {
+          "t": "Statement of net assets available for benefits"
+         },
+         {
+          "t": "Statement of changes in net assets"
+         },
+         {
+          "t": "Surplus or deficit for defined benefit plans"
+         }
+        ]
+       },
+       {
+        "t": "Disclosure",
+        "c": [
+         {
+          "t": "Funding policy"
+         },
+         {
+          "t": "Plan description and membership terms"
+         },
+         {
+          "t": "Actuary's report"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "Question",
+     "Basis",
+     "Outcome"
+    ],
+    "rows": [
+     [
+      "Whose statements are these?",
+      "Who prepares them",
+      "Plan → IAS 26; employer → IAS 19"
+     ],
+     [
+      "Is the plan defined contribution?",
+      "Benefit = member's balance",
+      "No actuarial valuation of benefits; net assets and funding policy"
+     ],
+     [
+      "Is the plan defined benefit?",
+      "Benefit promised at a level",
+      "Present actuarial present value and surplus/deficit"
+     ],
+     [
+      "Are assets sufficient?",
+      "Actuary's report",
+      "Disclose sufficiency or insufficiency"
+     ]
+    ]
+   },
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "Where it appears"
+    ],
+    "rows": [
+     [
+      "Investments",
+      "Statement of net assets at fair value"
+     ],
+     [
+      "Contributions receivable",
+      "Assets in the statement of net assets"
+     ],
+     [
+      "Benefits payable",
+      "Liabilities in the statement of net assets"
+     ],
+     [
+      "Actuarial present value of promised benefits",
+      "Disclosure for defined benefit plans with surplus/deficit"
+     ]
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — defined contribution: plan assets at fair value 12,000,000 and accrued liabilities 800,000, so net assets available for benefits are 11,200,000. There is no actuarial valuation of benefits; disclosure covers the funding policy and the sources of contributions (employer and members)."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — defined benefit: net assets 40,000,000 and the actuarial present value of promised benefits 45,000,000, so the deficit is 5,000,000. The deficit is presented and the principal actuarial assumptions (discount rate, salary growth, mortality) and valuation date are disclosed."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — sufficiency: if assets are 48,000,000 against benefits of 45,000,000, there is a surplus of 3,000,000. The actuary's report states whether the promised benefits are covered, and disclosure explains whether the surplus may be used for members or may revert to the employer under the plan's rules."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Confusing the plan's statements (IAS 26) with the employer's (IAS 19).",
+     "Measuring plan investments at historical cost instead of fair value.",
+     "Omitting the actuarial present value of promised benefits in a defined benefit plan.",
+     "Presenting an actuarial valuation without the actuary's report and assumptions.",
+     "Failing to disclose the funding policy, membership terms and promised benefits.",
+     "Presenting promised benefits as a liability inside the statement of net assets instead of in the disclosure with the surplus or deficit."
+    ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Scope: the plan, not the employer"
+   },
+   {
+    "t": "p",
+    "x": "IAS 26 applies to the financial statements of retirement benefit plans, whether defined contribution or defined benefit, and whether the plan is separate or operated within the entity. It does not apply to the employer's statements, which follow IAS 19. A plan may present a full set of statements or a condensed financial report if its information is limited, with disclosure of what is omitted."
+   },
+   {
+    "t": "h3",
+    "x": "2) Net assets available for benefits"
+   },
+   {
+    "t": "p",
+    "x": "The purpose of plan statements is to show net assets available for benefits: investments, contributions receivable and cash, less liabilities due. Investments are measured at fair value because the aim is to show what can actually be used to pay benefits."
+   },
+   {
+    "t": "h3",
+    "x": "3) Defined contribution plans"
+   },
+   {
+    "t": "p",
+    "x": "In a defined contribution plan each member's benefit is the balance of contributions and returns, with no promise of a specified level of benefit. The plan presents a statement of net assets available for benefits and a statement of changes, and discloses the funding policy, a description of the plan and membership terms."
+   },
+   {
+    "t": "h3",
+    "x": "4) Defined benefit plans"
+   },
+   {
+    "t": "p",
+    "x": "In a defined benefit plan the actuarial present value of promised benefits is presented using current assumptions and compared with net assets available for benefits to show the surplus or deficit. Promised benefits are not presented as a liability in the statement of net assets but in the disclosure with the comparison, because they are not a present obligation in the same sense."
+   },
+   {
+    "t": "h3",
+    "x": "5) The actuary's report"
+   },
+   {
+    "t": "p",
+    "x": "The standard requires an actuarial report on the present value of promised benefits, stating whether the assets are sufficient to cover them and setting out the assumptions used (discount rate, salary growth, mortality, valuation date). The report is part of the disclosure, not an audit opinion on the statements."
+   },
+   {
+    "t": "h3",
+    "x": "6) Statement of changes in net assets"
+   },
+   {
+    "t": "p",
+    "x": "Changes in net assets during the period are presented: contributions, benefits paid, return on investments, administrative expenses and other changes. This shows members where the increase or decrease in plan assets came from."
+   },
+   {
+    "t": "h3",
+    "x": "7) Disclosure"
+   },
+   {
+    "t": "ul",
+    "x": [
+     "Description of the plan, the funding entity, membership terms and promised benefits.",
+     "The funding policy and its effect on contributions.",
+     "Fair value of investments and their composition by type.",
+     "Actuarial assumptions, valuation date and the actuary's report.",
+     "Whether a surplus may be used for members or may revert to the employer."
+    ]
+   },
+   {
+    "t": "h3",
+    "x": "8) Exam points"
+   },
+   {
+    "t": "ul",
+    "x": [
+     "First question: whose statements? IAS 26 for the plan, IAS 19 for the employer.",
+     "Investments are always at fair value.",
+     "Promised benefits are measured at actuarial present value and compared with assets, not shown as a liability in the net assets statement.",
+     "The actuary's report is a core disclosure in a defined benefit plan.",
+     "A defined contribution plan has no actuarial valuation of benefits."
+    ]
+   }
+  ]
+ }
+}

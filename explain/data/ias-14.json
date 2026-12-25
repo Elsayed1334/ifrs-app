@@ -1,0 +1,72 @@
+{
+ "id": "IAS 14",
+ "slug": "ias-14",
+ "ar_title": "التقارير القطاعية — معيار ملغى",
+ "en_title": "Segment Reporting (withdrawn)",
+ "ar_sub": "معيار اتلغى — الصفحة بتوضح بديله وامتى اتلغى",
+ "en_sub": "a withdrawn standard — what replaced it and when",
+ "ar_full": "IAS 14 — التقارير القطاعية (ملغى)",
+ "en_full": "IAS 14 — Segment Reporting (withdrawn)",
+ "ar_desc": "معيار IAS 14 اتلغى: اتلغى في 2009 وحل محله IFRS 8. الصفحة توضح اللي كان بيغطيه وبديله ومتى توقف تطبيقه.",
+ "en_desc": "IAS 14 was withdrawn: withdrawn in 2009 and replaced by IFRS 8. The page explains what it covered, its replacement and when it stopped applying.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "كان IAS 14 يفرض تقارير قطاعية على أساس قطاعات الأعمال والمناطق الجغرافية، مع تمييز بين القطاعات الأساسية والثانوية."
+   },
+   {
+    "t": "p",
+    "x": "اتلغى عند تطبيق IFRS 8 في 2009، الذي تبنى «منهج الإدارة»: تُعرض القطاعات كما تُدار داخلياً وتُراجع من المسؤول التشغيلي الأول، لا كما تُصنّف بقواعد خارجية."
+   },
+   {
+    "t": "p",
+    "x": "أثر ذلك: تقارير أقرب لواقع الإدارة، ومقارنة أقل سهولة بين الشركات."
+   },
+   {
+    "t": "note",
+    "x": "الخلاصة: اتلغى في 2009 وحل محله IFRS 8. لا تُطبق IAS 14 على القوائم الحالية، ولا أسئلة امتحان عليها في بنك الأسئلة."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "ما البديل الآن؟"
+   },
+   {
+    "t": "p",
+    "x": "البديل: اتلغى في 2009 وحل محله IFRS 8. راجع صفحة البديل في نفس الفهرس — هي المرجع الساري للفترات الحالية."
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IAS 14 required segment reporting based on business and geographical segments, distinguishing primary and secondary segments."
+   },
+   {
+    "t": "p",
+    "x": "It was withdrawn when IFRS 8 applied in 2009, adopting the management approach: segments are reported as they are managed and reviewed by the chief operating decision maker, not as classified by external rules."
+   },
+   {
+    "t": "p",
+    "x": "The effect: reporting closer to internal management, and less comparability between entities."
+   },
+   {
+    "t": "note",
+    "x": "Summary: withdrawn in 2009 and replaced by IFRS 8. IAS 14 does not apply to current statements and carries no questions in the bank."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "What replaces it now?"
+   },
+   {
+    "t": "p",
+    "x": "Replacement: withdrawn in 2009 and replaced by IFRS 8. See the replacement's page in this index — it governs current periods."
+   }
+  ]
+ }
+}

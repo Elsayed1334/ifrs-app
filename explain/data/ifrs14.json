@@ -1,0 +1,532 @@
+{
+ "id": "IFRS 14",
+ "slug": "ifrs-14",
+ "ar_title": "حسابات التسوية التنظيمية",
+ "en_title": "Regulatory Deferral Accounts",
+ "ar_sub": "معيار للشركات اللي بتشتغل في أنشطة مسعّرة — ومن طبّق المعايير من الأول بس",
+ "en_sub": "a standard for rate-regulated entities — and only for first-time adopters",
+ "ar_full": "IFRS 14 — حسابات التسوية التنظيمية",
+ "en_full": "IFRS 14 — Regulatory Deferral Accounts",
+ "ar_desc": "شرح مفصل لمعيار IFRS 14: نطاقه المحدود للمتحولين لأول مرة، أرصدة حسابات التسوية التنظيمية، الاعتراف والقياس، العرض في قائمة المركز المالي وقائمة الربح، الانخفاض في القيمة، والإفصاح، مع أمثلة رقمية.",
+ "en_desc": "A deep dive on IFRS 14: its narrow scope for first-time adopters, regulatory deferral account balances, recognition and measurement, presentation in the statement of financial position and profit or loss, impairment and disclosure, with worked numbers.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "شركات الكهرباء والمياه والغاز في دول كتير بتشتغل بنظام «تسعير منظّم»: الجهة التنظيمية بتحدد لها سعر البيع، ولو التكلفة الفعلية طلعت أعلى من المسموح في سنة معينة، بتسمح لها تسترد الفرق في فاتورة السنة اللي بعدها بسعر أعلى. النتيجة إن الشركة عندها حق اقتصادي حقيقي، بس مش حق تعاقدي بالمعنى العادي — هو حق مستمد من قرار تنظيمي قابل للتغيير. المعايير الدولية كانت بترفض الاعتراف بمثل هذا الحق، فيدخل في الربح أو الخسارة فوراً وتتذبذب النتيجة."
+   },
+   {
+    "t": "p",
+    "x": "IFRS 14 اتعمل كحل انتقالي محدود: بيسمح للشركات اللي بتطبّق المعايير الدولية لأول مرة، واللي كانت بتعترف بأرصدة تسوية تنظيمية في ظل معاييرها القديمة، إنها تستمر في الاعتراف بنفس الأرصدة تحت المعايير الدولية، مع إعفاء مؤقت من بعض متطلبات الإطار المفاهيمي. المعيار مش بيفتح الباب لكل الشركات: الشركات اللي بتطبّق المعايير الدولية أصلاً ومبتعترفش بهذه الأرصدة لا تستطيع استخدام IFRS 14."
+   },
+   {
+    "t": "p",
+    "x": "الفكرة الجوهرية إن IFRS 14 مش معيار قياس جديد: هو «يسمح بالاستمرار» على أساس القيمة الدفترية السابقة، ويضيف قواعد للعرض والإفصاح والانخفاض. فالسؤال في الامتحان مش «إزاي نحسب» بل «هل هذا البند يدخل في النطاق؟ وإزاي يُعرض؟ وإيه المؤشرات اللي تُلزم باختبار الانخفاض؟»"
+   },
+   {
+    "t": "p",
+    "x": "وأهم نقطة عملية: العرض منفصل تماماً. أرصدة التسوية التنظيمية لا تُعرض مع الأصول أو الالتزامات العادية، بل في بنود مستقلة في قائمة المركز المالي (مدين ودائن)، وفي قائمة الربح أو الخسارة تُعرض حركتها الصافية في بند منفصل، ويُفصح عن أثرها الضريبي. والهدف أن يرى القارئ نتيجة التشغيل بمعزل عن تأثير التسعير التنظيمي."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "IFRS 14",
+      "c": [
+       {
+        "t": "النطاق",
+        "c": [
+         {
+          "t": "مطبّقو المعايير لأول مرة"
+         },
+         {
+          "t": "أنشطة مسعّرة (كهرباء، مياه، غاز)"
+         },
+         {
+          "t": "اعترفوا بأرصدة تسوية في ظل معاييرهم السابقة"
+         }
+        ]
+       },
+       {
+        "t": "الاعتراف",
+        "c": [
+         {
+          "t": "الاستمرار في الاعتراف بالأرصدة"
+         },
+         {
+          "t": "إعفاء مؤقت من الإطار"
+         },
+         {
+          "t": "لا اعتراف جديد لأرصدة لم تكن معترفاً بها"
+         }
+        ]
+       },
+       {
+        "t": "القياس",
+        "c": [
+         {
+          "t": "القيمة الدفترية السابقة بعد تعديلات"
+         },
+         {
+          "t": "استبعاد ما لا يُسترد تنظيمياً"
+         },
+         {
+          "t": "ضريبة مؤجلة على الأرصدة"
+         }
+        ]
+       },
+       {
+        "t": "العرض",
+        "c": [
+         {
+          "t": "بنود مستقلة: مدين ودائن"
+         },
+         {
+          "t": "حركة صافية في الربح أو الخسارة"
+         },
+         {
+          "t": "لا مقاصة بين المدين والدائن"
+         }
+        ]
+       },
+       {
+        "t": "الانخفاض والإفصاح",
+        "c": [
+         {
+          "t": "مؤشرات IAS 36 على الأرصدة المدينة"
+         },
+         {
+          "t": "الإفصاح عن الطبيعة والمبالغ وفترات الاسترداد"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "السؤال",
+     "الأساس",
+     "النتيجة"
+    ],
+    "rows": [
+     [
+      "هل المنشأة مطبّق لأول مرة للمعايير الدولية؟",
+      "تاريخ التحول وفق IFRS 1",
+      "لو لا — IFRS 14 غير متاح"
+     ],
+     [
+      "هل تعمل في نشاط مسعّر منظّم؟",
+      "وجود جهة تنظيمية تحدد الأسعار",
+      "شرط ثانٍ للنطاق"
+     ],
+     [
+      "هل كانت تعترف بأرصدة تسوية في ظل معاييرها السابقة؟",
+      "سياساتها المحاسبية السابقة",
+      "لا اعتراف بأرصدة جديدة لم تكن موجودة"
+     ],
+     [
+      "هل الرصيد قابل للاسترداد تنظيمياً؟",
+      "قرارات الجهة التنظيمية",
+      "إن لا — يُستبعد أو يُخفض"
+     ]
+    ]
+   },
+   {
+    "t": "table",
+    "head": [
+     "البند",
+     "مكان العرض"
+    ],
+    "rows": [
+     [
+      "أرصدة تسوية مدينة (حق استرداد)",
+      "بند مستقل ضمن الأصول — يُشار إليه كرصيد تسوية"
+     ],
+     [
+      "أرصدة تسوية دائنة (التزام بالرد)",
+      "بند مستقل ضمن الالتزامات"
+     ],
+     [
+      "الحركة الصافية في الربح أو الخسارة",
+      "بند منفصل بعد نتيجة التشغيل"
+     ],
+     [
+      "الأثر الضريبي",
+      "يُفصح عنه مع البنود الضريبية"
+     ]
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — رصيد تسوية مدين: شركة كهرباء مطبّقة لأول مرة، سمحت لها الجهة التنظيمية بتحميل ٤٠٠٠٠٠ فوق السعر المسموح في 20X1 لاستردادها في 20X2 و20X3. في ظل معاييرها القديمة كان الرصيد معترفاً به، فتحت IFRS 14 يستمر الاعتراف به كرصيد تسوية مدين، ويُعرض في بند مستقل، ولا يُدرج ضمن المدينين التجاريين."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — رصيد تسوية دائن: في 20X2 حققت الشركة ربحاً تنظيمياً ٢٥٠٠٠٠ يتعين ردّه للعملاء بتخفيض الفواتير لاحقاً، فيُعترف به كرصيد تسوية دائن ويُعرض في بند مستقل ضمن الالتزامات، ولا يُقاصّ مع الرصيد المدين."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٣ — الانخفاض: في 20X3 صدر قرار تنظيمي يمنع استرداد ١٥٠٠٠٠ من الرصيد المدين. هذا مؤشر انخفاض، فيُخفض الرصيد بالمبلغ ويُثبت في الربح أو الخسارة ضمن حركة أرصدة التسوية، ويُفصح عن السبب."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "تطبيق IFRS 14 على منشأة تستخدم المعايير الدولية أصلاً — المعيار للمتحولين لأول مرة فقط.",
+     "اعتبار IFRS 14 معيار قياس يسمح بإنشاء أرصدة جديدة لم تكن معترفاً بها سابقاً.",
+     "عرض أرصدة التسوية ضمن المدينين أو الدائنين العاديين بدل بنود مستقلة.",
+     "المقاصة بين الأرصدة المدينة والدائنة في بند صافي واحد.",
+     "إغفال اختبار الانخفاض على الأرصدة المدينة عند تغيّر القرار التنظيمي.",
+     "عدم الإفصاح عن فترات الاسترداد والمعدل المستخدم في القياس."
+    ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) نطاق المعيار"
+   },
+   {
+    "t": "p",
+    "x": "يُطبق IFRS 14 على المنشأة التي تعدّ قوائمها المالية وفق المعايير الدولية لأول مرة (أي مطبّق أول مرة وفق IFRS 1)، والتي تعمل في نشاط مسعّر منظّم، وكانت تعترف بأرصدة تسوية تنظيمية في ظل معاييرها السابقة. المعيار اختياري: المنشأة قد تختار عدم تطبيقه. والمنشأة التي تطبّق المعايير الدولية بالفعل ولا تعترف بأرصدة تسوية لا تدخل في نطاقه، حتى لو دخلت في نشاط مسعّر بعد ذلك."
+   },
+   {
+    "t": "h3",
+    "x": "2) الاعتراف والإعفاء المؤقت"
+   },
+   {
+    "t": "p",
+    "x": "تستمر المنشأة في الاعتراف بأرصدة التسوية التنظيمية التي كانت معترفاً بها في ظل معاييرها السابقة، بموجب إعفاء مؤقت من بعض متطلبات الإطار المفاهيمي المتعلقة بتعريف الأصول والالتزامات. ولا يُسمح بإنشاء أرصدة جديدة لم تكن معترفاً بها سابقاً، ولا بتحويل بنود كانت مصروفات إلى أرصدة."
+   },
+   {
+    "t": "h3",
+    "x": "3) القياس"
+   },
+   {
+    "t": "p",
+    "x": "تُقاس أرصدة التسوية التنظيمية بالقيمة الدفترية السابقة بعد تعديلات محددة: استبعاد المبالغ التي لم تعد قابلة للاسترداد أو السداد وفق القرارات التنظيمية الحالية، وتطبيق متطلبات الانخفاض في القيمة، وتسجيل الضريبة المؤجلة وفق IAS 12. ولا يُعاد قياسها بالقيمة العادلة."
+   },
+   {
+    "t": "h3",
+    "x": "4) العرض في قائمة المركز المالي"
+   },
+   {
+    "t": "p",
+    "x": "تُعرض أرصدة التسوية المدينة في بند مستقل ضمن الأصول، والدائنة في بند مستقل ضمن الالتزامات، مع بيان أنها ناتجة عن نشاط مسعّر منظّم. ولا تُقاصّ الأرصدة المدينة مع الدائنة، لأنها ناتجة عن قرارات تنظيمية مختلفة وقد تكون قابلة للاسترداد في فترات مختلفة."
+   },
+   {
+    "t": "h3",
+    "x": "5) العرض في قائمة الربح أو الخسارة"
+   },
+   {
+    "t": "p",
+    "x": "تُعرض الحركة الصافية في أرصدة التسوية المتعلقة بالربح أو الخسارة في بند منفصل، ويُفصح عن البنود التي تأثرت بها (الإيراد أو تكلفة المبيعات أو مصروفات أخرى). والهدف أن تُقرأ النتيجة التشغيلية قبل تأثير التسعير التنظيمي وبعده."
+   },
+   {
+    "t": "h3",
+    "x": "6) الانخفاض في القيمة"
+   },
+   {
+    "t": "p",
+    "x": "تُطبق متطلبات IAS 36 على أرصدة التسوية المدينة. ومن مؤشرات الانخفاض: قرار تنظيمي يمنع استرداد الرصيد، أو انتهاء صلاحية آلية التسعير التي تسمح بالاسترداد، أو عدم كفاية التدفقات المستقبلية المتوقعة لتغطية الرصيد. وتُثبت الخسارة في الربح أو الخسارة."
+   },
+   {
+    "t": "h3",
+    "x": "7) الإفصاح"
+   },
+   {
+    "t": "ul",
+    "x": [
+     "طبيعة النشاط المسعّر والجهة التنظيمية.",
+     "المبالغ المعترف بها لكل نوع من الأرصدة وفترات الاسترداد المتوقعة.",
+     "المعدل المستخدم في القياس وأثر أي تغيير فيه.",
+     "أثر الأرصدة على الضريبة المؤجلة وعلى نتيجة الفترة."
+    ]
+   },
+   {
+    "t": "h3",
+    "x": "8) نقاط الامتحان"
+   },
+   {
+    "t": "ul",
+    "x": [
+     "IFRS 14 للمتحولين لأول مرة فقط — سؤال النطاق هو الأكثر تكراراً.",
+     "لا قياس جديد: الاستمرار بالقيمة الدفترية السابقة بعد التعديلات.",
+     "العرض منفصل دائماً: بنود مستقلة، ولا مقاصة.",
+     "حركة الأرصدة تُعرض صافية في بند منفصل بالربح أو الخسارة.",
+     "IAS 36 يُطبق على الأرصدة المدينة عند وجود مؤشر."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "Utilities in many countries operate under regulated pricing: the regulator sets the selling price, and if actual cost exceeds the allowed price in one year, the entity is allowed to recover the difference through higher prices in the following year. The entity therefore holds a real economic right, but not a contractual right in the ordinary sense — it derives from a regulatory decision that can change. IFRS refused to recognise such a right, so the difference hit profit or loss immediately and earnings swung."
+   },
+   {
+    "t": "p",
+    "x": "IFRS 14 was created as a narrow transitional solution: it allows an entity applying IFRS for the first time, which recognised regulatory deferral account balances under its previous GAAP, to continue recognising those balances under IFRS, with a temporary exemption from parts of the Conceptual Framework. The door is not open to everyone: an entity already applying IFRS that did not recognise such balances cannot use IFRS 14."
+   },
+   {
+    "t": "p",
+    "x": "The core idea is that IFRS 14 is not a new measurement standard: it permits continuation at the previous carrying amount and adds rules for presentation, disclosure and impairment. The exam question is therefore not \"how do we compute it\" but \"is this item in scope, how is it presented, and what triggers an impairment test?\""
+   },
+   {
+    "t": "p",
+    "x": "The most practical point is separate presentation. Regulatory deferral balances are not presented with ordinary assets or liabilities but in separate line items (debit and credit), and the net movement is presented as a separate line in profit or loss, with its tax effect disclosed. The reader sees the operating result apart from the effect of rate regulation."
+   }
+  ],
+  "tree": [
+   {
+    "t": "tree",
+    "x": [
+     {
+      "t": "IFRS 14",
+      "c": [
+       {
+        "t": "Scope",
+        "c": [
+         {
+          "t": "First-time adopters"
+         },
+         {
+          "t": "Rate-regulated activities (electricity, water, gas)"
+         },
+         {
+          "t": "Balances recognised under previous GAAP"
+         }
+        ]
+       },
+       {
+        "t": "Recognition",
+        "c": [
+         {
+          "t": "Continue recognising existing balances"
+         },
+         {
+          "t": "Temporary exemption from the Framework"
+         },
+         {
+          "t": "No new balances that did not exist before"
+         }
+        ]
+       },
+       {
+        "t": "Measurement",
+        "c": [
+         {
+          "t": "Previous carrying amount with adjustments"
+         },
+         {
+          "t": "Remove amounts no longer recoverable"
+         },
+         {
+          "t": "Deferred tax on the balances"
+         }
+        ]
+       },
+       {
+        "t": "Presentation",
+        "c": [
+         {
+          "t": "Separate debit and credit line items"
+         },
+         {
+          "t": "Net movement in profit or loss"
+         },
+         {
+          "t": "No offsetting"
+         }
+        ]
+       },
+       {
+        "t": "Impairment and disclosure",
+        "c": [
+         {
+          "t": "IAS 36 indicators on debit balances"
+         },
+         {
+          "t": "Nature, amounts, recovery periods"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "table",
+    "head": [
+     "Question",
+     "Basis",
+     "Outcome"
+    ],
+    "rows": [
+     [
+      "Is the entity a first-time adopter?",
+      "Transition date under IFRS 1",
+      "If not — IFRS 14 is unavailable"
+     ],
+     [
+      "Does it operate in a rate-regulated activity?",
+      "A regulator sets prices",
+      "Second scope condition"
+     ],
+     [
+      "Did it recognise regulatory balances under previous GAAP?",
+      "Its previous accounting policies",
+      "No new balances may be created"
+     ],
+     [
+      "Is the balance recoverable through regulation?",
+      "Regulatory decisions",
+      "If not — remove or reduce it"
+     ]
+    ]
+   },
+   {
+    "t": "table",
+    "head": [
+     "Item",
+     "Presentation"
+    ],
+    "rows": [
+     [
+      "Regulatory deferral account debit balances",
+      "Separate asset line, labelled as a regulatory balance"
+     ],
+     [
+      "Regulatory deferral account credit balances",
+      "Separate liability line"
+     ],
+     [
+      "Net movement in profit or loss",
+      "Separate line after operating result"
+     ],
+     [
+      "Tax effect",
+      "Disclosed with tax items"
+     ]
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — debit balance: a first-time-adopting electricity entity was allowed by the regulator to charge 400,000 above the allowed price in 20X1, recoverable in 20X2 and 20X3. Under its previous GAAP the balance was recognised, so IFRS 14 allows it to continue as a regulatory deferral debit balance, presented in a separate line and not inside trade receivables."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — credit balance: in 20X2 the entity earned a regulatory profit of 250,000 that must be returned to customers through lower future prices. It is recognised as a regulatory deferral credit balance in a separate liability line, and is not offset against the debit balance."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — impairment: in 20X3 a regulatory decision disallowed recovery of 150,000 of the debit balance. That is an impairment indicator, so the balance is reduced and the loss recognised in profit or loss within the regulatory movement, with the reason disclosed."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Applying IFRS 14 to an existing IFRS preparer — the standard is for first-time adopters only.",
+     "Treating IFRS 14 as a measurement standard that allows new balances to be created.",
+     "Presenting regulatory balances inside ordinary receivables or payables.",
+     "Offsetting debit and credit balances into one net line.",
+     "Ignoring impairment testing on debit balances when the regulatory decision changes.",
+     "Failing to disclose recovery periods and the discount rate used."
+    ]
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Scope"
+   },
+   {
+    "t": "p",
+    "x": "IFRS 14 applies to an entity that prepares its financial statements under IFRS for the first time (a first-time adopter under IFRS 1), operates in a rate-regulated activity, and recognised regulatory deferral account balances under its previous GAAP. The standard is optional. An entity already applying IFRS that does not recognise such balances is outside its scope, even if it later enters a rate-regulated activity."
+   },
+   {
+    "t": "h3",
+    "x": "2) Recognition and the temporary exemption"
+   },
+   {
+    "t": "p",
+    "x": "The entity continues to recognise regulatory deferral account balances that it recognised under its previous GAAP, under a temporary exemption from parts of the Conceptual Framework dealing with the definitions of assets and liabilities. New balances may not be created, and items previously expensed may not be converted into balances."
+   },
+   {
+    "t": "h3",
+    "x": "3) Measurement"
+   },
+   {
+    "t": "p",
+    "x": "Balances are measured at the previous carrying amount subject to specified adjustments: removing amounts no longer recoverable or refundable under current regulatory decisions, applying impairment requirements, and recognising deferred tax under IAS 12. They are not remeasured at fair value."
+   },
+   {
+    "t": "h3",
+    "x": "4) Presentation in the statement of financial position"
+   },
+   {
+    "t": "p",
+    "x": "Debit balances are presented in a separate asset line and credit balances in a separate liability line, labelled as arising from rate-regulated activities. Debit and credit balances are not offset, because they arise from different regulatory decisions and may be recovered in different periods."
+   },
+   {
+    "t": "h3",
+    "x": "5) Presentation in profit or loss"
+   },
+   {
+    "t": "p",
+    "x": "The net movement in regulatory deferral account balances related to profit or loss is presented as a separate line item, with disclosure of the items affected (revenue, cost of sales or other expenses). The aim is to let the reader see the operating result before and after the effect of rate regulation."
+   },
+   {
+    "t": "h3",
+    "x": "6) Impairment"
+   },
+   {
+    "t": "p",
+    "x": "IAS 36 applies to regulatory deferral account debit balances. Indicators include a regulatory decision preventing recovery, expiry of the pricing mechanism that allowed recovery, or insufficient expected future cash flows to cover the balance. The loss is recognised in profit or loss."
+   },
+   {
+    "t": "h3",
+    "x": "7) Disclosure"
+   },
+   {
+    "t": "ul",
+    "x": [
+     "The nature of the rate-regulated activity and the regulator.",
+     "Amounts recognised for each type of balance and expected recovery periods.",
+     "The rate used in measurement and the effect of any change in it.",
+     "The effect of the balances on deferred tax and on the result for the period."
+    ]
+   },
+   {
+    "t": "h3",
+    "x": "8) Exam points"
+   },
+   {
+    "t": "ul",
+    "x": [
+     "IFRS 14 is for first-time adopters only — the scope question is the most frequent.",
+     "No new measurement: continuation at the previous carrying amount with adjustments.",
+     "Presentation is always separate: no offsetting.",
+     "The movement is presented net in a separate profit or loss line.",
+     "IAS 36 applies to debit balances when an indicator exists."
+    ]
+   }
+  ]
+ }
+}

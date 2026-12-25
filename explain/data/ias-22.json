@@ -1,0 +1,72 @@
+{
+ "id": "IAS 22",
+ "slug": "ias-22",
+ "ar_title": "اندماج الأعمال — معيار ملغى",
+ "en_title": "Business Combinations (withdrawn)",
+ "ar_sub": "معيار اتلغى — الصفحة بتوضح بديله وامتى اتلغى",
+ "en_sub": "a withdrawn standard — what replaced it and when",
+ "ar_full": "IAS 22 — اندماج الأعمال (ملغى)",
+ "en_full": "IAS 22 — Business Combinations (withdrawn)",
+ "ar_desc": "معيار IAS 22 اتلغى: اتلغى في 2005 وحل محله IFRS 3. الصفحة توضح اللي كان بيغطيه وبديله ومتى توقف تطبيقه.",
+ "en_desc": "IAS 22 was withdrawn: withdrawn in 2005 and replaced by IFRS 3. The page explains what it covered, its replacement and when it stopped applying.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "كان IAS 22 يعالج اندماج الأعمال وسمح بطريقتين: طريقة الشراء وطريقة تجميع المصالح، وكانت الشهرة تُطفأ على مدى سنوات."
+   },
+   {
+    "t": "p",
+    "x": "اتلغى عند تطبيق IFRS 3 في 2004/2005، فأصبحت طريقة الشراء إلزامية، والشهرة لا تُطفأ بل تُختبر سنوياً للانخفاض، وطريقة تجميع المصالح مُنعت."
+   },
+   {
+    "t": "p",
+    "x": "أثر ذلك: ميزانيات أنظف من إطفاء الشهرة، واختبار انخفاض سنوي بدلاً من الإطفاء."
+   },
+   {
+    "t": "note",
+    "x": "الخلاصة: اتلغى في 2005 وحل محله IFRS 3. لا تُطبق IAS 22 على القوائم الحالية، ولا أسئلة امتحان عليها في بنك الأسئلة."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "ما البديل الآن؟"
+   },
+   {
+    "t": "p",
+    "x": "البديل: اتلغى في 2005 وحل محله IFRS 3. راجع صفحة البديل في نفس الفهرس — هي المرجع الساري للفترات الحالية."
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IAS 22 addressed business combinations and allowed two methods, purchase and pooling of interests, with goodwill amortised over a number of years."
+   },
+   {
+    "t": "p",
+    "x": "It was withdrawn when IFRS 3 applied from 2004/2005: the purchase method became mandatory, goodwill is not amortised but tested annually for impairment, and pooling was prohibited."
+   },
+   {
+    "t": "p",
+    "x": "The effect: statements without goodwill amortisation, and an annual impairment test instead."
+   },
+   {
+    "t": "note",
+    "x": "Summary: withdrawn in 2005 and replaced by IFRS 3. IAS 22 does not apply to current statements and carries no questions in the bank."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "What replaces it now?"
+   },
+   {
+    "t": "p",
+    "x": "Replacement: withdrawn in 2005 and replaced by IFRS 3. See the replacement's page in this index — it governs current periods."
+   }
+  ]
+ }
+}

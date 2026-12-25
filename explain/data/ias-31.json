@@ -1,0 +1,72 @@
+{
+ "id": "IAS 31",
+ "slug": "ias-31",
+ "ar_title": "المشاريع المشتركة — معيار ملغى",
+ "en_title": "Interests in Joint Ventures (withdrawn)",
+ "ar_sub": "معيار اتلغى — الصفحة بتوضح بديله وامتى اتلغى",
+ "en_sub": "a withdrawn standard — what replaced it and when",
+ "ar_full": "IAS 31 — المشاريع المشتركة (ملغى)",
+ "en_full": "IAS 31 — Interests in Joint Ventures (withdrawn)",
+ "ar_desc": "معيار IAS 31 اتلغى: اتلغى في 2013 وحل محله IFRS 11. الصفحة توضح اللي كان بيغطيه وبديله ومتى توقف تطبيقه.",
+ "en_desc": "IAS 31 was withdrawn: withdrawn in 2013 and replaced by IFRS 11. The page explains what it covered, its replacement and when it stopped applying.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "كان IAS 31 يسمح بالمحاسبة الموحدة النسبية (proportionate consolidation) أو طريقة حقوق الملكية للمشاريع المشتركة، وصنّفها إلى ثلاثة أنواع."
+   },
+   {
+    "t": "p",
+    "x": "اتلغى عند تطبيق IFRS 11 (ساري للفترات التي تبدأ في أو بعد 1 يناير 2013)، الذي قسم الترتيبات إلى عمليات مشتركة ومشاريع مشتركة، ومنع المحاسبة الموحدة النسبية وألزم بطريقة حقوق الملكية في المشاريع المشتركة."
+   },
+   {
+    "t": "p",
+    "x": "أثر الانتقال: إعادة تصنيف الترتيبات وإعادة عرض الأرقام المقارنة."
+   },
+   {
+    "t": "note",
+    "x": "الخلاصة: اتلغى في 2013 وحل محله IFRS 11. لا تُطبق IAS 31 على القوائم الحالية، ولا أسئلة امتحان عليها في بنك الأسئلة."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "ما البديل الآن؟"
+   },
+   {
+    "t": "p",
+    "x": "البديل: اتلغى في 2013 وحل محله IFRS 11. راجع صفحة البديل في نفس الفهرس — هي المرجع الساري للفترات الحالية."
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IAS 31 permitted proportionate consolidation or the equity method for joint ventures, and classified them into three types."
+   },
+   {
+    "t": "p",
+    "x": "It was withdrawn when IFRS 11 applied to periods beginning on or after 1 January 2013, splitting arrangements into joint operations and joint ventures, prohibiting proportionate consolidation and requiring the equity method for joint ventures."
+   },
+   {
+    "t": "p",
+    "x": "Transition effect: reclassification of arrangements and restatement of comparatives."
+   },
+   {
+    "t": "note",
+    "x": "Summary: withdrawn in 2013 and replaced by IFRS 11. IAS 31 does not apply to current statements and carries no questions in the bank."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "What replaces it now?"
+   },
+   {
+    "t": "p",
+    "x": "Replacement: withdrawn in 2013 and replaced by IFRS 11. See the replacement's page in this index — it governs current periods."
+   }
+  ]
+ }
+}

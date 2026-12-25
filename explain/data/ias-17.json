@@ -1,0 +1,72 @@
+{
+ "id": "IAS 17",
+ "slug": "ias-17",
+ "ar_title": "عقود الإيجار — معيار ملغى",
+ "en_title": "Leases (withdrawn)",
+ "ar_sub": "معيار اتلغى — الصفحة بتوضح بديله وامتى اتلغى",
+ "en_sub": "a withdrawn standard — what replaced it and when",
+ "ar_full": "IAS 17 — عقود الإيجار (ملغى)",
+ "en_full": "IAS 17 — Leases (withdrawn)",
+ "ar_desc": "معيار IAS 17 اتلغى: اتلغى في 2019 وحل محله IFRS 16. الصفحة توضح اللي كان بيغطيه وبديله ومتى توقف تطبيقه.",
+ "en_desc": "IAS 17 was withdrawn: withdrawn in 2019 and replaced by IFRS 16. The page explains what it covered, its replacement and when it stopped applying.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "كان IAS 17 يقسم عقود الإيجار إلى تشغيلية وتمويلية بحسب انتقال مخاطر ومنافع الملكية، فالإيجار التمويلي يُرسمل كأصل مع التزام، والتشغيلي يبقى مصروفاً دورياً خارج الميزانية."
+   },
+   {
+    "t": "p",
+    "x": "اتلغى عند تطبيق IFRS 16 في الفترات التي تبدأ في أو بعد 1 يناير 2019، وصار المستأجر يعترف بأصل حق استخدام والتزام إيجار لكل العقود (مع استثناءات قصيرة الأجل والأصول منخفضة القيمة)، واختفى التقسيم القديم من قوائم المستأجر."
+   },
+   {
+    "t": "p",
+    "x": "أثر الانتقال: ارتفاع الأصول والالتزامات، وتحول المصروف إلى إهلاك وفائدة، وتغير في نسب الرفع المالي والمؤشرات."
+   },
+   {
+    "t": "note",
+    "x": "الخلاصة: اتلغى في 2019 وحل محله IFRS 16. لا تُطبق IAS 17 على القوائم الحالية، ولا أسئلة امتحان عليها في بنك الأسئلة."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "ما البديل الآن؟"
+   },
+   {
+    "t": "p",
+    "x": "البديل: اتلغى في 2019 وحل محله IFRS 16. راجع صفحة البديل في نفس الفهرس — هي المرجع الساري للفترات الحالية."
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IAS 17 split leases into operating and finance leases based on transfer of risks and rewards, capitalising finance leases as an asset with a liability while operating leases stayed as periodic expense off balance sheet."
+   },
+   {
+    "t": "p",
+    "x": "It was withdrawn when IFRS 16 became effective for periods beginning on or after 1 January 2019. A lessee now recognises a right-of-use asset and a lease liability for almost all leases (with short-term and low-value exceptions), and the old split disappears from the lessee's statements."
+   },
+   {
+    "t": "p",
+    "x": "Transition effects: higher assets and liabilities, expense replaced by depreciation and interest, and changes in gearing and ratios."
+   },
+   {
+    "t": "note",
+    "x": "Summary: withdrawn in 2019 and replaced by IFRS 16. IAS 17 does not apply to current statements and carries no questions in the bank."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "What replaces it now?"
+   },
+   {
+    "t": "p",
+    "x": "Replacement: withdrawn in 2019 and replaced by IFRS 16. See the replacement's page in this index — it governs current periods."
+   }
+  ]
+ }
+}

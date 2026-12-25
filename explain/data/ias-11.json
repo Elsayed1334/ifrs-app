@@ -1,0 +1,72 @@
+{
+ "id": "IAS 11",
+ "slug": "ias-11",
+ "ar_title": "عقود الإنشاء — معيار ملغى",
+ "en_title": "Construction Contracts (withdrawn)",
+ "ar_sub": "معيار اتلغى — الصفحة بتوضح بديله وامتى اتلغى",
+ "en_sub": "a withdrawn standard — what replaced it and when",
+ "ar_full": "IAS 11 — عقود الإنشاء (ملغى)",
+ "en_full": "IAS 11 — Construction Contracts (withdrawn)",
+ "ar_desc": "معيار IAS 11 اتلغى: اتلغى في 2018 وحل محله IFRS 15. الصفحة توضح اللي كان بيغطيه وبديله ومتى توقف تطبيقه.",
+ "en_desc": "IAS 11 was withdrawn: withdrawn in 2018 and replaced by IFRS 15. The page explains what it covered, its replacement and when it stopped applying.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "كان IAS 11 يحكم الاعتراف بإيراد وتكلفة عقود الإنشاء على أساس نسبة الإتمام: تُقاس نسبة الإتمام بنسبة التكاليف المتكبدة إلى إجمالي التكاليف المتوقعة، ويُعترف بالإيراد والربح على مدى العقد، مع الاعتراف بالخسارة المتوقعة فوراً."
+   },
+   {
+    "t": "p",
+    "x": "اتلغى المعيار عند تطبيق IFRS 15 «الإيراد من العقود مع العملاء» في الفترات السنوية التي تبدأ في أو بعد 1 يناير 2018، وصار عقود الإنشاء تُعالج بمنهج الخطوات الخمس، مع بقاء فكرة «التقدم نحو الوفاء بالالتزام» كأساس للاعتراف على مدى الوقت."
+   },
+   {
+    "t": "p",
+    "x": "الفرق العملي الأهم: IFRS 15 يبدأ بتحديد الالتزامات المنفصلة في العقد ثم تخصيص السعر لها، بينما كان IAS 11 يعالج العقد كوحدة واحدة في الغالب."
+   },
+   {
+    "t": "note",
+    "x": "الخلاصة: اتلغى في 2018 وحل محله IFRS 15. لا تُطبق IAS 11 على القوائم الحالية، ولا أسئلة امتحان عليها في بنك الأسئلة."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "ما البديل الآن؟"
+   },
+   {
+    "t": "p",
+    "x": "البديل: اتلغى في 2018 وحل محله IFRS 15. راجع صفحة البديل في نفس الفهرس — هي المرجع الساري للفترات الحالية."
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IAS 11 governed revenue and cost on construction contracts using percentage of completion: progress measured by costs incurred to total expected costs, with revenue and profit recognised over the contract and expected losses recognised immediately."
+   },
+   {
+    "t": "p",
+    "x": "It was withdrawn when IFRS 15 «Revenue from Contracts with Customers» became effective for annual periods beginning on or after 1 January 2018. Construction contracts now follow the five-step model, with progress towards satisfaction of a performance obligation remaining the basis for over-time recognition."
+   },
+   {
+    "t": "p",
+    "x": "The practical difference: IFRS 15 identifies separate performance obligations and allocates the price to them, while IAS 11 usually treated the contract as a single unit."
+   },
+   {
+    "t": "note",
+    "x": "Summary: withdrawn in 2018 and replaced by IFRS 15. IAS 11 does not apply to current statements and carries no questions in the bank."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "What replaces it now?"
+   },
+   {
+    "t": "p",
+    "x": "Replacement: withdrawn in 2018 and replaced by IFRS 15. See the replacement's page in this index — it governs current periods."
+   }
+  ]
+ }
+}

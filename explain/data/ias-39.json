@@ -1,0 +1,72 @@
+{
+ "id": "IAS 39",
+ "slug": "ias-39",
+ "ar_title": "الأدوات المالية: الاعتراف والقياس — معيار ملغى",
+ "en_title": "Financial Instruments: Recognition and Measurement (withdrawn)",
+ "ar_sub": "معيار اتلغى — الصفحة بتوضح بديله وامتى اتلغى",
+ "en_sub": "a withdrawn standard — what replaced it and when",
+ "ar_full": "IAS 39 — الأدوات المالية: الاعتراف والقياس (ملغى)",
+ "en_full": "IAS 39 — Financial Instruments: Recognition and Measurement (withdrawn)",
+ "ar_desc": "معيار IAS 39 اتلغى: اتلغى في 2018 وحل محله IFRS 9. الصفحة توضح اللي كان بيغطيه وبديله ومتى توقف تطبيقه.",
+ "en_desc": "IAS 39 was withdrawn: withdrawn in 2018 and replaced by IFRS 9. The page explains what it covered, its replacement and when it stopped applying.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "كان IAS 39 يصنّف الأصول المالية إلى أربع فئات ويستخدم نموذج الخسائر المتكبدة في الاضمحلال، بقواعد معقدة للتحوط."
+   },
+   {
+    "t": "p",
+    "x": "اتلغى عند تطبيق IFRS 9 في الفترات التي تبدأ في أو بعد 1 يناير 2018، فأصبح التصنيف ثلاث فئات (تكلفة مطفأة، قيمة عادلة عبر OCI، قيمة عادلة عبر الربح أو الخسارة) على أساس نموذج العمل وخصائص التدفقات، ونموذج الخسائر الائتمانية المتوقعة، ونموذج تحوط مبسّط."
+   },
+   {
+    "t": "p",
+    "x": "أثر الانتقال: خسائر ائتمانية أسرع، وتصنيف أبسط، وقواعد تحوط أوضح."
+   },
+   {
+    "t": "note",
+    "x": "الخلاصة: اتلغى في 2018 وحل محله IFRS 9. لا تُطبق IAS 39 على القوائم الحالية، ولا أسئلة امتحان عليها في بنك الأسئلة."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "ما البديل الآن؟"
+   },
+   {
+    "t": "p",
+    "x": "البديل: اتلغى في 2018 وحل محله IFRS 9. راجع صفحة البديل في نفس الفهرس — هي المرجع الساري للفترات الحالية."
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IAS 39 classified financial assets into four categories and used an incurred loss model for impairment, with complex hedge accounting rules."
+   },
+   {
+    "t": "p",
+    "x": "It was withdrawn when IFRS 9 applied to periods beginning on or after 1 January 2018: three categories based on business model and cash flow characteristics, an expected credit loss model, and simpler hedge accounting."
+   },
+   {
+    "t": "p",
+    "x": "Transition effects: earlier credit losses, simpler classification and clearer hedging rules."
+   },
+   {
+    "t": "note",
+    "x": "Summary: withdrawn in 2018 and replaced by IFRS 9. IAS 39 does not apply to current statements and carries no questions in the bank."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "What replaces it now?"
+   },
+   {
+    "t": "p",
+    "x": "Replacement: withdrawn in 2018 and replaced by IFRS 9. See the replacement's page in this index — it governs current periods."
+   }
+  ]
+ }
+}

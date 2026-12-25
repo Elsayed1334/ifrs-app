@@ -1,0 +1,72 @@
+{
+ "id": "IAS 30",
+ "slug": "ias-30",
+ "ar_title": "إفصاحات البنوك والمؤسسات المالية المماثلة — معيار ملغى",
+ "en_title": "Disclosures in the Financial Statements of Banks (withdrawn)",
+ "ar_sub": "معيار اتلغى — الصفحة بتوضح بديله وامتى اتلغى",
+ "en_sub": "a withdrawn standard — what replaced it and when",
+ "ar_full": "IAS 30 — إفصاحات البنوك والمؤسسات المالية المماثلة (ملغى)",
+ "en_full": "IAS 30 — Disclosures in the Financial Statements of Banks (withdrawn)",
+ "ar_desc": "معيار IAS 30 اتلغى: اتلغى في 2007 وحل محله IFRS 7. الصفحة توضح اللي كان بيغطيه وبديله ومتى توقف تطبيقه.",
+ "en_desc": "IAS 30 was withdrawn: withdrawn in 2007 and replaced by IFRS 7. The page explains what it covered, its replacement and when it stopped applying.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "كان IAS 30 يحدد إفصاحات إضافية للبنوك: مخاطر السيولة والائتمان، وتوزيع الأصول والالتزامات، وأدوات مالية محددة."
+   },
+   {
+    "t": "p",
+    "x": "اتلغى عند تطبيق IFRS 7 في 2007، الذي وضع متطلبات إفصاح موحدة عن الأدوات المالية لكل المنشآت، بما فيها البنوك، فلم تبقَ حاجة إلى معيار خاص."
+   },
+   {
+    "t": "p",
+    "x": "أثر ذلك: إفصاحات أكثر تفصيلاً عن المخاطر لكل المنشآت، وليس للبنوك وحدها."
+   },
+   {
+    "t": "note",
+    "x": "الخلاصة: اتلغى في 2007 وحل محله IFRS 7. لا تُطبق IAS 30 على القوائم الحالية، ولا أسئلة امتحان عليها في بنك الأسئلة."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "ما البديل الآن؟"
+   },
+   {
+    "t": "p",
+    "x": "البديل: اتلغى في 2007 وحل محله IFRS 7. راجع صفحة البديل في نفس الفهرس — هي المرجع الساري للفترات الحالية."
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IAS 30 set additional disclosures for banks: liquidity and credit risk, composition of assets and liabilities, and specified financial instruments."
+   },
+   {
+    "t": "p",
+    "x": "It was withdrawn when IFRS 7 applied in 2007, which set uniform disclosure requirements on financial instruments for all entities, including banks, so no separate standard was needed."
+   },
+   {
+    "t": "p",
+    "x": "The effect: more detailed risk disclosures for every entity, not only banks."
+   },
+   {
+    "t": "note",
+    "x": "Summary: withdrawn in 2007 and replaced by IFRS 7. IAS 30 does not apply to current statements and carries no questions in the bank."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "What replaces it now?"
+   },
+   {
+    "t": "p",
+    "x": "Replacement: withdrawn in 2007 and replaced by IFRS 7. See the replacement's page in this index — it governs current periods."
+   }
+  ]
+ }
+}

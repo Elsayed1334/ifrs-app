@@ -1,0 +1,72 @@
+{
+ "id": "IAS 18",
+ "slug": "ias-18",
+ "ar_title": "الإيراد — معيار ملغى",
+ "en_title": "Revenue (withdrawn)",
+ "ar_sub": "معيار اتلغى — الصفحة بتوضح بديله وامتى اتلغى",
+ "en_sub": "a withdrawn standard — what replaced it and when",
+ "ar_full": "IAS 18 — الإيراد (ملغى)",
+ "en_full": "IAS 18 — Revenue (withdrawn)",
+ "ar_desc": "معيار IAS 18 اتلغى: اتلغى في 2018 وحل محله IFRS 15. الصفحة توضح اللي كان بيغطيه وبديله ومتى توقف تطبيقه.",
+ "en_desc": "IAS 18 was withdrawn: withdrawn in 2018 and replaced by IFRS 15. The page explains what it covered, its replacement and when it stopped applying.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "كان IAS 18 يعترف بإيراد بيع السلع عند انتقال مخاطر ومنافع الملكية، وبإيراد الخدمات على أساس نسبة الإتمام، مع قواعد منفصلة للفوائد والإتاوات والتوزيعات."
+   },
+   {
+    "t": "p",
+    "x": "اتلغى عند تطبيق IFRS 15، الذي استبدل قواعد منفصلة للسلع والخدمات بمنهج واحد من خمس خطوات: تحديد العقد، تحديد الالتزامات، تحديد السعر، تخصيصه، والاعتراف عند الوفاء."
+   },
+   {
+    "t": "p",
+    "x": "الفرق العملي: توقيت الاعتراف قد يتغير، خصوصاً في الترتيبات متعددة العناصر والتراخيص وضمانات الإرجاع."
+   },
+   {
+    "t": "note",
+    "x": "الخلاصة: اتلغى في 2018 وحل محله IFRS 15. لا تُطبق IAS 18 على القوائم الحالية، ولا أسئلة امتحان عليها في بنك الأسئلة."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "ما البديل الآن؟"
+   },
+   {
+    "t": "p",
+    "x": "البديل: اتلغى في 2018 وحل محله IFRS 15. راجع صفحة البديل في نفس الفهرس — هي المرجع الساري للفترات الحالية."
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IAS 18 recognised revenue from sale of goods when risks and rewards of ownership transferred, and from services on a percentage of completion basis, with separate rules for interest, royalties and dividends."
+   },
+   {
+    "t": "p",
+    "x": "It was withdrawn when IFRS 15 replaced the separate goods and services rules with one five-step model: identify the contract, identify performance obligations, determine the price, allocate it, and recognise on satisfaction."
+   },
+   {
+    "t": "p",
+    "x": "The practical difference: timing can change, especially for multiple-element arrangements, licences and rights of return."
+   },
+   {
+    "t": "note",
+    "x": "Summary: withdrawn in 2018 and replaced by IFRS 15. IAS 18 does not apply to current statements and carries no questions in the bank."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "What replaces it now?"
+   },
+   {
+    "t": "p",
+    "x": "Replacement: withdrawn in 2018 and replaced by IFRS 15. See the replacement's page in this index — it governs current periods."
+   }
+  ]
+ }
+}

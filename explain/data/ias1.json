@@ -25,6 +25,10 @@
    {
     "t": "note",
     "x": "مبدأ أساسي: ممنوع المقاصة بين أصل والتزام أو إيراد ومصروف إلا لو معيار تاني يسمح بها صراحة."
+   },
+   {
+    "t": "note",
+    "x": "مهم للفترات الجاية: IFRS 18 «العرض والإفصاح في القوائم المالية» بيحل محل IAS 1 للفترات السنوية اللي تبدأ في أو بعد ١ يناير ٢٠٢٧ (مع السماح بالتطبيق المبكر). IAS 1 يفضل ساري للفترات اللي قبل كده."
    }
   ],
   "tree": [
@@ -401,6 +405,10 @@
    {
     "t": "note",
     "x": "Core rule: no offsetting of assets against liabilities, or income against expenses, unless another standard requires or permits it."
+   },
+   {
+    "t": "note",
+    "x": "Looking ahead: IFRS 18 Presentation and Disclosure in Financial Statements replaces IAS 1 for annual reporting periods beginning on or after 1 January 2027 (earlier application permitted). IAS 1 continues to apply to earlier periods."
    }
   ],
   "tree": [

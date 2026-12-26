@@ -1,0 +1,148 @@
+{
+ "id": "IFRIC 14",
+ "slug": "ifric-14",
+ "ar_title": "IAS 19 — حد أصل منافع محددة ومتطلبات الحد الأدنى للتمويل",
+ "en_title": "IAS 19 — The Limit on a Defined Benefit Asset, Minimum Funding Requirements and their Interaction",
+ "ar_sub": "فايض الصندوق: مش كل فايض أصل ليك، وفيه التزام إضافي لو التمويل الأدنى بيفرض دفعات",
+ "en_sub": "a surplus is not always your asset, and minimum funding can create an extra liability",
+ "ar_full": "IFRIC 14 — IAS 19: حد أصل منافع محددة ومتطلبات الحد الأدنى للتمويل",
+ "en_full": "IFRIC 14 — IAS 19: The Limit on a Defined Benefit Asset, Minimum Funding Requirements and their Interaction",
+ "ar_desc": "تفسير IFRIC 14 يوضح متى يُعترف بفايض صندوق المنافع المحددة كأصل، وأثر متطلبات الحد الأدنى للتمويل على قياس الالتزام، ومتى تنشأ التزامات إضافية بسبب الدفعات المطلوبة.",
+ "en_desc": "IFRIC 14 explains when a defined benefit surplus can be recognised as an asset, how minimum funding requirements affect the measurement of the liability, and when they create an additional liability.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IAS 19 بيقول: أصل المنافع المحددة ما يزيدش عن صافي القيمة الحالية للمنافع الاقتصادية المتاحة (استرداد نقدي أو تخفيض مساهمات مستقبلية). السؤال: إمتى يكون الفايض «متاح» فعلًا؟"
+   },
+   {
+    "t": "p",
+    "x": "IFRIC 14 بيحسم تعريف «المنافع الاقتصادية المتاحة»، وبيتعامل مع حالة القانون اللي بيفرض حد أدنى للتمويل."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "١) المنافع الاقتصادية المتاحة"
+   },
+   {
+    "t": "p",
+    "x": "المتاح هو المبلغ اللي المنشأة تقدر تسترده نقدًا أو تستخدمه لتخفيض مساهمات مستقبلية، بشرط إن الاسترداد أو التخفيض يكون متاح في وقت معيّن (مش أي وقت) وأنه مُقدر بشكل موثوق."
+   },
+   {
+    "t": "h3",
+    "x": "٢) الحد الأدنى للتمويل"
+   },
+   {
+    "t": "p",
+    "x": "لو القانون بيفرض حد أدنى للتمويل، تُقيّم الالتزام بالقيمة الأعلى بين: قياس IAS 19، والمبلغ المستحق بموجب متطلبات التمويل."
+   },
+   {
+    "t": "h3",
+    "x": "٣) الالتزام الإضافي"
+   },
+   {
+    "t": "p",
+    "x": "لو المنشأة ملزمة بدفعات لأجل التمويل الأدنى، ومفيش منفعة اقتصادية مقابلة في صورة استرداد أو تخفيض مساهمات، يُعترف بالتزام إضافي بالقيمة الحالية للدفعات."
+   },
+   {
+    "t": "h3",
+    "x": "٤) التغيير في المبلغ"
+   },
+   {
+    "t": "p",
+    "x": "الالتزام الإضافي بيتحرك كل فترة حسب تغيّر قيمة الدفعات المطلوبة أو المنفعة المتاحة."
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "اطلع على شروط النظام الأساسي والقانون: استرداد؟ تخفيض مساهمات؟",
+     "قيّم صافي التزام/أصل المنافع المحددة وفق IAS 19.",
+     "لو فيه حد أدنى للتمويل: احسب المبلغ المستحق.",
+     "قارن: أيهما أعلى؟ سجّل الأقل من الفايض المتاح كأصل.",
+     "اعترف بالتزام إضافي لو مفيش منفعة مقابلة."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال: صندوق بفايض ٨٠٠٠٠٠، لكن المنشأة تقدر تسترد ٣٠٠٠٠٠ بس (الباقي يفضل في الصندوق). الأصل المسجل = ٣٠٠٠٠٠، والباقي ٥٠٠٠٠٠ ما يُعترفش كأصل."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢: القانون بيفرض دفعات سنوية ١٠٠٠٠٠ لمدة ٣ سنين ومفيش استرداد متاح. المنشأة تعترف بالتزام إضافي بالقيمة الحالية للدفعات."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "الاعتراف بكامل الفايض كأصل من غير اختبار الاسترداد.",
+     "تجاهل متطلبات الحد الأدنى للتمويل.",
+     "عدم الاعتراف بالالتزام الإضافي لما مفيش منفعة متاحة."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IAS 19 caps the defined benefit asset at the present value of available economic benefits. IFRIC 14 defines availability and deals with minimum funding requirements."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Available economic benefits"
+   },
+   {
+    "t": "p",
+    "x": "Only amounts recoverable as a refund or usable to reduce future contributions, at a specified time and reliably measurable."
+   },
+   {
+    "t": "h3",
+    "x": "2) Minimum funding"
+   },
+   {
+    "t": "p",
+    "x": "Measure the liability at the higher of the IAS 19 amount and the amount payable under minimum funding requirements."
+   },
+   {
+    "t": "h3",
+    "x": "3) Additional liability"
+   },
+   {
+    "t": "p",
+    "x": "Recognise an additional liability where contributions are required without corresponding economic benefit."
+   },
+   {
+    "t": "h3",
+    "x": "4) Later changes"
+   },
+   {
+    "t": "p",
+    "x": "Remeasure the additional liability each period."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example: an 800,000 surplus with only 300,000 recoverable gives a 300,000 asset; required contributions with no refund create an additional liability."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Recognising the full surplus as an asset.",
+     "Ignoring minimum funding requirements.",
+     "No additional liability where no benefit is available."
+    ]
+   }
+  ]
+ }
+}

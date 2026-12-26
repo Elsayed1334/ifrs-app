@@ -1,0 +1,144 @@
+{
+ "id": "IFRIC 17",
+ "slug": "ifric-17",
+ "ar_title": "توزيعات أصول غير نقدية على المالكين",
+ "en_title": "Distributions of Non-cash Assets to Owners",
+ "ar_sub": "توزيع أصل عيني: الالتزام بالقيمة العادلة والفرق في الربح",
+ "en_sub": "distributing an asset in kind: fair value liability, difference in profit or loss",
+ "ar_full": "IFRIC 17 — توزيعات أصول غير نقدية على المالكين",
+ "en_full": "IFRIC 17 — Distributions of Non-cash Assets to Owners",
+ "ar_desc": "تفسير IFRIC 17 يوضح معالجة توزيع أصل غير نقدي كتوزيعات على المالكين: الاعتراف بالالتزام بالقيمة العادلة لصافي الأصول الموزعة، وإعادة القياس في كل تاريخ تقرير، والفرق في الربح أو الخسارة.",
+ "en_desc": "IFRIC 17 addresses distributions of non-cash assets to owners: the liability is measured at the fair value of the net assets to be distributed, remeasured at each reporting date, with the difference in profit or loss.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "لما شركة توزّع أصل عيني (عقار أو أسهم في شركة تابعة) على مساهميها بدل كاش، فيه سؤالين: إمتى يُعترف بالالتزام؟ وبأي قيمة؟"
+   },
+   {
+    "t": "p",
+    "x": "IFRIC 17: الالتزام يُعترف لما التوزيع يتعتمد ويبقى ملزم (مش تحت تقدير الشركة)، ويُقاس بالقيمة العادلة للأصل، والفرق بين القيمة العادلة والقيمة الدفترية يُعترف في الربح أو الخسارة."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "١) توقيت الاعتراف"
+   },
+   {
+    "t": "p",
+    "x": "يُعترف بالتوزيعات (التزام) لما تكون معتمدة ومن حق المالكين، وما تبقاش تحت تقدير المنشأة."
+   },
+   {
+    "t": "h3",
+    "x": "٢) القياس"
+   },
+   {
+    "t": "p",
+    "x": "الالتزام يُقاس بالقيمة العادلة لصافي الأصول الموزعة (وفق IFRS 13)."
+   },
+   {
+    "t": "h3",
+    "x": "٣) خيار الكاش"
+   },
+   {
+    "t": "p",
+    "x": "لو المالك يختار بين أصل عيني أو كاش، الالتزام يُقدّر بمراعاة القيمة العادلة لكل بديل واحتمال اختياره."
+   },
+   {
+    "t": "h3",
+    "x": "٤) إعادة القياس والفرق"
+   },
+   {
+    "t": "p",
+    "x": "الالتزام يُعاد قياسه في كل تاريخ تقرير وفي التسوية، والتغيرات تُعترف مباشرة في حقوق الملكية؛ والفرق بين القيمة العادلة والقيمة الدفترية للأصل يُعترف في الربح أو الخسارة عند التسوية."
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "اتأكد إن التوزيع معتمد وملزم.",
+     "قيّم الأصول بالقيمة العادلة (IFRS 13).",
+     "اعترف بالالتزام والفرق في الربح أو الخسارة.",
+     "أعد القياس في كل تاريخ تقرير.",
+     "عند التسوية: أطفئ الالتزام وسلّم الأصل، وسجّل أي فرق."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال: شركة توزّع عقارًا قيمته الدفترية ٤٠٠٠٠٠ وقيمته العادلة ٥٥٠٠٠٠. عند الاعتماد: التزام ٥٥٠٠٠٠ وربح ١٥٠٠٠٠ في قائمة الدخل. عند التسوية تُطفئ الالتزام وتخرج الأصل."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "قياس الالتزام بالقيمة الدفترية للأصل بدل القيمة العادلة.",
+     "الاعتراف بالتوزيع قبل الاعتماد.",
+     "تجاهل إعادة القياس في تواريخ التقرير."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IFRIC 17 requires the liability to be recognised when the distribution is authorised and no longer at the entity's discretion, measured at the fair value of the net assets to be distributed."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Timing"
+   },
+   {
+    "t": "p",
+    "x": "Recognise when the dividend is appropriately authorised and no longer discretionary."
+   },
+   {
+    "t": "h3",
+    "x": "2) Measurement"
+   },
+   {
+    "t": "p",
+    "x": "At fair value of the net assets to be distributed."
+   },
+   {
+    "t": "h3",
+    "x": "3) Cash alternative"
+   },
+   {
+    "t": "p",
+    "x": "Measure considering the fair value and probability of each alternative."
+   },
+   {
+    "t": "h3",
+    "x": "4) Remeasurement"
+   },
+   {
+    "t": "p",
+    "x": "Remeasure at each reporting date with changes in equity; the fair value versus carrying amount difference goes to profit or loss."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example: distributing property with a 400,000 carrying amount and 550,000 fair value gives a 550,000 liability and a 150,000 gain."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Measuring at carrying amount.",
+     "Recognising before authorisation.",
+     "Skipping remeasurement."
+    ]
+   }
+  ]
+ }
+}

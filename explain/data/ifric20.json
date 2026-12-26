@@ -1,0 +1,144 @@
+{
+ "id": "IFRIC 20",
+ "slug": "ifric-20",
+ "ar_title": "تكاليف الإزالة في مرحلة الإنتاج بالمناجم المكشوفة",
+ "en_title": "Stripping Costs in the Production Phase of a Surface Mine",
+ "ar_sub": "إزالة الصخور: مخزون ولا أصل إزالة طويل الأجل؟",
+ "en_sub": "waste removal: inventory, or a non-current stripping activity asset?",
+ "ar_full": "IFRIC 20 — تكاليف الإزالة في مرحلة الإنتاج بالمناجم المكشوفة",
+ "en_full": "IFRIC 20 — Stripping Costs in the Production Phase of a Surface Mine",
+ "ar_desc": "تفسير IFRIC 20 يوضح معالجة تكاليف إزالة الصخور في مرحلة الإنتاج: تُعالج وفق IAS 2 بالقدر الذي ينتج مخزونًا، وتُرسمل كأصل إزالة طويل الأجل لو حسّنت الوصول للخام، مع قواعد توزيع لما يكون الاثنين مع بعض.",
+ "en_desc": "IFRIC 20 addresses stripping costs in the production phase: IAS 2 to the extent inventory is produced, and a non-current stripping activity asset where access to ore is improved, with allocation guidance.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "المنجم المكشوف بيشيل صخور وتربة للوصول للخام. جزء من الإزالة بينتج خام يتاع دلوقتي (مخزون)، وجزء بيوسّع الوصول لخام هيتاع بعدين (منفعة مستقبلية)."
+   },
+   {
+    "t": "p",
+    "x": "IFRIC 20 بيفصل بين الحالتين وبيحدد معالجة كل واحدة."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "١) الجزء المنتج للمخزون"
+   },
+   {
+    "t": "p",
+    "x": "تكاليف الإزالة اللي بتنتج مخزونًا تُعالج وفق IAS 2 — تبقى جزء من تكلفة المخزون المنتج."
+   },
+   {
+    "t": "h3",
+    "x": "٢) أصل نشاط الإزالة"
+   },
+   {
+    "t": "p",
+    "x": "تكاليف الإزالة اللي بتحسّن الوصول للخام تُعترف كأصل غير متداول (stripping activity asset) لو تحققت الشروط: تحسين الوصول، وإمكانية تحديد المكون المرتبط، وتوقع المنفعة المستقبلية."
+   },
+   {
+    "t": "h3",
+    "x": "٣) التوزيع"
+   },
+   {
+    "t": "p",
+    "x": "لو مفيش فصل واضح بين الجزئين، يُوزّع على أساس مؤشر إنتاجي مناسب (زي نسبة الخام المستخرج إلى الصخور المزالة)."
+   },
+   {
+    "t": "h3",
+    "x": "٤) الإطفاء"
+   },
+   {
+    "t": "p",
+    "x": "أصل الإزالة يُطفأ على مدى العمر المتوقع للمكون المرتبط، على أساس وحدات الإنتاج أو أي أساس منتظم آخر."
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "افصل تكاليف الإزالة المنتجة للمخزون عن المحسّنة للوصول.",
+     "لو الفصل مش ممكن: وزّع بمؤشر إنتاجي.",
+     "اعترف بالمخزون وفق IAS 2.",
+     "اعترف بأصل الإزالة لو الشروط متحققة.",
+     "اطفئ أصل الإزالة على العمر المرتبط."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال: تكلفة إزالة ٩٠٠٠٠٠ في السنة، ٦٠٠٠٠٠ منها مرتبطة بخام اتستخرج وبيعت (مخزون)، و٣٠٠٠٠٠ وسّعت الوصول لطبقة جديدة. تُرسمل ٣٠٠٠٠٠ كأصل إزالة وتُطفأ على عمر الطبقة."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "تحميل كل تكاليف الإزالة على المصروف.",
+     "رسملة الجزء المنتج للمخزون كأصل طويل الأجل.",
+     "إطفاء أصل الإزالة على عمر المنجم كله بدل المكون المرتبط."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "Stripping costs that produce inventory follow IAS 2; costs that improve access to ore create a non-current stripping activity asset."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Inventory portion"
+   },
+   {
+    "t": "p",
+    "x": "Accounted for under IAS 2 as part of inventory cost."
+   },
+   {
+    "t": "h3",
+    "x": "2) Stripping activity asset"
+   },
+   {
+    "t": "p",
+    "x": "Recognised when access is improved, the component is identifiable and future benefit is probable."
+   },
+   {
+    "t": "h3",
+    "x": "3) Allocation"
+   },
+   {
+    "t": "p",
+    "x": "Use a relevant production measure where the two cannot be separated."
+   },
+   {
+    "t": "h3",
+    "x": "4) Depreciation"
+   },
+   {
+    "t": "p",
+    "x": "Over the expected life of the identified component."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example: of 900,000 stripping costs, 600,000 produces ore for sale and 300,000 opens a new layer that is capitalised."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Expensing all stripping costs.",
+     "Capitalising inventory-related stripping.",
+     "Depreciating over the whole mine life."
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "id": "IFRIC 7",
+ "slug": "ifric-7",
+ "ar_title": "تطبيق أسلوب إعادة العرض وفق IAS 29 في اقتصادات التضخم الجامح",
+ "en_title": "Applying the Restatement Approach under IAS 29 Financial Reporting in Hyperinflationary Economies",
+ "ar_sub": "أول سنة تضخم جامح: من فين تبدأ إعادة العرض؟",
+ "en_sub": "the first year of hyperinflation: where the restatement starts",
+ "ar_full": "IFRIC 7 — تطبيق أسلوب إعادة العرض وفق IAS 29 في اقتصادات التضخم الجامح",
+ "en_full": "IFRIC 7 — Applying the Restatement Approach under IAS 29 Financial Reporting in Hyperinflationary Economies",
+ "ar_desc": "تفسير IFRIC 7 يوضح إزاي تعيد عرض القوائم في أول سنة تضخم جامح: الأرقام المماثلة تُعاد بنفس وحدة القياس الحالية، والأصول غير النقدية تُعاد من تاريخ الاقتناء، مع معالجة الضريبة المؤجلة.",
+ "en_desc": "IFRIC 7 explains how to restate in the first year of hyperinflation: comparative amounts are restated into the current measuring unit, non-monetary items are restated from their acquisition date, and deferred tax is addressed.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "لما اقتصاد يدخل تضخم جامح، IAS 29 بيلزم إن القوائم تُعرض بوحدة القياس الحالية في تاريخ التقرير. أول سنة بتكون الأصعب: الأرقام المماثلة اتعملت بوحدة قياس قديمة، والأصول اتسجلت بتواريخ مختلفة."
+   },
+   {
+    "t": "p",
+    "x": "IFRIC 7 بيقول: ابدأ كأنك كنت بتطبّق IAS 29 من الأول — أعد عرض كل الأرقام (بما فيها المماثلة) بوحدة القياس الحالية."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "١) الأرقام المماثلة"
+   },
+   {
+    "t": "p",
+    "x": "تُعاد عرض أرقام الفترة المماثلة بنفس وحدة القياس الحالية في تاريخ التقرير — مش بوحدة الفترة القديمة."
+   },
+   {
+    "t": "h3",
+    "x": "٢) الأصول غير النقدية"
+   },
+   {
+    "t": "p",
+    "x": "تُعاد من تاريخ الاقتناء أو تاريخ التقييم (لو الأصل معاد تقييمه) بمؤشر الأسعار المناسب."
+   },
+   {
+    "t": "h3",
+    "x": "٣) البنود النقدية"
+   },
+   {
+    "t": "p",
+    "x": "البنود النقدية ما تُعادش — هي أصلًا بوحدة القياس الحالية، ومكسب/خسارة القوة الشرائية يُعترف بيه في الربح أو الخسارة."
+   },
+   {
+    "t": "h3",
+    "x": "٤) الضريبة المؤجلة"
+   },
+   {
+    "t": "p",
+    "x": "تُقاس الضريبة المؤجلة على القيم المعاد عرضها، وتُطبّق نفس مبادئ IAS 12 بعد إعادة العرض."
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "اتأكد إن الاقتصاد مصنّف تضخم جامح (IAS 29).",
+     "اطلع على مؤشر الأسعار العام للفترات المعنية.",
+     "أعد عرض أرقام الفترة الحالية والمماثلة بوحدة القياس الحالية.",
+     "افصل البنود النقدية عن غير النقدية وطبق المعالجة المناسبة.",
+     "اعترف بمكسب/خسارة القوة الشرائية في الربح أو الخسارة.",
+     "أعد قياس الضريبة المؤجلة على القيم المعدّلة."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال: أصل غير نقدي اتشترى في ٢٠٢٣ بـ١٠٠٠٠٠ ومؤشر الأسعار من ساعتها لآخر ٢٠٢٦ تضاعف ٣ مرات. القيمة المعاد عرضها = ٣٠٠٠٠٠. الإهلاك يُعاد حسابه على الأساس المعاد عرضه، والفرق بين التكلفة والإهلاك المتراكم المعاد عرضه يروح لحقوق الملكية."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "إعادة عرض الفترة الحالية بس وسيب المماثلة بالوحدة القديمة.",
+     "إعادة عرض البنود النقدية.",
+     "نسيان مكسب/خسارة القوة الشرائية.",
+     "حساب الضريبة المؤجلة على القيم قبل إعادة العرض."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "In the first year of hyperinflation the entity behaves as if it had always applied IAS 29: all amounts, including comparatives, are restated into the current measuring unit."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Comparatives"
+   },
+   {
+    "t": "p",
+    "x": "Comparative amounts are restated into the measuring unit current at the reporting date."
+   },
+   {
+    "t": "h3",
+    "x": "2) Non-monetary items"
+   },
+   {
+    "t": "p",
+    "x": "Restated from acquisition or valuation date using the relevant price index."
+   },
+   {
+    "t": "h3",
+    "x": "3) Monetary items"
+   },
+   {
+    "t": "p",
+    "x": "Not restated; the gain or loss on the net monetary position goes to profit or loss."
+   },
+   {
+    "t": "h3",
+    "x": "4) Deferred tax"
+   },
+   {
+    "t": "p",
+    "x": "Measured on the restated amounts applying IAS 12."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example: a non-monetary asset of 100,000 with the price level tripling is restated to 300,000, with depreciation recalculated on that basis."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Restating only the current period.",
+     "Restating monetary items.",
+     "Omitting the gain or loss on the net monetary position."
+    ]
+   }
+  ]
+ }
+}

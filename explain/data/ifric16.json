@@ -1,0 +1,128 @@
+{
+ "id": "IFRIC 16",
+ "slug": "ifric-16",
+ "ar_title": "التحوطات لمصلحة صافية في عملية أجنبية",
+ "en_title": "Hedges of a Net Investment in a Foreign Operation",
+ "ar_sub": "عملة العرض مش خطر قابل للتحوط — والتحوط ممكن من أي شركة في المجموعة",
+ "en_sub": "presentation currency is not a hedged risk, and any group entity can hold the instrument",
+ "ar_full": "IFRIC 16 — التحوطات لمصلحة صافية في عملية أجنبية",
+ "en_full": "IFRIC 16 — Hedges of a Net Investment in a Foreign Operation",
+ "ar_desc": "تفسير IFRIC 16 يوضح ثلاث مسائل في التحوط لمصلحة صافية في عملية أجنبية: عملة العرض مش خطر قابل للتحوط، وأداة التحوط ممكن تكون في أي كيان داخل المجموعة، وتطبيق IFRS 9 لتحديد المبلغ المُعاد تصنيفه.",
+ "en_desc": "IFRIC 16 addresses three issues in net investment hedges: the presentation currency is not a hedgeable risk, the hedging instrument may be held by any group entity, and IFRS 9 determines the amount reclassified.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "الشركة الأم عندها فرع بعملة مختلفة، فبتتحوط ضد تغير سعر الصرف على مصلحتها الصافية. فيه غموض في تلات نقاط: أي خطر مسموح التحوط ضده؟ مين ممكن يحمل أداة التحوط؟ وإزاي يُحسب المبلغ اللي يُعاد تصنيفه؟"
+   },
+   {
+    "t": "p",
+    "x": "IFRIC 16 جاوب على التلاتة بوضوح."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "١) الخطر القابل للتحوط"
+   },
+   {
+    "t": "p",
+    "x": "عملة العرض (presentation currency) مش خطر قابل للتحوط. الخطر هو فروق الصرف بين العملة الوظيفية للشركة الأم والعملة الوظيفية للعملية الأجنبية."
+   },
+   {
+    "t": "h3",
+    "x": "٢) مكان أداة التحوط"
+   },
+   {
+    "t": "p",
+    "x": "أداة التحوط ممكن تكون محتفظ بها في أي كيان داخل المجموعة، مش الشركة الأم بس — مع مراعاة متطلبات التصنيف والقياس."
+   },
+   {
+    "t": "h3",
+    "x": "٣) المبلغ المُعاد تصنيفه"
+   },
+   {
+    "t": "p",
+    "x": "يُطبق IFRS 9 لتحديد المبلغ اللي يُعاد تصنيفه من احتياطي فروق الترجمة إلى الربح أو الخسارة عند التخلص من العملية الأجنبية."
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "حدد العملة الوظيفية للشركة الأم والعملية الأجنبية.",
+     "صمّم التحوط على فروق الصرف بين العملتين (مش عملة العرض).",
+     "اختار الكيان اللي هيحمل أداة التحوط داخل المجموعة.",
+     "وثّق العلاقة واختبر الفعالية وفق IFRS 9.",
+     "عند التخلص: أعد تصنيف المبلغ من احتياطي الترجمة وفق IFRS 9."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال: شركة أم عملتها الريال، وعملية أجنبية عملتها اليورو، وقوائمها المجمعة بالدولار. التحوط يكون على فرق الريال/اليورو — مش على الدولار لأنه عملة عرض بس."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "التحوط ضد عملة العرض.",
+     "الاعتقاد إن أداة التحوط لازم تكون في الشركة الأم.",
+     "حساب المبلغ المُعاد تصنيفه بدون تطبيق IFRS 9."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IFRIC 16 clarifies the hedged risk, where the instrument may sit, and how the reclassified amount is determined."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Hedgeable risk"
+   },
+   {
+    "t": "p",
+    "x": "The presentation currency is not a hedgeable risk; the risk is between the parent's functional currency and the foreign operation's functional currency."
+   },
+   {
+    "t": "h3",
+    "x": "2) Location of the instrument"
+   },
+   {
+    "t": "p",
+    "x": "Any entity within the group may hold the hedging instrument."
+   },
+   {
+    "t": "h3",
+    "x": "3) Reclassification"
+   },
+   {
+    "t": "p",
+    "x": "IFRS 9 determines the amount reclassified from the translation reserve on disposal."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example: a SAR-functional parent with a EUR-functional subsidiary reporting in USD hedges SAR/EUR, not USD."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Hedging the presentation currency.",
+     "Assuming the parent must hold the instrument.",
+     "Ignoring IFRS 9 for the reclassified amount."
+    ]
+   }
+  ]
+ }
+}

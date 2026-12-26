@@ -1,0 +1,144 @@
+{
+ "id": "IFRIC 19",
+ "slug": "ifric-19",
+ "ar_title": "إطفاء الالتزامات المالية بإصدار أدوات ملكية",
+ "en_title": "Extinguishing Financial Liabilities with Equity Instruments",
+ "ar_sub": "تحويل الدين لأسهم: الفرق ربح أو خسارة في قائمة الدخل",
+ "en_sub": "debt for equity: the difference goes to profit or loss",
+ "ar_full": "IFRIC 19 — إطفاء الالتزامات المالية بإصدار أدوات ملكية",
+ "en_full": "IFRIC 19 — Extinguishing Financial Liabilities with Equity Instruments",
+ "ar_desc": "تفسير IFRIC 19 يوضح معالجة إطفاء التزام مالي بإصدار أدوات ملكية للدائن: قياس الأدوات بالقيمة العادلة، والفرق بين القيمة الدفترية للالتزام وقيمة الأدوات يُعترف في الربح أو الخسارة.",
+ "en_desc": "IFRIC 19 addresses extinguishing a financial liability by issuing equity instruments to the creditor: the instruments are measured at fair value, and the difference from the liability's carrying amount goes to profit or loss.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "شركة متعثرة اتفقت مع دائنها إنه يحوّل الدين لأسهم. السؤال: الفرق بين قيمة الدين وقيمة الأسهم المصدرة يروح فين — حقوق ملكية ولا ربح وخسارة؟"
+   },
+   {
+    "t": "p",
+    "x": "IFRIC 19: يروح الربح أو الخسارة، لأن ده إطفاء التزام مالي مش إصدار حقوق ملكية عادي."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "١) الإطفاء"
+   },
+   {
+    "t": "p",
+    "x": "المنشأة بتشيل الالتزام (كله أو جزء منه) من قائمة المركز المالي عند إصدار الأدوات للدائن."
+   },
+   {
+    "t": "h3",
+    "x": "٢) القياس"
+   },
+   {
+    "t": "p",
+    "x": "الأدوات الملكية المصدرة تُقاس بالقيمة العادلة، ولو مش ممكن قياسها بموثوقية تُقاس بالقيمة العادلة للالتزام المُطفأ."
+   },
+   {
+    "t": "h3",
+    "x": "٣) الفرق"
+   },
+   {
+    "t": "p",
+    "x": "الفرق بين القيمة الدفترية للالتزام المُطفأ وقياس الأدوات المصدرة يُعترف بيه في الربح أو الخسارة فورًا."
+   },
+   {
+    "t": "h3",
+    "x": "٤) التكاليف"
+   },
+   {
+    "t": "p",
+    "x": "التكاليف المباشرة للإصدار تُخصم من حقوق الملكية، مش من الربح."
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "قيّم الأدوات الملكية المصدرة بالقيمة العادلة.",
+     "احسب القيمة الدفترية للالتزام المُطفأ.",
+     "أطفئ الالتزام واعترف بحقوق الملكية.",
+     "سجّل الفرق في الربح أو الخسارة.",
+     "افصح عن العملية وأثرها."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال: التزام ١٠٠٠٠٠٠، أصدرت أسهمًا قيمتها العادلة ٧٠٠٠٠٠. القيد: الالتزام ١٠٠٠٠٠٠ مدين، حقوق ملكية ٧٠٠٠٠٠ دائن، وأرباح ٣٠٠٠٠٠ دائن."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "تسجيل الفرق في حقوق الملكية بدل الربح أو الخسارة.",
+     "قياس الأسهم بالقيمة الاسمية.",
+     "تحميل تكاليف الإصدار على الربح."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "When a debtor issues equity instruments to extinguish a liability, IFRIC 19 measures the instruments at fair value and takes the difference to profit or loss."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Derecognition"
+   },
+   {
+    "t": "p",
+    "x": "Derecognise the liability, fully or partly, on issuing the instruments."
+   },
+   {
+    "t": "h3",
+    "x": "2) Measurement"
+   },
+   {
+    "t": "p",
+    "x": "Fair value of the equity instruments, or of the liability extinguished if the instruments cannot be measured reliably."
+   },
+   {
+    "t": "h3",
+    "x": "3) Difference"
+   },
+   {
+    "t": "p",
+    "x": "Recognise in profit or loss immediately."
+   },
+   {
+    "t": "h3",
+    "x": "4) Costs"
+   },
+   {
+    "t": "p",
+    "x": "Direct issue costs are deducted from equity."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example: a 1,000,000 liability settled with instruments worth 700,000 gives a 300,000 gain."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Recording the difference in equity.",
+     "Measuring at nominal value.",
+     "Charging issue costs to profit or loss."
+    ]
+   }
+  ]
+ }
+}

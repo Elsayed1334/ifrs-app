@@ -1,0 +1,128 @@
+{
+ "id": "IFRIC 6",
+ "slug": "ifric-6",
+ "ar_title": "الالتزامات الناشئة عن المشاركة في سوق معيّن — نفايات الأجهزة الكهربائية والإلكترونية",
+ "en_title": "Liabilities arising from Participating in a Specific Market—Waste Electrical and Electronic Equipment",
+ "ar_sub": "متى يبدأ التزام مُنتِج الأجهزة الإلكترونية تجاه نفايات منتجاته؟",
+ "en_sub": "when does a producer's waste-management obligation begin?",
+ "ar_full": "IFRIC 6 — الالتزامات الناشئة عن المشاركة في سوق معيّن (نفايات الأجهزة الكهربائية والإلكترونية)",
+ "en_full": "IFRIC 6 — Liabilities arising from Participating in a Specific Market—Waste Electrical and Electronic Equipment",
+ "ar_desc": "تفسير IFRIC 6 يحدد الحدث المُنشئ للالتزام في توجيهات نفايات الأجهزة الكهربائية والإلكترونية: المشاركة في السوق في فترة القياس، وليس إنتاج الجهاز نفسه ولا بيعه.",
+ "en_desc": "IFRIC 6 identifies the obligating event under the waste electrical and electronic equipment rules: participation in the market during the measurement period, not producing or selling the item.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "قوانين كتير (زي توجيه الاتحاد الأوروبي) بتحمّل مُنتِجي الأجهزة الإلكترونية تكلفة التخلص من النفايات. السؤال: إمتى تنشأ المسؤولية — وقت تصنيع الجهاز؟ وقت بيعه؟ ولا وقت معيّن لاحق؟"
+   },
+   {
+    "t": "p",
+    "x": "IFRIC 6 جاوب: الحدث المُنشئ للالتزام هو المشاركة في السوق في «فترة القياس» المحددة، مش إنتاج الجهاز ولا بيعه."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "١) الحدث المُنشئ"
+   },
+   {
+    "t": "p",
+    "x": "الالتزام وفق IAS 37 ينشأ عند المشاركة في سوق نفايات الأجهزة في الفترة اللي القانون بيحددها (فترة القياس) — بغض النظر عن تاريخ تصنيع الجهاز أو بيعه."
+   },
+   {
+    "t": "h3",
+    "x": "٢) مفيش التزام قبل المشاركة"
+   },
+   {
+    "t": "p",
+    "x": "لو المنشأة ما شاركتش في السوق في فترة القياس، مفيش التزام عليها حتى لو منتجاتها لسه موجودة ومستخدمة."
+   },
+   {
+    "t": "h3",
+    "x": "٣) المشاركة السابقة مش كافية"
+   },
+   {
+    "t": "p",
+    "x": "المشاركة في فترات قديمة ما بتنشئش التزام للفترات الجديدة؛ كل فترة قياس بتتقاس لوحدها."
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "حدد فترة القياس اللي القانون بيفرض فيها التكلفة.",
+     "اسأل: هل المنشأة شاركت في السوق في الفترة دي؟",
+     "لو أيوه: قدّر التكلفة المتوقعة لنفايات الفئة المعنية.",
+     "اعترف بالالتزام في الفترة اللي فيها المشاركة، مع مصروف مقابل.",
+     "افصح عن الالتزام وطريقة قياسه."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال: شركة إلكترونيات باعت أجهزة في ٢٠٢٤ و٢٠٢٥، لكن القانون بيحمّل التكلفة على أساس المشاركة في سوق ٢٠٢٦. لو ما شاركتش في ٢٠٢٦، مفيش التزام عليها في ٢٠٢٦ — ولو شاركت، تعترف بالتزام ٢٠٢٦ حتى لو الأجهزة اتباعت قبل كده."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "الاعتراف بالالتزام وقت الإنتاج أو البيع بدل فترة القياس.",
+     "الاعتماد على مشاركة قديمة لإنشاء التزام جديد.",
+     "تجاهل تحديد فترة القياس من القانون المحلي."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IFRIC 6 answers when a producer's waste-management obligation arises: participation in the market during the specified measurement period, not producing or selling the item."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Obligating event"
+   },
+   {
+    "t": "p",
+    "x": "The obligation under IAS 37 arises from market participation in the measurement period set by the legislation."
+   },
+   {
+    "t": "h3",
+    "x": "2) No participation, no liability"
+   },
+   {
+    "t": "p",
+    "x": "If the entity does not participate in that period, no liability arises, even for products still in use."
+   },
+   {
+    "t": "h3",
+    "x": "3) Each period stands alone"
+   },
+   {
+    "t": "p",
+    "x": "Participation in earlier periods does not create a liability for a later measurement period."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example: products sold in 2024-2025 but the levy is based on 2026 market participation; a liability is recognised only if the entity participates in 2026."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Recognising the liability on production or sale.",
+     "Relying on earlier participation.",
+     "Ignoring the local-law measurement period."
+    ]
+   }
+  ]
+ }
+}

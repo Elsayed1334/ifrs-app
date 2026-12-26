@@ -1,0 +1,146 @@
+{
+ "id": "IFRIC 23",
+ "slug": "ifric-23",
+ "ar_title": "عدم التأكد في معالجات ضريبة الدخل",
+ "en_title": "Uncertainty over Income Tax Treatments",
+ "ar_sub": "معالجة ضريبية مش مؤكدة: قِسها بأكثر احتمال أو بالقيمة المتوقعة",
+ "en_sub": "an uncertain tax treatment: measure at the most likely amount or the expected value",
+ "ar_full": "IFRIC 23 — عدم التأكد في معالجات ضريبة الدخل",
+ "en_full": "IFRIC 23 — Uncertainty over Income Tax Treatments",
+ "ar_desc": "تفسير IFRIC 23 يوضح إزاي تعكس عدم التأكد في معالجات ضريبة الدخل وفق IAS 12: تحديد ما إذا كانت المعالجة ستُقبل، وقياس الأثر بأكثر احتمال أو القيمة المتوقعة، وإعادة التقييم عند تغير الحقائق.",
+ "en_desc": "IFRIC 23 explains how to reflect uncertainty over income tax treatments under IAS 12: whether a treatment will be accepted, measuring the effect at the most likely amount or expected value, and reassessing when facts change.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "أحيانًا القانون الضريبي مش واضح، أو ممكن مصلحة الضرائب ترفض معالجتك. IAS 12 بيحسب الضريبة الحالية والمؤجلة، لكنه ما كانش بيقول إزاي تعكس عدم التأكد ده."
+   },
+   {
+    "t": "p",
+    "x": "IFRIC 23 كمّل النقص: عدم التأكد بيتقاس ويُعترف بيه ضمن الضريبة، مش في الإيضاحات بس."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "١) هل المعالجة غير مؤكدة؟"
+   },
+   {
+    "t": "p",
+    "x": "لو فيه عدم تأكد في كيفية تطبيق القانون أو في قبول المصلحة للمعالجة، يبقى التفسير بيتطبق."
+   },
+   {
+    "t": "h3",
+    "x": "٢) افتراض الفحص"
+   },
+   {
+    "t": "p",
+    "x": "تُقيّم المعالجة على أساس إن المصلحة الضريبية هتفحصها وتكون عندها كل المعلومات."
+   },
+   {
+    "t": "h3",
+    "x": "٣) طريقة القياس"
+   },
+   {
+    "t": "p",
+    "x": "لو النتيجة محتملة بشكل كبير (أكثر من ٥٠٪): تُقاس بأكثر مبلغ محتمل. ولو النتيجة مش محتملة: تُقاس بالقيمة المتوقعة (احتمالات مرجّحة)."
+   },
+   {
+    "t": "h3",
+    "x": "٤) إعادة التقييم"
+   },
+   {
+    "t": "p",
+    "x": "تُراجع التقديرات في كل تاريخ تقرير وعند تغيّر الحقائق أو ظهور معلومات جديدة، ويُعالج التغيير كتغيير في تقدير."
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "حدد المعالجات الضريبية غير المؤكدة.",
+     "قيّم احتمال قبول المصلحة لكل معالجة.",
+     "اختار طريقة القياس المناسبة (أكثر احتمال/قيمة متوقعة).",
+     "اعترف بالأثر في الضريبة الحالية والمؤجلة.",
+     "أعد التقييم كل فترة وأفصح عن عدم التأكد."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال: خصم ٥٠٠٠٠٠ متنازع عليه. لو الاحتمال الأكبر إن الخصم هيُرفض، تُعترف ضريبة إضافية على المبلغ (٥٠٠٠٠٠ × ٢٠٪ = ١٠٠٠٠٠). لو الاحتمالات متقاربة، تُحسب القيمة المتوقعة بترجيح الاحتمالات."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "الاعتماد على عدم الفحص من المصلحة.",
+     "استخدام طريقة القياس غير المناسبة للنتيجة.",
+     "عدم إعادة التقييم بعد تغيّر الحقائق.",
+     "الاكتفاء بالإفصاح بدون الاعتراف بالأثر."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IFRIC 23 adds to IAS 12 by requiring the effect of uncertainty in tax treatments to be reflected in the tax numbers, measured at the most likely amount or the expected value."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) When it applies"
+   },
+   {
+    "t": "p",
+    "x": "Where it is unclear how the tax law applies or whether the authority will accept the treatment."
+   },
+   {
+    "t": "h3",
+    "x": "2) Examination assumption"
+   },
+   {
+    "t": "p",
+    "x": "Assume the authority examines the treatment with full knowledge."
+   },
+   {
+    "t": "h3",
+    "x": "3) Measurement"
+   },
+   {
+    "t": "p",
+    "x": "Most likely amount where the outcome is binary; expected value otherwise."
+   },
+   {
+    "t": "h3",
+    "x": "4) Reassessment"
+   },
+   {
+    "t": "p",
+    "x": "Reassess at each reporting date and on new information, as a change in estimate."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example: a disputed 500,000 deduction at a 20% rate creates a 100,000 additional tax where rejection is the most likely outcome."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Assuming no examination.",
+     "Using the wrong measurement method.",
+     "No reassessment.",
+     "Disclosure without recognition."
+    ]
+   }
+  ]
+ }
+}

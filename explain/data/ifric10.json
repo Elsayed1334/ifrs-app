@@ -1,0 +1,126 @@
+{
+ "id": "IFRIC 10",
+ "slug": "ifric-10",
+ "ar_title": "التقارير المالية المرحلية والاضمحلال",
+ "en_title": "Interim Financial Reporting and Impairment",
+ "ar_sub": "خسارة اضمحلال في فترة مرحلية: ممنوع عكسها بعدين",
+ "en_sub": "an impairment loss in an interim period cannot be reversed later",
+ "ar_full": "IFRIC 10 — التقارير المالية المرحلية والاضمحلال",
+ "en_full": "IFRIC 10 — Interim Financial Reporting and Impairment",
+ "ar_desc": "تفسير IFRIC 10 يمنع عكس خسارة اضمحلال اعترف بها في فترة مرحلية سابقة عن الشهرة أو استثمار في أدوات مالية أو أصل بالتكلفة، حتى لو ظهرت مؤشرات عكس في فترة لاحقة.",
+ "en_desc": "IFRIC 10 prohibits reversing an impairment loss recognised in an earlier interim period for goodwill, an investment in an equity instrument, or an asset carried at cost, even if indicators of reversal appear later.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IAS 34 بيسمح بتقديرات في التقارير المرحلية، وفيه معايير بتسمح بعكس خسارة الاضمحلال (زي IAS 36 في حالات معينة). السؤال: هل العكس ينفع جوّه نفس السنة بين فترة مرحلية وفترة تانية؟"
+   },
+   {
+    "t": "p",
+    "x": "IFRIC 10 حسم: لأ. خسارة الاضمحلال المعترف بها في فترة مرحلية سابقة ما تُعكش في فترات لاحقة — حتى لو الظروف اتغيرت."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "١) الأنواع المشمولة"
+   },
+   {
+    "t": "p",
+    "x": "التفسير بيغطي: الشهرة، الاستثمار في أدوات ملكية مصنّف بالتكلفة أو بالقيمة العادلة عبر الدخل الشامل، والأصول المسجلة بالتكلفة (زي بعض الأصول المالية)."
+   },
+   {
+    "t": "h3",
+    "x": "٢) المنع"
+   },
+   {
+    "t": "p",
+    "x": "ممنوع عكس خسارة اضمحلال اعترف بها في فترة مرحلية سابقة عن الأصول دي في فترة لاحقة من نفس السنة أو بعدها."
+   },
+   {
+    "t": "h3",
+    "x": "٣) السبب"
+   },
+   {
+    "t": "p",
+    "x": "منع العكس بيمنع «إدارة الأرباح» بين الفترات المرحلية، وبيضمن إن نفس المبلغ اللي كان هيُعترف بيه في السنة الكاملة يُعترف بيه في المرحلية."
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "حدد نوع الأصل: شهرة؟ استثمار في أداة ملكية؟ أصل بالتكلفة؟",
+     "لو خسارة اضمحلال اتسجلت في فترة مرحلية سابقة، ما تعكسهاش.",
+     "استمر بنفس الأساس في الفترات اللاحقة والسنة الكاملة.",
+     "افصح عن الخسارة وأساس قياسها في الإيضاحات المرحلية."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال: شهرة ٥٠٠٠٠٠، خسارة اضمحلال ١٠٠٠٠٠ اتسجلت في الربع الثاني. في الربع الثالث ظهرت مؤشرات تحسّن. لا يُعكس المبلغ؛ تفضل الخسارة ١٠٠٠٠٠ حتى نهاية السنة."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "عكس خسارة اضمحلال الشهرة في فترة مرحلية لاحقة.",
+     "الخلط بين منع العكس وبين إعادة التقييم المسموح به في معايير تانية.",
+     "عدم الإفصاح عن الخسارة في التقارير المرحلية."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IFRIC 10 settles the interaction between IAS 34 and impairment reversals: an impairment loss recognised in an earlier interim period is not reversed in later periods."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Scope"
+   },
+   {
+    "t": "p",
+    "x": "Goodwill, investments in equity instruments, and assets carried at cost."
+   },
+   {
+    "t": "h3",
+    "x": "2) The prohibition"
+   },
+   {
+    "t": "p",
+    "x": "No reversal of an earlier interim impairment loss in a later interim period or in the annual statements."
+   },
+   {
+    "t": "h3",
+    "x": "3) Why"
+   },
+   {
+    "t": "p",
+    "x": "It prevents profit management across interim periods."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example: a 100,000 goodwill impairment recognised in Q2 is not reversed in Q3 even if conditions improve."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Reversing goodwill impairment in a later interim period.",
+     "Failing to disclose the impairment."
+    ]
+   }
+  ]
+ }
+}

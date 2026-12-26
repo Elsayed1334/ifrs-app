@@ -1,0 +1,144 @@
+{
+ "id": "IFRIC 5",
+ "slug": "ifric-5",
+ "ar_title": "الحقوق في المصالح الناشئة عن صناديق الفك والترميم وإعادة التأهيل البيئي",
+ "en_title": "Rights to Interests arising from Decommissioning, Restoration and Environmental Rehabilitation Funds",
+ "ar_sub": "صندوق الإزالة: الالتزام يفضل عليك، والصندوق تعويض مش براءة",
+ "en_sub": "a rehabilitation fund is a reimbursement, not an escape from the obligation",
+ "ar_full": "IFRIC 5 — الحقوق في المصالح الناشئة عن صناديق الفك والترميم وإعادة التأهيل البيئي",
+ "en_full": "IFRIC 5 — Rights to Interests arising from Decommissioning, Restoration and Environmental Rehabilitation Funds",
+ "ar_desc": "تفسير IFRIC 5 يوضح معالجة مساهمة المنشأة في صندوق مخصص للفك والترميم: الاعتراف بحقها في الصندوق كأصل مستقل، وإلزامها بالالتزام كاملًا، ومعالجة الالتزام الإضافي لو الصندوق مش كفاية.",
+ "en_desc": "IFRIC 5 addresses an entity's interest in a decommissioning or rehabilitation fund: recognising its right to the fund as a separate asset while keeping the full obligation, and accounting for additional contributions when the fund is insufficient.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "شركات التعدين والنفط بتدفع في صندوق مشترك بيتولى الفك والترميم بدلًا منها. السؤال: هل تدفع في الصندوق وتنسى الالتزام؟ الإجابة: لا."
+   },
+   {
+    "t": "p",
+    "x": "IFRIC 5 بيثبت مبدأين: الالتزام بيفضل على المنشأة زي ما هو وفق IAS 37، وحقها في الصندوق أصل منفصل بيتقاس وفق المعيار المناسب لحقها."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "١) الالتزام كامل"
+   },
+   {
+    "t": "p",
+    "x": "المنشأة بتستمر في الاعتراف بكامل التزام الفك/الترميم وفق IAS 37، حتى لو الصندوق هو اللي هيدفع."
+   },
+   {
+    "t": "h3",
+    "x": "٢) الحق في الصندوق أصل"
+   },
+   {
+    "t": "p",
+    "x": "حق المنشأة في الصندوق يُعترف بيه كأصل منفصل، ويُقاس وفق طبيعة الحق: لو الحق تعويض مضمون عن مبلغ محدد → وفق IAS 37 فقرة 53 (تعويض)، ولو الحق في حصة من صندوق → وفق IAS 32/IFRS 9 أو IAS 28 لو سيطرة مؤثرة."
+   },
+   {
+    "t": "h3",
+    "x": "٣) الالتزام الإضافي"
+   },
+   {
+    "t": "p",
+    "x": "لو الصندوق مش كفاية، المنشأة بتعترف بالتزام إضافي (بما فيه التزامها بالمساهمة في التغطية) بالقيمة الحالية للتدفقات المتوقعة."
+   },
+   {
+    "t": "h3",
+    "x": "٤) العرض والإفصاح"
+   },
+   {
+    "t": "p",
+    "x": "الحق في الصندوق والالتزام بيتعرضوا منفصلين — مفيش مقاصة إلا لو شروط IAS 32/IPRS 7 للمقاصة متحققة."
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "حدد طبيعة حقك في الصندوق (حصة ملكية؟ حق تعويض؟).",
+     "اعترف بالالتزام الكامل وفق IAS 37.",
+     "اعترف بالحق كأصل وفق المعيار المناسب.",
+     "قيّم كفاية الصندوق؛ لو ناقص اعترف بالتزام إضافي.",
+     "افصح عن الترتيبات والالتزامات المحتملة."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال: منشأة عليها التزام ترميم ١٠٠٠٠٠٠، ساهمت بـ٦٠٠٠٠٠ في صندوق مشترك. تعترف بالالتزام ١٠٠٠٠٠٠ كاملًا وبحق في الصندوق ٦٠٠٠٠٠ كأصل منفصل. لو الصندوق ما غطاش التكلفة النهائية، الـ٤٠٠٠٠٠ الباقية تفضل التزام عليها (وقد تزيد لو مساهمة إضافية مطلوبة)."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "إطفاء الالتزام بمجرد المساهمة في الصندوق.",
+     "المقاصة بين الحق في الصندوق والالتزام في قائمة المركز المالي.",
+     "تجاهل التزام إضافي لو الصندوق مش كفاية."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "Contributing to a rehabilitation fund does not remove the obligation. IFRIC 5 keeps the full IAS 37 liability with the entity and recognises the interest in the fund as a separate asset."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Full liability"
+   },
+   {
+    "t": "p",
+    "x": "The entity continues to recognise the whole decommissioning liability under IAS 37."
+   },
+   {
+    "t": "h3",
+    "x": "2) Interest in the fund as an asset"
+   },
+   {
+    "t": "p",
+    "x": "The right to the fund is a separate asset measured by its nature (IAS 37 reimbursement, IAS 32/IFRS 9, or IAS 28 where significant influence exists)."
+   },
+   {
+    "t": "h3",
+    "x": "3) Additional liability"
+   },
+   {
+    "t": "p",
+    "x": "If the fund is insufficient, recognise an additional liability at present value."
+   },
+   {
+    "t": "h3",
+    "x": "4) Presentation"
+   },
+   {
+    "t": "p",
+    "x": "Present the asset and the liability separately; no offsetting unless the usual criteria are met."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example: a 1,000,000 restoration obligation with 600,000 contributed to a fund gives a full 1,000,000 liability and a 600,000 asset; any shortfall stays as a liability."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Derecognising the liability on contribution.",
+     "Offsetting the fund against the liability.",
+     "Ignoring an additional liability for a shortfall."
+    ]
+   }
+  ]
+ }
+}

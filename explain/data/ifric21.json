@@ -1,0 +1,148 @@
+{
+ "id": "IFRIC 21",
+ "slug": "ifric-21",
+ "ar_title": "الرسوم الحكومية",
+ "en_title": "Levies",
+ "ar_sub": "الرسم يُعترف لما الحدث المُنشئ يتم — مش لما المبلغ يتحدد",
+ "en_sub": "a levy is recognised when the obligating event occurs, not when the amount is fixed",
+ "ar_full": "IFRIC 21 — الرسوم الحكومية",
+ "en_full": "IFRIC 21 — Levies",
+ "ar_desc": "تفسير IFRIC 21 يوضح توقيت الاعتراف بالالتزام عن الرسوم الحكومية غير ضرائب الدخل والغرامات: يُعترف بالالتزام عند حدوث النشاط المُنشئ للالتزام، وبالتدريج لو الحدث بيتم على فترة، وعند بلوغ الحد الأدنى لو الحدث مرتبط بحد أدنى.",
+ "en_desc": "IFRIC 21 clarifies the timing of liability recognition for government levies other than income taxes, fines and penalties: when the obligating event occurs, progressively over time, or when a minimum threshold is reached.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "الحكومات بتفرض رسوم على أنشطة معينة (رسوم إنتاج، رسوم بيئية، رسوم على الإيرادات). السؤال: إمتى تظهر في القوائم — أول السنة؟ وقت ما المبلغ يتحدد؟ ولا وقت النشاط نفسه؟"
+   },
+   {
+    "t": "p",
+    "x": "IFRIC 21: عند الحدث المُنشئ للالتزام، وبالتدريج لو الحدث بيستمر على فترة."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "١) نطاق التفسير"
+   },
+   {
+    "t": "p",
+    "x": "بيغطي الرسوم المفروضة من الحكومة، ومش بيغطي ضرائب الدخل ولا الغرامات والجزاءات (ليها معالجاتها)."
+   },
+   {
+    "t": "h3",
+    "x": "٢) الحدث المُنشئ"
+   },
+   {
+    "t": "p",
+    "x": "الالتزام يُعترف لما المنشأة تقوم بالنشاط اللي القانون بيربط بيه دفع الرسم — مش لما المبلغ يتحدد ولا لما يصبح مستحقًا."
+   },
+   {
+    "t": "h3",
+    "x": "٣) الرسوم على فترة"
+   },
+   {
+    "t": "p",
+    "x": "لو الحدث المُنشئ بيحدث تدريجيًا على فترة، الالتزام يُعترف بالتدريج — مثال: رسم على إيرادات فترة يُعترف به مع تحقق الإيراد."
+   },
+   {
+    "t": "h3",
+    "x": "٤) الحد الأدنى"
+   },
+   {
+    "t": "p",
+    "x": "لو الدفع مرتبط ببلوغ حد أدنى، الالتزام يُعترف لما الحد الأدنى يتحقق."
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "اقرا نص القانون: إيه الحدث اللي عليه الدفع؟",
+     "حدد هل الحدث لحظي ولا ممتد على فترة.",
+     "لو ممتد: اعترف تدريجيًا على الفترة.",
+     "لو فيه حد أدنى: اعترف عند تحقيقه.",
+     "افصح عن الرسم وطريقة قياسه."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١: رسم سنوي على المنشآت العاملة في ١ يناير — الالتزام كامل في ١ يناير حتى لو المبلغ اتحدد بعدين."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢: رسم ١٪ على إيرادات السنة — يُعترف تدريجيًا مع تحقق الإيراد."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "الاعتراف بالرسم كامل في بداية السنة لو الحدث ممتد.",
+     "تأخير الاعتراف لحد ما المبلغ يتحدد.",
+     "الخلط بين الرسوم وضرائب الدخل."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "IFRIC 21 requires recognition when the obligating event occurs: progressively for activities over time, and at the threshold where a minimum applies."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Scope"
+   },
+   {
+    "t": "p",
+    "x": "Government levies other than income taxes, fines and penalties."
+   },
+   {
+    "t": "h3",
+    "x": "2) Obligating event"
+   },
+   {
+    "t": "p",
+    "x": "The activity that triggers payment, not the measurement date."
+   },
+   {
+    "t": "h3",
+    "x": "3) Levies over a period"
+   },
+   {
+    "t": "p",
+    "x": "Recognise progressively."
+   },
+   {
+    "t": "h3",
+    "x": "4) Minimum threshold"
+   },
+   {
+    "t": "p",
+    "x": "Recognise when the threshold is reached."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example: a levy on operating at 1 January is recognised in full then; a 1% revenue levy accrues with revenue."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Recognising a period levy in full at the start.",
+     "Waiting for the amount to be fixed.",
+     "Confusing levies with income taxes."
+    ]
+   }
+  ]
+ }
+}

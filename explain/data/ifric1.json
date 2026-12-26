@@ -1,0 +1,204 @@
+{
+ "id": "IFRIC 1",
+ "slug": "ifric-1",
+ "ar_title": "التغيرات في التزامات الفك والترميم القائمة",
+ "en_title": "Changes in Existing Decommissioning, Restoration and Similar Liabilities",
+ "ar_sub": "لما تقدير التزام الفك يتغير أو معدل الخصم يتغير: الفرق يروح فين؟",
+ "en_sub": "when the decommissioning estimate or the discount rate changes, where does the difference go?",
+ "ar_full": "IFRIC 1 — التغيرات في التزامات الفك والترميم القائمة",
+ "en_full": "IFRIC 1 — Changes in Existing Decommissioning, Restoration and Similar Liabilities",
+ "ar_desc": "تفسير IFRIC 1 يوضح معالجة التغير في تقدير التزام الفك أو الترميم بعد الاعتراف الأول: تعديل تكلفة الأصل والالتزام، وأثر تغيير معدل الخصم كتكلفة تمويل، ومتى يُعترف بالفرق في الربح أو الخسارة.",
+ "en_desc": "IFRIC 1 sets out how to account for changes in the decommissioning, restoration or similar liability after initial recognition: adjusting the asset and the liability, the effect of a change in the discount rate as a finance cost, and when the difference goes to profit or loss.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "لما منشأة تعترف بالتزام فك أو ترميم، بتعترف بيه في نفس الوقت كجزء من تكلفة الأصل (IAS 16 أو IAS 38) وكل التزام بقيمة حالية (IAS 37). السؤال اللي بعد كده: بعد سنين، التقدير بيتغير — تكلفة أعلى، توقيت أبعد، أو معدل خصم مختلف. مين بياخد الفرق؟"
+   },
+   {
+    "t": "p",
+    "x": "IFRIC 1 بيقول: التغير في التقدير مش تصحيح خطأ، هو تغيير في تقدير محاسبي يُعالج وفق IAS 8، وأثره بيتوزع بين الأصل والالتزام مش بيروح للربح أو الخسارة على طول."
+   },
+   {
+    "t": "note",
+    "x": "القاعدة الحاكمة: كل تغيير في الالتزام بيعدّل تكلفة الأصل في نفس الوقت — إلا لو الأصل نفسه مش موجود أو قيمته الدفترية مش كفاية."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "١) التغير في التقدير (توقيت أو مبلغ)"
+   },
+   {
+    "t": "p",
+    "x": "يُعدّل الالتزام بالقيمة الحالية الجديدة للتدفقات المتوقعة، ويُعدّل في نفس الوقت القيمة الدفترية للأصل المرتبط (تكلفة الأصل) بنفس المبلغ — يعني الاثنين بيتحركوا مع بعض، مفيش أثر فوري على الربح."
+   },
+   {
+    "t": "h3",
+    "x": "٢) لو الالتزام قلّ أكتر من القيمة الدفترية للأصل"
+   },
+   {
+    "t": "p",
+    "x": "الخصم من الأصل بيتحدد بحد أقصى القيمة الدفترية للأصل. الجزء اللي يزيد عن كده يُعترف بيه فورًا في الربح أو الخسارة."
+   },
+   {
+    "t": "h3",
+    "x": "٣) تغيير معدل الخصم"
+   },
+   {
+    "t": "p",
+    "x": "تغيير المعدل بسبب تغيّر السوق بيدخل ضمن إعادة قياس الالتزام بنفس الطريقة (تعديل الأصل)، لكن فك الخصم الدوري نفسه (unwinding) بيُعترف بيه كمصروف تمويل في الربح أو الخسارة، مش كتعديل للأصل."
+   },
+   {
+    "t": "h3",
+    "x": "٤) أثر الإهلاك"
+   },
+   {
+    "t": "p",
+    "x": "بعد تعديل تكلفة الأصل، الإهلاك بيتحسب على القيمة الدفترية المعدّلة على العمر الإنتاجي المتبقي — فالتغيير بيمتد لأعوام جاية مش لحظة التعديل بس."
+   },
+   {
+    "t": "h3",
+    "x": "٥) الأصل مش موجود أو مش تحت السيطرة"
+   },
+   {
+    "t": "p",
+    "x": "لو الأصل المرتبط مش موجود (اتبيع أو انتهى)، الفرق كله يُعترف بيه في الربح أو الخسارة فورًا."
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "اطلع على التقدير الجديد للتكلفة والتوقيت من أهل التشغيل/الهندسة.",
+     "احسب القيمة الحالية بمعدل الخصم الحالي قبل الضريبة اللي يعكس مخاطر الالتزام.",
+     "قارن بالرصيد الدفتري للالتزام — الفرق هو إعادة القياس.",
+     "عدّل الالتزام، وعدّل تكلفة الأصل بنفس المبلغ (بحد أقصى القيمة الدفترية).",
+     "أي زيادة عن قيمة الأصل الدفترية → مصروف فوري.",
+     "احسب الإهلاك الجديد على القيمة المعدّلة للفترة الحالية والمستقبلية."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — زيادة التقدير: شركة عندها التزام فك قيمة حالية ١٠٠٠٠٠، وقيمة دفترية للأصل ٦٠٠٠٠. التقدير الجديد زاد الالتزام لـ١٣٠٠٠٠ (فرق ٣٠٠٠٠). القيد: الأصل +٣٠٠٠٠ (بقى ٩٠٠٠٠)، الالتزام +٣٠٠٠٠ (بقى ١٣٠٠٠٠). مفيش أثر على الربح."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — تخفيض أكبر من قيمة الأصل: نفس الأرقام، لكن التقدير نزل بـ٨٠٠٠٠ والأصل ٦٠٠٠٠. الأصل ينزل للصفر (خصم ٦٠٠٠٠)، والـ٢٠٠٠٠ الباقية تُعترف إيرادًا/ربحًا في قائمة الدخل، والالتزام ينزل لـ٢٠٠٠٠."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٣ — معدل الخصم: الالتزام ١٠٠٠٠٠ بفك خصم سنوي ٥٠٠٠. الـ٥٠٠٠ دي مصروف تمويل في قائمة الدخل، مش تعديل في تكلفة الأصل. أي تغيير في المعدل نفسه يعيد قياس الالتزام والأصل مع بعض."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "تحميل فرق إعادة التقدير على الربح أو الخسارة على طول — الصح تعديل الأصل والالتزام معًا.",
+     "معاملة الفك الدوري (unwinding) كتعديل لتكلفة الأصل — الصح إنه مصروف تمويل.",
+     "نسيان تعديل الإهلاك بعد تعديل قيمة الأصل.",
+     "تخفيض الأصل لأقل من صفر — الأصل مينزلش تحت الصفر والباقي يروح للربح."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "An entity recognises a decommissioning or restoration obligation both as part of the cost of the related asset (IAS 16 or IAS 38) and as a liability measured under IAS 37. IFRIC 1 answers the follow-up question: when the estimate changes later, who takes the difference?"
+   },
+   {
+    "t": "p",
+    "x": "The change is a change in accounting estimate under IAS 8, and its effect is allocated between the asset and the liability rather than being taken to profit or loss immediately."
+   },
+   {
+    "t": "note",
+    "x": "Governing rule: every change in the liability adjusts the cost of the asset at the same time — unless the asset is no longer there or its carrying amount is not enough."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Change in the estimate (timing or amount)"
+   },
+   {
+    "t": "p",
+    "x": "Adjust the liability to the new present value and adjust the carrying amount of the related asset by the same amount, so there is no immediate profit effect."
+   },
+   {
+    "t": "h3",
+    "x": "2) When the liability falls by more than the asset's carrying amount"
+   },
+   {
+    "t": "p",
+    "x": "The deduction from the asset is capped at its carrying amount; any excess is recognised immediately in profit or loss."
+   },
+   {
+    "t": "h3",
+    "x": "3) Change in the discount rate"
+   },
+   {
+    "t": "p",
+    "x": "A market-driven change in the rate is part of remeasuring the liability (and adjusting the asset), while the periodic unwinding of the discount is a finance cost in profit or loss, not an asset adjustment."
+   },
+   {
+    "t": "h3",
+    "x": "4) Depreciation effect"
+   },
+   {
+    "t": "p",
+    "x": "The adjusted carrying amount is depreciated over the remaining useful life, so the change affects future periods, not just the remeasurement date."
+   },
+   {
+    "t": "h3",
+    "x": "5) No related asset"
+   },
+   {
+    "t": "p",
+    "x": "If the related asset no longer exists, the whole difference is recognised in profit or loss immediately."
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "Obtain the revised cost and timing estimate.",
+     "Discount at the current pre-tax rate that reflects the risks specific to the liability.",
+     "Compare with the liability's carrying amount to get the remeasurement.",
+     "Adjust the liability and the asset cost by the same amount, capped at the asset's carrying amount.",
+     "Recognise any excess as an immediate expense.",
+     "Recalculate depreciation on the adjusted amount over the remaining life."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — increase: liability 100,000, asset carrying amount 60,000, revised liability 130,000. Asset rises to 90,000 and the liability to 130,000; no profit effect."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — decrease larger than the asset: an 80,000 reduction against a 60,000 asset takes the asset to nil, recognises 20,000 in profit or loss, and leaves a 20,000 liability."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — discount rate: an annual unwinding of 5,000 is a finance cost; a change in the rate itself remeasures the liability and the asset together."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Taking the remeasurement straight to profit or loss.",
+     "Treating the periodic unwinding as an asset adjustment instead of a finance cost.",
+     "Forgetting to update depreciation.",
+     "Taking the asset below zero instead of recognising the excess in profit or loss."
+    ]
+   }
+  ]
+ }
+}

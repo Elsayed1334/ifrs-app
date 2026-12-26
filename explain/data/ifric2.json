@@ -1,0 +1,149 @@
+{
+ "id": "IFRIC 2",
+ "slug": "ifric-2",
+ "ar_title": "حصص الأعضاء في الكيانات التعاونية وما شابهها",
+ "en_title": "Members' Shares in Co-operative Entities and Similar Instruments",
+ "ar_sub": "حصص الأعضاء: حقوق ملكية ولا التزام؟ والرد النقدي بيغيّر التصنيف",
+ "en_sub": "members' shares: equity or liability — and how a right to refuse redemption changes it",
+ "ar_full": "IFRIC 2 — حصص الأعضاء في الكيانات التعاونية وما شابهها",
+ "en_full": "IFRIC 2 — Members' Shares in Co-operative Entities and Similar Instruments",
+ "ar_desc": "تفسير IFRIC 2 يحدد متى تُصنّف حصص الأعضاء في الكيانات التعاونية كحقوق ملكية أو كالتزام مالي وفق IAS 32، وأثر حق الكيان في رفض الرد النقدي أو القوانين المحلية التي تمنعه.",
+ "en_desc": "IFRIC 2 sets out when members' shares in co-operative entities are classified as equity or as a financial liability under IAS 32, including the effect of a right to refuse redemption and of local law.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "الكيان التعاوني بيعطي أعضاؤه «حصص» — العضو بيدفع فلوس وياخد حصة، وله حق يستردها لو خرج. السؤال المحاسبي: الحصة دي ملكية (حقوق ملكية) ولا فلوس مستحقة عليه (التزام مالي)؟"
+   },
+   {
+    "t": "p",
+    "x": "القاعدة الأساسية من IAS 32: لو الكيان ملزم يسلّم نقد أو أصل مالي عند الطلب، فهي التزام مالي. لكن فيه استثناءين بيفتحوا باب تصنيفها حقوق ملكية."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "١) الأساس: الالتزام بموجب عقد"
+   },
+   {
+    "t": "p",
+    "x": "لو شروط الحصة بتعطي العضو حق غير مشروط في استردادها نقدًا، تبقى التزام مالي بالقيمة المستحقة عند الطلب."
+   },
+   {
+    "t": "h3",
+    "x": "٢) استثناء «الرفض غير المشروط»"
+   },
+   {
+    "t": "p",
+    "x": "لو الكيان عنده حق غير مشروط يرفض الرد النقدي (مثلاً بقرار من الجمعية العمومية أو حسب نظامه)، فالحصة تُصنّف حقوق ملكية — لأن الالتزام مش قائم ولا مؤكد."
+   },
+   {
+    "t": "h3",
+    "x": "٣) استثناء القوانين المحلية"
+   },
+   {
+    "t": "p",
+    "x": "لو القانون المحلي بيمنع الرد النقدي أو بيحظره، فالحصص تُصنّف حقوق ملكية من تاريخ سريان القانون — ولو الحق انفتح بعدين، يُعاد التصنيف لالتزام من تاريخ انفتاح الحق."
+   },
+   {
+    "t": "h3",
+    "x": "٤) التصنيف مش دائم"
+   },
+   {
+    "t": "p",
+    "x": "التصنيف بيتغير لو الشروط اتغيرت: حصة كانت حقوق ملكية وبقى لها حق استرداد مؤكد → تُعاد كالتزام مالي، والعكس صحيح."
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "اقرا شروط الحصة في النظام الأساسي والعقد.",
+     "اسأل: هل الكيان ملزم يرد نقدًا عند الطلب؟",
+     "لو أيوه: هل فيه حق غير مشروط للرفض؟ أو منع قانوني؟",
+     "صنّف: حقوق ملكية لو فيه حق رفض غير مشروط أو منع قانوني، وإلا التزام مالي.",
+     "راجع التصنيف كل فترة تقرير وكل ما يتغير النظام أو القانون."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — تعاونية سكنية: نظامها بيقول العضو له حق استرداد حصته نقدًا عند الانسحاب، ومفيش حق للجمعية العمومية ترفض. التصنيف: التزام مالي بقيمة الاسترداد."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — نفس التعاونية لكن النظام بيعطي الجمعية العمومية حق غير مشروط ترفض طلب الاسترداد. التصنيف: حقوق ملكية، والمدفوعات للأعضاء بتتوزع كتوزيعات على المالكين مش كمصروف فائدة."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "تصنيف كل حصص التعاونيات كحقوق ملكية من غير قراءة شرط الاسترداد.",
+     "نسيان أثر القوانين المحلية اللي بتمنع الرد النقدي.",
+     "عدم إعادة التصنيف بعد تغيّر النظام الأساسي.",
+     "معالجة توزيعات الأعضاء كمصروف فائدة لما التصنيف الصحيح حقوق ملكية."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "A co-operative issues members' shares that the member may be entitled to redeem. Under IAS 32, an obligation to deliver cash on demand is a financial liability, but two exceptions allow equity classification."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) The baseline"
+   },
+   {
+    "t": "p",
+    "x": "An unconditional right of the member to redemption in cash makes the share a financial liability."
+   },
+   {
+    "t": "h3",
+    "x": "2) Unconditional right to refuse"
+   },
+   {
+    "t": "p",
+    "x": "If the entity has an unconditional right to refuse redemption, the shares are equity."
+   },
+   {
+    "t": "h3",
+    "x": "3) Local law"
+   },
+   {
+    "t": "p",
+    "x": "Where local law prohibits redemption, the shares are equity from the date the law applies, and reclassified when that prohibition ends."
+   },
+   {
+    "t": "h3",
+    "x": "4) Classification is not permanent"
+   },
+   {
+    "t": "p",
+    "x": "Reclassify whenever the terms or the law change."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example: with an unconditional member right to redeem, the shares are a liability; where the general meeting may unconditionally refuse redemption, they are equity and distributions are owner distributions."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Classifying all co-operative shares as equity without reading the redemption terms.",
+     "Ignoring local-law prohibitions.",
+     "Not reclassifying after a change in the terms."
+    ]
+   }
+  ]
+ }
+}

@@ -171,6 +171,15 @@ def index_page(items):
 <script src="https://elsayed1334.github.io/ads/ads.js?v=2" defer></script>
 </body></html>""" % (len(items), len(items), cards)
 
+def sort_key(d):
+    """ترتيب الفهرس: الإطار المفاهيمي، بعدين IFRS، بعدين IAS، بعدين IFRIC، وكل عائلة بأرقامها"""
+    import re as _re
+    m = _re.match(r'(IAS|IFRS|IFRIC|SIC)\s*(\d+)', d.get('id',''))
+    fam = {'Conceptual Framework': 0, 'IFRS': 1, 'IAS': 2, 'IFRIC': 3, 'SIC': 4}
+    if not m:
+        return (0, 0, d.get('id',''))
+    return (fam.get(m.group(1), 9), int(m.group(2)), d.get('id',''))
+
 def validate_all():
     """يتأكد إن كل ملفات JSON سليمة قبل ما نكتب أي صفحة — ملف مكسور يوقف التوليد كله"""
     bad = []
@@ -199,6 +208,7 @@ def main():
         items.append(d)
         print('built', out)
     if not want:
+        items.sort(key=sort_key)
         open(os.path.join(HERE, 'index.html'), 'w', encoding='utf-8').write(index_page(items))
         open(os.path.join(HERE, 'all.html'), 'w', encoding='utf-8').write(all_page(items))
         print('built all.html with', len(items), 'standards')

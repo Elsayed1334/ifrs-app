@@ -1,0 +1,148 @@
+{
+ "id": "IFRIC 12",
+ "slug": "ifric-12",
+ "ar_title": "ترتيبات امتياز الخدمة",
+ "en_title": "Service Concession Arrangements",
+ "ar_sub": "البنية التحتية مش أصلك: أصل غير ملموس ولا أصل مالي؟",
+ "en_sub": "the infrastructure is not your PPE: intangible or financial asset?",
+ "ar_full": "IFRIC 12 — ترتيبات امتياز الخدمة",
+ "en_full": "IFRIC 12 — Service Concession Arrangements",
+ "ar_desc": "تفسير IFRIC 12 يوضح معالجة ترتيبات امتياز الخدمة بين جهة عامة ومشغّل خاص: المشغّل ما يعترفش بالبنية التحتية كأصل ثابت، ويعترف بأصل غير ملموس أو أصل مالي حسب طبيعة حقه في المقابل.",
+ "en_desc": "IFRIC 12 addresses service concession arrangements: the operator does not recognise the infrastructure as property, plant and equipment, and recognises an intangible asset or a financial asset depending on its right to consideration.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "في امتيازات الطرق والمطارات والمستشفيات، الحكومة بتسيطر على الأصل والخدمة والسعر، والشركة الخاصة بتبني وتشغّل. السؤال: الأصل ده مين اللي بيسجله في قوائمه؟"
+   },
+   {
+    "t": "p",
+    "x": "IFRIC 12: المشغّل ما بيسجلش البنية التحتية كأصل ثابت (لأنه مش بيتحكم في استخدامها)، وبيسجل حقه في المقابل — إما أصل غير ملموس أو أصل مالي."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "١) نطاق التفسير"
+   },
+   {
+    "t": "p",
+    "x": "ينطبق لو: الجهة العامة بتسيطر أو بتنظم الخدمة والجمهور والسعر، وبتسيطر على أي مصلحة متبقية في الأصل في نهاية المدة."
+   },
+   {
+    "t": "h3",
+    "x": "٢) الأصل المالي"
+   },
+   {
+    "t": "p",
+    "x": "لو المشغّل عنده حق غير مشروط في استلام نقد (أو شبه نقد) من الجهة العامة → أصل مالي وفق IFRS 9، ويُقاس بالتكلفة المطفأة."
+   },
+   {
+    "t": "h3",
+    "x": "٣) الأصل غير الملموس"
+   },
+   {
+    "t": "p",
+    "x": "لو المشغّل بياخد حقه من رسوم على المستخدمين (مخاطر الطلب عليه) → أصل غير ملموس وفق IAS 38، ويُطفأ على مدة الامتياز."
+   },
+   {
+    "t": "h3",
+    "x": "٤) خدمة الإنشاء والتشغيل"
+   },
+   {
+    "t": "p",
+    "x": "إيراد خدمات الإنشاء يُعترف وفق IFRS 15، وتكاليف التشغيل مصروف، وخدمات الترقية بتزيد الأصل."
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "اسأل: هل الجهة العامة بتسيطر على الخدمة والسعر والمصلحة المتبقية؟",
+     "لو أيوه: ما تسجلش البنية التحتية كأصل ثابت.",
+     "حدد طبيعة المقابل: حق غير مشروط في نقد → أصل مالي؛ رسوم من المستخدمين → أصل غير ملموس.",
+     "اعترف بإيراد الإنشاء وفق IFRS 15.",
+     "اطفئ الأصل غير الملموس على مدة الامتياز، أو اطفي الأصل المالي بالتكلفة المطفأة."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال ١ — أصل مالي: شركة بتبني طريق مقابل التزام حكومي بدفع ١٢٠٠٠٠٠ على ١٠ سنين. تعترف بأصل مالي ١٢٠٠٠٠٠ وإيراد إنشاء، وتطفئ الأصل بالتكلفة المطفأة مع فائدة."
+   },
+   {
+    "t": "p",
+    "x": "مثال ٢ — أصل غير ملموس: نفس الطريق لكن المقابل رسوم من السائقين. تعترف بأصل غير ملموس وتطفئه على ١٠ سنين، والإيراد بيتحقق على عدد المستخدمين."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "تسجيل البنية التحتية كأصل ثابت للمشغّل.",
+     "الخلط بين الأصول المالية وغير الملموسة في نفس الترتيب.",
+     "إطفاء الأصل غير الملموس على العمر الإنتاجي بدل مدة الامتياز."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "In a service concession the public body controls the service, the users and the price. The operator does not recognise the infrastructure as PPE and instead recognises its right to consideration."
+   }
+  ],
+  "clauses": [
+   {
+    "t": "h3",
+    "x": "1) Scope"
+   },
+   {
+    "t": "p",
+    "x": "The grantor controls or regulates the service and any residual interest in the infrastructure."
+   },
+   {
+    "t": "h3",
+    "x": "2) Financial asset"
+   },
+   {
+    "t": "p",
+    "x": "An unconditional right to receive cash from the grantor gives a financial asset under IFRS 9."
+   },
+   {
+    "t": "h3",
+    "x": "3) Intangible asset"
+   },
+   {
+    "t": "p",
+    "x": "A right to charge users gives an intangible asset under IAS 38, amortised over the concession period."
+   },
+   {
+    "t": "h3",
+    "x": "4) Construction and operation"
+   },
+   {
+    "t": "p",
+    "x": "Construction revenue follows IFRS 15; operating costs are expensed."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example: a guaranteed 1,200,000 payment over 10 years gives a financial asset; charging drivers instead gives an intangible asset."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Recognising infrastructure as PPE.",
+     "Mixing financial and intangible models.",
+     "Amortising over useful life instead of the concession term."
+    ]
+   }
+  ]
+ }
+}

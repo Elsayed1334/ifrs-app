@@ -13,4 +13,4 @@
 {id:"IFRIC 21",ta:"الرسوم الحكومية",te:"Levies",sa:["الالتزام يُعترف عند الحدث المُنشئ، مش عند تحديد المبلغ.", "لو الحدث ممتد على فترة: اعتراف تدريجي.", "لو فيه حد أدنى: اعتراف عند تحقيقه."],se:["Recognise at the obligating event, progressively over time where relevant."]},
 {id:"IFRIC 22",ta:"معاملات العملات الأجنبية والمقابل المقدم",te:"Foreign Currency Transactions and Advance Consideration",sa:["سعر الصرف هو سعر تاريخ الاعتراف بالدفعة المقدمة (بند غير نقدي).", "كل دفعة مقدمة تُترجم بتاريخها.", "مفيش إعادة ترجمة لاحقة للدفعة المقدمة."],se:["Use the rate at the date the advance consideration is recognised."]},
 {id:"IFRIC 23",ta:"عدم التأكد في معالجات ضريبة الدخل",te:"Uncertainty over Income Tax Treatments",sa:["يُفترض أن المصلحة الضريبية هتفحص المعالجة وبتعرف كل المعلومات.", "القياس: أكثر مبلغ محتمل لو النتيجة ثنائية، أو القيمة المتوقعة.", "إعادة تقييم في كل تاريخ تقرير كتغيير في تقدير."],se:["Assume examination; measure at the most likely amount or expected value."]}
-);})();
+);(window.STD||[]).forEach(function(s){if(!Array.isArray(s.q))s.q=[];if(!Array.isArray(s.ex))s.ex=[];if(!Array.isArray(s.les))s.les=[];});})();

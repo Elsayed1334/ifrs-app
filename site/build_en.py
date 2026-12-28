@@ -253,8 +253,8 @@ def main():
         arabic_left = len(AR_RE.findall(re.sub(r'<script.*?</script>', '', out, flags=re.S))) - 6  # the عربي switch label
         if arabic_left > 30 or (ar > 200 and en < ar * 0.6):
             skipped.append(rel)
-            if os.path.exists(dst):
-                os.remove(dst)
+            # never delete a published English page: a page that exists is a live URL.
+            # keep the existing file and report it so the source can be completed instead.
             continue
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         open(dst, 'w', encoding='utf-8').write(out)

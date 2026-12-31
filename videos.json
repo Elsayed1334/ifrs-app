@@ -1,133 +1,142 @@
 {
-  "channel": "شبكة إتقان — متخصصون في معايير المحاسبة",
-  "channel_url": "https://www.youtube.com/@Itqan1810",
-  "playlist": "شرح معايير IFRS بالعربي",
-  "updated": "2026-12-30",
-  "note": "أحدث فيديو أولًا. لكل فيديو: المعيار، الموضوع، العنوان العربي، لينك يوتيوب، وتاريخ النشر.",
-  "count": 14,
-  "videos": [
-    {
-      "standard": "IFRS 15",
-      "topic": "الإيراد من العقود مع العملاء",
-      "title": "IFRS 15 — الإيراد من العقود مع العملاء | شرح كامل بالعربي",
-      "url": "https://youtu.be/teOgFPwGs10",
-      "published": "2026-12-30",
-      "type": "standard",
-      "playlist": "شرح معايير IFRS بالعربي"
-    },
-    {
-      "standard": "IFRS 13",
-      "topic": "قياس القيمة العادلة",
-      "title": "IFRS 13 — قياس القيمة العادلة | شرح كامل بالعربي",
-      "url": "https://youtu.be/Rn4ttV7vCwc",
-      "published": "2026-12-29",
-      "type": "standard",
-      "playlist": "شرح معايير IFRS بالعربي"
-    },
-    {
-      "standard": "IFRS 12",
-      "topic": "الإفصاح عن المصالح في الكيانات الأخرى",
-      "title": "IFRS 12 — الإفصاح عن المصالح في الكيانات الأخرى | شرح كامل بالعربي",
-      "url": "https://youtu.be/xj4eKfPobUY",
-      "published": "2026-12-28",
-      "type": "standard",
-      "playlist": "شرح معايير IFRS بالعربي"
-    },
-    {
-      "standard": "CPA",
-      "topic": "امتحان المحاسب العام المعتمد — ٣٤ موضوعًا",
-      "title": "إتقان CPA — ٣٤ موضوعًا في امتحان المحاسب العام المعتمد، مشروحة بالعربي",
-      "url": "https://youtu.be/Agniv0ZVKlM",
-      "published": "2026-12-27",
-      "type": "certificate",
-      "site": "https://cpa.itqan-ifrs.com"
-    },
-    {
-      "standard": "SOCPA",
-      "topic": "الزمالة السعودية للمحاسبين القانونيين — المواد الست",
-      "title": "إتقان SOCPA — الزمالة السعودية للمحاسبين القانونيين بالعربي وببساطة",
-      "url": "https://youtu.be/241l2ax0ZfY",
-      "published": "2026-12-27",
-      "type": "certificate",
-      "site": "https://zomala.itqan-ifrs.com"
-    },
-    {
-      "standard": "CMA",
-      "topic": "شهادة الإدارة المحاسبية — ٤١ موضوعًا",
-      "title": "إتقان CMA — ٤١ موضوعًا في شهادة الإدارة المحاسبية، مشروحة بالعربي",
-      "url": "https://youtu.be/wjGWYacTiTc",
-      "published": "2026-12-27",
-      "type": "certificate",
-      "site": "https://cma.itqan-ifrs.com"
-    },
-    {
-      "standard": "CFA",
-      "topic": "المحلل المالي المعتمد — ١١١ موضوعًا",
-      "title": "إتقان CFA — ١١١ موضوعًا في المحلل المالي المعتمد، مشروحة بالعربي",
-      "url": "https://youtu.be/_8ZggK9z4ng",
-      "published": "2026-12-27",
-      "type": "certificate",
-      "site": "https://cfa.itqan-ifrs.com"
-    },
-    {
-      "standard": "ESAA",
-      "topic": "المحاسبة والمراجعة — ٧٠ موضوعًا",
-      "title": "إتقان ESAA — ٧٠ موضوعًا في المحاسبة والمراجعة، مشروحة بالعربي",
-      "url": "https://youtu.be/UncI7cdhVBQ",
-      "published": "2026-12-27",
-      "type": "certificate",
-      "site": "https://esaa.itqan-ifrs.com"
-    },
-    {
-      "standard": "IFRS 11",
-      "topic": "الترتيبات المشتركة",
-      "title": "IFRS 11 — الترتيبات المشتركة | شرح كامل بالعربي",
-      "url": "https://youtu.be/Aaz5eBfyCPU",
-      "published": "2026-12-27",
-      "type": "standard",
-      "playlist": "شرح معايير IFRS بالعربي"
-    },
-    {
-      "standard": "",
-      "topic": "تعريف بمواقع الشهادات المهنية في شبكة إتقان",
-      "title": "شبكة إتقان — مواقع الشهادات المهنية بالعربي: IFRS · SOCPA · CIA · CMA · CPA",
-      "url": "https://youtu.be/mKxgFeZtr54",
-      "published": "2026-12-26",
-      "type": "intro"
-    },
-    {
-      "standard": "IFRS 10",
-      "topic": "القوائم المالية المجمعة",
-      "title": "IFRS 10 — القوائم المالية المجمعة | شرح كامل بالعربي",
-      "url": "https://youtu.be/EWEqMva9TGA",
-      "published": "2026-12-26",
-      "type": "standard",
-      "playlist": "شرح معايير IFRS بالعربي"
-    },
-    {
-      "standard": "IFRS 1",
-      "topic": "التطبيق لأول مرة",
-      "title": "IFRS 1 — التطبيق لأول مرة | شرح كامل بالعربي",
-      "url": "https://youtu.be/W0VN4d4jzFA",
-      "published": "2026-12-25",
-      "type": "standard",
-      "playlist": "شرح معايير IFRS بالعربي"
-    },
-    {
-      "standard": "",
-      "topic": "تعريف بمواقع الشهادات المهنية في شبكة إتقان",
-      "title": "شبكة إتقان | مواقع الشهادات المهنية بالعربي: IFRS · SOCPA · CIA · CMA · CPA",
-      "url": "https://youtu.be/uyeOnhH6VEU",
-      "published": "2026-12-25",
-      "type": "intro"
-    },
-    {
-      "standard": "IAS 16",
-      "topic": "الأصول الثابتة",
-      "title": "IAS 16 شرح معيار الأصول الثابتة | المعايير الدولية للمحاسبة IFRS",
-      "url": "https://youtu.be/OqplsXlRqIY",
-      "published": "2026-11-27",
-      "type": "standard"
-    }
-  ]
+ "channel": "شبكة إتقان — متخصصون في معايير المحاسبة",
+ "channel_url": "https://www.youtube.com/@Itqan1810",
+ "playlist": "شرح معايير IFRS بالعربي",
+ "updated": "2026-12-31",
+ "note": "أحدث فيديو أولًا. لكل فيديو: المعيار، الموضوع، العنوان العربي، لينك يوتيوب، وتاريخ النشر.",
+ "count": 15,
+ "videos": [
+  {
+   "standard": "IFRS 16",
+   "topic": "عقود الإيجار",
+   "title": "IFRS 16 — عقود الإيجار | شرح كامل بالعربي",
+   "url": "https://youtu.be/rgCiVxL_nN8",
+   "published": "2026-12-31",
+   "type": "standard",
+   "playlist": "شرح معايير IFRS بالعربي"
+  },
+  {
+   "standard": "IFRS 15",
+   "topic": "الإيراد من العقود مع العملاء",
+   "title": "IFRS 15 — الإيراد من العقود مع العملاء | شرح كامل بالعربي",
+   "url": "https://youtu.be/teOgFPwGs10",
+   "published": "2026-12-30",
+   "type": "standard",
+   "playlist": "شرح معايير IFRS بالعربي"
+  },
+  {
+   "standard": "IFRS 13",
+   "topic": "قياس القيمة العادلة",
+   "title": "IFRS 13 — قياس القيمة العادلة | شرح كامل بالعربي",
+   "url": "https://youtu.be/Rn4ttV7vCwc",
+   "published": "2026-12-29",
+   "type": "standard",
+   "playlist": "شرح معايير IFRS بالعربي"
+  },
+  {
+   "standard": "IFRS 12",
+   "topic": "الإفصاح عن المصالح في الكيانات الأخرى",
+   "title": "IFRS 12 — الإفصاح عن المصالح في الكيانات الأخرى | شرح كامل بالعربي",
+   "url": "https://youtu.be/xj4eKfPobUY",
+   "published": "2026-12-28",
+   "type": "standard",
+   "playlist": "شرح معايير IFRS بالعربي"
+  },
+  {
+   "standard": "CPA",
+   "topic": "امتحان المحاسب العام المعتمد — ٣٤ موضوعًا",
+   "title": "إتقان CPA — ٣٤ موضوعًا في امتحان المحاسب العام المعتمد، مشروحة بالعربي",
+   "url": "https://youtu.be/Agniv0ZVKlM",
+   "published": "2026-12-27",
+   "type": "certificate",
+   "site": "https://cpa.itqan-ifrs.com"
+  },
+  {
+   "standard": "SOCPA",
+   "topic": "الزمالة السعودية للمحاسبين القانونيين — المواد الست",
+   "title": "إتقان SOCPA — الزمالة السعودية للمحاسبين القانونيين بالعربي وببساطة",
+   "url": "https://youtu.be/241l2ax0ZfY",
+   "published": "2026-12-27",
+   "type": "certificate",
+   "site": "https://zomala.itqan-ifrs.com"
+  },
+  {
+   "standard": "CMA",
+   "topic": "شهادة الإدارة المحاسبية — ٤١ موضوعًا",
+   "title": "إتقان CMA — ٤١ موضوعًا في شهادة الإدارة المحاسبية، مشروحة بالعربي",
+   "url": "https://youtu.be/wjGWYacTiTc",
+   "published": "2026-12-27",
+   "type": "certificate",
+   "site": "https://cma.itqan-ifrs.com"
+  },
+  {
+   "standard": "CFA",
+   "topic": "المحلل المالي المعتمد — ١١١ موضوعًا",
+   "title": "إتقان CFA — ١١١ موضوعًا في المحلل المالي المعتمد، مشروحة بالعربي",
+   "url": "https://youtu.be/_8ZggK9z4ng",
+   "published": "2026-12-27",
+   "type": "certificate",
+   "site": "https://cfa.itqan-ifrs.com"
+  },
+  {
+   "standard": "ESAA",
+   "topic": "المحاسبة والمراجعة — ٧٠ موضوعًا",
+   "title": "إتقان ESAA — ٧٠ موضوعًا في المحاسبة والمراجعة، مشروحة بالعربي",
+   "url": "https://youtu.be/UncI7cdhVBQ",
+   "published": "2026-12-27",
+   "type": "certificate",
+   "site": "https://esaa.itqan-ifrs.com"
+  },
+  {
+   "standard": "IFRS 11",
+   "topic": "الترتيبات المشتركة",
+   "title": "IFRS 11 — الترتيبات المشتركة | شرح كامل بالعربي",
+   "url": "https://youtu.be/Aaz5eBfyCPU",
+   "published": "2026-12-27",
+   "type": "standard",
+   "playlist": "شرح معايير IFRS بالعربي"
+  },
+  {
+   "standard": "",
+   "topic": "تعريف بمواقع الشهادات المهنية في شبكة إتقان",
+   "title": "شبكة إتقان — مواقع الشهادات المهنية بالعربي: IFRS · SOCPA · CIA · CMA · CPA",
+   "url": "https://youtu.be/mKxgFeZtr54",
+   "published": "2026-12-26",
+   "type": "intro"
+  },
+  {
+   "standard": "IFRS 10",
+   "topic": "القوائم المالية المجمعة",
+   "title": "IFRS 10 — القوائم المالية المجمعة | شرح كامل بالعربي",
+   "url": "https://youtu.be/EWEqMva9TGA",
+   "published": "2026-12-26",
+   "type": "standard",
+   "playlist": "شرح معايير IFRS بالعربي"
+  },
+  {
+   "standard": "IFRS 1",
+   "topic": "التطبيق لأول مرة",
+   "title": "IFRS 1 — التطبيق لأول مرة | شرح كامل بالعربي",
+   "url": "https://youtu.be/W0VN4d4jzFA",
+   "published": "2026-12-25",
+   "type": "standard",
+   "playlist": "شرح معايير IFRS بالعربي"
+  },
+  {
+   "standard": "",
+   "topic": "تعريف بمواقع الشهادات المهنية في شبكة إتقان",
+   "title": "شبكة إتقان | مواقع الشهادات المهنية بالعربي: IFRS · SOCPA · CIA · CMA · CPA",
+   "url": "https://youtu.be/uyeOnhH6VEU",
+   "published": "2026-12-25",
+   "type": "intro"
+  },
+  {
+   "standard": "IAS 16",
+   "topic": "الأصول الثابتة",
+   "title": "IAS 16 شرح معيار الأصول الثابتة | المعايير الدولية للمحاسبة IFRS",
+   "url": "https://youtu.be/OqplsXlRqIY",
+   "published": "2026-11-27",
+   "type": "standard"
+  }
+ ]
 }

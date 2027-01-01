@@ -4,8 +4,17 @@
  "playlist": "شرح معايير IFRS بالعربي",
  "updated": "2027-01-01",
  "note": "أحدث فيديو أولًا. لكل فيديو: المعيار، الموضوع، العنوان العربي، لينك يوتيوب، وتاريخ النشر.",
- "count": 16,
+ "count": 17,
  "videos": [
+  {
+   "standard": "IFRS 17",
+   "topic": "عقود التأمين",
+   "title": "IFRS 17 — عقود التأمين | شرح كامل بالعربي",
+   "url": "https://youtu.be/U8aJUbHacDw",
+   "published": "2027-01-01",
+   "type": "standard",
+   "playlist": "شرح معايير IFRS بالعربي"
+  },
   {
    "standard": "SOCPA",
    "topic": "وعاء الزكاة وزكاة الشركات",

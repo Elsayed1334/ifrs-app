@@ -2,10 +2,19 @@
  "channel": "شبكة إتقان — متخصصون في معايير المحاسبة",
  "channel_url": "https://www.youtube.com/@Itqan1810",
  "playlist": "شرح معايير IFRS بالعربي",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "note": "أحدث فيديو أولًا. لكل فيديو: المعيار، الموضوع، العنوان العربي، لينك يوتيوب، وتاريخ النشر.",
- "count": 15,
+ "count": 16,
  "videos": [
+  {
+   "standard": "SOCPA",
+   "topic": "وعاء الزكاة وزكاة الشركات",
+   "title": "SOCPA | الحلقة 1 | وعاء الزكاة وزكاة الشركات",
+   "url": "https://youtu.be/pOmW39Q6-PY",
+   "published": "2027-01-01",
+   "type": "certificate",
+   "playlist": "شرح SOCPA بالعربي"
+  },
   {
    "standard": "IFRS 16",
    "topic": "عقود الإيجار",

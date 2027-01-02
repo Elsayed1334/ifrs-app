@@ -2,10 +2,19 @@
  "channel": "شبكة إتقان — متخصصون في معايير المحاسبة",
  "channel_url": "https://www.youtube.com/@Itqan1810",
  "playlist": "شرح معايير IFRS بالعربي",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "note": "أحدث فيديو أولًا. لكل فيديو: المعيار، الموضوع، العنوان العربي، لينك يوتيوب، وتاريخ النشر.",
- "count": 17,
+ "count": 18,
  "videos": [
+  {
+   "standard": "IFRS 2",
+   "topic": "المدفوعات على أساس الأسهم",
+   "title": "IFRS 2 — المدفوعات على أساس الأسهم | شرح كامل بالعربي",
+   "url": "https://youtu.be/cSEeMxQlcXM",
+   "published": "2027-01-02",
+   "type": "standard",
+   "playlist": "شرح معايير IFRS بالعربي"
+  },
   {
    "standard": "IFRS 17",
    "topic": "عقود التأمين",
